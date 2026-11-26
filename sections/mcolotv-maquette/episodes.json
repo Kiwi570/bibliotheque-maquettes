@@ -1,0 +1,48 @@
+{
+ "id": "mcolotv-maquette/episodes",
+ "maquette": "mcolotv-maquette",
+ "page": "index",
+ "titre": "Convoi des épisodes",
+ "role": "galerie",
+ "description": "Rangée de miniatures qui glisse à l'horizontale pendant que la section passe (sans épinglage), balayée par une lueur de phares ; défile au doigt sur téléphone.",
+ "animations": [
+  "galerie-horizontale",
+  "reactif-vitesse"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:157-279",
+  "css": "assets/css/site.css:134-155",
+  "js": "assets/js/site.js:3,117-138,393 ; assets/js/socle/effets.js:8,14,236-267 ; assets/js/socle/onde.js:192-204 ; assets/js/socle/boucles.js:17-30 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/entete.js:60-82"
+ },
+ "medias": {
+  "capture": "medias/mcolotv-maquette/episodes-p1440.jpg",
+  "capture_m390": "medias/mcolotv-maquette/episodes-m390.jpg",
+  "video": "medias/mcolotv-maquette/episodes-p720.mp4"
+ },
+ "pieges": [
+  "Une liste avec role=region sur le ul casse la sémantique (axe listitem) : region sur un div autour"
+ ],
+ "mesures": {
+  "hauteur_p1440": 911,
+  "hauteur_m390": 692,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "vitesse",
+  "defilement-horizontal"
+ ],
+ "impact": "vivant"
+}

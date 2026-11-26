@@ -1,0 +1,653 @@
+{
+ "maquette": {
+  "client": "chaîne YouTube d'un routier (dashcam, vlogs, ETS2)",
+  "activite": [
+   "média",
+   "auto-moto"
+  ],
+  "concept": [
+   "cockpit",
+   "magazine"
+  ],
+  "ambiance": [
+   "sombre",
+   "nocturne",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#111316",
+   "texte": "#F2F0EB",
+   "accent": "#FFA41B",
+   "secondaire": "#EDEBE6"
+  },
+  "polices": {
+   "titres": "Big Shoulders Display",
+   "texte": "Barlow",
+   "mono": "JetBrains Mono"
+  },
+  "points_forts": [
+   "Intro à l'essuie-glace qui découvre la route de nuit, reprise par le voile entre les pages",
+   "Pluie qui glisse sur la photo d'ouverture, essuie-glace qui repasse seul ou au clic, sous le texte",
+   "Dernière vidéo dans un écran de dashcam (REC, compteur qui avance jusqu'à la vraie durée)",
+   "Un seul système sur les six pages : bitume, béton clair pour les sections utiles, un accent ambre",
+   "Fil des 24 vidéos filtrable avec visionneuse à lien propre, formulaire en étapes avec ticket de comptoir"
+  ],
+  "reserves": [
+   "Accueil long (13 écrans sur ordinateur)",
+   "Aucun WebGL ; l'effet signature est en canvas 2D",
+   "Miniatures YouTube chargées de texte : utilisées en cartes seulement"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "canvas-2d",
+   "parallaxe",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "reactif-vitesse",
+   "fil-conducteur",
+   "compteur",
+   "masque",
+   "marquee"
+  ],
+  "interactions": [
+   "lecteur-vidéo",
+   "filtres",
+   "recherche",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "magazine",
+  "grille": {
+   "objet": "le pare-brise : pluie et essuie-glace qu'on déclenche au clic",
+   "fil": "la ligne blanche dans la marge, avec un petit camion qui avance pendant la lecture"
+  },
+  "metier": "youtubeur routier"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile en essuie-glace",
+   "role": "transition-de-page",
+   "description": "Le voile passe d'un coup d'essuie-glace : secteur qui pivote depuis un point sous le bas de l'écran, aller puis retour.",
+   "animations": [
+    "transition-de-page",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro pare-brise mouillé",
+   "role": "ouverture",
+   "description": "Gouttes en canvas sur un panneau nuit, logo qui s'allume, puis l'essuie-glace balaie le panneau (clip-path en secteur) et découvre l'ouverture.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "balai": {
+   "titre": "Bras d'essuie-glace",
+   "role": "decor",
+   "description": "Bras qui pivote pendant l'intro, synchronisé avec la découpe du panneau.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ligne-blanche": {
+   "titre": "Ligne blanche et petit camion",
+   "role": "decor",
+   "description": "Tirets qui défilent dans la marge droite au rythme de la page, petit camion qui avance avec la progression.",
+   "animations": [
+    "fil-conducteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête bitume opaque, logo, quatre liens, bouton S'abonner avec point REC.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran en capitales Big Shoulders, S'abonner et réseaux.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Route de nuit derrière le pare-brise",
+   "role": "ouverture",
+   "description": "Photo plein cadre de la route de nuit, pluie en canvas qui glisse et essuie-glace qui repasse toutes les 8 s ou au clic (sous le texte), titre en deux lignes masquées, bouton qui ouvre la visionneuse.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "L'essuie-glace est dessiné dans le canvas de la pluie (sous le texte) : un élément DOM passerait sur le titre",
+    "GSAP absorbe le translate CSS de départ des lignes : animer yPercent avec y: 0 explicite"
+   ]
+  },
+  "derniere": {
+   "titre": "Dernière vidéo dans un écran de dashcam",
+   "role": "outil-interactif",
+   "description": "Miniature dans un cadre de dashcam (coins, REC qui clignote, compteur qui avance avec le défilement jusqu'à 20:03), lecture au clic.",
+   "animations": [
+    "compteur",
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "episodes": {
+   "titre": "Convoi des épisodes",
+   "role": "galerie",
+   "description": "Rangée de miniatures qui glisse à l'horizontale pendant que la section passe (sans épinglage), balayée par une lueur de phares ; défile au doigt sur téléphone.",
+   "animations": [
+    "galerie-horizontale",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une liste avec role=region sur le ul casse la sémantique (axe listitem) : region sur un div autour"
+   ]
+  },
+  "qui": {
+   "titre": "Qui conduit",
+   "role": "équipe",
+   "description": "Avatar néon incliné, portrait détouré du créateur, signature néon, trois plans en parallaxe ; liens vers les chaînes.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cafe-bitume": {
+   "titre": "Café Bitume",
+   "role": "appel",
+   "description": "Comptoir de relais routier en fond, enseigne néon qui s'allume en grésillant, jetons des rôles qui mènent au formulaire prérempli.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cabine": {
+   "titre": "Dans la cabine",
+   "role": "produits",
+   "description": "Objets détourés du Kit PL qui bougent avec les bosses de la route au défilement.",
+   "animations": [
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ets2": {
+   "titre": "Euro Truck Simulator 2",
+   "role": "manifeste",
+   "description": "Capture en jeu qui s'ouvre jusqu'au plein écran, mots qui s'écartent ; liste numérotée vers la page ETS2.",
+   "animations": [
+    "section-fixée",
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mots blancs sur l'image au départ posés sur le béton : contraste 1,19, marqués data-audit-ignorer (décor, vrai titre plus bas)"
+   ]
+  },
+  "communaute": {
+   "titre": "La communauté",
+   "role": "preuves",
+   "description": "Mots géants qui filent en sens opposés, cartes réseaux, carte giveaway avec mode d'emploi du code Steam.",
+   "animations": [
+    "marquee",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires": {
+   "titre": "Partenaires",
+   "role": "preuves",
+   "description": "Trois cartes : Eneba, Grand Utopia, devenir partenaire.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "On se retrouve sur la route ?",
+   "role": "appel",
+   "description": "Traînées de phares plein cadre, titre centré, S'abonner et Café Bitume.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "lecteur": {
+   "titre": "Visionneuse vidéo",
+   "role": "outil-interactif",
+   "description": "Fenêtre avec miniature, lecteur YouTube chargé seulement au clic, Échap, focus gardé, lien propre ?v=ID.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Bande de tirets de route, logo, sommaire, réseaux, adresses à copier, mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Route barrée",
+   "role": "page-404",
+   "description": "Route de campagne qui finit dans un champ, plot orange, titre en ambre.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cafe-bitume-debut": {
+   "titre": "Raconte ton histoire de route",
+   "role": "ouverture",
+   "description": "Enseigne néon, titre deux lignes, gobelet sur le tableau de bord avec vapeur en boucle.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cafe-bitume-histoire": {
+   "titre": "Formulaire en quatre étapes et ticket",
+   "role": "outil-interactif",
+   "description": "Étapes avec barre de progression, jetons de rôle et de motivation, ticket de comptoir collant qui imprime chaque ligne en direct.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Numéros d'étape en position absolue sous une barre sombre : axe mesure 1:1 ; les retirer"
+   ]
+  },
+  "cafe-bitume-appel": {
+   "titre": "En attendant, une vidéo ?",
+   "role": "appel",
+   "description": "Appel vers les vidéos avec trois miniatures.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Contact",
+   "role": "ouverture",
+   "description": "Titre quatre lignes, adresses à copier, micro de CB avec ondes en boucle.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Écrire à MColo",
+   "role": "contact",
+   "description": "Formulaire simulé avec sujet prérempli par l'adresse, partenaires et réseaux à côté.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-appel": {
+   "titre": "Une anecdote de route ?",
+   "role": "appel",
+   "description": "Appel vers le Café Bitume avec l'enseigne néon.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "euro-truck-simulator-2-debut": {
+   "titre": "Euro Truck Simulator 2",
+   "role": "ouverture",
+   "description": "Capture des skins plein cadre, logo du jeu, trait GPS orange qui se trace au défilement.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "euro-truck-simulator-2-skins": {
+   "titre": "Les skins de MrKalash62",
+   "role": "galerie",
+   "description": "Trois captures en jeu révélées en rideau, inclinaison au survol.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "euro-truck-simulator-2-dlc": {
+   "titre": "DLC, cartes et mods",
+   "role": "services",
+   "description": "Trois blocs : Eneba, Grand Utopia, mods de L7CFox, liens externes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Ids de liens profonds sur des blocs data-anime : arrivée 8 px sous l'en-tête ; animer seulement les titres"
+   ]
+  },
+  "euro-truck-simulator-2-actus": {
+   "titre": "Dernières actus ETS",
+   "role": "articles",
+   "description": "Six actus ETS2 et ATS reprises du blog du client (mises à jour, DLC, cartes, matériel), en cartes avec leur image, arrivée en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "euro-truck-simulator-2-appel": {
+   "titre": "Le reste du temps, c'est la vraie route",
+   "role": "appel",
+   "description": "Appel vers les vidéos avec trois miniatures.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "videos-debut": {
+   "titre": "Toutes les vidéos",
+   "role": "ouverture",
+   "description": "Titre, cabine filmée dans un viseur (REC, coins) qui se resserre, ruban de miniatures qui défile avec la page.",
+   "animations": [
+    "révélation-texte",
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "videos-fil": {
+   "titre": "Fil des vidéos",
+   "role": "galerie",
+   "description": "24 vidéos filtrables par série (filtre gardé dans l'adresse), recherche sans accents, visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "recherche",
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "videos-appel": {
+   "titre": "Une histoire à raconter ?",
+   "role": "appel",
+   "description": "Appel vers le Café Bitume avec l'enseigne néon.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "videos-lecteur": {
+   "titre": "Visionneuse vidéo",
+   "role": "outil-interactif",
+   "description": "Même visionneuse que l'accueil.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
