@@ -1,0 +1,141 @@
+{
+ "projet": "loza-massage-maquette",
+ "client": "Loza Massage",
+ "siteActuel": "https://www.lozamassage.fr",
+ "versions": [
+  {
+   "version": 1,
+   "skill": "v11.1",
+   "perimetre": [
+    "accueil",
+    "soins",
+    "lea-et-le-cabinet",
+    "offrir",
+    "contact",
+    "404"
+   ],
+   "etapes": [
+    {
+     "etape": "analyse, bibliothèque et questions",
+     "budget": 20,
+     "debut": "2026-11-26T14:13:00+01:00",
+     "fin": "2026-11-26T13:22:12.341Z"
+    },
+    {
+     "etape": "plans, images du site et document Grok",
+     "budget": 10,
+     "debut": "2026-11-26T13:23:31.678Z",
+     "fin": "2026-11-26T13:25:44.567Z"
+    },
+    {
+     "etape": "construction : accueil",
+     "budget": 40,
+     "debut": "2026-11-26T13:25:44.567Z",
+     "fin": "2026-11-26T13:42:13.252Z"
+    },
+    {
+     "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+     "budget": 5,
+     "debut": "2026-11-26T13:42:13.252Z",
+     "fin": "2026-11-26T13:47:43.432Z"
+    },
+    {
+     "etape": "construction : pages d'onglet, contact et page de catégorie",
+     "budget": 40,
+     "debut": "2026-11-26T14:36:00+01:00",
+     "fin": "2026-11-26T13:47:43.432Z"
+    },
+    {
+     "etape": "audit, regard neuf et corrections",
+     "budget": 25,
+     "debut": "2026-11-26T14:48:05+01:00",
+     "fin": "2026-11-30T14:42:02.591Z"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-11-30T14:42:02.591Z",
+     "fin": "2026-11-30T14:42:53.049Z"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "zip des images du site",
+     "debut": "2026-11-26T13:17:29.010Z",
+     "fin": "2026-11-26T14:18:00+01:00"
+    },
+    {
+     "pour": "réponses aux questions (direction, pages, langues, prix)",
+     "debut": "2026-11-26T13:22:12.342Z",
+     "fin": "2026-11-26T13:23:31.678Z"
+    },
+    {
+     "pour": "images Grok",
+     "debut": "2026-11-26T13:25:44.567Z",
+     "fin": "2026-11-30T14:56:00+01:00"
+    },
+    {
+     "pour": "réponse à l aperçu de l accueil",
+     "debut": "2026-11-26T13:47:43.432Z",
+     "fin": "2026-11-26T13:48:05.503Z"
+    }
+   ],
+   "allersRetours": 3,
+   "modules": [
+    "tarifs-a-rouleaux",
+    "carte-cadeau-qui-se-compose"
+   ],
+   "audit": {
+    "niveau": "standard + passe des formats (complet, mesures et écran)",
+    "echecsPremierPassage": 3,
+    "relances": 4,
+    "corrections": [
+     "chevauchement surtitre/titre en 1920",
+     "débordements /contact 800 px et /soins 320 px",
+     "premiers écrans sans JavaScript (1000×560, 844×390)",
+     "étiquette « la plus avantageuse » retirée (même prix par séance)"
+    ]
+   },
+   "effetsRetires": [],
+   "grilleDispenses": {},
+   "notes": "Pages intérieures construites avec l accueil pendant l attente des images Grok. Audit en deux temps : 26/11 14:48-15:10 (audit rapide et corrections), puis 30/11 14:56-15:42 (pose des images Grok, audit standard, passe des formats, corrections). Attente des images Grok : 4 jours, hors budget. Temps actif total estimé : 1 h 50."
+  },
+  {
+   "version": 2,
+   "skill": "v11.1",
+   "perimetre": [
+    "accueil",
+    "soins"
+   ],
+   "etapes": [
+    {
+     "etape": "v2 : quatre améliorations prioritaires de l audit UX",
+     "budget": 120,
+     "debut": "2026-11-30T15:14:59.889Z",
+     "fin": "2026-11-30T15:58:58.000Z"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 1,
+   "modules": [
+    "tarifs-a-rouleaux",
+    "carte-cadeau-qui-se-compose"
+   ],
+   "audit": {
+    "niveau": "standard",
+    "echecsPremierPassage": 0,
+    "relances": 0,
+    "corrections": [
+     "photo du moment plein cadre remplacée (l ancienne était agrandie 1,44 fois) : pierres et mains, source rééchantillonnée à 1960 px",
+     "mots du plein cadre empilés pour rester lisibles quand ils s écartent (ordinateur et téléphone)",
+     "sommaire de la page Soins : section posée juste sous le sommaire, lien en cours recentré sur téléphone",
+     "pierres cliquables seulement à la souris ; consigne « Cliquez sur une pierre » masquée sur écran tactile"
+    ],
+    "aRegarder": "10, tous déjà présents en v1 sauf « retour avant /soins » (même chargement des photos de l éventail qu en v1, capté 80 ms plus tôt)"
+   },
+   "effetsRetires": [],
+   "grilleDispenses": {},
+   "notes": "Audit UX du 30/11 (doc Claude) : points 1 à 4. Choix de l utilisateur : « Les 4 prioritaires ». Captures Playwright 1440 et 390 du sélecteur, des pierres, du plein cadre et du sommaire."
+  }
+ ]
+}
