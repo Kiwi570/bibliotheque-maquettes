@@ -1,0 +1,625 @@
+{
+ "maquette": {
+  "client": "graphiste et illustratrice indépendante à Montpellier (identités, éditions, illustration scientifique)",
+  "activite": [
+   "culture",
+   "services-b2b"
+  ],
+  "concept": [
+   "atelier",
+   "galerie"
+  ],
+  "ambiance": [
+   "clair",
+   "chaleureux",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#FBF6EE",
+   "texte": "#2A2420",
+   "accent": "#C8442C",
+   "secondaire": "#1E2A4A"
+  },
+  "polices": {
+   "titres": "Caprasimo",
+   "texte": "Figtree",
+   "mono": ""
+  },
+  "points_forts": [
+   "Intro « Hello ! » qui se colorie au crayon puis file vers la carte du carrousel",
+   "Table de travaux à manipuler au premier écran : cartes qui glissent avec élan, bouton « Ranger la table »",
+   "Croquis révélé en tirant le crayon sur fond bleu nuit, trois paires croquis et couleur",
+   "Le Royaume Bleu en plein écran épinglé, mots qui s'écartent puis légende",
+   "33 vrais projets filtrables par métier et secteur, rangés par année, visionneuse à lien propre"
+  ],
+  "reserves": [
+   "Aucun WebGL : effet signature en glisser-déposer et masques",
+   "Plein écran du Royaume Bleu bordé de bleu nuit sur téléphone (illustration gardée entière)",
+   "Mentions légales à compléter"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "section-fixée",
+   "parallaxe",
+   "compteur",
+   "marquee",
+   "masque",
+   "trace-svg",
+   "révélation-image"
+  ],
+  "interactions": [
+   "filtres",
+   "galerie-cliquable",
+   "schema-interactif"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "objet-unique",
+  "grille": {
+   "objet": "la table de travaux : projets imprimés qu'on attrape et qu'on pose ailleurs",
+   "fil": "le crayon : il colorie l'intro, entoure les titres, révèle le croquis"
+  },
+  "metier": "graphiste illustratrice"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile vague au crayon",
+   "role": "transition-de-page",
+   "description": "Voile bleu nuit à bord en vague qui couvre l'écran entre deux pages, petit crayon et nom de la page au centre.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Hello ! qui se colorie",
+   "role": "ouverture",
+   "description": "« Hello ! » tracé au trait, hachuré puis colorié par masques, un crayon passe dessous ; le panneau file ensuite vers la carte centrale de la table (intro vers l'objet). Passable et accélérée aux visites suivantes.",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Le coloriage par clip-path doit finir sur l'état final même si l'intro est passée"
+   ]
+  },
+  "header": {
+   "titre": "En-tête avec nom en deux couleurs",
+   "role": "menu",
+   "description": "Nom en Caprasimo deux tons, métier dessous, liens et bouton « Demander un devis ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu plein écran",
+   "role": "menu",
+   "description": "Menu crème plein écran sur téléphone, liens en grand et contact.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Hello ! Moi c'est Marine, et la table de travaux",
+   "role": "ouverture",
+   "description": "Titre en Caprasimo, deux boutons et chiffres clés ; à droite, cinq travaux imprimés posés en vrac. On les attrape et on les lance : ils glissent avec élan, s'inclinent, et « Ranger la table » les remet en place. Petit coup de pouce animé tant qu'on n'y a pas touché.",
+   "animations": [
+    "révélation-texte",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Une carte déplacée ne doit pas ouvrir son lien : distinguer clic et glisser",
+    "Sur tablette 761–1100 px, la table passe sous le texte pour ne pas déborder",
+    "Hauteur minimale sans JavaScript, sinon la table s'écrase"
+   ],
+   "particularites": [
+    "Cartes à lancer avec inertie et rotation, bouton pour tout ranger"
+   ]
+  },
+  "univers": {
+   "titre": "Manifeste « Mon univers »",
+   "role": "manifeste",
+   "description": "Phrase de Marine en Figtree avec mots clés colorés en gras, signature, illustration en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "royaume-bleu": {
+   "titre": "Le Royaume Bleu en plein écran",
+   "role": "galerie",
+   "description": "Scène épinglée : l'illustration grandit jusqu'au plein écran, « La poésie » et « du quotidien » s'écartent de chaque côté puis s'effacent, la légende arrive à la fin.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "simplifié",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Illustration en contain : bandes de fond autour sur téléphone en portrait",
+    "Mots marqués data-audit-ignorer pendant qu'ils s'écartent"
+   ]
+  },
+  "selection": {
+   "titre": "Quelques histoires en images",
+   "role": "portfolio",
+   "description": "Six projets en cartes à passe-partout blanc, couleur du projet en pastille, fond qui se teinte au survol, lien vers les 33 projets.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "croquis": {
+   "titre": "Du croquis à l'image",
+   "role": "outil-interactif",
+   "description": "Sur bleu nuit, une poignée crayon qu'on tire pour passer du croquis au trait à l'illustration en couleur ; trois onglets à vignettes changent de paire. Curseur accessible au clavier.",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Légende sur fond nuit : forcer une couleur claire, l'audit relève le contraste",
+    "Le curseur garde role slider et aria-valuenow à jour"
+   ],
+   "particularites": [
+    "Avant-après dont la poignée est un crayon, amorcé seul à l'arrivée"
+   ]
+  },
+  "clients": {
+   "titre": "Ils m'ont fait confiance",
+   "role": "preuves",
+   "description": "Trois chiffres à compteur séparés par des traits, citation d'une cliente en Figtree, ruban de logos clients avec bouton pause.",
+   "animations": [
+    "compteur",
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait": {
+   "titre": "Aperçu du portrait",
+   "role": "équipe",
+   "description": "Photo de Marine en polaroïd qui s'incline, phrase et lien vers le portrait.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Dire bonjour ou demander un devis",
+   "role": "appel",
+   "description": "Appel sur image générée de crayons, titre crayonné en couleur, bouton e-mail et téléphone, mention « Illustration générée ».",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Nom, coordonnées, sommaire et réseaux sur trois colonnes, mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette page s'est effacée",
+   "role": "page-404",
+   "description": "Titre au mot entouré, image générée d'une gomme et de copeaux, retour à l'accueil et aux projets.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Dire bonjour : coordonnées et lettre",
+   "role": "contact",
+   "description": "Coordonnées et bouton e-mail à gauche, formulaire sur papier qui s'ouvre comme une lettre à droite ; il prépare l'e-mail, type de projet prérempli depuis les prestations.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, l'e-mail passe avant le formulaire : l'action principale doit rester dans le premier écran"
+   ]
+  },
+  "contact-carte": {
+   "titre": "Des projets de Montpellier à Paris",
+   "role": "carte",
+   "description": "Cartes des lieux des projets, chacune avec jusqu'à trois vignettes, à la place d'une carte de France.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-debut": {
+   "titre": "Je suis Marine",
+   "role": "ouverture",
+   "description": "Polaroïds de Marine et de ses travaux qui s'éparpillent, titre au prénom entouré.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-histoire": {
+   "titre": "Sensible aux histoires",
+   "role": "manifeste",
+   "description": "Texte du parcours avec photo de bureau en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-aime": {
+   "titre": "Ce que j'aime",
+   "role": "galerie",
+   "description": "Trois cartes : les petits détails, la poésie du quotidien, l'illustration qui explique.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-outils": {
+   "titre": "À la main ou à l'ordinateur",
+   "role": "méthode",
+   "description": "Croquis au crayon en rideau, outils en pastilles.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-clients": {
+   "titre": "Avec qui je travaille",
+   "role": "preuves",
+   "description": "Grille de logos clients sur cartes blanches.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "portrait-appel": {
+   "titre": "Appel final (repris)",
+   "role": "appel",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "même appel que celui de l'accueil"
+  },
+  "prestations-debut": {
+   "titre": "Ce que je peux faire pour vous",
+   "role": "ouverture",
+   "description": "Titre au mot entouré, intro, bouton devis, liste des métiers ; image générée de carnets et crayons.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-offres": {
+   "titre": "Cinq offres numérotées",
+   "role": "services",
+   "description": "Illustration, logotype, identité, édition, PowerPoint : texte et exemples tirés des vrais projets, lien « Demander un devis pour ce besoin » qui préremplit le contact.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-amont": {
+   "titre": "Citation sur le travail en amont",
+   "role": "manifeste",
+   "description": "Grande citation de Marine en Figtree à côté d'un croquis.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-detail": {
+   "titre": "En détail",
+   "role": "offre",
+   "description": "Deux colonnes graphiste et illustratrice à puces colorées, deux visuels.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-appel": {
+   "titre": "Appel final (repris)",
+   "role": "appel",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "même appel que celui de l'accueil"
+  },
+  "projets-debut": {
+   "titre": "Des projets de toutes les couleurs",
+   "role": "ouverture",
+   "description": "Titre au mot entouré, ruban de travaux qui défile avec pause.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg",
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-une": {
+   "titre": "À la une",
+   "role": "portfolio",
+   "description": "Trois projets phares en grille asymétrique, une grande et deux petites.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-liste": {
+   "titre": "33 projets filtrables",
+   "role": "portfolio",
+   "description": "Filtres métier et secteur combinés avec compteurs, grille rangée par année (année masquée si vide), filtre gardé dans l'adresse.",
+   "animations": [
+    "apparition-au-défilement",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Sélecteurs des filtres limités aux boutons : les cartes portent aussi data-secteur"
+   ]
+  },
+  "projets-appel": {
+   "titre": "Appel final (repris)",
+   "role": "appel",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "même appel que celui de l'accueil"
+  },
+  "projets-visionneuse": {
+   "titre": "Visionneuse de projet",
+   "role": "portfolio",
+   "description": "Fiche plein écran : images du projet, texte, rôle, crédit ; flèches, Échap, lien propre ?projet=, retour du focus.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "L'image est créée par le script à l'ouverture, pas d'img vide dans la page"
+   ]
+  }
+ }
+}
