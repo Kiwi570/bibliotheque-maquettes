@@ -2,12 +2,12 @@
  "id": "melanie-neumann-maquette/orienteur",
  "maquette": "melanie-neumann-maquette",
  "page": "index",
- "titre": "Orienteur « Où en êtes-vous ? »",
+ "titre": "Où en êtes-vous ?",
  "role": "outil-interactif",
- "description": "Huit pastilles de situations (je cherche ma voie, je me reconvertis, je dirige…) ; une fiche noire se recompose : accompagnement conseillé, détail réel, pôle, bouton vers la séance offerte préremplie et lien vers la page.",
+ "description": "« Où en êtes-vous ? » : deux questions en pastilles (votre situation parmi six, puis votre façon d'avancer : Coup de Pouce, Main dans la Main, Côte à Côte) ; une trajectoire d'or se trace de « Vous » à « 1 h offerte » et la fiche noire donne l'accompagnement, la formule, une seule action préremplie et ce qui se passe ensuite.",
  "animations": [
-  "apparition-au-défilement",
-  "parallaxe"
+  "trace-svg",
+  "apparition-au-défilement"
  ],
  "interactions": [
   "simulateur"
@@ -22,9 +22,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:129-214",
-  "css": "assets/css/site.css:138,154-174,318",
-  "js": "assets/js/site.js:67-87,307"
+  "html": "index.html:130-168",
+  "css": "assets/css/site.css:143,159-196,368",
+  "js": "assets/js/site.js:67-119,397 ; assets/js/modules/formulaire-par-etapes.js:1,42,65,175,195"
  },
  "medias": {
   "capture": "medias/melanie-neumann-maquette/orienteur-p1440.jpg",
@@ -34,14 +34,17 @@
  "pieges": [
   "Le déclencheur des effets au défilement est la section, pas la fiche qui bouge elle-même (positions faussées de 28 px après un choix)."
  ],
+ "particularites": [
+  "trajectoire d'or qui se trace de « Vous » à « 1 h offerte »"
+ ],
  "mesures": {
-  "hauteur_p1440": 715,
-  "hauteur_m390": 1239,
+  "hauteur_p1440": 900,
+  "hauteur_m390": 1315,
   "epinglee": false,
   "scrolltriggers": 2
  },
  "familles": [
-  "recomposition"
+  "trait-qui-se-dessine"
  ],
  "impact": "vivant"
 }

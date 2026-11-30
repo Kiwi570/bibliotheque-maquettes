@@ -27,12 +27,14 @@
   },
   "points_forts": [
    "Portraits studio sur fond noir fondus dans la page, lumière d'or au pointeur",
-   "Orienteur à huit situations qui mène à la bonne séance offerte, préremplie",
-   "Un seul système noir, ivoire et or sur six pages, une ouverture propre à chaque page"
+   "Orienteur en deux questions : une trajectoire d'or se trace de « Vous » à « 1 h offerte » et mène à la bonne séance, préremplie",
+   "Roue S.A.N.T.É. réglable de 1 à 5 dont la forme d'or suit les curseurs",
+   "Or rare et fonds en blocs : un seul système noir, ivoire et or sur six pages, un appel final propre à chaque page"
   ],
   "reserves": [
    "Pas de grande scène spectaculaire : la force vient des portraits et de la finition",
-   "Sections objectifs en cartes blanches sans image"
+   "Tarifs absents : le budget se décide à l'entretien découverte",
+   "Poids de 62 Mo"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -43,15 +45,17 @@
    "curseur-personnalisé",
    "bouton-magnétique",
    "transition-de-page",
-   "reactif-vitesse",
-   "trace-svg"
+   "trace-svg",
+   "morphing",
+   "progression-fixée"
   ],
   "interactions": [
    "formulaire-par-étapes",
    "galerie-cliquable",
-   "simulateur"
+   "simulateur",
+   "configurateur"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 du 26 novembre après l'audit UX et design : accueil en huit sections (formules réunies avec la méthode), orienteur en deux questions avec trajectoire d'or, roue S.A.N.T.É. réglable à la place de l'anneau, or rare, fonds en blocs, appel final propre à chaque page, questions à cocher reprises dans la demande.",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
@@ -126,12 +130,12 @@
    ]
   },
   "orienteur": {
-   "titre": "Orienteur « Où en êtes-vous ? »",
+   "titre": "Où en êtes-vous ?",
    "role": "outil-interactif",
-   "description": "Huit pastilles de situations (je cherche ma voie, je me reconvertis, je dirige…) ; une fiche noire se recompose : accompagnement conseillé, détail réel, pôle, bouton vers la séance offerte préremplie et lien vers la page.",
+   "description": "« Où en êtes-vous ? » : deux questions en pastilles (votre situation parmi six, puis votre façon d'avancer : Coup de Pouce, Main dans la Main, Côte à Côte) ; une trajectoire d'or se trace de « Vous » à « 1 h offerte » et la fiche noire donne l'accompagnement, la formule, une seule action préremplie et ce qui se passe ensuite.",
    "animations": [
-    "apparition-au-défilement",
-    "parallaxe"
+    "trace-svg",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "simulateur"
@@ -142,15 +146,18 @@
    "module": null,
    "pieges": [
     "Le déclencheur des effets au défilement est la section, pas la fiche qui bouge elle-même (positions faussées de 28 px après un choix)."
+   ],
+   "particularites": [
+    "trajectoire d'or qui se trace de « Vous » à « 1 h offerte »"
    ]
   },
   "accompagnements": {
-   "titre": "Quatre accompagnements",
+   "titre": "Un accompagnement global et personnalisé",
    "role": "services",
-   "description": "Quatre grandes cartes photo 4:5 (images générées en lumière dorée), titre DM Serif, mots-clés en or, lien ; rangée qui glisse au doigt sur téléphone.",
+   "description": "« Un accompagnement global et personnalisé » sur ivoire : trois grandes cartes photo (carrière et talents, entreprises et dirigeants, bien-être et équilibre) en lumière dorée, mots-clés, lien ; rangée qui défile avec des points au téléphone.",
    "animations": [
-    "parallaxe",
-    "reactif-vitesse"
+    "apparition-au-défilement",
+    "parallaxe"
    ],
    "interactions": [
     "aucune"
@@ -164,29 +171,12 @@
    ]
   },
   "methode": {
-   "titre": "Trois temps",
+   "titre": "Trois temps, à votre rythme",
    "role": "étapes",
-   "description": "Trois grands numéros bronze, un trait qui se remplit et un point d'or qui parcourt les étapes au défilement (vertical sur téléphone).",
+   "description": "« Trois temps, à votre rythme » sur ivoire : trois grands numéros, un trait qui se remplit et un point d'or qui parcourt les étapes au défilement ; puis « Trois façons d'avancer » (Coup de Pouce, Main dans la Main, Côte à Côte) dont les points d'or se rapprochent et se rassemblent ; le budget se décide à l'entretien découverte.",
    "animations": [
+    "trace-svg",
     "progression-fixée",
-    "apparition-au-défilement"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
-   "module": null,
-   "pieges": [
-    "Grands chiffres DM Serif : boîte de police 1,37 em, interligne 1,45 sinon chevauchement avec le titre suivant."
-   ]
-  },
-  "formules": {
-   "titre": "Seul, à deux ou ensemble",
-   "role": "offre",
-   "description": "Trois cartes (Coup de Pouce, Main dans la Main, Côte à Côte) : un point d'or, deux points qui se rapprochent, sept points qui se rassemblent en rangée au défilement.",
-   "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
@@ -196,15 +186,17 @@
    "note_qualite": 5,
    "reutilisable": false,
    "module": null,
-   "pieges": [],
+   "pieges": [
+    "Grands chiffres DM Serif : boîte de police 1,37 em, interligne 1,45 sinon chevauchement avec le titre suivant."
+   ],
    "particularites": [
-    "points d'or qui se rejoignent selon la formule (seul, à deux, en groupe)"
+    "trois formules dont les points d'or se rapprochent puis se rassemblent"
    ]
   },
   "melanie": {
    "titre": "Mélanie, chiffres et certificats",
    "role": "équipe",
-   "description": "Portrait sur fond noir en parallaxe, trois rôles dont l'actif passe en italique bronze au défilement, parcours, quatre compteurs, puis cinq certificats en vignettes qui s'ouvrent en visionneuse.",
+   "description": "« Mélanie Neumann » sur noir, « Neumann » en italique or : portrait qui sort du noir, sa conviction en grande citation, ses trois rôles sur une ligne, parcours et quatre compteurs (10+, 13, 1 000+, 30+).",
    "animations": [
     "parallaxe",
     "compteur",
@@ -222,14 +214,14 @@
    ]
   },
   "methodes": {
-   "titre": "Méthodes signées",
+   "titre": "Des méthodes signées, des certifications reconnues",
    "role": "preuves",
-   "description": "Huit sigles de méthodes en DM Serif or (SERUM®, B.I.L.A.N.©…) qui s'allument lettre après lettre, ce qu'ils servent, puis les approches en pastilles.",
+   "description": "« Des méthodes signées, des certifications reconnues » sur noir : sigles en or (SERUM®, B.I.L.A.N.©…) qui s'allument lettre après lettre, approches, puis diplômes et certifications en vignettes inclinées qui se redressent et s'ouvrent en visionneuse.",
    "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "galerie-cliquable"
    ],
    "telephone": "adapté",
    "note_qualite": 4,
@@ -240,9 +232,9 @@
    ]
   },
   "avis": {
-   "titre": "Avis",
+   "titre": "Pourquoi pas vous ?",
    "role": "témoignages",
-   "description": "Cinq étoiles qui se posent, note Google, deux citations réelles en DM Serif italique avec filet d'or.",
+   "description": "« Pourquoi pas vous ? » juste après Mélanie, sur noir : cinq étoiles, note Google, l'avis de Valérie en grand en DM Serif et un second plus court, lien vers les avis Google.",
    "animations": [
     "révélation-texte",
     "apparition-au-défilement"
@@ -259,7 +251,7 @@
   "appel": {
    "titre": "Une heure, offerte",
    "role": "appel",
-   "description": "Grand titre « Commençons par une heure, offerte », lueur d'or qui grandit au défilement, deux cartes vers les deux séances offertes avec la séance préremplie.",
+   "description": "« Commençons par une heure, offerte. », « offerte » en italique or : lueur d'or qui grandit au défilement, une seule action préremplie et « Et ensuite » en trois étapes numérotées.",
    "animations": [
     "apparition-au-défilement",
     "parallaxe"
@@ -345,13 +337,13 @@
   },
   "bien-etre-questions": {
    "titre": "Vous vous reconnaissez ?",
-   "role": "services",
-   "description": "Huit questions réelles en cartes blanches à pastille d'or.",
+   "role": "outil-interactif",
+   "description": "« Vous vous reconnaissez ? » sur ivoire : huit questions à cocher, reprises dans la demande de séance offerte ; colonne collante avec le nombre de questions cochées.",
    "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "configurateur"
    ],
    "telephone": "adapté",
    "note_qualite": 3,
@@ -360,22 +352,25 @@
    "pieges": []
   },
   "bien-etre-objectifs": {
-   "titre": "Cinq objectifs et S.A.N.T.É.",
-   "role": "méthode",
-   "description": "Liste des cinq objectifs à gauche, anneau SVG de cinq arcs d'or qui se complètent au défilement avec ses cinq repères.",
+   "titre": "Une vie équilibrée",
+   "role": "outil-interactif",
+   "description": "« Une vie équilibrée » : cinq objectifs à gauche, roue S.A.N.T.É. à droite réglable de 1 à 5 par cinq curseurs ; la forme d'or suit, le repère le plus bas s'affiche et les réglages partent dans la demande (rien n'est enregistré ni envoyé).",
    "animations": [
-    "trace-svg",
+    "morphing",
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "simulateur"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
+   "note_qualite": 5,
+   "reutilisable": true,
    "module": null,
    "pieges": [
     "Ne pas animer l'opacité des étiquettes : axe mesure le contraste au milieu du fondu."
+   ],
+   "particularites": [
+    "roue en radar réglable dont la forme d'or suit les curseurs"
    ]
   },
   "bien-etre-mediation": {
@@ -413,9 +408,9 @@
    "pieges": []
   },
   "bien-etre-appel": {
-   "titre": "Appel final",
+   "titre": "Votre équilibre commence par une heure, offerte.",
    "role": "appel",
-   "description": "Même appel final que l'accueil.",
+   "description": "Appel final propre à la page sur noir : « Votre équilibre commence par une heure, offerte. », « offerte » en italique or, une seule action préremplie pour le équilibre et les trois étapes qui suivent.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -426,8 +421,7 @@
    "note_qualite": 3,
    "reutilisable": false,
    "module": null,
-   "pieges": [],
-   "ignorer": "même appel que l'accueil"
+   "pieges": []
   },
   "carriere-debut": {
    "titre": "Quatre verbes géants",
@@ -451,7 +445,7 @@
   "carriere-pv-bandeau": {
    "titre": "Bandeau panoramique",
    "role": "decor",
-   "description": "Bandeau 21:9 d'un chemin forestier révélé par un rideau sous l'ouverture.",
+   "description": "Bandeau 21:9 d'un chemin forestier dans la brume dorée révélé par un rideau, avec la carte « Pour qui ? » posée dessus.",
    "animations": [
     "révélation-image"
    ],
@@ -467,7 +461,7 @@
   "carriere-objectifs": {
    "titre": "Quatre objectifs",
    "role": "services",
-   "description": "Quatre cartes blanches numérotées, verbes en DM Serif, trois points chacun.",
+   "description": "« Ce que vous venez chercher » sur noir : quatre grands verbes (S'aligner, S'orienter, Évoluer, Changer) en DM Serif avec trois points chacun, en colonnes.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -483,7 +477,7 @@
   "carriere-bilans": {
    "titre": "Une pastille par séance",
    "role": "tarifs",
-   "description": "Liste des bilans : titre, pastilles d'or (pleines pour le minimum, cerclées pour l'option) qui se posent au défilement, durée, description, méthode en étiquette.",
+   "description": "« Faire le point, séance après séance » : liste des bilans avec pastilles d'or (pleines pour le minimum, cerclées pour l'option) qui se posent au défilement, durée, description, méthode en petites capitales et un lien « Réserver ce bilan » à l'objet prérempli.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -518,7 +512,7 @@
   "carriere-thematiques": {
    "titre": "Thématiques",
    "role": "services",
-   "description": "Image collante en parallaxe à gauche, thématiques en liste avec la méthode en or.",
+   "description": "« Ce qu'on peut travailler ensemble » sur noir : image collante d'une veste sur une chaise, thématiques en trois groupes (se connaître, trouver sa voie, évoluer et changer) avec la méthode en or.",
    "animations": [
     "parallaxe",
     "apparition-au-défilement"
@@ -533,9 +527,9 @@
    "pieges": []
   },
   "carriere-appel": {
-   "titre": "Appel final",
+   "titre": "Votre bilan commence par une heure, offerte.",
    "role": "appel",
-   "description": "Même appel final que l'accueil.",
+   "description": "Appel final propre à la page sur noir : « Votre bilan commence par une heure, offerte. », « offerte » en italique or, une seule action préremplie pour le bilan et les trois étapes qui suivent.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -546,13 +540,12 @@
    "note_qualite": 3,
    "reutilisable": false,
    "module": null,
-   "pieges": [],
-   "ignorer": "même appel que l'accueil"
+   "pieges": []
   },
   "entreprises-debut": {
    "titre": "L’humain au cœur de la performance",
    "role": "ouverture",
-   "description": "Écran scindé : texte et pastilles des quatre verbes à gauche, image pleine hauteur à droite collée au bord, en parallaxe.",
+   "description": "« L'humain au cœur de la performance » : écran scindé, texte à gauche, image d'un dirigeant à la fenêtre éclaircie et fondue dans le noir, en parallaxe.",
    "animations": [
     "parallaxe",
     "révélation-texte"
@@ -569,7 +562,7 @@
   "entreprises-objectifs": {
    "titre": "Diriger, piloter, recruter, accompagner",
    "role": "services",
-   "description": "Quatre cartes blanches numérotées.",
+   "description": "« Diriger, piloter, recruter, accompagner » sur noir : quatre grands verbes en DM Serif avec leurs points, en colonnes.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -585,9 +578,9 @@
   "entreprises-thematiques": {
    "titre": "Sept thématiques",
    "role": "services",
-   "description": "Sept cartes sombres à filet d'or qui s'inclinent selon la vitesse.",
+   "description": "« De l'idée à l'équipe » sur ivoire : grille composée des thématiques, une grande (création) et six petites (gestion d'activité, leadership, recrutement, management, transitions, QVCT) avec les méthodes signées.",
    "animations": [
-    "reactif-vitesse"
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
@@ -632,9 +625,9 @@
    "pieges": []
   },
   "entreprises-appel": {
-   "titre": "Appel final",
+   "titre": "Votre diagnostic commence par une heure, offerte.",
    "role": "appel",
-   "description": "Même appel final que l'accueil.",
+   "description": "Appel final propre à la page sur noir : « Votre diagnostic commence par une heure, offerte. », « offerte » en italique or, une seule action préremplie pour le diagnostic et les trois étapes qui suivent.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -645,13 +638,12 @@
    "note_qualite": 3,
    "reutilisable": false,
    "module": null,
-   "pieges": [],
-   "ignorer": "même appel que l'accueil"
+   "pieges": []
   },
   "seance-debut": {
    "titre": "Cadran de l’heure offerte",
    "role": "ouverture",
-   "description": "« 1 h » en or dans un cadran SVG gradué dont l'arc se trace à l'ouverture et qui tourne au défilement ; titre, bouton et deux cartes qui préremplissent la demande.",
+   "description": "« Une heure pour faire le point, offerte » : « 1 h » en or dans un cadran gradué dont l'arc se trace et qui tourne au défilement ; trois cartes (ma carrière, mon entreprise, mon équilibre) qui préremplissent le sujet de la demande.",
    "animations": [
     "ouverture-orchestrée",
     "trace-svg"
@@ -670,7 +662,7 @@
   "seance-demande": {
    "titre": "Demande en trois étapes",
    "role": "contact",
-   "description": "Module formulaire par étapes : séance et lieu en grandes cartes, situation, coordonnées, récapitulatif, envoi simulé ; colonne collante « Qui vous reçoit » avec portrait noir et blanc.",
+   "description": "Module formulaire par étapes : le sujet (carrière, entreprise, équilibre, autre), la situation, les coordonnées, le récapitulatif, envoi simulé ; à côté, le portrait noir et blanc teinté de Mélanie et ce qui se passe ensuite.",
    "animations": [
     "apparition-au-défilement",
     "parallaxe"
@@ -707,7 +699,7 @@
   "seance-contact": {
    "titre": "Au cabinet ou à distance",
    "role": "contact",
-   "description": "Cercles concentriques autour d'un point d'or (le cabinet au centre, la visio tout autour) qui se déploient au défilement, coordonnées, FAQ dépliable.",
+   "description": "« Au cabinet ou à distance » sur noir : cercles concentriques autour d'un point d'or (Épinal au centre, la visio tout autour) qui se déploient au défilement, coordonnées, lien vers le plan et l'itinéraire, questions fréquentes dépliables.",
    "animations": [
     "apparition-au-défilement"
    ],

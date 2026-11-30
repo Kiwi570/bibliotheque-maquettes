@@ -1,35 +1,36 @@
 # melanie-neumann-maquette
 
-<https://melanie-neumann-maquette.vercel.app> · audit du 26/11/2026 · dernier commit 2efbd8a du 26/11/2026
+<https://melanie-neumann-maquette.vercel.app> · audit du 30/11/2026 · dernier commit 31df0fe du 26/11/2026
 
-> Audit d'entrée en bibliothèque : script d'audit de la skill v11.1 (standard, passe des formats, puis complet après validation), inventaire de la bibliothèque et lecture des captures Pas d'audit externe : la note est à confirmer.
+> Audit d'entrée en bibliothèque : rapport du script d'audit du projet (v2 : rapide sur six pages, standard, passe des formats, relances ; 0 échec, 3 à regarder), journal (v1 en 1 h 38 dont 33 min d'attente et v2 en 2 h 20 le 26 novembre avec la skill v11.1), inventaire de la bibliothèque (6 pages, captures 1440 et 390) et lecture des captures. Pas d'audit externe : la note est à confirmer.
 
 ## Verdict
 
-**86/100 · Prête à envoyer · 0 défaut bloquant**
+**88/100 · Prête à envoyer · 0 défaut bloquant**
 
-Coach carrière, bilans de compétences et conseil RH à Épinal, en noir chaud, ivoire et or repris de ses visuels de blog. Les deux portraits studio sur fond noir sortent du noir de la page, éclairés par une lumière d'or au pointeur ; l'intro fait filer un point d'or jusqu'au visage. Un seul système sur six pages, des outils utiles (orienteur, demande en étapes) et de petites animations dans chaque section.
+Coach carrière, bilans et bien-être à Épinal : direction « Noir & or, révéler », noir chaud, ivoire et or, DM Serif. La v2 simplifie et rend plus joueur : orienteur en deux questions avec une trajectoire d'or, roue S.A.N.T.É. réglable, or rare, fonds en blocs, un appel final propre à chaque page. Élégant, chaleureux et plus clair.
 
 ## Notes
 
 | Critère | Note | Justification |
 |---|---|---|
-| 1. Effet « waouh » et niveau premium | 12/15 | Ouverture forte : portrait studio qui se fond dans le noir, halo d'or au pointeur, titre DM Serif très grand ; pas de grande scène spectaculaire. |
-| 2. Direction artistique et harmonie | 14/15 | Palette tenue sur six pages (noir dominant, ivoire pour les sections pratiques, or des boutons, bronze sur ivoire), photos Grok cohérentes en lumière dorée. |
-| 3. Animations et effets | 12/15 | Un effet par section, propre au sujet : sigles qui s'allument, points d'or des formules, pastilles de séances, réglette, anneau S.A.N.T.É., cadran de l'heure offerte. |
-| 4. Expérience ludique et interactions | 8/10 | Orienteur à huit situations avec lien direct vers la bonne séance, visionneuse des certificats, demande en trois étapes préremplie. |
-| 5. Tous les formats | 14/15 | Audit complet : 0 échec sur 13 tailles et trois modes ; Safari non testé. |
-| 6. Contenu et fiabilité | 9/10 | Faits repris du site (chiffres, méthodes, avis, séances offertes) ; aucun prix inventé, sigles non développés, mention médicale à valider. |
-| 7. Technique et performance | 9/10 | 0 % d'images lentes au défilement, ouvertures en 2,5 s environ, images WebP sous 300 Ko. |
-| 8. Mise en ligne | 4/5 | En ligne sur l'adresse courte ; protection Vercel à désactiver au moment de l'audit. |
-| 9. Accessibilité | 4/5 | axe sans erreur, focus gardé dans le menu et la visionneuse, contrastes mesurés ; formulaire tiré du module. |
-| **Total** | **86/100** | |
+| 1. Effet « waouh » et niveau premium | 13/15 | Portraits qui sortent du noir, halo d'or, trajectoire d'or de l'orienteur ; pas de grande scène spectaculaire. |
+| 2. Direction artistique et harmonie | 14/15 | Or rare et fonds en blocs : noir, ivoire et or encore mieux tenus sur six pages. |
+| 3. Animations et effets | 13/15 | Sigles qui s'allument, points d'or des formules, réglette, roue qui suit les curseurs, certificats qui se redressent. |
+| 4. Expérience ludique et interactions | 9/10 | Orienteur en deux questions, roue S.A.N.T.É. réglable, questions à cocher reprises dans la demande, demande en étapes. |
+| 5. Tous les formats | 14/15 | 0 échec après relances ; trois points à regarder. |
+| 6. Contenu et fiabilité | 9/10 | Faits repris du site (chiffres, méthodes, avis) ; aucun tarif inventé, budget à l'entretien. |
+| 7. Technique et performance | 8/10 | 0 échec ; v2 en 2 h 20 ; 62 Mo, lourd. |
+| 8. Mise en ligne | 4/5 | noindex, liens préremplis ; protection Vercel à vérifier au moment de la mise en ligne. |
+| 9. Accessibilité | 4/5 | Rangée des formules atteignable au clavier, focus gardé ; mentions à compléter. |
+| **Total** | **88/100** | |
 
 ## Points forts
 
-- Portraits de la cliente sur fond noir intégrés sans cadre : la photo devient la page.
-- Pages intérieures au niveau de l'accueil, chacune avec sa composition d'ouverture (verbes géants, écran scindé, plein cadre, cadran).
-- Orienteur utile : chaque situation mène à la séance offerte préremplie.
+- La trajectoire d'or de l'orienteur.
+- La roue S.A.N.T.É. réglable.
+- Les portraits qui sortent du noir.
+- Un appel final propre à chaque page.
 
 ## Défauts
 
@@ -39,17 +40,15 @@ Aucun.
 
 ### Importants
 
-1. **Tarifs absents** : Le site de la cliente n'en donne pas ; la maquette dit qu'ils sont définis à l'entretien découverte. Effort : fourni par la cliente.
+1. **Tarifs** : le budget se décide à l'entretien découverte ; tarifs à fournir si la cliente le souhaite. Effort : fourni par la cliente.
+2. **Poids** : alléger les images (62 Mo) avant la mise en ligne réelle. Effort : moyen.
 
 ### Finition
 
-1. **Sections « objectifs » typographiques** : Cartes blanches sans image sur Carrière et Entreprises ; à illustrer si la cliente fournit des photos. Effort : faible.
-2. **Voile doré** : Grand disque or entre les pages : à surveiller si la cliente le trouve trop présent. Effort : faible.
+1. **Voile doré** : grand disque or entre les pages : à surveiller s'il paraît trop présent. Effort : petit.
 
 ## Mesures clés
 
 | Mesure | Valeur |
 |---|---|
-| Script d'audit de la skill | complet : 0 échec(s), 23 à regarder, 1 non lancé(s) |
-| Pages | 6 (accueil, 3 pôles, séance offerte, 404) |
-| Temps de travail v1 | environ 1 h 40 pour 2 h |
+| Script d'audit de la skill | complet : 0 échec(s), 3 à regarder, 0 non lancé(s) |
