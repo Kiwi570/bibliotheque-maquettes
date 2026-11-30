@@ -30,10 +30,11 @@
    "Pluie qui glisse sur la photo d'ouverture, essuie-glace qui repasse seul ou au clic, sous le texte",
    "Dernière vidéo dans un écran de dashcam (REC, compteur qui avance jusqu'à la vraie durée)",
    "Un seul système sur les six pages : bitume, béton clair pour les sections utiles, un accent ambre",
-   "Fil des 24 vidéos filtrable avec visionneuse à lien propre, formulaire en étapes avec ticket de comptoir"
+   "Fil des 24 vidéos filtrable avec visionneuse à lien propre, formulaire en étapes avec ticket de comptoir",
+   "Verdict du bitume : « qui est en tort ? » sur un croquis de situation, en v2"
   ],
   "reserves": [
-   "Accueil long (13 écrans sur ordinateur)",
+   "Verdict du bitume avec des votes simulés, à brancher sur un vrai vote",
    "Aucun WebGL ; l'effet signature est en canvas 2D",
    "Miniatures YouTube chargées de texte : utilisées en cartes seulement"
   ],
@@ -54,9 +55,10 @@
    "lecteur-vidéo",
    "filtres",
    "recherche",
-   "formulaire-par-étapes"
+   "formulaire-par-étapes",
+   "quiz"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 du 30 novembre après l'audit d'expérience : accueil raccourci de 13 à environ 9,7 écrans, verdict du bitume ajouté, lecture en un clic, visionneuse remise en forme ; Kit PL rangé dans « qui conduit », communauté et plein écran ETS2 retirés de l'accueil.",
   "accueil": "debut",
   "plan": "magazine",
   "grille": {
@@ -168,7 +170,7 @@
   "debut": {
    "titre": "Route de nuit derrière le pare-brise",
    "role": "ouverture",
-   "description": "Photo plein cadre de la route de nuit, pluie en canvas qui glisse et essuie-glace qui repasse toutes les 8 s ou au clic (sous le texte), titre en deux lignes masquées, bouton qui ouvre la visionneuse.",
+   "description": "« Chaque route a une histoire » en Big Shoulders ambre : route de nuit plein cadre, pluie en canvas qui glisse et essuie-glace qui repasse toutes les 8 s ou quand on touche le pare-brise (indice « Touchez le pare-brise »), sous le texte.",
    "animations": [
     "ouverture-orchestrée",
     "canvas-2d",
@@ -190,7 +192,7 @@
   "derniere": {
    "titre": "Dernière vidéo dans un écran de dashcam",
    "role": "outil-interactif",
-   "description": "Miniature dans un cadre de dashcam (coins, REC qui clignote, compteur qui avance avec le défilement jusqu'à 20:03), lecture au clic.",
+   "description": "« L'automne et ses dangers » : miniature dans un cadre de dashcam (coins, REC qui clignote, compteur qui avance avec le défilement jusqu'à 20:03), lecture en un clic, lien YouTube.",
    "animations": [
     "compteur",
     "révélation-image",
@@ -208,7 +210,7 @@
   "episodes": {
    "titre": "Convoi des épisodes",
    "role": "galerie",
-   "description": "Rangée de miniatures qui glisse à l'horizontale pendant que la section passe (sans épinglage), balayée par une lueur de phares ; défile au doigt sur téléphone.",
+   "description": "« Les épisodes précédents » : rangée de miniatures DASHCAM qui glisse à l'horizontale pendant que la section passe (sans épinglage), flèches pour avancer, lueur de phares ; défile au doigt sur téléphone.",
    "animations": [
     "galerie-horizontale",
     "reactif-vitesse"
@@ -225,10 +227,11 @@
    ]
   },
   "qui": {
-   "titre": "Qui conduit",
+   "titre": "Un routier, un volant, une caméra",
    "role": "équipe",
-   "description": "Avatar néon incliné, portrait détouré du créateur, signature néon, trois plans en parallaxe ; liens vers les chaînes.",
+   "description": "« Un routier, un volant, une caméra » sur béton : mots géants (dashcam, vlog, moto, Café Bitume, ETS2) qui filent en sens opposés, portrait détouré du créateur dans une arche avec signature néon, chaînes YouTube et rangée du Kit PL atteignable au clavier.",
    "animations": [
+    "marquee",
     "parallaxe",
     "révélation-texte"
    ],
@@ -259,50 +262,12 @@
    "module": null,
    "pieges": []
   },
-  "cabine": {
-   "titre": "Dans la cabine",
-   "role": "produits",
-   "description": "Objets détourés du Kit PL qui bougent avec les bosses de la route au défilement.",
-   "animations": [
-    "reactif-vitesse",
-    "apparition-au-défilement"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
-   "module": null,
-   "pieges": []
-  },
   "ets2": {
    "titre": "Euro Truck Simulator 2",
-   "role": "manifeste",
-   "description": "Capture en jeu qui s'ouvre jusqu'au plein écran, mots qui s'écartent ; liste numérotée vers la page ETS2.",
+   "role": "services",
+   "description": "« Euro Truck Simulator 2 » : grande capture des camions habillés en jeu, liste numérotée (skins, DLC au meilleur prix, Grand Utopia Maps) vers la page ETS2 ; l'ouverture en plein écran de la v1 est retirée.",
    "animations": [
-    "section-fixée",
-    "masque",
-    "révélation-texte"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
-   "module": null,
-   "pieges": [
-    "Mots blancs sur l'image au départ posés sur le béton : contraste 1,19, marqués data-audit-ignorer (décor, vrai titre plus bas)"
-   ]
-  },
-  "communaute": {
-   "titre": "La communauté",
-   "role": "preuves",
-   "description": "Mots géants qui filent en sens opposés, cartes réseaux, carte giveaway avec mode d'emploi du code Steam.",
-   "animations": [
-    "marquee",
-    "reactif-vitesse"
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
@@ -648,6 +613,27 @@
    "reutilisable": false,
    "module": null,
    "pieges": []
+  },
+  "verdict": {
+   "titre": "Le verdict du bitume",
+   "role": "outil-interactif",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "description": "« Qui est en tort ? » : croquis de la situation sur l'autoroute (A le camion, B la voiture qui s'insère), récit en trois lignes, trois réponses à choisir (le camion, la voiture, les deux) ; le verdict et les votes de la communauté s'affichent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "pieges": [
+    "Votes simulés : à brancher sur un vrai vote ou à retirer à la mise en ligne"
+   ],
+   "particularites": [
+    "jeu « qui est en tort ? » sur un croquis de situation routière"
+   ]
   }
  }
 }
