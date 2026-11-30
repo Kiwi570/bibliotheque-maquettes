@@ -1,0 +1,777 @@
+{
+ "maquette": {
+  "client": "kinésiologue, Raconte-moi mon histoire et accompagnement parental à Rouen",
+  "activite": [
+   "bien-être",
+   "santé"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "chaleureux"
+  ],
+  "palette": {
+   "fond": "--fond",
+   "texte": "--texte",
+   "accent": "--accent",
+   "secondaire": "--aubergine"
+  },
+  "polices": {
+   "titres": "Fraunces",
+   "texte": "Figtree",
+   "mono": null
+  },
+  "points_forts": [
+   "Fil rouge qui se noue puis se dénoue en trait sous « retrouver sa place », repris par le fil des trois temps, le fil tendu de Kinésiologie et l'appel final",
+   "Une ouverture propre à chaque page (arche du portrait, écran partagé, tapis de figurines, plein cadre, numéro géant) dans un seul système rose lait, garance et aubergine",
+   "Vraies photos (portrait, séance, cabinet bleu canard) mêlées à 25 images Grok du même ton, prix et durées réels partout, mentions santé tenues"
+  ],
+  "reserves": [
+   "Pas d'objet à manipuler : le jeu vient du défilement (figurines, fil tendu, formulaire en étapes)",
+   "Logo bleu canard et or hors de la palette, posé tel quel",
+   "Accueil long (12 écrans sur ordinateur)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "révélation-image",
+   "parallaxe",
+   "compteur",
+   "masque",
+   "bouton-magnétique",
+   "transition-de-page",
+   "reactif-vitesse",
+   "fil-conducteur",
+   "trace-svg",
+   "curseur-personnalisé",
+   "galerie-horizontale"
+  ],
+  "interactions": [
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "aucun objet à manipuler ; figurines en bois qui se rangent au défilement (Raconte-moi)",
+   "fil": "le fil rouge : nœud qui se dénoue à l'ouverture, trois temps reliés, fil tendu, appels finaux"
+  },
+  "metier": "kinésiologue",
+  "besoins": [
+   "rendez-vous"
+  ]
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition, décrit par ouverture-panneau et transition-de-page"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro aubergine au fil rouge",
+   "role": "transition-de-page",
+   "description": "Panneau aubergine, logo rond de la cliente et nom ; un fil rouge se dessine sous le nom, le logo glisse vers l'objet d'ouverture de la page et le panneau s'ouvre en cercle (versObjet). Voile en vague aubergine entre les pages.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "masque",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête opaque",
+   "role": "menu",
+   "description": "En-tête rose lait : logo, nom et métier, quatre liens, bouton garance « Prendre rendez-vous ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu plein écran",
+   "role": "menu",
+   "description": "Menu plein écran rose lait, liens en Fraunces qui arrivent l'un après l'autre, Resalib et téléphone.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le fil qui se dénoue",
+   "role": "ouverture",
+   "description": "Titre sur trois lignes, « dénouer » en italique garance ; un fil SVG (trochoïde à trois boucles) se trace puis se dénoue en trait sous « retrouver sa place » et ondule au défilement. Portrait réel dans une arche qui respire lentement, ovale argile derrière.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "fil-conducteur",
+    "trace-svg",
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mesurer la cible du fil avec offsetLeft/offsetTop (sans les translations des lignes animées), sinon le trait se pose sous le paragraphe",
+    "Lignes du titre en nowrap sur ordinateur pour que le mot souligné ne passe pas à la ligne"
+   ]
+  },
+  "pourquoi": {
+   "titre": "Trois situations",
+   "role": "services",
+   "description": "Trois cartes photo (adulte enveloppé dans une couverture, chambre d'enfant au crépuscule, valise posée), la carte du milieu décalée ; texte court sous chaque photo. Sur téléphone, photo à gauche et texte à droite.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "approches": {
+   "titre": "Deux approches en écran partagé",
+   "role": "offre",
+   "description": "Deux colonnes pleine largeur : photo en parallaxe puis panneau de texte (lin, puis argile) avec prix et lien vers la page.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seance": {
+   "titre": "Une séance, en douceur",
+   "role": "decor",
+   "description": "Image de la salle de soin qui s'ouvre jusqu'au plein écran au défilement (data-fx plein-ecran), mots « Une séance, / en douceur. » qui s'écartent, légende qui arrive à la fin.",
+   "animations": [
+    "masque",
+    "révélation-image",
+    "section-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mots écartés en clamp(2rem, 5vw, 5.2rem) : plus grands, ils sortent de l'écran à la fin de l'écart",
+    "Paragraphe des mots centré par top 50 % et translate, pas inset 0 : sinon « ne tient pas dans l'écran » de 4 px"
+   ]
+  },
+  "trois-temps": {
+   "titre": "Trois temps reliés par le fil",
+   "role": "étapes",
+   "description": "Trois étapes numérotées reliées par un fil SVG recalculé à chaque image : il se trace au défilement et une boucle se dénoue à chaque étape ; citation de la cliente dessous.",
+   "animations": [
+    "trace-svg",
+    "fil-conducteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ages": {
+   "titre": "De 0 à 99 ans",
+   "role": "services",
+   "description": "Rangée de six vignettes (tout-petits à seniors) qui glisse à l'horizontale au défilement sur ordinateur (gsap x en scrub, sans épinglage), défilement au doigt sur téléphone.",
+   "animations": [
+    "galerie-horizontale",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "valeurs": {
+   "titre": "Valeurs en mots géants",
+   "role": "manifeste",
+   "description": "Deux rangées de mots géants (douceur, non-jugement, bienveillance…) qui filent en sens opposés et s'inclinent selon la vitesse ; vrai titre caché pour les lecteurs d'écran.",
+   "animations": [
+    "marquee",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sans JavaScript, la rangée en flex doit passer à flex-wrap, sinon débordement horizontal"
+   ]
+  },
+  "soins": {
+   "titre": "Soins complémentaires",
+   "role": "offre",
+   "description": "Quatre cartes (photo 4:3, nom, prix et durée en garance, texte, lien) qui s'inclinent selon la vitesse ; sur téléphone, photo à gauche.",
+   "animations": [
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui": {
+   "titre": "Qui suis-je ? et parcours",
+   "role": "équipe",
+   "description": "Photo réelle de la praticienne en séance dans une arche, texte de parcours, frise de six repères (10 ans, 2017, 6 ans…) sous un trait qui se dessine.",
+   "animations": [
+    "révélation-image",
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "91 avis et témoignages",
+   "role": "témoignages",
+   "description": "Bande aubergine : compteur 91 et note 5/5 Resalib en très grand rose, petit fil tracé, lien vers les avis ; quatre témoignages réels en cartes translucides.",
+   "animations": [
+    "compteur",
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Chiffres géants en line-height 1 : les boîtes de 91 et 5/5 se chevauchent, passer à 1.1 et espacer"
+   ]
+  },
+  "cabinet": {
+   "titre": "Le cabinet et le plan",
+   "role": "contact",
+   "description": "Titre, Resalib et téléphone, photo réelle du cabinet en rideau et plan indicatif SVG dont les rues se tracent au défilement, adresse sous le plan.",
+   "animations": [
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied aubergine",
+   "role": "pied-de-page",
+   "description": "Pied aubergine dans la continuité de l'appel final : logo, adresse, e-mail à copier sans mailto, sommaire, réseaux, rappel « ne remplace pas un avis médical », mentions légales à compléter en texte.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Pelote de fil emmêlée",
+   "role": "page-404",
+   "description": "Photo plein cadre d'une pelote de laine rouge déroulée, carte de texte « Ce fil-là s'est un peu emmêlé. », deux boutons.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnement-parental-debut": {
+   "titre": "Un espace pour souffler",
+   "role": "ouverture",
+   "description": "Photo plein cadre d'une cuisine familiale au matin (Grok) qui respire lentement, carte rose lait à gauche avec titre en trois lignes et prix.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur petit téléphone sans JavaScript, réduire la photo (20svh) et la carte, sinon titre et bouton sortent du premier écran"
+   ]
+  },
+  "accompagnement-parental-moments": {
+   "titre": "Les moments difficiles",
+   "role": "manifeste",
+   "description": "Cinq pastilles géantes en Fraunces (le sommeil, les crises…), couleurs alternées argile, aubergine et garance, en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnement-parental-etapes": {
+   "titre": "Trois étapes",
+   "role": "étapes",
+   "description": "Trois étapes numérotées sur un fil à boucles qui se trace au défilement, fond argile.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnement-parental-outils": {
+   "titre": "La parole et le corps",
+   "role": "méthode",
+   "description": "Photo en arche collante à gauche, liste des outils (Parentalité Créative…) et encadré du cadre de l'accompagnement.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnement-parental-temoignages": {
+   "titre": "Témoignages des parents",
+   "role": "témoignages",
+   "description": "Quatre témoignages réels en cartes claires, citations en Fraunces italique.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnement-parental-rendez-vous-final": {
+   "titre": "Appel final",
+   "role": "appel",
+   "description": "Bande aubergine, grand titre, fil qui se trace, Resalib, téléphone et lien vers le formulaire.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kinesiologie-debut": {
+   "titre": "Dialogue avec le corps",
+   "role": "ouverture",
+   "description": "Écran partagé : texte à gauche, photo pleine hauteur collante à droite ; un fil tendu entre deux épingles vibre selon la vitesse du défilement (ressort amorti piloté par le temps) puis se stabilise.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Écran bas : intro en masque-ecran-bas et titre borné par la hauteur, sinon bouton hors écran en 1000×560"
+   ]
+  },
+  "kinesiologie-principe": {
+   "titre": "La cause, pas le symptôme",
+   "role": "manifeste",
+   "description": "Texte et citation encadrée, photo réelle de mains sur fond bleu canard qui se resserre au défilement.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kinesiologie-motifs": {
+   "titre": "Ce qui amène au cabinet",
+   "role": "services",
+   "description": "Trois cartes (émotions, corps, apprendre) avec un petit nœud SVG et une liste de motifs, fond argile.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kinesiologie-deroule": {
+   "titre": "Une séance pas à pas",
+   "role": "étapes",
+   "description": "Titre collant à gauche, quatre étapes numérotées le long d'un fil vertical qui se trace.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kinesiologie-tarifs": {
+   "titre": "Deux formats de séance",
+   "role": "tarifs",
+   "description": "Deux cartes prix en très grand (75 € aubergine, 70 € argile) et encadré « Important à savoir » (méthode complémentaire, pas de diagnostic, mutuelles).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kinesiologie-rendez-vous-final": {
+   "titre": "On en parle ?",
+   "role": "appel",
+   "description": "Bande aubergine, titre, fil tracé, Resalib et téléphone.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-debut": {
+   "titre": "Tapis de figurines",
+   "role": "ouverture",
+   "description": "Grand titre centré, puis un tapis ovale où sept figurines en bois dessinées en SVG tombent en désordre à l'arrivée et se rangent en famille au défilement ; un fil rouge les relie à la fin.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "morphing",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Placer les figurines par l'attribut transform de leur groupe SVG, jamais par une transformation CSS",
+    "Sur téléphone, élargir le SVG (160 %) dans une fenêtre en overflow hidden, sinon les figurines sont minuscules"
+   ]
+  },
+  "raconte-moi-mon-histoire-principe": {
+   "titre": "Le principe",
+   "role": "manifeste",
+   "description": "Grande citation en Fraunces italique « Dès la conception, un bébé est une véritable éponge », trois colonnes de texte, petite bulle tracée.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-supports": {
+   "titre": "Les supports",
+   "role": "galerie",
+   "description": "Photo Grok d'un ours en peluche et d'une figurine reliés par un fil rouge, en parallaxe pleine hauteur, texte sur fond argile.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-pour-qui": {
+   "titre": "Pour qui",
+   "role": "services",
+   "description": "Quatre cartes par âge (0 à 5 ans, dès 5 ans, futurs parents, adultes) et photo en arche.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-choisir": {
+   "titre": "Laquelle choisir ?",
+   "role": "offre",
+   "description": "Comparatif en deux cartes (kinésiologie claire, Raconte-moi aubergine) reliées par un nœud qui se trace, cartes qui s'inclinent selon la vitesse.",
+   "animations": [
+    "trace-svg",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-seance": {
+   "titre": "Une heure, ensemble",
+   "role": "tarifs",
+   "description": "Conditions en liste et ticket aubergine avec le prix en très grand rose et un petit fil.",
+   "animations": [
+    "apparition-au-défilement",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "raconte-moi-mon-histoire-rendez-vous-final": {
+   "titre": "Racontez-moi",
+   "role": "appel",
+   "description": "Bande aubergine, titre, fil tracé, Resalib et téléphone.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-debut": {
+   "titre": "Numéro en très grand",
+   "role": "ouverture",
+   "description": "Titre « Prendre rendez-vous. », numéro de téléphone géant en garance dont les groupes montent de leur masque, photo réelle du cabinet en arche, puis trois cartes : Resalib (aubergine), téléphone, message.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-message": {
+   "titre": "Formulaire en trois questions",
+   "role": "contact",
+   "description": "Module formulaire-par-etapes repris : pour qui (cartes à icônes), quelle approche (pastilles préremplies par l'adresse), coordonnées, récapitulatif modifiable, envoi simulé ; titre collant à gauche.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "formulaire-par-etapes",
+   "pieges": [
+    "Entre 1000 et 1180 px, la colonne du formulaire est étroite : masquer les noms des étapes, sinon « texte coupé »",
+    "Le module garde clearProps: 'all' à l'envoi : nommer les propriétés"
+   ]
+  },
+  "rendez-vous-tarifs": {
+   "titre": "Toutes les séances",
+   "role": "tarifs",
+   "description": "Tableau des sept séances (nom lié à sa page, durée, prix en Fraunces garance), lignes empilées sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-infos": {
+   "titre": "Infos pratiques",
+   "role": "faq",
+   "description": "Quatre cartes : paiement, mutuelles, annulation 24 h, tenue ; rappel médical.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-acces": {
+   "titre": "Accès",
+   "role": "carte",
+   "description": "Adresse, téléphone, e-mail à copier, plan indicatif SVG qui se trace et photo de la salle d'attente.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
