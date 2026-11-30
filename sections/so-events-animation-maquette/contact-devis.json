@@ -1,0 +1,47 @@
+{
+ "id": "so-events-animation-maquette/contact-devis",
+ "maquette": "so-events-animation-maquette",
+ "page": "contact",
+ "titre": "Quatre étapes, une seule question à la fois",
+ "role": "outil-interactif",
+ "description": "Module formulaire-par-etapes : événement en cartes, date et lieu, prestations en pastilles, coordonnées, récapitulatif ; prérempli par l'adresse (date, événement, prestation).",
+ "animations": [
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "formulaire-par-étapes"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": "formulaire-par-etapes",
+ "modules": [
+  "formulaire-par-etapes"
+ ],
+ "code": {
+  "html": "contact.html:124-196",
+  "css": "assets/css/socle.css:287 ; assets/css/site.css:409-419,440,460-471,478-527,532-538,543-569,573-577,582-583,588-599,603-607",
+  "js": "assets/js/site.js:173-190 ; assets/js/modules/formulaire-par-etapes.js:1,27,43,46-49,53,59-69,74,78,86,123,155,158,168,174-176,182,196,199,222-223,241,268 ; assets/js/socle/boucles.js:5,54-77"
+ },
+ "medias": {
+  "capture": "medias/so-events-animation-maquette/contact-devis-p1440.jpg",
+  "capture_m390": "medias/so-events-animation-maquette/contact-devis-m390.jpg",
+  "video": "medias/so-events-animation-maquette/contact-devis-p720.mp4"
+ },
+ "pieges": [
+  "Hors de son socle, le shim pret() doit fournir rafraichir (s.rafraichir appelé après un changement d'étape)",
+  "Noms d'étapes longs coupés en points de suspension à 1366 px : noms courts",
+  "Page plus large que l'écran à 1000 px : une colonne jusqu'à 1100 px"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1000,
+  "hauteur_m390": 1599,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [],
+ "impact": "calme"
+}

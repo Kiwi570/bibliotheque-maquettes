@@ -58,6 +58,7 @@ Chaque `fieldset[data-etape]` est une étape (le nom affiché dans la progressio
 - Sous 640 px, la carte de choix passe en grille de deux colonnes (`34px` puis le texte), l'icône `.fpe__icone` occupant la première sur deux lignes : **chaque carte doit avoir une icône** (SVG ou pastille), sinon le titre et le texte se partagent la même ligne et se chevauchent (constaté sur alexandra-grandry-maquette).
 - Après l'envoi sur téléphone, le message de fin peut rester hors de l'écran : écouter `formulaire:envoye` et ramener le message à l'écran (jardins-hacienda-2 v7).
 - `clearProps: 'all'` relevé par l'audit : nommer les propriétés.
+- Repris hors de son socle (projet sur le socle de la skill, so-events-animation-maquette) : le module appelle `s.rafraichir()` après un changement d'étape ; le remplaçant de `pret()` doit donc fournir `rafraichir` (celui du socle du projet), sinon erreur « s.rafraichir is not a function ». Dans une colonne de grille de moins de 620 px de large, passer la grille du cadre en une colonne (débordement de 10 px de la progression à 1000 px sur so-events-animation-maquette).
 
 ## Variantes
 
