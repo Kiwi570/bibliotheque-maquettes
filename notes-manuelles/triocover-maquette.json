@@ -1,0 +1,627 @@
+{
+  "maquette": {
+    "client": "Trio Cover : groupe de reprises rock & pop de Nantes depuis 2005, plus de 1500 concerts, trois formules (Basix, Deluxe, Classix) de 3 à 7 musiciens pour fêtes privées, événements pros et concerts, de Roland-Garros aux Jeux de Londres",
+    "activite": [
+      "spectacle",
+      "culture"
+    ],
+    "concept": [
+      "affiche",
+      "scène"
+    ],
+    "ambiance": [
+      "énergique",
+      "brut",
+      "nocturne"
+    ],
+    "palette": {
+      "fond": "--fond",
+      "texte": "--texte",
+      "accent": "--rouge",
+      "secondaire": "--encre"
+    },
+    "polices": {
+      "titres": "Anton",
+      "texte": "Instrument Sans",
+      "mono": "JetBrains Mono"
+    },
+    "points_forts": [
+      "direction « L'affiche de tournée » : papier, encre et rouge vermillon, Anton en capitales serrées, photos en bichromie encre sur papier, plaques rouges qui se calent derrière les photos au défilement",
+      "plan de scène à manipuler : choisir une formule fait monter les musiciens, on les fait glisser, chacun « joue » quand on le touche et la scène s'allume quand tout le monde est là",
+      "liste de tournée dont chaque ligne se tamponne à son tour, juke-box du répertoire dont les titres basculent au défilement avec filtres par origine",
+      "poursuite de lumière qui révèle la couleur sur l'ouverture, vidéos du groupe chargées au clic seulement, demande en cinq étapes (module de la bibliothèque)"
+    ],
+    "reserves": [
+      "plusieurs pages du site actuel regroupées ou non reprises ; mentions à compléter ; v1 longue (54 échecs au premier passage)"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "révélation-image",
+      "apparition-au-défilement",
+      "parallaxe",
+      "galerie-horizontale",
+      "flip",
+      "compteur",
+      "révélation-texte",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "jeu",
+      "lecteur-vidéo",
+      "filtres",
+      "recherche",
+      "formulaire-par-étapes"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "grille": {
+      "objet": "le plan de scène où l'on place les musiciens",
+      "fil": "les plaques rouges calées derrière les photos"
+    },
+    "metier": "groupe de reprises rock et pop événementiel"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro et voile entre les pages : la plaque rouge se pose pendant l'intro, chaque ouverture continue au défilement",
+      "animations": [
+        "ouverture-orchestrée",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête papier : logo signé, formules, répertoire, références, contact, bouton rouge « Vérifier une date »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone avec la vérification de date",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Rock & popen live",
+      "role": "ouverture",
+      "description": "« Rock & pop en live » en Anton : photo du guitariste en bichromie sur une plaque rouge, une poursuite de lumière y révèle la couleur ; tampon « Depuis 2005 » incliné",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-image",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "poursuite de lumière qui révèle la couleur de la photo",
+        "tampon incliné « Depuis 2005 »"
+      ]
+    },
+    "tournee": {
+      "titre": "Quelques grands soirs",
+      "role": "preuves",
+      "description": "« 1500 » géant rouge et « Quelques grands soirs » sur encre : liste de tournée (Londres, Paris, Étoiles du sport…) dont chaque ligne se tamponne à son tour",
+      "animations": [
+        "apparition-au-défilement",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "liste de tournée dont chaque ligne se tamponne à son tour"
+      ]
+    },
+    "formules": {
+      "titre": "De 3 à 7 sur scène",
+      "role": "outil-interactif",
+      "description": "« De 3 à 7 sur scène » : onglets Basix, Deluxe, Classix ; les musiciens montent sur un plan de scène, on les fait glisser, chacun joue avec un anneau de son quand on le touche, la scène s'allume quand tout le monde est là ; vidéo de la formule",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "jeu",
+        "lecteur-vidéo"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "plan de scène où l'on place les musiciens qui jouent au toucher"
+      ]
+    },
+    "repertoire": {
+      "titre": "48 artistes. Et plein d'autres.",
+      "role": "produits",
+      "description": "« 48 artistes. Et plein d'autres. » : juke-box en trois colonnes numérotées dont les titres basculent en place au défilement, filtres So British, Made in USA, Made in France",
+      "animations": [
+        "flip"
+      ],
+      "interactions": [
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "juke-box dont les titres basculent au défilement"
+      ]
+    },
+    "live": {
+      "titre": "Le groupe en vidéo",
+      "role": "portfolio",
+      "description": "« Le groupe en vidéo » sur encre : rangée de vidéos de concert qui glisse pendant que la section passe, chargées au clic seulement (youtube-nocookie)",
+      "animations": [
+        "galerie-horizontale"
+      ],
+      "interactions": [
+        "lecteur-vidéo"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "scenes": {
+      "titre": "Ils en parlent mieux que nous",
+      "role": "témoignages",
+      "description": "« Ils en parlent mieux que nous » : photos de Roland-Garros et Poupet sur plaques, « 30 000 » en rouge, citations en Anton",
+      "animations": [
+        "parallaxe",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "groupe": {
+      "titre": "Six sur la route",
+      "role": "équipe",
+      "description": "« Six sur la route » : quatre musiciens, l'ingénieur du son et l'éclairagiste en portraits noir et blanc",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "final": {
+      "titre": "Une date en tête ?",
+      "role": "appel",
+      "description": "« Une date en tête ? » en Anton géante blanche et rouge sur une salle de concert noire : date, lieu, nombre d'invités, vérifier une date ou appeler Arnaud",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Contact",
+      "role": "pied-de-page",
+      "description": "Pied de page encre sur photo de foule : « De Nantes à partout. », contact, sommaire, réseaux, partenaires instruments",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Fausse note",
+      "role": "page-404",
+      "description": "404 « Fausse note » en Anton rouge : « Cette page n'est pas dans la setlist », batteur sur plaque rouge",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Vérifierune date",
+      "role": "contact",
+      "description": "« Vérifier une date » : guitariste en bichromie sur plaque rouge, numéro d'Arnaud en très grand",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-demande": {
+      "titre": "En cinq étapes",
+      "role": "contact",
+      "description": "« En cinq étapes » : type de soirée, date et lieu, formule, coordonnées, récapitulatif ; préremplie par l'adresse",
+      "animations": [
+        "section-fixée"
+      ],
+      "interactions": [
+        "formulaire-par-étapes"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "formulaire-par-etapes",
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "contact-apres": {
+      "titre": "Ce qui se passe ensuite",
+      "role": "étapes",
+      "description": "« Ce qui se passe ensuite » sur encre : trois temps numérotés en Anton, réseaux du groupe",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-debut": {
+      "titre": "Le live àvotre mesure",
+      "role": "ouverture",
+      "description": "« Le live à votre mesure » en Anton géante, bande de photo de scène en bichromie",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-soirees": {
+      "titre": "150, 800, 1 200 invités",
+      "role": "chiffres",
+      "description": "« 150, 800, 1 200 invités » : trois soirées types avec le nombre d'invités en grand rouge",
+      "animations": [
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-fiches": {
+      "titre": "Trois formations, une même énergie",
+      "role": "offre",
+      "description": "« Trois formations, une même énergie » : fiches Basix, Deluxe et Classix avec vidéo, nombre de musiciens en grand, instruments en pastilles et demande",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "lecteur-vidéo"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-partout": {
+      "titre": "De votre salon à une tribune de stade",
+      "role": "galerie",
+      "description": "« De votre salon à une tribune de stade » sur encre : rangée de photos de lieux qui glisse",
+      "animations": [
+        "galerie-horizontale"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-pour-qui": {
+      "titre": "Trois façons de nous inviter",
+      "role": "services",
+      "description": "« Trois façons de nous inviter » : fêtes privées, événements pros, concerts publics avec l'affiche UK on the Rocks",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-regie": {
+      "titre": "La technique fait partie du groupe",
+      "role": "équipe",
+      "description": "« La technique fait partie du groupe » : console son et régie lumière en photo",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formules-final": {
+      "titre": "Quelle formule pour votre date ?",
+      "role": "appel",
+      "description": "« Quelle formule pour votre date ? » en Anton géante blanche et rouge sur une salle de concert noire : lieu et nombre d'invités, vérifier une date ou appeler Arnaud",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "references-debut": {
+      "titre": "Quelquesgrands soirs",
+      "role": "ouverture",
+      "description": "« Quelques grands soirs » en Anton géante blanche et rouge sur une photo de scène sombre",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "references-tournee": {
+      "titre": "Sept rendez-vous qui comptent",
+      "role": "preuves",
+      "description": "« Sept rendez-vous qui comptent » sur encre : grandes lignes de tournée avec chiffres tamponnés en rouge (3 semaines…) et photos",
+      "animations": [
+        "apparition-au-défilement",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "references-photos-roland-garros": {
+      "titre": "Les soirées de Roland-Garros",
+      "role": "galerie",
+      "description": "« Les soirées de Roland-Garros » : photos noir et blanc avec les légendes du sport",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "references-temoignages": {
+      "titre": "Trois mots de ceux qui étaient là",
+      "role": "témoignages",
+      "description": "« Trois mots de ceux qui étaient là » : trois citations en Anton (Roger Glover de Deep Purple…)",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "references-final": {
+      "titre": "La prochaine date ?",
+      "role": "appel",
+      "description": "« La prochaine date ? » en Anton géante blanche et rouge sur une salle de concert noire : votre soirée peut être la suivante sur la liste, vérifier une date ou appeler Arnaud",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "repertoire-debut": {
+      "titre": "48 artistes au répertoire, et plein d'autres",
+      "role": "ouverture",
+      "description": "« 48 » géant rouge et « artistes au répertoire, et plein d'autres » sur une foule de concert sombre",
+      "animations": [
+        "révélation-texte",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "repertoire-liste": {
+      "titre": "Qui on joue",
+      "role": "produits",
+      "description": "« Qui on joue » : recherche d'un artiste, filtres par origine avec compteurs, 48 artistes numérotés en trois colonnes",
+      "animations": [
+        "flip"
+      ],
+      "interactions": [
+        "recherche",
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "repertoire-setlist": {
+      "titre": "Une playlist qui se lit dans la salle",
+      "role": "méthode",
+      "description": "« Une playlist qui se lit dans la salle » : quatre principes numérotés en Anton, guitariste en bichromie",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "repertoire-final": {
+      "titre": "Votre artiste n'est pas là ?",
+      "role": "appel",
+      "description": "« Votre artiste n'est pas là ? » en Anton géante blanche et rouge sur une salle de concert noire : le dire dans la demande, vérifier une date ou appeler Arnaud",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
