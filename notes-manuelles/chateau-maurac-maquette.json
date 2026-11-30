@@ -1,0 +1,799 @@
+{
+  "maquette": {
+    "client": "Château Maurac : domaine de vignerons à Saint-Seurin-de-Cadourne (Haut-Médoc), 15 hectares, 23 parcelles moitié graves moitié argile, trois Haut-Médoc et un Saint-Estèphe vendus chez des cavistes en France et aux États-Unis, cité dès 1868 dans le Cocks et Féret",
+    "activite": [
+      "artisanat",
+      "commerce"
+    ],
+    "concept": [
+      "carte",
+      "dossier"
+    ],
+    "ambiance": [
+      "sobre",
+      "minéral",
+      "chaleureux"
+    ],
+    "palette": {
+      "fond": "--fond",
+      "texte": "--texte",
+      "accent": "--accent",
+      "secondaire": "--lie"
+    },
+    "polices": {
+      "titres": "Archivo",
+      "texte": "Archivo",
+      "mono": null
+    },
+    "points_forts": [
+      "direction « Deux sols, quatre vins » : galet, lie-de-vin et bordeaux, Archivo serrée en capitales avec un mot en Instrument Serif italique ; honnête et fier, « pas un château de carte postale »",
+      "intro : le patchwork des parcelles se dessine, le logo s'écrit, puis le patchwork s'écarte en deux sols ; cachet « 1868 » qui tourne seul, plus vite au défilement, et à la main avec élan",
+      "ligne de partage entre graves et argile qu'on tire à la main ; choisir un vin allume ses parcelles ; plan des 23 parcelles en tuiles à toucher",
+      "caviste le plus proche d'une ville tapée (index GeoNames chargé à la demande) avec le trajet sur la carte, fiches des vins filtrables par cépage, comparateur des quatre vins"
+    ],
+    "reserves": [
+      "six illustrations générées (ouverture, sols, estuaire) ; pas de prix (aucun sur le site actuel) ; mentions à compléter ; 39 Mo"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "trace-svg",
+      "révélation-texte",
+      "parallaxe",
+      "galerie-horizontale",
+      "compteur",
+      "masque",
+      "section-fixée",
+      "transition-de-page",
+      "apparition-au-défilement"
+    ],
+    "interactions": [
+      "jeu",
+      "schema-interactif",
+      "carte-interactive",
+      "recherche",
+      "filtres",
+      "comparateur",
+      "galerie-cliquable"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "grille": {
+      "objet": "la ligne de partage entre les deux sols",
+      "fil": "le patchwork des parcelles qui revient de l'intro aux cartes"
+    },
+    "metier": "domaine viticole"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro : le patchwork des parcelles se dessine, le logo Maurac s'écrit, puis le patchwork s'écarte en deux sols pour ouvrir la page ; voile entre les pages",
+      "animations": [
+        "ouverture-orchestrée",
+        "trace-svg",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true,
+      "particularites": [
+        "patchwork de parcelles qui s'écarte en deux sols pour ouvrir la page"
+      ]
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête galet : logo manuscrit Maurac, le domaine, la vigne, les vins, contact, bouton bordeaux « Trouver nos vins »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone avec la recherche de caviste",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Moitié graves, moitié argile",
+      "role": "ouverture",
+      "description": "« Moitié graves, moitié argile » en capitales, « argile » en italique : vignes d'automne plein cadre sous une lumière d'ouverture, cachet rond « 1868 » qui tourne seul, plus vite au défilement, et à la main avec élan",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "jeu"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "cachet « 1868 » qu'on fait tourner à la main avec élan"
+      ]
+    },
+    "vins": {
+      "titre": "Quatre vins, quatre adresses",
+      "role": "produits",
+      "description": "Phrase du domaine dont chaque mot se surligne à son tour au défilement, puis « Quatre vins, quatre adresses » : bouteilles en cartes avec barres de cépages qui se remplissent",
+      "animations": [
+        "révélation-texte",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "phrase dont chaque mot se surligne à son tour au défilement"
+      ]
+    },
+    "sols": {
+      "titre": "Deux sols, une ligne de partage",
+      "role": "outil-interactif",
+      "description": "« Deux sols, une ligne de partage » : photo moitié graves moitié argile dont on tire la ligne à la main (souris, doigt, clavier) ; choisir un vin allume ses parcelles et déplace la ligne vers son sol ; démonstration à l'entrée",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "schema-interactif",
+        "jeu"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "ligne de partage entre deux photos de sol qu'on tire à la main",
+        "choisir un vin allume ses parcelles"
+      ]
+    },
+    "mains": {
+      "titre": "Des mains, toute l'année",
+      "role": "équipe",
+      "description": "« Des mains, toute l'année » sur lie-de-vin : mosaïque de portraits noir et blanc et couleur, les prénoms de l'équipe en grand dont celui en avant change au défilement",
+      "animations": [
+        "révélation-texte",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "chai": {
+      "titre": "Trois actes, pas de raccourci",
+      "role": "étapes",
+      "description": "« Trois actes, pas de raccourci » : vendanges, chai à barriques, assemblage en cartes photo avec durée en italique ; la rangée glisse à l'horizontale pendant que la section passe",
+      "animations": [
+        "galerie-horizontale"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "presse": {
+      "titre": "Les notes des autres",
+      "role": "preuves",
+      "description": "« Les notes des autres » : ruban des notes (Wine Enthusiast 92, Decanter 90…) qui défile avec pause, couvertures de presse en visionneuse",
+      "animations": [
+        "marquee"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "trouver": {
+      "titre": "Chez les cavistes",
+      "role": "carte",
+      "description": "« Chez les cavistes » : carte de France où Maurac pulse puis les villes des cavistes s'allument l'une après l'autre, encart États-Unis, villes en pastilles",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "appel": {
+      "titre": "Une question, une visite ?",
+      "role": "appel",
+      "description": "« Une question, une visite ? » sur lie-de-vin : vignes au crépuscule, écrire à Nicolas ou préparer une visite",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Adresse",
+      "role": "pied-de-page",
+      "description": "Pied de page lie-de-vin : « Trop occupés dans les vignes pour tenir des réseaux sociaux », adresse, sommaire, mention loi Évin",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Partie aux vendanges",
+      "role": "page-404",
+      "description": "404 « Partie aux vendanges » : photo noir et blanc d'une grange et de bottes de foin",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "La porte est ouverte",
+      "role": "contact",
+      "description": "« La porte est ouverte » : photo d'une porte de cave et de bouteilles qui se resserre au défilement, adresse, téléphone et e-mail",
+      "animations": [
+        "parallaxe",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-formulaire": {
+      "titre": "Écrire au domaine",
+      "role": "contact",
+      "description": "« Écrire au domaine » : formulaire direct avec nature de la demande, dessin d'un vigneron à la plume",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "contact-acces": {
+      "titre": "Route du Trale",
+      "role": "carte",
+      "description": "« Route du Trale » : plan de l'estuaire dont la rive se trace au défilement, Maurac sur la route des châteaux, appeler ou e-mail",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-debut": {
+      "titre": "Pas un château de carte postale",
+      "role": "ouverture",
+      "description": "« Pas un château de carte postale » : bandeau des cuivres du chai qui s'élargit jusqu'aux bords au défilement",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-reperes": {
+      "titre": "Trois dates, une histoire",
+      "role": "étapes",
+      "description": "« Trois dates, une histoire » : 1868, 1998, depuis 2000 en grand bordeaux, carte ancienne du Médoc en visionneuse",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-surface": {
+      "titre": "De 18 à 15 hectares",
+      "role": "chiffres",
+      "description": "« De 18 à 15 hectares » : grille de 18 carrés dont trois passent en hachures, chiffres 18, 15 et 3 qui se comptent",
+      "animations": [
+        "compteur",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-equipe": {
+      "titre": "Ceux qui tiennent la vigne",
+      "role": "équipe",
+      "description": "« Ceux qui tiennent la vigne » sur lie-de-vin : Abel, Francis, Nadège et Hubert, travaux en pastilles, mosaïque de portraits",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-philosophie": {
+      "titre": "Le moins possible, au bon moment",
+      "role": "manifeste",
+      "description": "« Le moins possible, au bon moment » : à la vigne et au chai en deux colonnes à coches, photos en parallaxe",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-chai": {
+      "titre": "Les trois actes, en détail",
+      "role": "étapes",
+      "description": "« Les trois actes, en détail » : grandes photos (raisins, cuvier, barriques) et encarts de chaque acte",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-fleuve": {
+      "titre": "Dos à l'océan, face au fleuve",
+      "role": "manifeste",
+      "description": "« Dos à l'océan, face au fleuve » : carrelet sur l'estuaire, texte sur le lieu",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "domaine-appel": {
+      "titre": "Venir voir les parcelles ?",
+      "role": "appel",
+      "description": "« Venir voir les parcelles ? » sur lie-de-vin : préparer une visite ou découvrir les vins",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "trouver-debut": {
+      "titre": "Chez les cavistes",
+      "role": "outil-interactif",
+      "description": "« Chez les cavistes » : on tape sa ville, le caviste le plus proche s'affiche avec le trajet tracé sur la carte de France et la liste triée par distance (index GeoNames chargé à la première frappe)",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "recherche",
+        "carte-interactive"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "caviste le plus proche d'une ville tapée, trajet tracé sur la carte"
+      ]
+    },
+    "trouver-liste": {
+      "titre": "Dix adresses, deux pays",
+      "role": "carte",
+      "description": "« Dix adresses, deux pays » : filtres partout, France, États-Unis, cavistes en cartes avec ville",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "trouver-pro": {
+      "titre": "Rejoindre la liste",
+      "role": "appel",
+      "description": "« Rejoindre la liste » sur lie-de-vin pour les cavistes et importateurs, écrire au domaine",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "trouver-presse": {
+      "titre": "Ce que dit la presse",
+      "role": "preuves",
+      "description": "« Ce que dit la presse » : couvertures du Guide Hachette, du Point et d'En Magnum en vignettes qui s'ouvrent en visionneuse (flèches, glisser, adresse gardée)",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "trouver-caisses": {
+      "titre": "Mis en bouteille au château",
+      "role": "decor",
+      "description": "« Mis en bouteille au château » en grande Archivo sur des caisses de bois empilées : six mois de repos en cave, puis les caisses partent chez les cavistes, écrire au domaine",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-debut": {
+      "titre": "23 parcelles, deux sols",
+      "role": "ouverture",
+      "description": "« 23 parcelles, deux sols » : vue aérienne du vignoble en mosaïque, chiffres 15 ha, 23 parcelles, 60 % merlot, 40 % cabernet qui se comptent",
+      "animations": [
+        "révélation-texte",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-sols": {
+      "titre": "Le velouté et la structure",
+      "role": "services",
+      "description": "« Le velouté et la structure » : graves et argilo-calcaire en deux grandes photos avec leurs vins",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-parcelles": {
+      "titre": "Des noms, pas des numéros",
+      "role": "outil-interactif",
+      "description": "« Des noms, pas des numéros » : plan des treize parcelles nommées en tuiles hachurées par sol qui se posent une à une ; toucher une tuile ouvre sa fiche, choisir un vin allume ses parcelles",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "schema-interactif",
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "plan de parcelles en tuiles à toucher"
+      ]
+    },
+    "vigne-age": {
+      "titre": "Des anciennes et des jeunes",
+      "role": "chiffres",
+      "description": "« Des anciennes et des jeunes » sur lie-de-vin : jauges de l'âge des vignes qui se remplissent",
+      "animations": [
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-climat": {
+      "titre": "Entre l'océan et le fleuve",
+      "role": "carte",
+      "description": "« Entre l'océan et le fleuve » : schéma où les traits du vent de l'océan avancent au défilement, estuaire au crépuscule",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-annee": {
+      "titre": "Une année, cinq gestes",
+      "role": "étapes",
+      "description": "« Une année, cinq gestes » : taille, épamprage, effeuillage, palissage, éclaircissage numérotés, vigne en hiver",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vigne-appel": {
+      "titre": "Ce que donnent ces parcelles",
+      "role": "appel",
+      "description": "« Ce que donnent ces parcelles » sur lie-de-vin : grappes en fond, voir les vins",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vins-debut": {
+      "titre": "Quatre vins, quatre adresses",
+      "role": "ouverture",
+      "description": "« Quatre vins, quatre adresses » sur lie-de-vin : les quatre bouteilles montent en rang puis se décalent doucement au défilement",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "bouteilles qui montent en rang puis se décalent au défilement"
+      ]
+    },
+    "vins-comparer": {
+      "titre": "Les quatre, côte à côte",
+      "role": "tarifs",
+      "description": "« Les quatre, côte à côte » : tableau comparatif collant (appellation, assemblage en barres, surface, origine, élevage, avis) avec noms des vins qui restent en tête",
+      "animations": [
+        "section-fixée"
+      ],
+      "interactions": [
+        "comparateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "comparateur des quatre vins avec barres d'assemblage"
+      ]
+    },
+    "vins-fiches": {
+      "titre": "Maurac",
+      "role": "produits",
+      "description": "Fiches des quatre vins : filtre par cépage dominant gardé dans l'adresse, grande bouteille, appellation, parcelles, élevage, assemblage en barres, distinctions ; au téléphone les fiches défilent de côté",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vins-presse": {
+      "titre": "Ils en ont parlé",
+      "role": "preuves",
+      "description": "« Ils en ont parlé » : couvertures du Guide Hachette, du Point et d'En Magnum en vignettes qui s'ouvrent en visionneuse (flèches, glisser, adresse gardée)",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vins-bandeau": {
+      "titre": "Mis en bouteille au château",
+      "role": "decor",
+      "description": "« Mis en bouteille au château » en grande Archivo sur des caisses de bois empilées : six mois de repos en cave, puis les caisses partent chez les cavistes",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "vins-appel": {
+      "titre": "Où trouver ces vins ?",
+      "role": "appel",
+      "description": "« Où trouver ces vins ? » sur lie-de-vin : chez des cavistes en France et aux États-Unis, trouver un caviste",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
