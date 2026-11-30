@@ -26,7 +26,7 @@
   },
   "points_forts": [
    "« Strates » : la série « A Record of Time » lue comme une carotte de glace ; une colonne stratigraphique range les séries, un altimètre suit la lecture dans la marge",
-   "une maison, deux côtés : bascule « Artist | Espace » dans l'en-tête, une couleur par entité (ambre de cire, bleu des murs de l'Espace), deux comptoirs et deux paniers qui ne se mélangent jamais",
+   "une maison, deux côtés : bascule « Artist | Espace » dans l'en-tête, une couleur par entité (ambre de cire, bleu des murs de l'Espace), un seul panier et un seul paiement à l'Espace depuis la v7.2",
    "ouverture en carotte de cire qui fond (WebGL), cire à gratter pour découvrir la peinture, biographie en carottage",
    "salles d'œuvres épinglées qui défilent à l'horizontale, fiche d'œuvre avec loupe et « Voir au mur » (silhouette à l'échelle)",
    "carte des retraites en courbes de niveau, statut d'ouverture de l'Espace en direct, comptes à rebours",
@@ -57,7 +57,7 @@
    "recherche",
    "saisie-personnalisee"
   ],
-  "change_depuis_audit": "v5 à v7.1 (20 au 25 novembre 2026), deux listes de retours de Lisa : navigation « Artist | Espace », pages de l'Espace redécoupées (Boutique & Tea Room, Co-Creating Sessions, Bespoke Courses, Gather, Exhibitions & Events), Commissions and Available Works avec prix et devises, retraites renommées (Alpine Creative Pause) et formulaires d'inscription rattachés à Wix, éditeur d'horaires pour Lisa avec aperçu sur tout le site, recherche, bandeau de cookies, pages légales EN/FR, SEO et GEO (145 redirections), contenus inventés retirés, nouvelle phrase de l'artiste partout ; copie sur un site Wix headless.",
+  "change_depuis_audit": "v7.2 (26 novembre) : un seul compte de paiement, la SAS de l'Espace vend aussi les œuvres ; plus de mention artiste-auteur ni de SIRET artiste, un seul panier ; outil d'import Artwork Archive prêt. v5 à v7.1 (20 au 25 novembre 2026), deux listes de retours de Lisa : navigation « Artist | Espace », pages de l'Espace redécoupées (Boutique & Tea Room, Co-Creating Sessions, Bespoke Courses, Gather, Exhibitions & Events), Commissions and Available Works avec prix et devises, retraites renommées (Alpine Creative Pause) et formulaires d'inscription rattachés à Wix, éditeur d'horaires pour Lisa avec aperçu sur tout le site, recherche, bandeau de cookies, pages légales EN/FR, SEO et GEO (145 redirections), contenus inventés retirés, nouvelle phrase de l'artiste partout ; copie sur un site Wix headless.",
   "accueil": "ouverture",
   "plan": "galerie",
   "grille": {
@@ -85,7 +85,7 @@
   "entete": {
    "titre": "",
    "role": "menu",
-   "description": "En-tête à deux côtés : barre du haut avec l'Espace, son adresse, ses horaires et les annonces datées (fermeture saisonnière) ; bascule « Artist | Espace » (ambre ou bleu), les liens changent selon le côté (Portfolio, Bio… ou L'Espace, Tea Room, Co-Creating, Gather, Retreats), recherche, langue, paniers.",
+   "description": "En-tête à deux côtés : barre du haut avec l'Espace, son adresse, ses horaires et les annonces datées (fermeture saisonnière) ; bascule « Artist | Espace » (ambre ou bleu), les liens changent selon le côté (Portfolio, Bio… ou L'Espace, Tea Room, Co-Creating, Gather, Retreats), recherche, langue, panier.",
    "animations": [
     "aucune"
    ],
@@ -121,7 +121,7 @@
   "panier": {
    "titre": "Your baskets",
    "role": "outil-interactif",
-   "description": "Paniers des deux comptoirs (atelier et Espace) : une commande ne mélange jamais les deux entités, l'œuvre ajoutée s'envole vers le panier de son comptoir, paiement simulé",
+   "description": "Panier unique : œuvres, éditions, cours et boutique sont vendus par l'Espace Créa-Tea-Vité (SAS Atelier Truffle) ; l'œuvre ajoutée s'envole vers le panier, un seul paiement par carte, simulé (Stripe de la SAS sur le site final).",
    "animations": [
     "aucune"
    ],
@@ -344,7 +344,7 @@
   "pied": {
    "titre": "Lisa Cirenza · Fine Art",
    "role": "pied-de-page",
-   "description": "Pied de page sombre en deux colonnes, une par entité (forme juridique, SIRET, contacts, réseaux), signature manuscrite et citation",
+   "description": "Pied de page sombre en deux colonnes (Lisa Cirenza Fine Art et l'Espace), chacune avec ses liens et contacts ; une seule entité qui vend, la SAS Atelier Truffle et son SIRET ; signature manuscrite et citation.",
    "animations": [
     "aucune"
    ],
@@ -1350,7 +1350,7 @@
   "available-works-bandeau": {
    "titre": "Commissions and Available Works",
    "role": "ouverture",
-   "description": "Ouverture « Commissions and Available Works » : grand titre Fraunces, deux œuvres inclinées, phrase sur l'artiste-auteur non assujettie à la TVA, raccourcis vers les commandes et les œuvres disponibles.",
+   "description": "Ouverture « Commissions and Available Works » : grand titre Fraunces, deux œuvres inclinées, « sold by Espace Créa-Tea-Vité (SAS Atelier Truffle) », « One basket, one card payment », raccourcis vers les commandes et les œuvres disponibles.",
    "animations": [
     "aucune"
    ],
@@ -1382,7 +1382,7 @@
   "available-works-atelier": {
    "titre": "The atelier counter",
    "role": "produits",
-   "description": "« The atelier counter » : œuvres récentes et petites encaustiques avec leur prix (Artwork Archive), tirages à la demande (creativehub) et originaux de l'Archive, filtres par série, ajout au panier de l'atelier (l'œuvre s'envole vers son panier) ; prix aussi en GBP, USD et JPY à titre indicatif.",
+   "description": "« The atelier counter » : œuvres récentes et petites encaustiques avec leur prix (Artwork Archive), tirages à la demande (creativehub) et originaux de l'Archive, filtres par série, ajout au panier (l'œuvre s'envole vers le panier) ; prix aussi en GBP, USD et JPY à titre indicatif.",
    "animations": [
     "flip"
    ],
@@ -1415,7 +1415,7 @@
   "available-works-livraison": {
    "titre": "From La Clusaz to the world",
    "role": "offre",
-   "description": "« From La Clusaz to the world » : impression à la demande et expédition assurée, retrait à l'Espace, et les deux comptes de paiement (Lisa Cirenza Fine Art et Espace Créa-Tea-Vité) en encarts ambre et bleu.",
+   "description": "« From La Clusaz to the world » : impression à la demande et expédition assurée, retrait à l'Espace, et un seul compte de paiement (Stripe de la SAS Atelier Truffle, SIRET) ; sur le site final, œuvres, prix et ventes saisis une fois dans Artwork Archive.",
    "animations": [
     "aucune"
    ],

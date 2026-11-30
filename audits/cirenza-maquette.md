@@ -1,14 +1,14 @@
 # cirenza-maquette
 
-<https://cirenza-maquette.vercel.app> · audit du 26/11/2026 · dernier commit 0d5a8e0 du 25/11/2026
+<https://cirenza-maquette.vercel.app> · audit du 30/11/2026 · dernier commit 8e643a9 du 26/11/2026
 
-> Audit d'entrée en bibliothèque : mise à jour du 26 novembre 2026 (v7.1, commit 0d5a8e0 du 25 novembre) : messages des commits v5 à v7.1, REPONSES-LISA.md et REPONSES-LISA-2.md, AUDIT-SEO-GEO.md, inventaire de la bibliothèque (70 pages en deux langues, captures 1440 et 390 sans le bandeau de cookies) et lecture des captures ; maquette antérieure au script d'audit de la skill. Remplace l'audit du 11 novembre (v4). Pas d'audit externe : la note est à confirmer.
+> Audit d'entrée en bibliothèque : mise à jour du 30 novembre 2026 (v7.2, commit 8e643a9 du 26 novembre) : CHANGELOG v7.2 (un seul compte de paiement), inventaire de la bibliothèque (pages en deux langues, captures 1440 et 390 sans le bandeau de cookies ni la suggestion de langue) et lecture des captures ; reprend l'audit du 26 novembre (v7.1), maquette antérieure au script d'audit de la skill. Pas d'audit externe : la note est à confirmer.
 
 ## Verdict
 
 **81/100 · À peaufiner · 0 défaut bloquant**
 
-Direction « Strates » pour une peintre de La Clusaz, ancienne chercheuse sur les glaciers : la série « A Record of Time » lue comme une carotte de glace, cire ambrée à gratter, salles d'œuvres qui défilent à l'horizontale, altimètre dans la marge. Depuis le 11 novembre, deux listes de retours de Lisa : navigation « Artist | Espace », pages de l'Espace redécoupées, œuvres disponibles avec prix, inscriptions aux retraites, éditeur d'horaires, recherche, pages légales et référencement. Très complet et prêt à brancher sur Wix, toujours plus éditorial que spectaculaire.
+Direction « Strates » pour une peintre de La Clusaz, ancienne chercheuse sur les glaciers : la série « A Record of Time » lue comme une carotte de glace, cire ambrée à gratter, salles d'œuvres qui défilent à l'horizontale, altimètre dans la marge. Depuis le 11 novembre, deux listes de retours de Lisa : navigation « Artist | Espace », pages de l'Espace redécoupées, œuvres disponibles avec prix, inscriptions aux retraites, éditeur d'horaires, recherche, pages légales et référencement. La v7.2 simplifie la vente : un seul panier et un seul paiement à la SAS de l'Espace. Très complet et prêt à brancher sur Wix, toujours plus éditorial que spectaculaire.
 
 ## Notes
 
