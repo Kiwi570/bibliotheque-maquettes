@@ -1,0 +1,732 @@
+{
+  "maquette": {
+    "client": "Olana Créations, atelier d'Anna Sokolska au 29 rue Richard Lenoir (Paris 11e) : toques, casaques et dossards pour cavaliers, couvre-casques pour cyclistes et skieurs, séries pour clubs et écoles, costumes, tout cousu sur commande",
+    "activite": [
+      "artisanat",
+      "commerce",
+      "sport"
+    ],
+    "concept": [
+      "atelier",
+      "catalogue"
+    ],
+    "ambiance": [
+      "ludique",
+      "énergique",
+      "clair"
+    ],
+    "palette": {
+      "fond": "--fond",
+      "texte": "--texte",
+      "accent": "--rouge",
+      "secondaire": "--jaune"
+    },
+    "polices": {
+      "titres": "Anybody",
+      "texte": "Figtree",
+      "mono": null
+    },
+    "points_forts": [
+      "direction « Prêt-à-Imaginer » : blanc craie, vert paddock, rouge casaque, jaune étoile, Anybody très large avec un mot en Instrument Serif italique ; à l'intro la toque se monte quartier par quartier puis file vers la toque 3D de l'ouverture qui tourne et change de motif",
+      "configurateur en 3D : motif, gamme, vrai nuancier, étoiles, visière, prénom brodé et prix réel, toque qu'on fait tourner au doigt, ajout au panier sans quitter la page",
+      "effets ludiques au défilement : cartes en éventail, étoiles Flex Star qui jaillissent, couvre-casques de la ménagerie qui sautillent en vague, file des couvre-casques qui se range",
+      "vraie boutique de 41 articles (filtres et recherche dans l'adresse, fiche en fenêtre, panier en tiroir), estimateur de commande pour les clubs qui préremplit le devis, horaires « ouvert maintenant »"
+    ],
+    "reserves": [
+      "quelques illustrations générées ; mentions légales et confidentialité à compléter ; paiement simulé"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "webgl-shader",
+      "révélation-texte",
+      "masque",
+      "galerie-horizontale",
+      "empilement-de-fiches",
+      "reactif-vitesse",
+      "parallaxe",
+      "filtre-anime",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "configurateur",
+      "saisie-personnalisee",
+      "panier-simule",
+      "filtres",
+      "recherche",
+      "calculateur",
+      "formulaire-par-étapes"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "objet-unique",
+    "grille": {
+      "objet": "la toque 3D qui tourne et change de motif",
+      "fil": "les couleurs casaque (rouge, vert, jaune) et les étoiles"
+    },
+    "metier": "atelier de confection de toques et couvre-casques"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro : la toque se monte quartier par quartier puis file vers l'objet de la page ; voile entre les pages",
+      "animations": [
+        "ouverture-orchestrée",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true,
+      "particularites": [
+        "toque qui se monte quartier par quartier à l'intro"
+      ]
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête craie : logo, boutique, clubs et écoles, l'atelier, contact, loupe de recherche, panier en tiroir, bouton rouge « Imaginer ma toque »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "panier-simule",
+        "recherche"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": "panier-en-tiroir",
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone sur craie, avec le panier et la recherche",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Prêt-à-Imaginer",
+      "role": "ouverture",
+      "description": "« Prêt-à-Imaginer » : toque 3D en WebGL dans un grand rond vert qui tourne et change de motif, d'autres toques et couvre-casques en orbite ; six couleurs à toucher qui la recolorent ; la toque recule et les orbites s'écartent quand on descend",
+      "animations": [
+        "ouverture-orchestrée",
+        "webgl-shader",
+        "parallaxe"
+      ],
+      "interactions": [
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "toque 3D qui tourne et change de motif, six couleurs à toucher"
+      ]
+    },
+    "univers": {
+      "titre": "Trois façons de porter vos couleurs",
+      "role": "services",
+      "description": "« Trois façons de porter vos couleurs » : trois cartes vert, jaune, rouge (cavaliers, cyclistes, groupes) qui arrivent en éventail et se redressent",
+      "animations": [
+        "empilement-de-fiches",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "imaginer": {
+      "titre": "Imaginez votre toque",
+      "role": "outil-interactif",
+      "description": "« Imaginez votre toque » épinglé sur vert : toque 3D qu'on fait tourner au glissement ; motif, gamme Tradition ou Olana, vrai nuancier par pièce, étoiles, visière, prénom brodé, prix réel et ajout au panier sans quitter la page",
+      "animations": [
+        "webgl-shader",
+        "section-fixée"
+      ],
+      "interactions": [
+        "configurateur",
+        "saisie-personnalisee",
+        "panier-simule"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "configurateur de toque en 3D au vrai nuancier et au vrai prix"
+      ]
+    },
+    "collection": {
+      "titre": "La collection de l'atelier",
+      "role": "produits",
+      "description": "« La collection de l'atelier » : vingt-six toques en rangée qui glisse à l'horizontale pendant le passage de la section (sans épinglage), nouveautés en cartes, étoiles Flex Star qui jaillissent puis scintillent",
+      "animations": [
+        "galerie-horizontale",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "monter": {
+      "titre": "Monter en couleurs",
+      "role": "decor",
+      "description": "« Monter en couleurs » épinglé : la photo d'un cavalier de cross dans la brume s'ouvre en plein écran entre les deux mots du titre",
+      "animations": [
+        "section-fixée",
+        "masque",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "simplifié",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menagerie": {
+      "titre": "La ménagerie",
+      "role": "produits",
+      "description": "« La ménagerie » sur jaune : couvre-casques mascottes (Pirania, Gentil poisson, Coccinelle, Chauve-souris, Abeille) qui sautillent en vague au rythme du défilement, prix et bouton",
+      "animations": [
+        "reactif-vitesse"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "produits qui sautillent en vague au rythme du défilement"
+      ]
+    },
+    "clubs": {
+      "titre": "Clubs et écoles : repérez vos groupes",
+      "role": "offre",
+      "description": "« Clubs et écoles : repérez vos groupes » : prix à la pièce en grand rouge, couvre-casques de ski qui arrivent dispersés et se rangent en file",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier": {
+      "titre": "L'atelier de la rue Richard Lenoir",
+      "role": "équipe",
+      "description": "« L'atelier de la rue Richard Lenoir » sur vert : photo noir et blanc d'une machine à coudre, Anna Sokolska, statut d'ouverture et article de presse",
+      "animations": [
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "fin": {
+      "titre": "Votre toque commence ici",
+      "role": "appel",
+      "description": "« Votre toque commence ici » : trois toques étoilées, boutons configurateur et atelier",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "L'atelier",
+      "role": "pied-de-page",
+      "description": "Pied de page vert : logo, adresse, téléphone, horaires, pages, aide (paiement Stripe ou chèque, livraison)",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Cette toque n'existe pas… encore",
+      "role": "page-404",
+      "description": "404 « Cette toque n'existe pas… encore » : le couvre-casque chauve-souris dans un rond jaune, « Même notre chauve-souris s'est perdue »",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-debut": {
+      "titre": "Cousuà Paris 11e",
+      "role": "ouverture",
+      "description": "« Cousu à Paris 11e » en jaune sur la photo d'une machine à coudre : le titre se coud point par point, statut d'ouverture",
+      "animations": [
+        "révélation-texte",
+        "trace-svg",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": "titre-cousu",
+      "pieges": []
+    },
+    "atelier-anna": {
+      "titre": "Anna Sokolska",
+      "role": "équipe",
+      "description": "« Anna Sokolska » : parcours de la haute couture au costume de scène, encart vert « 30 coloris » avec le nuancier",
+      "animations": [
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-patron": {
+      "titre": "Du patron à la toque",
+      "role": "étapes",
+      "description": "« Du patron à la toque » : photo de pièces de tissu coupées, quatre étapes numérotées",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-tissus": {
+      "titre": "Le nuancier",
+      "role": "produits",
+      "description": "« Le nuancier » : photo des rouleaux de tissu, les vrais coloris numérotés en pastilles",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-couture": {
+      "titre": "Style & couture",
+      "role": "portfolio",
+      "description": "« Style & couture » sur vert : costumes de scène et projets en cartes photo",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-presse": {
+      "titre": "Ils en parlent",
+      "role": "preuves",
+      "description": "« Ils en parlent » : article de Cheval Pratique en double page et citation",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-fin": {
+      "titre": "Passez à l'atelier",
+      "role": "appel",
+      "description": "« Passez à l'atelier » sur vert paddock : toque en éventail, horaires et appel",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-debut": {
+      "titre": "La boutique",
+      "role": "ouverture",
+      "description": "« La boutique » en grand : les produits tombent en place sur une étagère",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-catalogue": {
+      "titre": "Le catalogue",
+      "role": "produits",
+      "description": "« Le catalogue » : 41 vrais articles, filtres par univers et gamme, recherche (accents et pluriels ignorés), gardés dans l'adresse ; fiche en fenêtre avec nuancier, aperçu des deux couleurs, visière, taille, prénom offert, ajout au panier qui s'envole",
+      "animations": [
+        "filtre-anime"
+      ],
+      "interactions": [
+        "filtres",
+        "recherche",
+        "panier-simule",
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "envol-vers-le-panier",
+      "pieges": []
+    },
+    "boutique-guide": {
+      "titre": "Bien choisir",
+      "role": "faq",
+      "description": "« Bien choisir » : Tradition ou Olana, vélo ou roller, tailles, en blocs photo",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-fin": {
+      "titre": "Une idée qui n'est pas dans la boutique ?",
+      "role": "appel",
+      "description": "« Une idée qui n'est pas dans la boutique ? » sur vert paddock : toque qui tourne, écrire ou configurer",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-fiche": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "fenêtre de fiche produit, vide à la capture (contenu décrit dans le catalogue)"
+    },
+    "clubs-et-ecoles-debut": {
+      "titre": "Repérez vos groupes",
+      "role": "ouverture",
+      "description": "« Repérez vos groupes » : écran scindé, couvre-casque Piste au premier plan d'une piste enneigée et d'une file d'enfants",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "clubs-et-ecoles-modeles": {
+      "titre": "Huit modèles pour la neige",
+      "role": "produits",
+      "description": "« Huit modèles pour la neige » : couvre-casques de ski en cartes avec prix à la pièce et minimum",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "clubs-et-ecoles-estimer": {
+      "titre": "Estimez votre commande",
+      "role": "calculateur",
+      "description": "« Estimez votre commande » sur vert : patron du couvre-casque (pièces 1 et 2, emplacements du logo) qui se colore, modèle et nombre de pièces (20 minimum), total indicatif qui préremplit le devis",
+      "animations": [
+        "compteur"
+      ],
+      "interactions": [
+        "calculateur",
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "patron qui se colore et estimateur qui préremplit le devis"
+      ]
+    },
+    "clubs-et-ecoles-equipes": {
+      "titre": "Équipes à cheval",
+      "role": "portfolio",
+      "description": "« Équipes à cheval » : photos d'équipes et de pony games posées comme des tirages",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "clubs-et-ecoles-deroule": {
+      "titre": "Comment ça se passe",
+      "role": "étapes",
+      "description": "« Comment ça se passe » sur jaune : quatre étapes en cartes (demande, visuel, confection, livraison)",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "clubs-et-ecoles-devis": {
+      "titre": "Votre devis",
+      "role": "contact",
+      "description": "« Votre devis » : équipement, quantités, coordonnées, récapitulatif en quatre étapes, estimation reprise automatiquement",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "formulaire-par-étapes"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "formulaire-par-etapes",
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "clubs-et-ecoles-fin": {
+      "titre": "Un projet plus large ?",
+      "role": "appel",
+      "description": "« Un projet plus large ? » sur vert paddock : couvre-casque abeille, appel et atelier",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Venez nous voir",
+      "role": "contact",
+      "description": "« Venez nous voir » : horaires de l'atelier sur vert avec statut « Fermé, ouvre mercredi à 14 h » et horloge à l'heure de Paris, jour du visiteur repéré",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "horaires-ouvert-maintenant",
+      "pieges": []
+    },
+    "contact-coordonnees": {
+      "titre": "",
+      "role": "carte",
+      "description": "Coordonnées en cartes (adresse, métro, téléphone, e-mail, Facebook) et plan schématique de la rue Richard Lenoir qui se trace",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-formulaire": {
+      "titre": "Écrire à l'atelier",
+      "role": "contact",
+      "description": "« Écrire à l'atelier » : formulaire sujet, nom, e-mail, message, photo des bobines de fil",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "contact-faq": {
+      "titre": "Questions fréquentes",
+      "role": "faq",
+      "description": "« Questions fréquentes » : sept questions dépliables",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-fin": {
+      "titre": "Une toque à imaginer ?",
+      "role": "appel",
+      "description": "« Une toque à imaginer ? » sur vert paddock : toque à dossards numérotés",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
