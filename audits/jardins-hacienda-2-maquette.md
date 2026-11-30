@@ -1,14 +1,14 @@
 # jardins-hacienda-2-maquette
 
-<https://jardins-hacienda-2-maquette.vercel.app> · audit du 26/11/2026 · dernier commit b4b85db du 25/11/2026
+<https://jardins-hacienda-2-maquette.vercel.app> · audit du 30/11/2026 · dernier commit 35adcb7 du 26/11/2026
 
-> Audit d'entrée en bibliothèque : mise à jour du 26 novembre 2026 (v7.16.0, commit b4b85db du 25 novembre) : rapport du script d'audit du projet (dernière passe complète ciblée sur /espace : 0 échec, 0 à regarder), CHANGELOG et notes de livraison v7.8.0 à v7.16.0, 255 tests, inventaire de la bibliothèque (12 pages, captures 1440 et 390) et lecture des captures. Remplace l'audit du 18 novembre (v7.7.1). Pas d'audit externe : la note est à confirmer.
+> Audit d'entrée en bibliothèque : mise à jour du 30 novembre 2026 (v7.16.1, commit 35adcb7 du 26 novembre) : CHANGELOG et notes de livraison v7.16.1 (cinq correctifs d'affichage, 6 contrôles ajoutés), rapport du script d'audit du projet, inventaire de la bibliothèque (12 pages, captures 1440 et 390) et lecture des captures. Reprend l'audit du 26 novembre (v7.16.0). Pas d'audit externe : la note est à confirmer.
 
 ## Verdict
 
 **87/100 · Prête à envoyer · 0 défaut bloquant**
 
-Restaurant, piscine et réceptions près de Metz : la journée de l'Hacienda sur de vraies photos du lieu, sans heures affichées. Depuis le 18 novembre, le site public est resté stable et l'espace restaurateur est devenu un véritable outil de gestion en démonstration : service et salle, réceptions avec propositions versionnées, offres à publier, traiteur et cartes cadeaux, huit démonstrations guidées et deux pages pour les clients. Impressionnant et testé, mais très long à produire et lourd.
+Restaurant, piscine et réceptions près de Metz : la journée de l'Hacienda sur de vraies photos du lieu, sans heures affichées. Depuis le 18 novembre, le site public est resté stable et l'espace restaurateur est devenu un véritable outil de gestion en démonstration : service et salle, réceptions avec propositions versionnées, offres à publier, traiteur et cartes cadeaux, huit démonstrations guidées et deux pages pour les clients. La v7.16.1 corrige cinq défauts d'affichage relevés par l'audit d'expérience (pied de page, tableau des réceptions, barre du téléphone). Impressionnant et testé, mais très long à produire et lourd.
 
 ## Notes
 
