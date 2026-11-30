@@ -1,0 +1,606 @@
+{
+  "maquette": {
+    "client": "Atelier JS à Saint-Hubert (Ardenne belge) : Julien Schautteet et Sébastien Poncelet, un atelier de menuiserie et un de ferronnerie sous le même toit ; escaliers, verrières, portes, cuisines, mobilier et aménagements extérieurs dessinés en 3D, fabriqués et posés de l'Ardenne au Grand-Duché",
+    "activite": [
+      "artisanat",
+      "bâtiment"
+    ],
+    "concept": [
+      "atelier",
+      "carte"
+    ],
+    "ambiance": [
+      "brut",
+      "industriel",
+      "minéral"
+    ],
+    "palette": {
+      "fond": "--fond",
+      "texte": "--texte",
+      "accent": "--corten",
+      "secondaire": "--acier"
+    },
+    "polices": {
+      "titres": "Archivo",
+      "texte": "Archivo",
+      "mono": null
+    },
+    "points_forts": [
+      "direction « Du trait à la pièce » : chaux, acier noirci, Corten et pierre d'Ardenne, Archivo seule ; l'intro écrit ATELIER JS d'un trait Corten qui file en profil d'escalier, la photo de l'ouverture est un dessin technique qu'on révèle à la loupe et qui se matérialise au premier défilement",
+      "carte acier des chantiers d'Ardenne au Grand-Duché : les villages s'allument, la carte passe seule de l'un à l'autre et montre la réalisation posée là",
+      "avant / après réel de Nollevaux (mise en situation 3D puis terrasse livrée), ruban de deux rangées de réalisations qui filent en sens opposés, escalier en plein écran",
+      "36 vraies réalisations filtrables par famille et par matière (dans l'adresse) avec visionneuse, nuancier de 13 échantillons réels, demande de projet préremplie qui finit par un tampon « Demande reçue »"
+    ],
+    "reserves": [
+      "quelques illustrations générées (404, techniques) ; horaires, mentions et confidentialité à fournir ; 59 Mo"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "trace-svg",
+      "masque",
+      "section-fixée",
+      "révélation-texte",
+      "galerie-horizontale",
+      "reactif-vitesse",
+      "filtre-anime",
+      "apparition-au-défilement",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "jeu",
+      "carte-interactive",
+      "comparateur",
+      "filtres",
+      "galerie-cliquable",
+      "formulaire-par-étapes"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "grille": {
+      "objet": "l'escalier dessiné puis matérialisé",
+      "fil": "le trait Corten en profil d'escalier"
+    },
+    "metier": "menuiserie et ferronnerie"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro : un trait Corten écrit ATELIER JS, file en profil d'escalier puis s'ouvre sur la page ; voile entre les pages",
+      "animations": [
+        "ouverture-orchestrée",
+        "trace-svg",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true,
+      "particularites": [
+        "trait qui écrit le nom puis file en profil d'escalier"
+      ]
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête chaux : logo ATELIER JS étroit, réalisations, savoir-faire, l'atelier, contact, bouton Corten « Parler de votre projet »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone sur chaux avec les trois contacts",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Bois, acier, pierre.Sur mesure.",
+      "role": "ouverture",
+      "description": "« Bois, acier, pierre. Sur mesure. » ; à droite un escalier en dessin technique Corten dans un cadre qui se trace comme sur un plan, une loupe le parcourt et révèle la vraie photo ; au premier défilement la loupe s'agrandit jusqu'à montrer toute la pièce, un repère parcourt la cote",
+      "animations": [
+        "ouverture-orchestrée",
+        "trace-svg",
+        "masque"
+      ],
+      "interactions": [
+        "jeu"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "loupe qui révèle la photo sous le dessin technique",
+        "dessin qui se matérialise au premier défilement"
+      ]
+    },
+    "vision": {
+      "titre": "Chaque réalisation est unique.",
+      "role": "manifeste",
+      "description": "« Chaque réalisation est unique. » : texte, puis bois, acier et pierre en trois grandes photos de matière",
+      "animations": [
+        "révélation-image",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "familles": {
+      "titre": "Six familles, 36 projets",
+      "role": "portfolio",
+      "description": "« Six familles, 36 projets » : grandes photos (escaliers, portes, verrières…) avec nombre de projets et flèche",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "escalier": {
+      "titre": "L'escalier, pièce centrale",
+      "role": "decor",
+      "description": "« L'escalier, pièce centrale » épinglé sur acier : la photo d'un escalier contre un mur de pierre s'ouvre en plein écran, les deux mots s'écartent et s'effacent avant l'arrivée de la carte de texte",
+      "animations": [
+        "section-fixée",
+        "masque",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "simplifié",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "methode": {
+      "titre": "Du dessin à la pose",
+      "role": "outil-interactif",
+      "description": "« Du dessin à la pose » sur acier : sept étapes, avant / après réel de Nollevaux où la mise en situation 3D glisse sur la terrasse livrée (poignée à faire glisser)",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "comparateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "avant-apres",
+      "pieges": [],
+      "particularites": [
+        "avant / après réel : la mise en situation 3D glisse sur la réalisation livrée"
+      ]
+    },
+    "carte": {
+      "titre": "D'Ardenne au Grand-Duché",
+      "role": "carte",
+      "description": "« D'Ardenne au Grand-Duché » : carte acier des villages autour de l'atelier de Saint-Hubert ; au survol ou au toucher (ou seule, d'un village à l'autre) le point Corten pulse, le nom s'affiche et la réalisation posée là apparaît dans l'aperçu ; liste des villages avec distances",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "carte-interactive"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "carte des chantiers qui montre la réalisation du village survolé"
+      ]
+    },
+    "realisations-ruban": {
+      "titre": "De Mirwart à Strassen",
+      "role": "galerie",
+      "description": "« De Mirwart à Strassen » : deux rangées de photos de réalisations qui filent en sens opposés au défilement, nom du village et famille sous chaque photo, ligne des partenaires",
+      "animations": [
+        "galerie-horizontale",
+        "reactif-vitesse"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "fin": {
+      "titre": "Venez voir votre pièce à l'atelier.",
+      "role": "appel",
+      "description": "« Venez voir votre pièce à l'atelier. » sur acier : profil d'escalier tracé en Corten, boutons projet et appel",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "L'atelier",
+      "role": "pied-de-page",
+      "description": "Pied de page acier : logo, adresse, standard, Julien et Sébastien, sommaire, réseaux",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Cette pièce n'est pas encore sortie de l'atelier.",
+      "role": "page-404",
+      "description": "404 « Cette pièce n'est pas encore sortie de l'atelier. » sur un établi couvert de copeaux",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-debut": {
+      "titre": "Deux atelierssous un même toit",
+      "role": "ouverture",
+      "description": "« Deux ateliers sous un même toit » : photos noir et blanc menuiserie et ferronnerie en deux volets, titre en Corten",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-methode": {
+      "titre": "Sept étapes, du croquis à la pose",
+      "role": "étapes",
+      "description": "« Sept étapes, du croquis à la pose » : frise verticale dont chaque étape arrive avec sa photo (inspiration, modélisation, échantillons…)",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-architecte": {
+      "titre": "Avec ou sans architecte",
+      "role": "offre",
+      "description": "« Avec ou sans architecte » sur acier : texte et photo d'un garde-corps en acier et bois",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-equipe": {
+      "titre": "Vos interlocuteurs",
+      "role": "équipe",
+      "description": "« Vos interlocuteurs » : Julien, Sébastien et le standard avec photos rondes, téléphones et e-mails",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "atelier-fin": {
+      "titre": "Venez voir votre pièce à l'atelier.",
+      "role": "appel",
+      "description": "« Venez voir votre pièce à l'atelier. » sur acier : profil d'escalier tracé en Corten, boutons projet et appel",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Parlons devotre projet",
+      "role": "contact",
+      "description": "« Parlons de votre projet » : trois contacts en colonnes, grande porte en bois de récupération, tracé Corten",
+      "animations": [
+        "révélation-texte",
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-demande": {
+      "titre": "Décrivez votre projet en quatre étapes",
+      "role": "contact",
+      "description": "« Décrivez votre projet en quatre étapes » : projet, lieu, quelques mots, coordonnées ; la photo à côté suit le projet choisi, préremplie par l'adresse (?projet=Escaliers), tampon « Demande reçue » à la fin",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "formulaire-par-étapes"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Envoi simulé"
+      ],
+      "particularites": [
+        "photo qui suit le projet choisi et tampon « Demande reçue »"
+      ]
+    },
+    "contact-acces": {
+      "titre": "Venir à l'atelier",
+      "role": "carte",
+      "description": "« Venir à l'atelier » sur acier : carte des villages autour de Saint-Hubert avec distances, itinéraire et appel",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-debut": {
+      "titre": "36 réalisations,d'Ardenne au Grand-Duché",
+      "role": "ouverture",
+      "description": "« 36 réalisations, d'Ardenne au Grand-Duché » en grand : rangée de photos alignée à l'arrivée qui part au premier défilement",
+      "animations": [
+        "révélation-texte",
+        "galerie-horizontale"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-liste": {
+      "titre": "Vesqueville",
+      "role": "portfolio",
+      "description": "Les 36 réalisations : filtres famille et matière qui se combinent (dans l'adresse), cartes photo avec nombre de photos, visionneuse avec lien direct (#exterieurs-nassogne) et « Un projet comme celui-ci » qui ouvre la demande préremplie",
+      "animations": [
+        "filtre-anime"
+      ],
+      "interactions": [
+        "filtres",
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-visionneuse": {
+      "titre": "Photos de la réalisation",
+      "role": "galerie",
+      "description": "Visionneuse des réalisations : photos en grand, précédente et suivante chargées d'avance, demande préremplie",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "realisations-fin": {
+      "titre": "Venez voir votre pièce à l'atelier.",
+      "role": "appel",
+      "description": "« Venez voir votre pièce à l'atelier. » sur acier : profil d'escalier tracé en Corten, boutons projet et appel",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "savoir-faire-debut": {
+      "titre": "Le bois et l'acier,du dessin à la pose",
+      "role": "ouverture",
+      "description": "« Le bois et l'acier, du dessin à la pose » sur la photo d'une verrière d'acier devant un mur de pierre",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "savoir-faire-metiers": {
+      "titre": "Escaliers",
+      "role": "services",
+      "description": "Les six métiers (escaliers, verrières, portes, aménagements, extérieur, ferronnerie) avec sommaire numéroté collant, vraies photos et vraies listes de prestations (repliées sur téléphone)",
+      "animations": [
+        "section-fixée"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "savoir-faire-techniques": {
+      "titre": "Ce que permet l'atelier de ferronnerie",
+      "role": "services",
+      "description": "« Ce que permet l'atelier de ferronnerie » sur acier : soudure, découpe laser, thermolaquage en trois photos",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "savoir-faire-matieres": {
+      "titre": "Ce que vous verrez sur nos chantiers",
+      "role": "outil-interactif",
+      "description": "« Ce que vous verrez sur nos chantiers » : nuancier de 13 vrais échantillons qui se posent un à un de travers puis se redressent ; en toucher un ouvre les réalisations où on le trouve",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "filtres",
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "nuancier d'échantillons réels qui mène aux réalisations"
+      ]
+    },
+    "savoir-faire-fin": {
+      "titre": "Venez voir votre pièce à l'atelier.",
+      "role": "appel",
+      "description": "« Venez voir votre pièce à l'atelier. » sur acier : profil d'escalier tracé en Corten, boutons projet et appel",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
