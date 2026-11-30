@@ -1,0 +1,601 @@
+{
+  "maquette": {
+    "client": "L'Ordinologue à Beauport (Québec) : vente de portables professionnels reconditionnés (ThinkPad, Dell), garantis 90 jours en atelier et livrés gratuitement au Canada, réparation Mac et PC, spécialité portables",
+    "activite": [
+      "commerce",
+      "numérique"
+    ],
+    "concept": [
+      "catalogue",
+      "dossier"
+    ],
+    "ambiance": [
+      "sombre",
+      "industriel",
+      "sobre"
+    ],
+    "palette": {
+      "fond": "--fond",
+      "texte": "--texte",
+      "accent": "--rouge",
+      "secondaire": "--graphite"
+    },
+    "polices": {
+      "titres": "Archivo",
+      "texte": "IBM Plex Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "points_forts": [
+      "direction « Fiche technique » : graphite, papier clair et rouge signal, Archivo en capitales et cotes en Plex Mono ; un portable noir dessiné s'ouvre à l'arrivée, son écran retape une ligne, il suit la souris et recule en quittant l'écran",
+      "« Lire une fiche » : vue éclatée du portable (écran, processeur, carte graphique, mémoire, stockage, boîtier) qu'on touche ou survole pour savoir ce que veut dire chaque ligne",
+      "« Quel portable pour moi ? » : trois questions et la réponse tirée du vrai stock avec son prix ; « Touchez ce qui ne va pas » sur le portable et la demande de réparation se remplit seule",
+      "vraie boutique : catalogue filtrable qui se réarrange, panier en tiroir, fiches produit dont le prix compte jusqu'à sa valeur, demande de réparation en trois étapes"
+    ],
+    "reserves": [
+      "aucune photo propre au client (photos d'illustration et images générées) ; horaires, déroulé des réparations et mentions (Loi 25) à fournir"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "canvas-2d",
+      "révélation-texte",
+      "section-fixée",
+      "compteur",
+      "marquee",
+      "filtre-anime",
+      "flip",
+      "parallaxe",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "quiz",
+      "schema-interactif",
+      "filtres",
+      "panier-simule",
+      "formulaire-par-étapes",
+      "jeu"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "outil-d-abord",
+    "grille": {
+      "objet": "le portable noir dessiné qui s'ouvre et s'éclate",
+      "fil": "les cotes en mono et le rouge signal des fiches techniques"
+    },
+    "metier": "vente de portables reconditionnés et réparation informatique"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro sur graphite : le couvercle du portable s'ouvre puis la page se découvre ; voile entre les pages",
+      "animations": [
+        "ouverture-orchestrée",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête graphite : logo, boutique, réparation, contact, panier en tiroir avec compteur, bouton rouge « Décrire une panne »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "panier-simule"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": "panier-en-tiroir",
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone sur graphite",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Des portables pros.Une deuxième vie.",
+      "role": "ouverture",
+      "description": "« Des portables pros. Une deuxième vie. » en capitales blanches et rouges sur graphite ; à droite un portable noir dessiné s'ouvre, son écran tape une ligne (« Core i5 · 8 Go · garantie 90 jours ») et en retape une toutes les 4,5 s, il suit la souris et recule en s'inclinant quand on descend",
+      "animations": [
+        "ouverture-orchestrée",
+        "canvas-2d",
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "portable dessiné qui s'ouvre et dont l'écran retape une ligne",
+        "portable qui suit la souris et recule au défilement"
+      ]
+    },
+    "en-stock": {
+      "titre": "Deux portables prêts à partir",
+      "role": "produits",
+      "description": "« Deux portables prêts à partir » : cartes produit sur papier avec photo, pastille « En stock », caractéristiques en mono, prix et ajout au panier",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "panier-simule"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "quel-portable": {
+      "titre": "Trois questions, une réponse tirée du vrai stock",
+      "role": "outil-interactif",
+      "description": "« Trois questions, une réponse tirée du vrai stock » épinglé : pour faire quoi, taille d'écran, budget en pastilles ; sur l'écran du portable dessiné, le portable qui convient s'affiche avec son prix",
+      "animations": [
+        "section-fixée"
+      ],
+      "interactions": [
+        "quiz",
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "choix guidé en trois questions dont la réponse s'affiche sur l'écran d'un portable dessiné"
+      ]
+    },
+    "lire-une-fiche": {
+      "titre": "Ce que veut dire chaque ligne",
+      "role": "outil-interactif",
+      "description": "« Ce que veut dire chaque ligne » sur graphite : vue éclatée du portable dont les couches se séparent ; on touche ou survole une pièce (écran, processeur, carte graphique, mémoire, stockage, boîtier) et à côté s'affiche ce qu'on trouve dans les portables de la boutique",
+      "animations": [
+        "section-fixée",
+        "canvas-2d"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "simplifié",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": "vue-eclatee",
+      "pieges": []
+    },
+    "conditions": {
+      "titre": "Livraison gratuite au Canada, Garantie 90 jours en atelier",
+      "role": "decor",
+      "description": "Bandeau rouge « Garantie 90 jours en atelier · Livraison gratuite au Canada » en très grandes capitales qui défilent",
+      "animations": [
+        "marquee",
+        "reactif-vitesse"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "reparation": {
+      "titre": "Réparation Mac et PC, spécialité portables",
+      "role": "services",
+      "description": "« Réparation Mac et PC, spécialité portables » : « MAC » et « PC » en lettres géantes qui glissent de part et d'autre d'une photo d'établi épinglée, puis quatre choix (Mac portable, Mac de bureau, PC portable, PC de bureau) qui préréglent la demande",
+      "animations": [
+        "section-fixée",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "simplifié",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "fin": {
+      "titre": "Un portable à acheter, un autre à réparer ?",
+      "role": "appel",
+      "description": "« Un portable à acheter, un autre à réparer ? » en capitales : adresse, boutons boutique, panne et itinéraire, numéro de l'atelier en grand, portable fermé qui flotte",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Atelier",
+      "role": "pied-de-page",
+      "description": "Pied de page graphite : logo, atelier et itinéraire, téléphone et courriel, sommaire",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Page introuvable.Même en pièces détachées.",
+      "role": "page-404",
+      "description": "404 « Page introuvable. Même en pièces détachées. » sur un établi et un portable démonté",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-debut": {
+      "titre": "Portablesreconditionnés",
+      "role": "ouverture",
+      "description": "« Portables reconditionnés » en capitales, la fin en rouge : « 5 modèles · 2 en stock », photo d'un portable fermé sur le tapis de l'atelier",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-catalogue": {
+      "titre": "Choisir son portable",
+      "role": "produits",
+      "description": "« Choisir son portable » : filtres disponibilité, marque, écran, curseur de budget et tri ; les cartes se réarrangent en glissant, ajout au panier qui s'envole vers le tiroir",
+      "animations": [
+        "filtre-anime",
+        "flip"
+      ],
+      "interactions": [
+        "filtres",
+        "panier-simule"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "catalogue-filtres-flip",
+      "pieges": []
+    },
+    "boutique-livraison": {
+      "titre": "Livré chez vous, partout au Canada",
+      "role": "offre",
+      "description": "« Livré chez vous, partout au Canada » : photo d'un carton ouvert sous la neige, garanties en pastilles",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-questions": {
+      "titre": "Questions fréquentes",
+      "role": "faq",
+      "description": "« Questions fréquentes » : garantie, livraison, prêt à l'emploi, rupture de stock en questions dépliables",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "boutique-fin": {
+      "titre": "Pas sûr du modèle ?",
+      "role": "appel",
+      "description": "« Pas sûr du modèle ? » en capitales : lien vers le choix guidé, numéro de l'atelier en grand, portable fermé qui flotte",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Appelez l’atelier",
+      "role": "contact",
+      "description": "« Appelez l'atelier » : numéro en très grand dont les chiffres ondulent au défilement, adresse et courriel, fenêtre de l'atelier sous la neige",
+      "animations": [
+        "révélation-texte",
+        "reactif-vitesse"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-ecrire": {
+      "titre": "Écrire à l’atelier",
+      "role": "contact",
+      "description": "« Écrire à l'atelier » : formulaire nom, téléphone, courriel, sujet, message ; carte graphite de l'atelier collante avec itinéraire",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "contact-fin": {
+      "titre": "Envie de voir les portables d’abord ?",
+      "role": "appel",
+      "description": "« Envie de voir les portables d'abord ? » en capitales : cinq modèles garantis, numéro de l'atelier en grand, portable fermé qui flotte",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "portables-dell-latitude-e6440-debut": {
+      "titre": "Latitude E6440",
+      "role": "produits",
+      "description": "Fiche produit : nom du modèle en capitales, caractéristiques en mono, grand prix qui compte jusqu'à sa valeur (chiffres à largeur fixe), garantie et livraison ; la photo glisse et le prix s'efface au défilement, ajout au panier qui s'envole",
+      "animations": [
+        "compteur",
+        "parallaxe"
+      ],
+      "interactions": [
+        "panier-simule"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "envol-vers-le-panier",
+      "pieges": []
+    },
+    "portables-dell-latitude-e6440-caracteristiques": {
+      "titre": "Dell Latitude E6440",
+      "role": "produits",
+      "description": "« Caractéristiques » sur graphite : vue éclatée du modèle pendant qu'elle traverse l'écran (sans épinglage), chaque couche reliée à sa ligne de caractéristique",
+      "animations": [
+        "canvas-2d",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": "vue-eclatee",
+      "pieges": []
+    },
+    "portables-dell-latitude-e6440-conditions": {
+      "titre": "Conditions",
+      "role": "preuves",
+      "description": "« Conditions » : garantie 90 jours, livraison gratuite, reconditionné, en trois cartes à icônes rouges",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "portables-dell-latitude-e6440-autres": {
+      "titre": "Les autres portables",
+      "role": "produits",
+      "description": "« Les autres portables » : rangée de cartes produit avec boutons précédent et suivant",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "portables-dell-latitude-e6440-fin": {
+      "titre": "Une question sur ce portable ?",
+      "role": "appel",
+      "description": "« Une question sur ce portable ? » en capitales : appeler ou écrire, numéro de l'atelier en grand, portable fermé qui flotte",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "reparation-debut": {
+      "titre": "RéparationMac et PC",
+      "role": "ouverture",
+      "description": "« Réparation Mac et PC » en capitales rouges sur graphite, photo d'un portable ouvert sous une lampe",
+      "animations": [
+        "révélation-texte",
+        "masque"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "reparation-diagnostic": {
+      "titre": "Touchez ce qui ne va pas",
+      "role": "outil-interactif",
+      "description": "« Touchez ce qui ne va pas » : un portable dessiné s'ouvre à l'arrivée puis des points rouges apparaissent un à un (écran, clavier, batterie, charnière…) ; on touche le portable ou la liste et la demande de réparation se remplit toute seule",
+      "animations": [
+        "canvas-2d",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "jeu",
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "points à toucher sur un portable dessiné qui préremplissent la demande"
+      ]
+    },
+    "reparation-mac-pc": {
+      "titre": "Mac ou PC, portable ou bureau",
+      "role": "services",
+      "description": "« Mac ou PC, portable ou bureau » : deux grandes photos Mac et PC, chaque carte pré-règle l'appareil de la demande (?appareil=)",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "reparation-demande": {
+      "titre": "Trois étapes, deux minutes",
+      "role": "contact",
+      "description": "« Trois étapes, deux minutes » : appareil en cartes, panne, coordonnées ; le récapitulatif se remplit à mesure, carte graphite du numéro collante",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "formulaire-par-étapes"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "formulaire-par-etapes",
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "reparation-fin": {
+      "titre": "Une panne qui ne peut pas attendre ?",
+      "role": "appel",
+      "description": "« Une panne qui ne peut pas attendre ? » en capitales : appel direct, numéro de l'atelier en grand, portable fermé qui flotte",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
