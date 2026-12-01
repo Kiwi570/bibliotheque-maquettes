@@ -46,18 +46,19 @@
   "references",
   "404"
  ],
- "commit": "9666305",
+ "commit": "2e693df",
  "date_commit": "2026-12-01",
- "note": 89,
+ "change_depuis_audit": "v2 (1er décembre 2026) d'après un audit UX : plateau tournant manipulable, viseur de caméra, univers avec projets phares, marques cliquables, page Pub et contenus en sections, recherche commune, barre des séries, contact en trois étapes avec feuille de service",
+ "note": 91,
  "verdict": "Prête à envoyer",
  "points_forts": [
-  "direction « Plateau » : fond cyclo blanc cassé, béton clair, encre et un seul bleu cobalt (celui du logo « ER »), Archivo très large en capitales avec la fin du titre en bleu",
-  "ouverture : un hublot rond fait tourner six décors, chacun révélé par un balayage circulaire comme un plateau qui tourne, sous un anneau gradué qui tourne lentement ; l'intro pose le disque « ER » et trace l'anneau",
-  "plateau Tara Jarmon en plein écran dans un cercle qui s'ouvre, marques en mots géants qui défilent en sens contraires, dix séries photo mises en page chacune à sa façon",
-  "visionneuse avec un lien par image, 52 films filtrables avec filtre gardé dans l'adresse, 155 références avec recherche sans accents, demande en trois étapes préremplie"
+  "direction « Plateau » : fond cyclo blanc cassé, béton clair, encre et un seul bleu cobalt (celui du logo « ER ») réservé aux boutons, à un mot par titre, au disque et au filtre actif ; trois voix d'Archivo : capitales larges pour les ouvertures, casse normale pour les sections, condensé espacé façon générique pour les crédits",
+  "ouverture : un plateau tournant, le hublot qui change de décor par balayage circulaire et se fait tourner à la main ; l'intro pose le disque « ER » et trace l'anneau",
+  "plateau Tara Jarmon qui s'ouvre jusqu'au plein écran puis devient le champ d'un viseur 16:9 à déplacer ; marques en mots géants cliquables avec vignette au survol",
+  "Pub et contenus en « À la une » sur encre puis une section par univers ; recherche commune au site qui trouve aussi les crédits ; demande en trois étapes avec feuille de service et tampon « Bien reçu »"
  ],
  "reserves": [
-  "images d'ambiance générées pour le contact et la 404 ; mentions à compléter ; 133 échecs au premier passage de l'audit"
+  "images d'ambiance générées pour le contact et la 404 ; mentions à compléter ; aucun portrait ni making-of d'Erwan (section « comment il travaille » en attente)"
  ],
  "animations": [
   "ouverture-orchestrée",
@@ -69,26 +70,31 @@
   "parallaxe",
   "révélation-texte",
   "transition-de-page",
-  "apparition-au-défilement"
+  "apparition-au-défilement",
+  "survol-image",
+  "curseur-personnalisé"
  ],
  "interactions": [
   "galerie-cliquable",
   "filtres",
   "recherche",
-  "formulaire-par-étapes"
+  "formulaire-par-étapes",
+  "saisie-personnalisee"
  ],
  "dependances": [
   "gsap",
   "scrolltrigger",
-  "splittext",
-  "flip"
+  "splittext"
  ],
  "grille": {
   "voile": "iris",
-  "objet": "le hublot rond qui fait tourner les décors",
-  "fil": "le disque bleu « ER » qui revient dans chaque appel",
+  "objet": "le hublot rond, un plateau tournant qu'on fait tourner à la main",
+  "fil": "le disque bleu « ER » : intro, hublot, voile, appel final, tampon du contact",
   "intro_vers_objet": true,
-  "marques": []
+  "marques": [
+   "manipuler",
+   "retour"
+  ]
  },
  "journal": {
   "fichier": "journaux/erwanrio-maquette.json",
@@ -99,6 +105,13 @@
     "budget": 145,
     "attente": 11,
     "allers_retours": 1
+   },
+   {
+    "version": 2,
+    "travail": 83,
+    "budget": 125,
+    "attente": 0,
+    "allers_retours": null
    }
   ]
  },
@@ -107,12 +120,10 @@
   "erwanrio-maquette/header",
   "erwanrio-maquette/menu",
   "erwanrio-maquette/debut",
-  "erwanrio-maquette/univers",
   "erwanrio-maquette/series",
   "erwanrio-maquette/plateau",
-  "erwanrio-maquette/maisons",
-  "erwanrio-maquette/brand-content",
-  "erwanrio-maquette/productions",
+  "erwanrio-maquette/univers",
+  "erwanrio-maquette/marques",
   "erwanrio-maquette/projet",
   "erwanrio-maquette/pied",
   "erwanrio-maquette/404-debut",
@@ -120,19 +131,14 @@
   "erwanrio-maquette/contact-demande",
   "erwanrio-maquette/contact-echange",
   "erwanrio-maquette/films-debut",
-  "erwanrio-maquette/films-grille",
+  "erwanrio-maquette/films-une",
+  "erwanrio-maquette/films-publicite",
+  "erwanrio-maquette/films-brand-content",
+  "erwanrio-maquette/films-web",
+  "erwanrio-maquette/films-evenements",
   "erwanrio-maquette/films-projet",
   "erwanrio-maquette/photo-debut",
-  "erwanrio-maquette/photo-gemmyo",
-  "erwanrio-maquette/photo-tara-jarmon",
-  "erwanrio-maquette/photo-hermes",
-  "erwanrio-maquette/photo-video-club",
-  "erwanrio-maquette/photo-coiff-co",
-  "erwanrio-maquette/photo-atelier-intermede",
-  "erwanrio-maquette/photo-shine",
-  "erwanrio-maquette/photo-yves-rocher",
-  "erwanrio-maquette/photo-nora-hamzawi",
-  "erwanrio-maquette/photo-bonne-maman",
+  "erwanrio-maquette/photo-salles",
   "erwanrio-maquette/photo-projet",
   "erwanrio-maquette/references-debut",
   "erwanrio-maquette/references-liste",
