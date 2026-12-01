@@ -1,0 +1,806 @@
+{
+  "maquette": {
+    "client": "RG eConcept / SmartMotorsport : à Trets (Bouches-du-Rhône), soufflerie de culasse en kit SmartFlow SC1 (à partir de 975 €) et banc de mesure d'arbre à cames SmartCams AC1, électronique FCU et logiciel PC, pour préparateurs moteur et ateliers",
+    "activite": [
+      "industrie",
+      "auto-moto"
+    ],
+    "concept": [
+      "laboratoire",
+      "catalogue"
+    ],
+    "ambiance": [
+      "sombre",
+      "industriel",
+      "nocturne"
+    ],
+    "palette": {
+      "fond": "--graphite",
+      "texte": "--texte",
+      "accent": "--orange",
+      "secondaire": "--glace"
+    },
+    "polices": {
+      "titres": "Archivo",
+      "texte": "Archivo",
+      "mono": "JetBrains Mono"
+    },
+    "points_forts": [
+      "direction « Banc de nuit » : graphite, orange du logo et bleu glace pour les mesures, Archivo étendue en capitales, chiffres en JetBrains Mono ; photo de culasse dans une lumière d'atelier",
+      "ouverture : des filets d'air aspirés dans le conduit en canvas, que la souris courbe, et une jauge de débit dont l'aiguille respire comme une pression flottante ; l'intro glisse le logo jusqu'à la jauge",
+      "principe épinglé où l'air traverse la culasse et les mesures montent, came qui tourne pendant que le comparateur lit la levée, banc qui se démonte pièce par pièce (vue éclatée), nuage des 50 mesures de répétabilité",
+      "composeur de banc avec total en direct et devis prérempli (module de la bibliothèque), convertisseur pouces d'eau, mbar et CFM, liste de prix filtrable, carte des sept ateliers clients"
+    ],
+    "reserves": [
+      "plusieurs ambiances générées (ouverture, fins de page, 404) ; questions ouvertes au client (HT ou TTC, résolution du FCU, mentions) ; 124 échecs au premier passage et 32 points à regarder"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "canvas-2d",
+      "section-fixée",
+      "progression-fixée",
+      "compteur",
+      "trace-svg",
+      "parallaxe",
+      "transition-de-page",
+      "apparition-au-défilement"
+    ],
+    "interactions": [
+      "configurateur",
+      "simulateur",
+      "schema-interactif",
+      "filtres",
+      "galerie-cliquable"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "grille": {
+      "objet": "la jauge de débit dont l'aiguille respire",
+      "fil": "les chiffres de mesure en bleu glace"
+    },
+    "metier": "fabricant de bancs d'essai moteur en kit"
+  },
+  "sections": {
+    "div": {
+      "titre": "",
+      "role": "",
+      "description": "",
+      "animations": [],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "ignorer": "conteneur de l'intro sans rendu propre"
+    },
+    "ouverture-panneau": {
+      "titre": "",
+      "role": "transition-de-page",
+      "description": "Intro de moins de 3 s : la marque ronde du logo glisse jusqu'à la jauge de l'accueil et le panneau s'ouvre en cercle depuis elle ; voile entre les pages",
+      "animations": [
+        "ouverture-orchestrée",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true,
+      "particularites": [
+        "logo qui glisse jusqu'à la jauge d'où le panneau s'ouvre"
+      ]
+    },
+    "header": {
+      "titre": "",
+      "role": "menu",
+      "description": "En-tête graphite : logo RG eConcept, SmartFlow, SmartCams, réalisations, tarifs, contact, bouton orange « Composer mon banc »",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran du téléphone avec le composeur",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "debut": {
+      "titre": "Mesurez ce que votre culasse respire.",
+      "role": "ouverture",
+      "description": "« Mesurez ce que votre culasse respire. », « respire » en orange : culasse dans une lumière d'atelier, filets d'air aspirés dans le conduit en canvas que la souris courbe, jauge ronde de débit (CFM) dont l'aiguille respire autour de la consigne",
+      "animations": [
+        "ouverture-orchestrée",
+        "canvas-2d",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "filets d'air aspirés dans le conduit que la souris courbe",
+        "jauge de débit dont l'aiguille respire"
+      ]
+    },
+    "bancs": {
+      "titre": "Le débit d'une culasse, la levée d'une came.",
+      "role": "produits",
+      "description": "« Le débit d'une culasse, la levée d'une came. » : les deux bancs (SmartFlow SC1, SmartCams AC1) en grandes cartes photo",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "principe": {
+      "titre": "L'air traverse la culasse, le banc mesure.",
+      "role": "étapes",
+      "description": "« L'air traverse la culasse, le banc mesure. » épinglé : schéma de la culasse sur le débitmètre où l'air descend, la soupape s'ouvre et les mesures de levée et de débit montent pendant que les trois temps s'allument",
+      "animations": [
+        "section-fixée",
+        "progression-fixée",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "schéma de banc où l'air passe et les mesures montent au défilement"
+      ]
+    },
+    "repetabilite": {
+      "titre": "Cinquante mesures, le même débit.",
+      "role": "chiffres",
+      "description": "« 0,5 % » géant et « Cinquante mesures, le même débit. » : nuage des 50 mesures autour de la moyenne qui se pose point par point",
+      "animations": [
+        "compteur",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "nuage de mesures qui se pose point par point"
+      ]
+    },
+    "kit": {
+      "titre": "Le SmartFlow, pièce par pièce.",
+      "role": "outil-interactif",
+      "description": "« Le SmartFlow, pièce par pièce. » sur clair : le banc se démonte au défilement en cinq étages (plaque, cylindre, plateforme, débitmètre, raccord), chaque pièce avec son prix",
+      "animations": [
+        "section-fixée",
+        "progression-fixée"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": "vue-eclatee",
+      "pieges": []
+    },
+    "logiciel": {
+      "titre": "Plus de manomètres à relever.",
+      "role": "services",
+      "description": "« Plus de manomètres à relever. » : écran du logiciel (jauges et courbes) à côté de la liste de ce qu'il fait",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "ateliers": {
+      "titre": "Sept ateliers ont monté leur banc.",
+      "role": "témoignages",
+      "description": "« Sept ateliers ont monté leur banc. » : citation d'EG Racing, photos des bancs clients et liste des ateliers par ville",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "tarifs": {
+      "titre": "Votre banc à partir de 975 €.",
+      "role": "tarifs",
+      "description": "« Votre banc à partir de 975 €. » sur clair : trois cartes (SmartFlow, SmartCams, électronique et logiciel) avec composer à partir de ce banc",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "fin": {
+      "titre": "Une question technique ?",
+      "role": "appel",
+      "description": "« Une question technique ? » sur une culasse sombre : appeler de 10 h à 12 h ou demander un devis",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Contact",
+      "role": "pied-de-page",
+      "description": "Pied de page graphite : logo, adresse à Trets, téléphone et horaires des questions techniques, sommaire, réseaux",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Ce conduit ne mène nulle part.",
+      "role": "page-404",
+      "description": "404 « Ce conduit ne mène nulle part. » : soupape posée sur un établi sombre",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Parlons de votre banc.",
+      "role": "contact",
+      "description": "« Parlons de votre banc. » : devis par écrit, questions techniques de 10 h à 12 h, coordonnées en mono, photo d'un établi",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-devis": {
+      "titre": "Votre demande de devis.",
+      "role": "contact",
+      "description": "« Votre demande de devis. » sur clair : formulaire avec code postal et pays pour chiffrer le port, sélection reprise du composeur",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Envoi simulé"
+      ]
+    },
+    "contact-acces": {
+      "titre": "À Trets, dans les Bouches-du-Rhône.",
+      "role": "carte",
+      "description": "« À Trets, dans les Bouches-du-Rhône. » : carte schématique avec Trets en orange entre Aix et Marseille",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-sav": {
+      "titre": "Un souci avec votre banc ?",
+      "role": "faq",
+      "description": "« Un souci avec votre banc ? » : bandeau garantie un an et SAV par écrit",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 2,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-debut": {
+      "titre": "Sept ateliers, sept bancs.",
+      "role": "carte",
+      "description": "« Sept ateliers, sept bancs. » : carte de France où des trajets orange partent de Trets vers les sept ateliers clients",
+      "animations": [
+        "trace-svg",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-ateliers": {
+      "titre": "Leur banc, leur configuration, leurs mots.",
+      "role": "témoignages",
+      "description": "« Leur banc, leur configuration, leurs mots. » : fiches des ateliers avec photo, configuration en liste et citation",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-galerie": {
+      "titre": "Des bancs qui ne se ressemblent pas.",
+      "role": "galerie",
+      "description": "« Des bancs qui ne se ressemblent pas. » : mosaïque de photos envoyées par les ateliers",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-demonstration": {
+      "titre": "Le nôtre, monté sur tréteau.",
+      "role": "produits",
+      "description": "« Le nôtre, monté sur tréteau. » : photo du banc de démonstration et texte",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "realisations-fin": {
+      "titre": "Le prochain banc, c'est le vôtre ?",
+      "role": "appel",
+      "description": "« Le prochain banc, c'est le vôtre ? » en capitales sur graphite : raconter son atelier et sa source d'air, composer son banc ou poser une question",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartcams-debut": {
+      "titre": "SmartCams AC1",
+      "role": "ouverture",
+      "description": "« SmartCams AC1 » et « 995 € » en orange : arbre à cames sur ses supports dans une lumière rasante",
+      "animations": [
+        "révélation-texte",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartcams-came": {
+      "titre": "La came tourne, le comparateur lit.",
+      "role": "outil-interactif",
+      "description": "« La came tourne, le comparateur lit. » épinglé : une came tourne au défilement, le comparateur suit la levée, l'angle et la levée s'affichent en mono et le profil se trace",
+      "animations": [
+        "section-fixée",
+        "trace-svg",
+        "compteur"
+      ],
+      "interactions": [
+        "simulateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "came qui tourne au défilement pendant que la levée se trace"
+      ]
+    },
+    "smartcams-banc": {
+      "titre": "Réglable dans les trois axes.",
+      "role": "produits",
+      "description": "« Réglable dans les trois axes. » : photos du banc et réglages en liste",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartcams-notices": {
+      "titre": "Le profil, plusieurs cames, les ressorts.",
+      "role": "produits",
+      "description": "« Le profil, plusieurs cames, les ressorts. » : quatre logiciels et notices en cartes, options avec prix",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartcams-fin": {
+      "titre": "Un SmartCams sur votre établi.",
+      "role": "appel",
+      "description": "« Un SmartCams sur votre établi. » en capitales sur graphite : seul ou avec un SmartFlow, composer son banc ou poser une question",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-debut": {
+      "titre": "SmartFlow SC1",
+      "role": "ouverture",
+      "description": "« SmartFlow SC1 » et « 975 € » en orange : culasse sur fond bleu nuit, débitmètre, FCU et logiciel compris",
+      "animations": [
+        "révélation-texte",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-mesures": {
+      "titre": "Ce qu'il mesure, et à quelle précision.",
+      "role": "chiffres",
+      "description": "« Ce qu'il mesure, et à quelle précision. » : huit caractéristiques en grands chiffres mono (0 à 100 hPa, 32 bits, 0,5 %…)",
+      "animations": [
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-synoptique": {
+      "titre": "Du conduit au logiciel, le trajet de l'air.",
+      "role": "outil-interactif",
+      "description": "« Du conduit au logiciel, le trajet de l'air. » : synoptique du banc (source, culasse, débitmètre, FCU, PC) avec bascule admission ou échappement qui inverse le sens de l'air",
+      "animations": [
+        "trace-svg"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-options": {
+      "titre": "Cinq façons d'aller plus loin.",
+      "role": "produits",
+      "description": "« Cinq façons d'aller plus loin. » : options (régulation, vitesse des gaz, inversion du flux…) en cartes photo avec prix et « Ajouter au devis »",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-source": {
+      "titre": "Pression flottante ou pression régulée.",
+      "role": "services",
+      "description": "« Pression flottante ou pression régulée. » : deux cartes photo (aspirateur d'atelier, option FCU-4) avec explications",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-logiciel": {
+      "titre": "Tout l'essai sur un seul écran.",
+      "role": "galerie",
+      "description": "« Tout l'essai sur un seul écran. » : captures du logiciel qui s'ouvrent en visionneuse, fonctions en liste",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-unites": {
+      "titre": "Pouces d'eau, mbar, CFM : le convertisseur.",
+      "role": "outil-interactif",
+      "description": "« Pouces d'eau, mbar, CFM : le convertisseur. » sur clair : on tape une pression ou un débit et les autres unités se calculent en direct",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "simulateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "convertisseur pouces d'eau, mbar et CFM"
+      ]
+    },
+    "smartflow-faq": {
+      "titre": "Ce qu'on nous demande souvent.",
+      "role": "faq",
+      "description": "« Ce qu'on nous demande souvent. » : huit questions dépliables",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-fin": {
+      "titre": "Votre SmartFlow, avec vos options.",
+      "role": "appel",
+      "description": "« Votre SmartFlow, avec vos options. » en capitales sur graphite : total en direct et devis prérempli, composer son banc ou poser une question",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "smartflow-visionneuse": {
+      "titre": "Captures du logiciel",
+      "role": "outil-interactif",
+      "description": "Visionneuse plein écran des captures du logiciel, flèches et Échap",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "galerie-cliquable"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "sans_capture": true
+    },
+    "tarifs-composeur": {
+      "titre": "Composez votre banc.",
+      "role": "outil-interactif",
+      "description": "« Composez votre banc. » : choisir une base (SmartFlow, SmartCams, les deux, électronique seule) puis les options ; le total estimé s'affiche en direct dans une colonne collante et la demande de devis part déjà remplie",
+      "animations": [
+        "section-fixée",
+        "compteur"
+      ],
+      "interactions": [
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": "composeur-de-formule",
+      "pieges": []
+    },
+    "tarifs-liste": {
+      "titre": "Toutes les pièces, tous les prix.",
+      "role": "tarifs",
+      "description": "« Toutes les pièces, tous les prix. » sur clair : liste de prix en tableau filtrable par banc et logiciels",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "tarifs-commande": {
+      "titre": "Quatre étapes, toutes par écrit.",
+      "role": "étapes",
+      "description": "« Quatre étapes, toutes par écrit. » : choisir, recevoir le devis, accepter le bon de commande, payer ; délais France et étranger en grand",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "tarifs-garantie": {
+      "titre": "Un an, main-d'œuvre comprise.",
+      "role": "faq",
+      "description": "« Un an, main-d'œuvre comprise. » : garantie et SAV en liste",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "tarifs-fin": {
+      "titre": "Une hésitation sur une option ?",
+      "role": "appel",
+      "description": "« Une hésitation sur une option ? » en capitales sur graphite : appeler de 10 h à 12 h ou envoyer sa sélection, composer son banc ou poser une question",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}
