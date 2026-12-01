@@ -26,7 +26,7 @@
   },
   "points_forts": [
    "Fil rouge qui se noue puis se dénoue en trait sous « retrouver sa place », repris par le fil des trois temps, le fil tendu de Kinésiologie et l'appel final",
-   "Une ouverture propre à chaque page (arche du portrait, écran partagé, tapis de figurines, plein cadre, numéro géant) dans un seul système rose lait, garance et aubergine",
+   "Une ouverture propre à chaque page (arche du portrait, écran partagé, tapis de figurines, plein cadre, triptyque des soins, chiffres du parcours, numéro géant) dans un seul système rose lait, garance et aubergine",
    "Vraies photos (portrait, séance, cabinet bleu canard) mêlées à 25 images Grok du même ton, prix et durées réels partout, mentions santé tenues"
   ],
   "reserves": [
@@ -53,7 +53,7 @@
   "interactions": [
    "formulaire-par-étapes"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : pages Soins complémentaires (triptyque et trois fiches) et Parcours (chiffres, chemin en sept étapes) ; liens depuis l'accueil, la navigation et les tarifs.",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
@@ -763,6 +763,202 @@
    "animations": [
     "trace-svg",
     "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-debut": {
+   "titre": "De la comptabilité à l'écoute du corps",
+   "role": "ouverture",
+   "description": "Titre sur trois lignes, photo réelle de séance dans un cadre arrondi en bas qui respire lentement, puis quatre chiffres en grand (10, 2, 6 et 2 ans) qui défilent, le deuxième sur fond aubergine.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-chemin": {
+   "titre": "Le chemin en sept étapes",
+   "role": "étapes",
+   "description": "Sept étapes alternées gauche droite le long d'un fil vertical qui se trace au défilement ; chaque étape a un repère en Fraunces garance, un texte et une image en rideau (réutilise des images Grok et des photos réelles).",
+   "animations": [
+    "trace-svg",
+    "révélation-image",
+    "apparition-au-défilement",
+    "fil-conducteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-apport": {
+   "titre": "Écouter, puis outiller",
+   "role": "manifeste",
+   "description": "Compétences et valeurs en pastilles Fraunces sur fond argile, les valeurs alternées aubergine en italique, en cascade.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-engagement": {
+   "titre": "Un engagement clair",
+   "role": "preuves",
+   "description": "Encadré : numéro d'adhésion au Syndicat National des Kinésiologues et rappel qu'aucun diagnostic n'est posé.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-rendez-vous-final": {
+   "titre": "Faisons connaissance",
+   "role": "appel",
+   "description": "Bande aubergine, titre, fil tracé, Resalib et téléphone.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-complementaires-debut": {
+   "titre": "Triptyque des trois soins",
+   "role": "ouverture",
+   "description": "Grand titre à gauche, phrase à droite, puis trois volets photo (CellRelease, LaHoChi, crânio-sacrée) avec nom et prix sur une étiquette aubergine : ils montent l'un après l'autre à l'arrivée, puis le milieu remonte et les côtés s'inclinent au défilement ; rangée qui glisse au doigt sur téléphone.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Animer l'arrivée sur le volet (li) et le défilement sur le lien à l'intérieur : deux tweens GSAP sur le même élément se disputeraient la transformation"
+   ]
+  },
+  "soins-complementaires-cellrelease": {
+   "titre": "Fiche CellRelease",
+   "role": "offre",
+   "description": "Fiche sans photo (déjà dans le triptyque) : dessin d'empreinte tracé au défilement, accroche en italique, ticket de prix aubergine qui s'incline selon la vitesse, principe puis déroulé, public et origine en liste de définitions.",
+   "animations": [
+    "trace-svg",
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-complementaires-lahochi": {
+   "titre": "Fiche LaHoChi",
+   "role": "offre",
+   "description": "Même fiche en miroir sur fond argile, dessin de main ouverte tracé.",
+   "animations": [
+    "trace-svg",
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-complementaires-cranio": {
+   "titre": "Fiche réflexologie crânio-sacrée",
+   "role": "offre",
+   "description": "Même fiche, dessin d'un crâne et d'une colonne en courbe tracé ; historique sans le mot ostéopathie.",
+   "animations": [
+    "trace-svg",
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-complementaires-bon-a-savoir": {
+   "titre": "Bon à savoir",
+   "role": "faq",
+   "description": "Encadré : tenue, paiement, annulation, rappel médical en gras.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-complementaires-rendez-vous-final": {
+   "titre": "Lequel choisir ?",
+   "role": "appel",
+   "description": "Bande aubergine, titre, fil tracé, Resalib et téléphone.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
