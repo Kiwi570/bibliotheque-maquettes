@@ -1,0 +1,51 @@
+{
+ "id": "heoloptic-maquette/zone",
+ "maquette": "heoloptic-maquette",
+ "page": "index",
+ "titre": "Où passe la tournée",
+ "role": "carte",
+ "description": "Carte dessinée du Cap Sizun et des deux baies (contour Natural Earth lissé), route de la tournée qui se trace et camion qui la parcourt, traversée vers l’île de Sein ; à côté, « Votre commune est-elle sur la tournée ? » : on tape sa commune (liste de 27 communes), la réponse arrive tout de suite et la ville s’allume sur la carte",
+ "animations": [
+  "trace-svg",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "carte-interactive",
+  "saisie-personnalisee"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:319-354",
+  "css": "assets/css/site.css:227-245,676-689,740",
+  "js": "assets/js/site.js:6,65-123,179-198,218-248,323-354,476-518,540 ; assets/js/socle/voile.js:33 ; assets/js/socle/effets.js:21,25,214-267 ; assets/js/socle/onde.js:67-190"
+ },
+ "medias": {
+  "capture": "medias/heoloptic-maquette/zone-p1440.jpg",
+  "capture_m390": "medias/heoloptic-maquette/zone-m390.jpg",
+  "video": "medias/heoloptic-maquette/zone-p720.mp4"
+ },
+ "pieges": [
+  "étiquettes de villes placées une par une (dx, dy, ancre) : Plogoff, Audierne et l’île de Sein se chevauchaient sur téléphone ; noms de secteurs masqués sous 760 px"
+ ],
+ "particularites": [
+  "vérificateur de commune : saisie normalisée (accents, tirets), réponse oui ou non, ville surlignée sur la carte SVG"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1079,
+  "hauteur_m390": 1053,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}

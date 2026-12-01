@@ -1,0 +1,727 @@
+{
+ "maquette": {
+  "client": "Héol Optic : Yoann Garnier, opticien diplômé qui se déplace à domicile, au travail, en foyer de vie, en EHPAD et à l’hôpital dans le Cap Sizun, le Pays de Douarnenez et le Haut Pays Bigouden (île de Sein comprise) ; plus de 350 montures dans la mallette, basse vision, tiers payant",
+  "activite": [
+   "santé",
+   "commerce"
+  ],
+  "concept": [
+   "voyage",
+   "carte"
+  ],
+  "ambiance": [
+   "clair",
+   "chaleureux",
+   "océanique"
+  ],
+  "palette": {
+   "fond": "#F6F0E4",
+   "texte": "--marine",
+   "accent": "--orange",
+   "secondaire": "--mer"
+  },
+  "polices": {
+   "titres": "Fraunces",
+   "texte": "Atkinson Hyperlegible Next",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « Héol, le soleil du Cap » : sable, encre marine, bleu mer et l’orange du logo ; Fraunces souple en titres, Atkinson Hyperlegible Next (police pour malvoyants) en texte de 17 à 19 px, un choix qui sert la clientèle âgée",
+   "ouverture-jeu : la photo des montures face à la mer est floue, un verre rond cerclé de rayons la rend nette à travers lui ; il se promène seul, se fait glisser au doigt ou à la souris et s’agrandit au défilement jusqu’à toute la photo",
+   "accueil qui parle aux trois publics (« Pour qui ? » en onglets : moi, un proche, un établissement), tournée épinglée où le camion avance d’étape en étape, conditions en grands chiffres, « Votre commune est-elle sur la tournée ? » qui allume la ville sur la carte",
+   "fin en test de vue : la phrase écrite à l’arrière du camion en lettres de plus en plus petites, puis le numéro en très grand et un rappel express"
+  ],
+  "reserves": [
+   "13 illustrations générées (Grok) pour les lieux, services et ouvertures intérieures, mentionnées comme telles ; aucune photo réelle de visite ni avis client (à fournir) ; mentions légales à compléter ; accueil d’environ 12 écrans sur ordinateur ; Le service et Contact sans objet d’ouverture"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "masque",
+   "section-fixée",
+   "trace-svg",
+   "compteur",
+   "parallaxe",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "marquee",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "carte-interactive",
+   "galerie-cliquable",
+   "filtres",
+   "saisie-personnalisee",
+   "réservation-simulee"
+  ],
+  "change_depuis_audit": "v2 (1er décembre 2026) d’après un audit UX : « Pour qui ? » en onglets, tournée épinglée avec le camion, conditions en grands chiffres, vérificateur de commune sur la carte agrandie, fin de l’accueil centrée avec rappel express, rangée de montures à attraper, verre dans le premier écran du téléphone, appels finaux en photo sur les pages intérieures, galerie en mosaïque",
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "le verre correcteur : un verre rond cerclé de rayons qu’on fait glisser sur la photo floue pour la rendre nette",
+   "fil": "le soleil-œil du logo (intro, voile, verre, portrait) et la route de la tournée (étapes, carte, contact)"
+  },
+  "metier": "opticien à domicile",
+  "besoins": [
+   "rendez-vous",
+   "zone-d-intervention",
+   "catalogue"
+  ]
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur de l’intro sans rendu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Intro de moins de 3 s : le soleil-œil du logo se lève sur un horizon, « Héol Optic » passe du flou au net, puis le soleil devient l’objet d’ouverture de la page (le verre sur l’accueil) et l’écran s’ouvre en cercle depuis lui ; voile en vague entre les pages",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête sable : logo Héol Optic, quatre liens et le numéro en bouton orange ; se cache au défilement et revient",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran du téléphone sur sable, pages et numéro",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "debut": {
+   "titre": "L’opticien qui vient jusqu’à vous",
+   "role": "ouverture",
+   "description": "« L’opticien qui vient jusqu’à vous », « jusqu’à vous » en italique bleu souligné d’orange, appel au numéro et ligne « Déplacement gratuit » avec picto camion ; à droite la photo des montures face à la mer, floue, et un verre rond cerclé de 56 rayons orange qui la rend nette à travers lui : il se promène seul, se fait glisser, ses rayons tournent, et il s’agrandit au défilement jusqu’à rendre toute la photo nette",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "sur téléphone, texte et deux boutons poussaient le verre sous la barre du bas (1 % du premier écran bougeait) : description et bouton secondaire masqués sous 760 px, verre plus court"
+   ],
+   "particularites": [
+    "verre correcteur : clip-path circle sur la version nette posée au-dessus d’une version floue pré-calculée, rayon lissé au glisser, agrandi au défilement jusqu’au plein cadre"
+   ],
+   "familles": [
+    "objet-manipulable",
+    "masque"
+   ],
+   "impact": "spectaculaire"
+  },
+  "concept": {
+   "titre": "Tout le magasin, chez vous",
+   "role": "manifeste",
+   "description": "Photo de Yoann devant son camion au port d’Audierne qui fait la mise au point en entrant, et la promesse : le choix et les services d’un magasin, sans se déplacer ; six services cochés en orange",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pour-qui": {
+   "titre": "Pour vous, ou pour un proche",
+   "role": "offre",
+   "description": "Trois onglets à pictos (Pour moi, Pour un proche, Pour un établissement) : le texte et l’action changent, et l’image s’ouvre en cercle depuis le coin bas gauche (maison en pierre, essai sur une table, salon de résidence) ; flèches du clavier gérées",
+   "animations": [
+    "masque",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [],
+   "particularites": [
+    "onglets par public cible avec image révélée en clip-path circle"
+   ]
+  },
+  "etapes": {
+   "titre": "Quatre étapes, un seul opticien",
+   "role": "étapes",
+   "description": "Scène épinglée sur deux écrans et demi : la liste des quatre étapes s’allume une à une pendant que le camion avance sur une route pointillée à quatre arrêts et que l’image change à chaque arrêt (téléphone à composer, mallette, réglage, suivi) ; sur téléphone, liste simple",
+   "animations": [
+    "section-fixée",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "simplifié",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "le visuel est masqué sur téléphone : la section y reste typographique"
+   ],
+   "familles": [
+    "scene-epinglee"
+   ],
+   "impact": "vivant"
+  },
+  "montures": {
+   "titre": "Plus de 350 montures, dans la mallette",
+   "role": "galerie",
+   "description": "Bande marine : titre et bouton, puis une rangée de photos de montures posées dans le paysage du Cap, qui glisse au défilement, s’attrape à la souris avec élan et défile au doigt",
+   "animations": [
+    "galerie-horizontale",
+    "parallaxe"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avantages": {
+   "titre": "Les bons comptes, en clair",
+   "role": "chiffres",
+   "description": "Quatre grands chiffres en Fraunces (1 €, 0 €, 2 ans, 3 mois) sous un filet orange, chacun avec son titre, sa phrase et sa réserve en petit ; les chiffres comptent à l’apparition",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Fraunces à line-height 1 : la boîte de texte du chiffre déborde sur le titre suivant (chevauchement à l’audit) ; line-height 1.05 et marge de 18 px, avec une spécificité supérieure à .chiffre p"
+   ],
+   "familles": [
+    "typo-geante"
+   ],
+   "impact": "vivant"
+  },
+  "yoann": {
+   "titre": "Yoann Garnier, opticien diplômé",
+   "role": "équipe",
+   "description": "Portrait en arche qui se rapproche au défilement, parcours en trois lignes et citation de la presse en italique",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zone": {
+   "titre": "Où passe la tournée",
+   "role": "carte",
+   "description": "Carte dessinée du Cap Sizun et des deux baies (contour Natural Earth lissé), route de la tournée qui se trace et camion qui la parcourt, traversée vers l’île de Sein ; à côté, « Votre commune est-elle sur la tournée ? » : on tape sa commune (liste de 27 communes), la réponse arrive tout de suite et la ville s’allume sur la carte",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "carte-interactive",
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "étiquettes de villes placées une par une (dx, dy, ancre) : Plogoff, Audierne et l’île de Sein se chevauchaient sur téléphone ; noms de secteurs masqués sous 760 px"
+   ],
+   "particularites": [
+    "vérificateur de commune : saisie normalisée (accents, tirets), réponse oui ou non, ville surlignée sur la carte SVG"
+   ]
+  },
+  "appel": {
+   "titre": "Si vous n’arrivez pas à lire…",
+   "role": "appel",
+   "description": "Fin en test de vue : la phrase écrite à l’arrière du camion, en capitales Fraunces de plus en plus petites sur neuf lignes comme une échelle d’optométriste, puis le numéro en bouton géant, un rappel express (nom, téléphone) et la photo du camion en vignette",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "la parallaxe du titre (y 40 → -20) le faisait passer sur le bouton du numéro sur téléphone : ramenée à ±22 px et marge ajoutée"
+   ],
+   "particularites": [
+    "titre en échelle de lecture : chaque ligne a sa taille (facteur --k), la dernière en orange"
+   ],
+   "familles": [
+    "typo-geante"
+   ],
+   "impact": "spectaculaire"
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Pied marine : logo clair, « L’opticien qui vient jusqu’à vous » en italique, numéro, horaires, secteur, sommaire et Facebook",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "la réserve des barres fixes (padding-bottom du body) laissait une bande sable sous le pied sur téléphone : la placer dans le pied"
+   ]
+  },
+  "404-debut": {
+   "titre": "Cette page n’est pas très nette",
+   "role": "page-404",
+   "description": "Plein cadre d’un paysage du Cap au soleil couchant, titre qui passe du flou au net, verre posé en badge et retour à l’accueil",
+   "animations": [
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Appelez Yoann, il vient à vous",
+   "role": "ouverture",
+   "description": "Écran partagé : à gauche sur marine le numéro en bouton géant et le statut du jour calculé à l’heure de Paris (pastille qui respire, jours fériés compris) ; à droite une route vers la mer au soleil couchant",
+   "animations": [
+    "ouverture-orchestrée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-rendez-vous": {
+   "titre": "Dites-nous l’essentiel",
+   "role": "contact",
+   "description": "Demande de rendez-vous simulée en champs à pastilles (pour qui, besoin, lieu, commune, moment, coordonnées), préremplie selon la page d’origine, avec un récapitulatif en direct dans une carte marine",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-secteur": {
+   "titre": "Du lundi au samedi",
+   "role": "carte",
+   "description": "Tableau des horaires avec le jour en cours surligné, coordonnées et la carte de la tournée",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-debut": {
+   "titre": "Comment ça se passe, pas à pas",
+   "role": "ouverture",
+   "description": "Plein cadre d’une table de cuisine face à la mer (illustration générée) qui fait la mise au point, titre et appel au numéro sur un dégradé marine",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-deroule": {
+   "titre": "Du coup de fil au bon réglage",
+   "role": "étapes",
+   "description": "Quatre étapes en quinconce, chacune avec sa photo qui fait la mise au point et son numéro sur pastille",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-lieux": {
+   "titre": "Chez vous, au travail, en établissement",
+   "role": "services",
+   "description": "Trois cartes de lieux avec illustration générée, texte et lien qui préremplit la demande",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-services": {
+   "titre": "Ce que Yoann apporte avec lui",
+   "role": "services",
+   "description": "Quatre services en cartes (lunettes et verres, lentilles, basse vision, réglages) avec photo et lien",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-conditions": {
+   "titre": "Tout est écrit, noir sur blanc",
+   "role": "tarifs",
+   "description": "Bande marine : à gauche le titre et les trois chiffres (1 €, 2 ans, 3 mois) en orange qui glissent au défilement, à droite les conditions exactes du document commercial, avec date de mise à jour",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-faq": {
+   "titre": "Vos questions, nos réponses",
+   "role": "faq",
+   "description": "Cinq questions en accordéon animé, picto lunettes",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-service-appel": {
+   "titre": "Un coup de fil suffit",
+   "role": "appel",
+   "description": "Appel final : photo de Yoann et son camion, titre, numéro et demande de rendez-vous",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "les-montures-debut": {
+   "titre": "Plus de 350 montures, dans la mallette",
+   "role": "ouverture",
+   "description": "Plein cadre des montures posées sur un rocher au soleil du soir : la photo fait la mise au point depuis un verre posé sur les lunettes, puis devient entièrement nette",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "le flou couvrait toute l’ouverture tant que la version nette n’avait pas son z-index"
+   ]
+  },
+  "les-montures-mallette": {
+   "titre": "Le magasin tient dans une mallette",
+   "role": "produits",
+   "description": "Scène épinglée sur marine : la photo de la mallette ouverte part d’un cadre arrondi et s’ouvre jusqu’au plein écran au défilement, le titre glisse plus lentement, légende en pastille",
+   "animations": [
+    "section-fixée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "familles": [
+    "plein-ecran",
+    "scene-epinglee"
+   ]
+  },
+  "les-montures-marques": {
+   "titre": "Quelques marques à essayer",
+   "role": "produits",
+   "description": "Quatre marques en cartes (Armor Lux, Les Yeux Doux, William Morris, solaires reconditionnées) ; une carte dessinée au picto lunettes faute de photo",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "les-montures-styles": {
+   "titre": "Styles",
+   "role": "decor",
+   "description": "Deux lignes de mots géants en italique (classiques, vintage, originales, éco-responsables, fabriquées en France) qui défilent en sens contraire",
+   "animations": [
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "les-montures-galerie": {
+   "titre": "Posées dans le Cap",
+   "role": "galerie",
+   "description": "Galerie en mosaïque filtrable (vue, soleil, sport, enfants) avec visionneuse ; la tuile soleil prend deux rangs",
+   "animations": [
+    "filtre-anime",
+    "révélation-image"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "tuile haute en flex : à 320 et 360 px l’image gardait sa largeur intrinsèque et faisait déborder la page ; bloc simple et largeur 100 % sous 520 px"
+   ]
+  },
+  "les-montures-appel": {
+   "titre": "Essayez-les chez vous",
+   "role": "appel",
+   "description": "Appel final : mains qui déplient des lunettes sur une table (illustration générée), titre et deux boutons",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-debut": {
+   "titre": "Yoann Garnier, opticien diplômé",
+   "role": "ouverture",
+   "description": "Portrait rond au centre d’un soleil-œil dont les rayons tournent ; l’intro s’ouvre depuis le portrait",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-parcours": {
+   "titre": "De la boutique à la route",
+   "role": "méthode",
+   "description": "Frise du parcours (18 ans de métier, 12 ans en magasin, basse vision, Héol Optic) le long d’un trait orange, photo du camion",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-heol": {
+   "titre": "Héol, le soleil",
+   "role": "manifeste",
+   "description": "Sur marine, le grand soleil-œil du logo qui tourne au défilement et le sens du nom en breton ; trois valeurs et une citation",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-presse": {
+   "titre": "Dans la presse et à la radio",
+   "role": "preuves",
+   "description": "Quatre cartes de presse (Ouest-France, magazine d’Audierne, France Bleu) : coupures agrandissables en visionneuse, lien vers l’interview",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-appel": {
+   "titre": "Faisons connaissance",
+   "role": "appel",
+   "description": "Appel final : route de campagne vers la mer (illustration générée), titre et deux boutons",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

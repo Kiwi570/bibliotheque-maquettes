@@ -1,0 +1,50 @@
+{
+ "id": "heoloptic-maquette/appel",
+ "maquette": "heoloptic-maquette",
+ "page": "index",
+ "titre": "Si vous n’arrivez pas à lire…",
+ "role": "appel",
+ "description": "Fin en test de vue : la phrase écrite à l’arrière du camion, en capitales Fraunces de plus en plus petites sur neuf lignes comme une échelle d’optométriste, puis le numéro en bouton géant, un rappel express (nom, téléphone) et la photo du camion en vignette",
+ "animations": [
+  "révélation-texte",
+  "parallaxe"
+ ],
+ "interactions": [
+  "réservation-simulee"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:355-377",
+  "css": "assets/css/socle.css:280-287 ; assets/css/site.css:55,249-258,500,556,692-706,752",
+  "js": "assets/js/site.js:7,201-215,324-354,476-518,536,570 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+ },
+ "medias": {
+  "capture": "medias/heoloptic-maquette/appel-p1440.jpg",
+  "capture_m390": "medias/heoloptic-maquette/appel-m390.jpg",
+  "video": "medias/heoloptic-maquette/appel-p720.mp4"
+ },
+ "pieges": [
+  "la parallaxe du titre (y 40 → -20) le faisait passer sur le bouton du numéro sur téléphone : ramenée à ±22 px et marge ajoutée"
+ ],
+ "particularites": [
+  "titre en échelle de lecture : chaque ligne a sa taille (facteur --k), la dernière en orange"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1513,
+  "hauteur_m390": 1178,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "typo-geante"
+ ],
+ "impact": "spectaculaire"
+}
