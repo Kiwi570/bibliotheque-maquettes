@@ -1,0 +1,612 @@
+{
+ "maquette": {
+  "metier": "agence de communication visuelle",
+  "client": "Ikigai Création : Lola Goossens, graphiste et gestionnaire de projet à Schaerbeek (Bruxelles) ; dix métiers (identité et print, web et réseaux, vidéo, organisation, stratégie, 3D, mise en page, photo, illustration, formations) et la méthode Ikigai en quatre cercles",
+  "activite": [
+   "services-b2b",
+   "conseil"
+  ],
+  "concept": [
+   "atelier",
+   "jeu"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#F6F3EC",
+   "texte": "#1C1C3A",
+   "accent": "--jaune",
+   "secondaire": "--marine"
+  },
+  "polices": {
+   "titres": "Bodoni Moda",
+   "texte": "Jost",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « La méthode Ikigai » : papier, marine et le jaune du logo réservé aux boutons, au centre de l'ikigai et au mot surligné ; Bodoni Moda (axe optique) et Jost",
+   "ouverture-jeu : les quatre cercles de la méthode remplis de vraies réalisations, à attraper (photo, contour et étiquette suivent, retour en ressort), qui s'écartent au défilement",
+   "le test du site actuel jouable sur l'accueil et en ouverture de Contact, qui prépare le formulaire ; « En parler » des tiroirs de Services et « Un projet comme celui-ci ? » de la visionneuse font pareil",
+   "intro et voile tirés du logo (trois cercles qui se rejoignent, quatre disques depuis les coins), objet d'ouverture sur 5 pages sur 6"
+  ],
+  "reserves": [
+   "dix illustrations générées (Grok) pour les ambiances, mentionnées comme telles ; aucune photo de l'atelier ni témoignage (à fournir) ; légendes des réalisations et correspondance du test à confirmer ; mentions légales à compléter ; plusieurs sections typographiques sans visuel (index, questions, formulaire)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "masque",
+   "trace-svg",
+   "section-fixée",
+   "progression-fixée",
+   "marquee",
+   "reactif-vitesse",
+   "parallaxe",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "survol-image",
+   "filtre-anime",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "quiz",
+   "filtres",
+   "galerie-cliquable",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": "v2 (1er décembre 2026) d'après un audit complet de l'expérience : réalisations dans les cercles, test complet sur l'accueil, Services en tiroirs, Réalisations en planches (quinze d'abord), formulaire court avec tampon, jaune réservé aux actions, valeurs en mots géants",
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "les quatre cercles de la méthode Ikigai, remplis de réalisations, qu'on attrape et qui reviennent",
+   "fil": "les cercles du logo et de la méthode : intro, voile, centre jaune, anneau du test, étapes, valeurs"
+  },
+  "besoins": [
+   "devis",
+   "portfolio"
+  ]
+ },
+ "sections": {
+  "div": {
+   "ignorer": "conteneur de l'intro sans rendu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Intro de 2,3 s sur marine : les trois cercles du logo (contour, plein, plein doublé) se rejoignent dans le cercle plein, qui glisse jusqu'à l'objet d'ouverture de la page (centre jaune des quatre cercles sur l'accueil, portrait de Lola, anneau du test, signe des quatre cercles sur Services) ; l'écran s'ouvre en cercle depuis lui. Voile entre les pages : quatre disques marine qui se rejoignent depuis les coins",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête papier : logo horizontal IKIGAI CRÉATION, quatre liens (point marine sous la page en cours) et « Parlons de votre projet » en bouton jaune ; se cache au défilement et revient",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran du téléphone sur papier : pages en Bodoni (page en cours en italique), puis « Faire le test en deux questions », appel, e-mail sélectionnable, réseaux et les quatre cercles de la méthode en filigrane",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "debut": {
+   "titre": "Trouvons l'ikigai de votre marque",
+   "role": "ouverture",
+   "description": "Titre Bodoni sur quatre lignes, « l'ikigai » en italique surligné de jaune, chapo, bouton jaune et lien, puis une ligne avec la photo de Lola en pastille (« votre seule interlocutrice »). À droite, les quatre cercles de la méthode Ikigai remplis chacun d'une vraie réalisation dans sa partie propre (masques SVG : son disque moins les trois autres), intersections papier, centre jaune IKIGAI ; étiquettes en pastilles papier. On attrape un cercle : photo, contour et étiquette suivent, l'ikigai pâlit, puis tout revient avec un ressort ; au défilement les cercles s'écartent (« sans les quatre, pas d'ikigai ») ; le schéma se balance doucement au repos",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "les photos et les masques doivent suivre les mêmes groupes que les cercles (écart au défilement, main) : copies des cercles dans chaque masque avec les mêmes classes, sinon la photo reste en place quand le contour bouge",
+    "le flottement CSS par cercle ne peut pas s'appliquer aux masques sans repeindre en continu : remplacé par un balancement de tout le SVG, composité",
+    "étiquettes au bord : width max-content, sinon la pastille se resserre sur une colonne de mots",
+    "rien ne bougeait seul au premier écran avec un balancement trop faible (1,2°) : 3° et 3 % d'échelle"
+   ],
+   "particularites": [
+    "Venn photographique : quatre images masquées par « mon disque moins les trois autres », masques animés avec les cercles ; les étiquettes HTML suivent par la propriété CSS translate, lue sur les groupes SVG"
+   ]
+  },
+  "marques": {
+   "titre": "Quelques marques accompagnées",
+   "role": "preuves",
+   "description": "Deux rangées de noms de clients en Bodoni géant (romain marine, puis italique gris) qui défilent en sens contraires selon la vitesse de défilement",
+   "animations": [
+    "marquee",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations": {
+   "titre": "De belles créations, tout de suite comprises",
+   "role": "portfolio",
+   "description": "Titre et texte en deux colonnes, puis six réalisations en grandes cartes 4/3 dans un défilement natif (doigt, molette, clavier) avec aimantation et deux flèches rondes qui se désactivent aux extrémités ; chaque carte ouvre la réalisation dans la visionneuse (?voir=)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "la rangée qui glissait au défilement (scrub) en v1 empêchait de choisir : défilement natif + flèches"
+   ]
+  },
+  "test-accueil": {
+   "titre": "Devrais-je travailler avec Ikigai ?",
+   "role": "outil-interactif",
+   "description": "Le test du site actuel jouable en entier sur l'accueil : carte blanche avec un anneau de compatibilité qui se remplit, question 1 (six profils en pastilles), question 2 (quatre besoins), puis le texte de résultat du site actuel (100, 96, 90, 82, 78, 20 % ou « curieux ») ; « Écrire à Ikigai » emporte les deux choix dans l'adresse du formulaire de Contact, qui s'ouvre prérempli",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "la même phrase « Merci » apparaissait deux fois au résultat (étape et question) : l'étape dit « Résultat »",
+    "un seul composant pour l'accueil et Contact : le formulaire reçoit les choix directement sur la même page, sinon par l'adresse"
+   ]
+  },
+  "eugene": {
+   "titre": "Eugène en plein écran",
+   "role": "galerie",
+   "description": "Photo des étiquettes et pots Eugène qui part d'un cadre arrondi au centre et s'ouvre jusqu'au plein écran au défilement (scène épinglée), puis légende papier en bas avec « Voir le projet »",
+   "animations": [
+    "section-fixée",
+    "masque",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services": {
+   "titre": "Un seul interlocuteur, de la stratégie à l'impression",
+   "role": "services",
+   "description": "Index des dix métiers sur deux colonnes (numéro, titre Bodoni, deux prestations, rond qui se remplit au survol) ; sur ordinateur une vignette de l'image du métier suit la souris ; sur téléphone une vignette ronde (réalisation réelle, ou numéro quand l'image est générée)",
+   "animations": [
+    "survol-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "vignette d'une image générée trop petite pour la mention « Illustration générée » : numéro à la place"
+   ]
+  },
+  "methode": {
+   "titre": "De hauts objectifs, puis on agit vite",
+   "role": "méthode",
+   "description": "Fond marine : titre collant à gauche, quatre étapes à droite sur un fil ; les trois cercles du logo se remplissent l'un après l'autre au défilement, le quatrième temps « Et ensuite, « y'aura plus qu'à ». » en grand italique avec le signe des quatre cercles et son centre jaune",
+   "animations": [
+    "progression-fixée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "lola": {
+   "titre": "Lola Goossens",
+   "role": "équipe",
+   "description": "Portrait rond cerclé de jaune avec les trois cercles du logo, texte de présentation, puis la citation de Saint-Exupéry dont les mots tombent et se posent comme des pierres",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "particularites": [
+    "citation en « pierres » : chaque mot tombe avec un rebond (bounce) et une petite rotation"
+   ]
+  },
+  "fin": {
+   "titre": "Et si on cherchait votre ikigai ?",
+   "role": "appel",
+   "description": "Esquisse des quatre cercles sur papier (illustration générée) en fond avec parallaxe, carte papier avec titre, texte et deux boutons",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Pied marine : logo clair, téléphone, e-mail sélectionnable (sans mailto), adresse, sommaire, réseaux en nouvel onglet, lignes légales à compléter",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce cercle-là ne mène nulle part",
+   "role": "page-404",
+   "description": "Disque jaune seul sur une feuille (illustration générée) et carte papier avec retour à l'accueil, réalisations et téléphone",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-debut": {
+   "titre": "Une graphiste, une méthode, un seul interlocuteur",
+   "role": "ouverture",
+   "description": "Titre Bodoni, chapo et bouton à gauche ; à droite le portrait de Lola dans un grand cercle cerclé de jaune (objet d'ouverture de l'intro) et les trois cercles du logo qui glissent",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-methode": {
+   "titre": "Votre marque est au centre des quatre cercles",
+   "role": "méthode",
+   "description": "Les quatre cercles de la méthode en boutons : toucher un cercle l'explique dans la liste à côté et le remplit d'une réalisation (photo masquée dans sa partie propre, légende sous le schéma) ; traits qui se dessinent au défilement",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "pastilles des étiquettes plus hautes que le bas du schéma à 768 px : sous-titres masqués sous 1100 px et marge avant la légende"
+   ]
+  },
+  "agence-questions": {
+   "titre": "Quoi ? Comment ? Pourquoi ?",
+   "role": "manifeste",
+   "description": "Trois cartes : Quoi, Comment, et Pourquoi en marine et italique souligné (la question la plus importante)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-atelier": {
+   "titre": "Créer et organiser, au même endroit",
+   "role": "decor",
+   "description": "Bande photo de l'atelier (illustration générée) avec carte papier",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-valeurs": {
+   "titre": "Trois mots guident chaque projet",
+   "role": "manifeste",
+   "description": "Fond marine : Clarté, Cohérence (italique), Résultats en Bodoni géant (jusqu'à 9 rem), chacun avec son cercle du logo qui se remplit au défilement et une phrase à droite",
+   "animations": [
+    "progression-fixée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Bodoni Moda a de très hautes métriques : à line-height .95 les boîtes de texte de deux mots géants se chevauchaient à 1920 px ; 1.08"
+   ]
+  },
+  "agence-fin": {
+   "titre": "Trouvons votre ikigai ensemble",
+   "role": "appel",
+   "description": "Papeterie AS Services en fond avec parallaxe, carte papier et deux boutons (projet, test)",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Devrais-je travailler avec Ikigai ?",
+   "role": "ouverture",
+   "description": "Le test en ouverture de Contact (anneau de compatibilité comme objet d'ouverture), prérempli quand on arrive de l'accueil avec ses choix",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Racontez votre projet",
+   "role": "contact",
+   "description": "Formulaire court sur carte blanche : nom, e-mail, message ; « Préciser ma demande » replié (société, téléphone, profil, besoin, métier), ouvert tout seul quand le test ou Services l'ont rempli ; à l'envoi simulé, un tampon rond jaune IKIGAI « bien reçu » se pose en tournant à côté du message",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "tampon jaune posé sur le message jaune : illisible ; message passé sur papier avec un filet marine"
+   ],
+   "particularites": [
+    "tampon d'envoi : cercle jaune doublé d'un filet marine, posé avec scale 2,2 → 1 et rotation, après la validation du socle"
+   ]
+  },
+  "contact-coordonnees": {
+   "titre": "À Schaerbeek, au nord de Bruxelles",
+   "role": "contact",
+   "description": "Coin de rendez-vous (illustration générée) en fond, carte papier : téléphone, e-mail avec bouton Copier, adresse, réseaux et bouton Itinéraire vers Google Maps",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-debut": {
+   "titre": "Des pierres qui s'assemblent",
+   "role": "ouverture",
+   "description": "Titre et texte à gauche, mosaïque de sept réalisations dispersées qui s'assemblent à l'ouverture puis s'écartent doucement au défilement",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-galerie": {
+   "titre": "Galerie",
+   "role": "portfolio",
+   "description": "Filtres en pastilles (identité, print, web, 3D, réseaux) et compteur ; réalisations présentées en planches (l'image posée sur un carton blanc qui se soulève au survol), quinze d'abord dont trois en vedette sur deux colonnes et deux rangées, les douze autres derrière un bouton",
+   "animations": [
+    "révélation-image",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "après un grand saut (ancre, rechargement), l'observateur des rideaux manquait une planche en vedette : filet qui révèle ce qui est déjà dans l'écran"
+   ]
+  },
+  "realisations-visionneuse": {
+   "titre": "Visionneuse",
+   "role": "galerie",
+   "description": "Visionneuse plein écran marine : image, métier, client et type, flèches, glisser au doigt, une adresse par projet (?voir=id) et « Un projet comme celui-ci ? » qui ouvre le formulaire avec le métier correspondant",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "realisations-fin": {
+   "titre": "Votre projet sera le prochain ?",
+   "role": "appel",
+   "description": "Papeterie Benoît Toussaint en fond, carte papier et deux boutons",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-debut": {
+   "titre": "Dix métiers, une seule interlocutrice",
+   "role": "ouverture",
+   "description": "Table de graphiste en plein cadre (illustration générée), carte papier avec titre, bouton et lien vers les métiers ; en haut à droite le signe des quatre cercles sur un disque papier, objet d'ouverture de l'intro",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-metiers": {
+   "titre": "Ouvrez un tiroir, tout est dedans",
+   "role": "offre",
+   "description": "Les dix métiers en tiroirs (module offre-a-tiroirs) : poignée avec numéro italique, nom en Bodoni et trois prestations, bouton plus/moins marine ; un seul ouvert à la fois ; texte, prestations, exemple réel avec lien vers le projet et « En parler » qui préremplit le formulaire ; sur ordinateur, l'image du tiroir ouvert dans une colonne collante",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": "offre-a-tiroirs",
+   "pieges": [
+    "tiroir ouvert depuis l'adresse (#online) : le premier tiroir se refermait après le saut et la cible passait sous l'en-tête ; ouverture sans transition puis scrollIntoView"
+   ]
+  },
+  "services-fin": {
+   "titre": "Un projet qui touche plusieurs métiers ?",
+   "role": "appel",
+   "description": "Atelier (illustration générée) en fond, carte papier et deux boutons",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
