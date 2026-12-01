@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Verre correcteur · module</title>
+<link rel="stylesheet" href="../../socle/socle.css?v=1">
+<link rel="stylesheet" href="module.css?v=1">
+<style>
+  /* Identité de démonstration : seul endroit où la palette et les polices sont fixées. */
+  :root { --couleur-fond: #eef1f4; --couleur-texte: #16202b; --couleur-accent: #d9692c; --couleur-secondaire: #8fb3c9; --couleur-sur-accent: #16202b;
+    --police-titres: "Iowan Old Style", "Palatino Linotype", Georgia, serif; --rayon: 14px; }
+  .demo-bloc { min-height: 80vh; display: grid; align-content: center; gap: 1rem; padding-block: 12vh; }
+  .demo-bloc h2 { font-size: clamp(2rem, 5vw, 3.6rem); }
+  /* Sur téléphone, le verre doit tenir dans le premier écran : le bouton secondaire part (il est d ordinaire dans la barre du bas). */
+  @media (max-width: 760px) { .vco__actions .socle-bouton:not(.socle-bouton--plein) { display: none; } }
+</style>
+</head>
+<body>
+<header class="socle-entete" data-entete><span>Démonstration</span></header>
+<main>
+  <section class="vco" data-module="verre-correcteur" aria-labelledby="vco-titre">
+    <div class="vco__grille socle-cadre">
+      <div class="vco__texte">
+        <p class="socle-surtitre">Surtitre de la page</p>
+        <h1 class="vco__titre" id="vco-titre">Un titre qui devient net.</h1>
+        <p>Un paragraphe de deux lignes qui présente l’activité, ce que l’on propose et à qui, avant les deux boutons d’action.</p>
+        <div class="vco__actions">
+          <a class="socle-bouton socle-bouton--plein" href="#suite">Action principale</a>
+          <a class="socle-bouton" href="#suite">Action secondaire</a>
+        </div>
+      </div>
+      <div class="vco__visuel">
+        <div class="vco__net"></div>
+        <div class="vco__verre" aria-hidden="true"></div>
+        <p class="vco__aide" aria-hidden="true">Faites glisser le verre</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo-bloc socle-cadre" id="suite">
+    <p class="socle-surtitre">Section suivante</p>
+    <h2>Titre de la section suivante</h2>
+    <p>Au défilement, le verre s’agrandit jusqu’à rendre toute la photo nette ; en remontant, il se referme.</p>
+  </section>
+  <section class="demo-bloc socle-cadre">
+    <p class="socle-surtitre">Encore une section</p>
+    <h2>Un dernier bloc pour tester le défilement</h2>
+    <p>Hors écran, la promenade du verre et la rotation des rayons s’arrêtent.</p>
+  </section>
+</main>
+<script type="module">
+  import { init } from './module.js?v=1';
+  // Option : init(el, { image: 'photo.jpg', focus: [.54, .56], promenade: true, agrandir: true }) ; sans image, une scène neutre est peinte.
+  window.__vco = await init(document.querySelector('[data-module="verre-correcteur"]'));
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+ "nom": "verre-correcteur",
+ "titre": "Photo floue qu’un verre rond cerclé de rayons rend nette à travers lui : il se promène seul, se fait glisser au doigt ou à la souris, et s’agrandit au défilement jusqu’à toute la photo",
+ "role": "ouverture",
+ "animations": [
+  "masque",
+  "révélation-image"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "provenance": "projet",
+ "origine": [
+  "heoloptic-maquette/debut",
+  "heoloptic-maquette/les-montures-debut"
+ ],
+ "convient_a": [
+  "santé",
+  "commerce",
+  "artisanat",
+  "tourisme",
+  "culture",
+  "média",
+  "bien-être",
+  "hébergement",
+  "immobilier"
+ ],
+ "ambiances": [
+  "clair",
+  "chaleureux",
+  "doux",
+  "ludique",
+  "océanique",
+  "sobre"
+ ],
+ "telephone": "adapté",
+ "options": {
+  "focus": "position de départ du verre [x, y] en fraction du visuel, [.54, .56] : poser le sujet de la photo à cet endroit",
+  "promenade": "le verre se promène seul tant que personne n’y a touché, true",
+  "amplitude": "amplitude de la promenade [x, y], [.06, .04]",
+  "glisser": "le verre se fait glisser au doigt ou à la souris, true (false : verre fixe, ouverture des pages intérieures)",
+  "agrandir": "au défilement, le verre s’agrandit jusqu’à rendre toute la photo nette, true",
+  "rayons": "nombre de rayons autour du verre, 56 (0 : aucun)",
+  "vitesse": "rotation des rayons en degrés par seconde, 6",
+  "image": "URL de la photo ; sinon l’image de .vco__net ; sinon une scène neutre peinte (ciel, mer, planche, lunettes)",
+  "variables CSS": "--vco-d (diamètre), --vco-flou (7px), --vco-h (hauteur du visuel), --vco-anneau (accent), --vco-bord (fond), --vco-cadrage (object-position)"
+ },
+ "images": [
+  {
+   "role": "photo d’ouverture, floue partout sauf sous le verre",
+   "selecteur": ".vco__net img",
+   "nombre": "1",
+   "ratio": "4:5 à 3:2 (cadre du visuel, recadré en cover ; 9:16 conseillé en <picture> pour le téléphone)",
+   "largeur": 1600,
+   "zone_calme": "aucune sur l’image (le texte est à côté) ; un petit sujet détaillé (objet, visage, produit) vers 54 % / 56 %, sur un fond riche en détails pour que le flou se voie"
+  },
+  {
+   "role": "version floue pré-calculée, facultative (sinon flou CSS de la même image)",
+   "selecteur": ".vco__flou img",
+   "nombre": "0 ou 1",
+   "ratio": "même cadrage que la photo",
+   "largeur": 520,
+   "zone_calme": "sans objet"
+  }
+ ],
+ "poids_ko": 13.5,
+ "tests": {
+  "formats": "ok",
+  "sans-webgl": "n/a",
+  "console": "0 erreur",
+  "cls": 0.014,
+  "scenario": "ok",
+  "texte-12px": "ok",
+  "cibles-44px": "ok"
+ }
+}

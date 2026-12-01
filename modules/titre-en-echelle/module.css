@@ -1,0 +1,17 @@
+/* Titre en échelle de lecture. Variables : --ech-base (taille de la première ligne), --ech-fin (couleur de la dernière ligne),
+   --k (facteur de taille d'une ligne, posé par module.js ; valeurs de repli ci-dessous sans JavaScript). */
+.ech { --ech-base: clamp(3rem, 1.6rem + 6.4vw, 8rem); --ech-fin: var(--couleur-accent);
+  margin: 0; text-transform: uppercase; letter-spacing: .03em; line-height: 1.05; text-align: inherit; }
+.ech--casse-normale { text-transform: none; letter-spacing: 0; }
+.ech__l { --k: 1; display: block; font-size: max(.85rem, calc(var(--ech-base) * var(--k))); transition: filter .6s; }
+.ech__l:last-child { color: var(--ech-fin); }
+.ech__l.est-floue { filter: blur(2.4px); }
+.ech[tabindex]:focus-visible { outline-offset: 8px; }
+
+/* Repli sans JavaScript : progression de 0,827 par ligne (neuf lignes : de 1 à 0,22). */
+.ech__l:nth-child(2) { --k: .827; } .ech__l:nth-child(3) { --k: .684; } .ech__l:nth-child(4) { --k: .566; }
+.ech__l:nth-child(5) { --k: .468; } .ech__l:nth-child(6) { --k: .387; } .ech__l:nth-child(7) { --k: .32; }
+.ech__l:nth-child(8) { --k: .265; } .ech__l:nth-child(9) { --k: .22; } .ech__l:nth-child(10) { --k: .182; }
+.ech__l:nth-child(11) { --k: .15; } .ech__l:nth-child(12) { --k: .124; }
+
+@media (max-width: 760px) { .ech { --ech-base: clamp(2.5rem, 13vw, 3.6rem); } }

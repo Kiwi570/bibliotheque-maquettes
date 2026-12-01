@@ -1,0 +1,60 @@
+{
+ "nom": "titre-en-echelle",
+ "titre": "Grand titre en échelle de lecture d’opticien : chaque ligne plus petite que la précédente, apparition ligne à ligne du flou au net, dernière ligne en accent ou floue jusqu’au survol",
+ "role": "appel",
+ "animations": [
+  "révélation-texte",
+  "parallaxe"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "provenance": "projet",
+ "origine": [
+  "heoloptic-maquette/appel"
+ ],
+ "convient_a": [
+  "santé",
+  "commerce",
+  "artisanat",
+  "culture",
+  "formation",
+  "média",
+  "spectacle",
+  "services-b2b",
+  "association"
+ ],
+ "ambiances": [
+  "sombre",
+  "clair",
+  "ludique",
+  "sobre",
+  "énergique"
+ ],
+ "telephone": "adapté",
+ "options": {
+  "fin": "taille de la dernière ligne en part de la première, .22 (progression géométrique ; une ligne qui porte style=\"--k:…\" garde sa taille)",
+  "duree": "durée d’apparition d’une ligne (s), .7",
+  "decalage": "écart entre deux lignes (s), .13",
+  "flou": "flou de départ des lignes (px), 6",
+  "derniereFloue": "la dernière ligne reste floue jusqu’au survol, au toucher ou au focus du titre, false",
+  "glisse": "glissement au défilement, en px de part et d’autre, 22 (0 : aucun)",
+  "declencher": "'visible' (à l’entrée dans l’écran) ou 'manuel' (appeler jouer())",
+  "variables CSS": "--ech-base (taille de la première ligne), --ech-fin (couleur de la dernière ligne, accent) ; classe ech--casse-normale pour garder les minuscules"
+ },
+ "images": [],
+ "poids_ko": 5.2,
+ "tests": {
+  "formats": "ok",
+  "sans-webgl": "n/a",
+  "console": "0 erreur",
+  "cls": 0,
+  "scenario": "ok",
+  "texte-12px": "ok",
+  "cibles-44px": "ok"
+ }
+}

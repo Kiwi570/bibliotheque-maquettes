@@ -1,0 +1,43 @@
+/* Verre correcteur. Variables : --vco-d (diamètre du verre), --vco-flou (flou de la couche floue), --vco-h (hauteur du visuel),
+   --vco-anneau (couleur de l'anneau et des rayons), --vco-bord (couleur du liseré intérieur). */
+.vco { --vco-d: clamp(200px, 26vw, 380px); --vco-flou: 7px; --vco-h: min(calc(var(--ecran-h) - var(--entete-h) - 64px), 760px);
+  --vco-anneau: var(--couleur-accent); --vco-bord: var(--couleur-fond);
+  min-height: calc(var(--ecran-h) - var(--entete-h)); display: grid; align-items: center; padding-block: clamp(20px, 4vh, 48px); }
+.vco__grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+.vco__texte { display: grid; gap: 1.1rem; justify-items: start; }
+.vco__titre { font-size: clamp(2.6rem, min(5.2vw, 9vh), 6rem); }
+.vco__texte p { max-width: 34em; color: var(--couleur-texte-doux); }
+.vco__actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+.vco__visuel { position: relative; height: var(--vco-h); border-radius: calc(var(--rayon) * 2); overflow: hidden; isolation: isolate;
+  background: var(--couleur-surface); touch-action: pan-y; }
+.vco__flou, .vco__net { position: absolute; inset: 0; }
+.vco__flou { z-index: 0; overflow: hidden; }
+.vco__net { z-index: 1; }
+.vco__flou img, .vco__net img { width: 100%; height: 100%; object-fit: cover; object-position: var(--vco-cadrage, 50% 50%); }
+.vco__flou img { filter: blur(var(--vco-flou)) saturate(.92); transform: scale(1.06); }
+.vco__flou.est-precalcule img { filter: none; transform: none; }
+
+/* Le verre : anneau orange, liseré intérieur clair, ombre portée ; rayons tout autour. */
+.vco__verre { position: absolute; z-index: 2; left: 0; top: 0; width: var(--vco-d); height: var(--vco-d); border-radius: 50%;
+  box-shadow: inset 0 0 0 5px var(--vco-bord), 0 0 0 3px var(--vco-anneau), 0 18px 40px -12px color-mix(in oklab, var(--couleur-texte) 60%, transparent);
+  cursor: grab; touch-action: none; will-change: transform; }
+.vco__verre:active { cursor: grabbing; }
+.vco__verre.est-fixe { cursor: default; pointer-events: none; }
+.vco__rayons { position: absolute; inset: -26%; width: 152%; height: 152%; max-width: none; pointer-events: none; overflow: visible; }
+.vco__rayons line { stroke: var(--vco-anneau); stroke-width: 2.4; stroke-linecap: round; }
+
+.vco__aide { position: absolute; z-index: 3; left: 16px; bottom: 16px; margin: 0; padding: 8px 14px; border-radius: 999px; pointer-events: none;
+  background: color-mix(in oklab, var(--couleur-fond) 86%, transparent); color: var(--couleur-texte); font-size: max(12px, .92rem); font-weight: 600;
+  transition: opacity .4s; }
+.vco__aide.est-cache { opacity: 0 !important; }
+
+/* Sans JavaScript (ou avant init) : la photo nette seule, ni verre ni flou. */
+.vco:not(.est-actif) .vco__flou, .vco:not(.est-actif) .vco__verre, .vco:not(.est-actif) .vco__aide { display: none; }
+
+@media (max-width: 760px) {
+  .vco { --vco-d: clamp(150px, 46vw, 230px); --vco-h: min(58svh, 480px); min-height: 0; padding-block: 18px 28px; }
+  .vco__grille { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .vco__titre { font-size: clamp(2.3rem, 10.5vw, 3.4rem); }
+  .vco__aide { top: 14px; bottom: auto; left: 14px; }
+}

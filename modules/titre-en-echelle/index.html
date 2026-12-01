@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Titre en échelle de lecture · module</title>
+<link rel="stylesheet" href="../../socle/socle.css?v=1">
+<link rel="stylesheet" href="module.css?v=1">
+<style>
+  /* Identité de démonstration : seul endroit où la palette et les polices sont fixées. */
+  :root { --couleur-fond: #14181f; --couleur-texte: #f4efe6; --couleur-accent: #f0a04b; --couleur-secondaire: #4f7c94; --couleur-sur-accent: #14181f;
+    --police-titres: "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+  .demo-tete { min-height: calc(var(--ecran-h) - 73px); display: grid; align-content: center; justify-items: center; gap: 2rem; text-align: center; padding-block: 10vh; }
+  .demo-bouton { font-size: clamp(1.3rem, 1rem + 1.6vw, 2.2rem); padding: .55em 1.3em; }
+  .demo-bloc { min-height: 90vh; display: grid; align-content: center; justify-items: start; gap: 1.6rem; padding-block: 14vh; }
+  .demo-bloc .ech { --ech-base: clamp(2.4rem, 1.4rem + 4vw, 5.4rem); }
+</style>
+</head>
+<body>
+<header class="socle-entete" data-entete><span>Démonstration</span></header>
+<main>
+  <section class="demo-tete socle-cadre" aria-labelledby="ech-1">
+    <p class="socle-surtitre">Pour finir la page</p>
+    <h2 class="ech" id="ech-1" data-module="titre-en-echelle"><span class="ech__l">Lisez</span><span class="ech__l">jusqu’au</span><span class="ech__l">bout :</span><span class="ech__l">chaque</span><span class="ech__l">ligne</span><span class="ech__l">est plus</span><span class="ech__l">petite</span><span class="ech__l">que la</span><span class="ech__l">précédente</span></h2>
+    <a class="socle-bouton socle-bouton--plein demo-bouton" href="#suite">Action principale</a>
+  </section>
+  <section class="demo-bloc socle-cadre" id="suite" aria-labelledby="ech-2">
+    <p class="socle-surtitre">Variante : dernière ligne floue</p>
+    <h2 class="ech ech--casse-normale" id="ech-2" data-module="titre-en-echelle" data-derniere-floue><span class="ech__l">Et la dernière ?</span><span class="ech__l">Elle reste floue</span><span class="ech__l">jusqu’à ce qu’on</span><span class="ech__l">la survole ou la touche.</span></h2>
+    <p>Une fois lue, elle reste nette.</p>
+  </section>
+</main>
+<script type="module">
+  import { init } from './module.js?v=1';
+  const titres = document.querySelectorAll('[data-module="titre-en-echelle"]');
+  window.__ech = [];
+  for (const t of titres) window.__ech.push(await init(t, { derniereFloue: t.hasAttribute('data-derniere-floue'), fin: t.hasAttribute('data-derniere-floue') ? .4 : .22 }));
+</script>
+</body>
+</html>
