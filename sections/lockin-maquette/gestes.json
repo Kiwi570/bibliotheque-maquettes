@@ -1,0 +1,45 @@
+{
+ "id": "lockin-maquette/gestes",
+ "maquette": "lockin-maquette",
+ "page": "index",
+ "titre": "Trois gestes, et vous êtes libre.",
+ "role": "étapes",
+ "description": "Trois gestes (scanner le QR code, choisir et payer, déposer et refermer) à côté d'un téléphone dessiné dont l'écran suit l'étape lue : QR code, choix de la taille et paiement, porte ouverte ; un toucher sur le téléphone rejoue la séquence",
+ "animations": [
+  "apparition-au-défilement",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:303-334",
+  "css": "assets/css/site.css:202-226,325-331,552-553,577,699-700,717",
+  "js": "assets/js/site.js:193-223,321-440 ; assets/js/socle/ouverture.js:54,92-146 ; assets/js/socle/formulaires.js:8-9,26-32"
+ },
+ "medias": {
+  "capture": "medias/lockin-maquette/gestes-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/gestes-m390.jpg",
+  "video": "medias/lockin-maquette/gestes-p720.mp4"
+ },
+ "pieges": [
+  "les vues de l'écran passent par visibility et scale, pas par opacity : axe-core lisait une vue en plein fondu et signalait un contraste insuffisant"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1144,
+  "hauteur_m390": 1144,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [],
+ "impact": "vivant"
+}

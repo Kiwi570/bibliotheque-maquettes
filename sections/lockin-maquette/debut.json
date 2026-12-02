@@ -1,0 +1,48 @@
+{
+ "id": "lockin-maquette/debut",
+ "maquette": "lockin-maquette",
+ "page": "index",
+ "titre": "Voyagez les mains libres.",
+ "role": "ouverture",
+ "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite le vrai mur de casiers d'Annecy, devant lequel quatre portes blanches XS, S, M, XL à leur vraie hauteur (40, 60, 70, 90 cm, pictogramme du bagage qui y entre) pivotent l'une après l'autre, respirent au repos et s'ouvrent davantage au défilement : l'information et l'effet ne font qu'un",
+ "animations": [
+  "ouverture-orchestrée",
+  "révélation-texte",
+  "parallaxe",
+  "bouton-magnétique"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:109-152",
+  "css": "assets/css/socle.css:263-265 ; assets/css/site.css:102-112,118-134,317-319,348-349,353-363,396,704",
+  "js": "assets/js/site.js:2,47-55,95-191,269-318,321-440,443-450,458-466,483 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/lockin-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/debut-m390.jpg",
+  "video": "medias/lockin-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "la respiration des portes passe par boucle() du socle (arrêtée hors écran et onglet caché), jamais par une boucle GSAP infinie",
+  "sur un téléphone court (568 px de haut) le premier écran débordait : surtitre et intro masqués sous une hauteur donnée (classes masque-ecran-bas, masque-ecran-tres-bas)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 834,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [],
+ "impact": "vivant"
+}

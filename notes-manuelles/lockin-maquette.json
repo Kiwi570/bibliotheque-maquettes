@@ -1,0 +1,939 @@
+{
+ "maquette": {
+  "metier": "consigne à bagages",
+  "client": "LOCKIN (Annecy Lockers) : consigne à bagages automatique en libre-service et boîtes à clés connectées, 10 adresses dans 8 villes (Annecy, Lyon, Paris, Lille, Nantes, Nancy, Amiens, Arcachon), 7 h-24 h, réservation en ligne",
+  "activite": [
+   "tourisme",
+   "commerce",
+   "services-b2b"
+  ],
+  "concept": [
+   "station",
+   "carte"
+  ],
+  "ambiance": [
+   "clair",
+   "énergique",
+   "industriel"
+  ],
+  "palette": {
+   "fond": "--fond",
+   "texte": "--texte",
+   "accent": "--accent",
+   "secondaire": "--blanc"
+  },
+  "polices": {
+   "titres": "Archivo",
+   "texte": "Figtree",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « Mains libres » : blanc des portes de casier, anthracite et jaune de la marque, Archivo large en capitales et Figtree ; lettres LOCKIN et pictogrammes tirés des vrais locaux, vraies photos des adresses en grand",
+   "ouverture : quatre portes de casier XS à XL à leur vraie hauteur (40 à 90 cm) qui pivotent devant le mur d'Annecy, respirent au repos et s'ouvrent plus au défilement ; l'intro écrit LOCKIN puis la valise du logo file vers la porte XL ; voile en deux battants de porte",
+   "outils qui répondent aux vraies questions : « Ça rentre ? » (bagages qui tombent dans le casier conseillé, prix qui roule), calculateur, fiches de villes qui se retournent avec filtres gardés dans l'adresse, réservation simulée en quatre étapes avec calendrier et billet",
+   "v2 : un modèle de page d'adresse pour 10 adresses (duo de photos, trajet depuis la gare qui se trace, casiers du lieu, mots géants des lieux à voir) et une page franchise ; une porte de casier s'ouvre en fin de chaque page"
+  ],
+  "reserves": [
+   "Safari non vérifié (ouverture, voile et menu iPhone) ; formules des boîtes à clés et règles des tarifs sans image ; aucun objet à attraper sur l'accueil (choix de sobriété) ; incohérences du site actuel listées dans le README (Nancy, prix de Lyon, horaires des boîtes à clés, Amiens)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "parallaxe",
+   "compteur",
+   "trace-svg",
+   "marquee",
+   "section-fixée",
+   "masque",
+   "révélation-image",
+   "reactif-vitesse",
+   "filtre-anime",
+   "apparition-au-défilement",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "calculateur",
+   "simulateur",
+   "filtres",
+   "galerie-cliquable",
+   "réservation-simulee",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "les quatre portes de casier XS à XL à leur vraie hauteur, qui s'ouvrent devant le mur LOCKIN",
+   "fil": "la porte de casier : intro vers la porte XL, voile en deux battants, porte « ? » de la FAQ, porte n° 24 en fin de page"
+  }
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur de l'intro sans rendu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro de moins de 3 s : LOCKIN s'écrit lettre à lettre, « IN » s'allume en jaune, un trait se tire, puis la valise du logo file vers la porte XL (ou l'objet d'ouverture de chaque page) et l'écran s'ouvre depuis elle ; entre les pages, voile en deux battants de porte (rideau) avec poignées et nom de la page",
+   "animations": [
+    "ouverture-orchestrée",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "intro, voile et menu non vérifiés sous Safari (WebKit indisponible pendant l'audit)"
+   ],
+   "sans_capture": true
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête clair : logo LOCKIN, liens des cinq pages sur ordinateur, bouton anthracite à texte jaune « Réserver » toujours visible et bouton Menu sur téléphone",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran anthracite : six pages en grandes capitales qui entrent en cascade, boutons Réserver et WhatsApp, horaires ; fonctionne aussi sans JavaScript par une ancre #menu",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "debut": {
+   "titre": "Voyagez les mains libres.",
+   "role": "ouverture",
+   "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite le vrai mur de casiers d'Annecy, devant lequel quatre portes blanches XS, S, M, XL à leur vraie hauteur (40, 60, 70, 90 cm, pictogramme du bagage qui y entre) pivotent l'une après l'autre, respirent au repos et s'ouvrent davantage au défilement : l'information et l'effet ne font qu'un",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "la respiration des portes passe par boucle() du socle (arrêtée hors écran et onglet caché), jamais par une boucle GSAP infinie",
+    "sur un téléphone court (568 px de haut) le premier écran débordait : surtitre et intro masqués sous une hauteur donnée (classes masque-ecran-bas, masque-ecran-tres-bas)"
+   ]
+  },
+  "ruban-villes": {
+   "titre": "",
+   "role": "decor",
+   "description": "Ruban anthracite de mots géants : les huit villes sur deux rangées qui glissent en sens contraire au défilement, la seconde en jaune, séparées par des points",
+   "animations": [
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "une espace entre chaque mot et chaque séparateur de la rangée : écrits collés, la page faisait 2 374 px de large sans JavaScript quand le socle repasse les rangées en white-space: normal"
+   ]
+  },
+  "visuellement-cache": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément masqué pour les lecteurs d'écran (texte du ruban des villes)"
+  },
+  "villes": {
+   "titre": "8 villes, 10 adresses, toutes près de la gare.",
+   "role": "carte",
+   "description": "Carte de France dessinée en SVG dont le contour se trace et les points des villes s'allument puis respirent (halos), à côté de la liste des huit villes : nombre d'adresses, gare à quelques minutes, prix de départ, chaque ligne menant à sa fiche",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "la carte reste décorative (aria-hidden, groupes sans lien) : des liens dans le SVG donnaient 16 liens morts, 15 éléments recouverts et des zones tactiles trop petites à l'audit ; les liens vont dans la liste HTML voisine"
+   ]
+  },
+  "ca-rentre": {
+   "titre": "Ça rentre ?",
+   "role": "outil-interactif",
+   "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les bagages tombent dans un casier dessiné qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur mécanique et le bouton réserve la bonne taille",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "calculateur",
+    "simulateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+   ]
+  },
+  "gestes": {
+   "titre": "Trois gestes, et vous êtes libre.",
+   "role": "étapes",
+   "description": "Trois gestes (scanner le QR code, choisir et payer, déposer et refermer) à côté d'un téléphone dessiné dont l'écran suit l'étape lue : QR code, choix de la taille et paiement, porte ouverte ; un toucher sur le téléphone rejoue la séquence",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "les vues de l'écran passent par visibility et scale, pas par opacity : axe-core lisait une vue en plein fondu et signalait un contraste insuffisant"
+   ]
+  },
+  "securite": {
+   "titre": "Vos bagages sous surveillance H24.",
+   "role": "chiffres",
+   "description": "Bloc anthracite sur la sécurité : photo des portes en acier en parallaxe, titre avec « H24 » en jaune et quatre chiffres (1 000 € de valeur par casier qui se comptent, vidéosurveillance H24, accès 7 h-24 h, 6 min de tolérance au retrait)",
+   "animations": [
+    "parallaxe",
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mains-libres": {
+   "titre": "Explorez la ville, pas ses trottoirs avec une valise.",
+   "role": "manifeste",
+   "description": "Image d'une voyageuse sans bagage qui part d'une fenêtre arrondie et s'ouvre jusqu'au plein écran pendant que la section reste fixée ; les mots « Mains libres » s'écartent de part et d'autre, puis la légende apparaît",
+   "animations": [
+    "section-fixée",
+    "masque",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cles": {
+   "titre": "Vos clés, remises même sans vous.",
+   "role": "offre",
+   "description": "Présentation des boîtes à clés : photo du mur KEY BOX révélée en rideau, trois formules dont les prix roulent, ligne pour les pros et lien vers la page",
+   "animations": [
+    "révélation-image",
+    "compteur",
+    "apparition-au-défilement",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "faq": {
+   "titre": "Avant de venir.",
+   "role": "faq",
+   "description": "Questions avant de venir en volets dépliables ; à gauche une petite porte de casier marquée « ? » qui s'entrouvre au défilement",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Déposez. Flânez. Reprenez.",
+   "role": "appel",
+   "description": "Appel final anthracite « Déposez. Flânez. Reprenez. » sur la vitrine LOCKIN de Paris qui se rapproche au défilement, boutons Réserver et Nos villes, statut ouvert",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied de page anthracite : grandes lettres LOCKIN, phrase de la marque, statut ouvert ou fermé calculé à l'heure de Paris, sommaire, WhatsApp, e-mail et réseaux, retour en haut",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce casier est vide.",
+   "role": "page-404",
+   "description": "404 « Ce casier est vide. » sur la photo d'un casier ouvert et vide qui se rapproche au défilement, avec retour à l'accueil et lien vers les villes",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-debut": {
+   "titre": "Vos clés, remises sans vous.",
+   "role": "ouverture",
+   "description": "Ouverture plein cadre sur la photo du mur KEY BOX qui se rapproche au défilement, avec un panneau anthracite : titre, phrase, bouton vers les formules et statut « Accès 24 h/24, 7 j/7 · dès 5 € »",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-pour-qui": {
+   "titre": "Pour qui ?",
+   "role": "services",
+   "description": "Quatre cartes blanches (hôtes Airbnb, conciergeries, propriétaires, pros de l'immobilier) en cascade, à côté de la photo d'une hôtesse qui remet une clé, en parallaxe",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-formules": {
+   "titre": "Trois formules, dépôts illimités.",
+   "role": "tarifs",
+   "description": "Trois formules et une offre pro en cartes sur fond jaune, la formule la plus choisie marquée d'un badge, prix qui roulent comme un compteur mécanique à l'arrivée",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "section seulement typographique : un visuel animé de plus la porterait"
+   ]
+  },
+  "boites-a-cles-etapes": {
+   "titre": "Quatre étapes à la borne.",
+   "role": "étapes",
+   "description": "Quatre étapes à la borne à côté d'une boîte à clés dessinée : son écran compose le code 4821 chiffre par chiffre, puis la petite porte n° 58 s'ouvre sur la clé",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-fonctions": {
+   "titre": "Tout se pilote depuis votre compte.",
+   "role": "services",
+   "description": "Fonctions du compte sur anthracite (code changé à distance, dépôts et retraits en direct, instructions partagées) et un e-mail d'instructions illustratif avec le code masqué",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-lieux": {
+   "titre": "Où trouver une boîte à clés.",
+   "role": "carte",
+   "description": "Liste des adresses équipées de boîtes à clés (ville, quartier, nombre de boîtes ou « bientôt ») menant aux fiches des villes, avec la photo de la borne révélée en rideau",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boites-a-cles-fin": {
+   "titre": "Vos voyageurs arrivent quand ils veulent.",
+   "role": "appel",
+   "description": "Appel final anthracite avec une porte de casier n° 24 dessinée à droite : elle pivote au défilement et découvre le logo LOCKIN au fond du casier ; même bloc en fin des pages tarifs, villes, franchise et adresses",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "consigne-amiens-debut": {
+   "titre": "Amiens, Cathédrale.",
+   "role": "ouverture",
+   "description": "Ouverture d'une page d'adresse (un modèle pour les 10) : « Amiens, Cathédrale. », adresse sélectionnable, boutons Réserver (prérempli) et Y aller, statut ouvert, gare à quelques minutes et prix de départ ; duo de photos, la ville en grand en parallaxe et le local en petit qui réagit à la vitesse du défilement",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe",
+    "reactif-vitesse",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un nom de ville long débordait à 320 px : titre en clamp(1.9rem, 9.2vw, 3rem) sur téléphone",
+    "chaque page d'adresse écrit son objet page en toutes lettres (export const page = {…}) : partage.mjs ne lit pas un objet rendu par une fonction et l'image de partage manquait"
+   ]
+  },
+  "consigne-amiens-acces": {
+   "titre": "Y aller à pied.",
+   "role": "carte",
+   "description": "Y aller à pied sur anthracite : repères en minutes (gare, centre) et itinéraire depuis la gare dont le trait se dessine au défilement d'une étape à l'autre jusqu'à la porte LOCKIN",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "consigne-amiens-casiers": {
+   "titre": "Les casiers de cette adresse.",
+   "role": "produits",
+   "description": "Les casiers de l'adresse : porte dessinée en petit par taille disponible, litres, contenu, prix à l'heure et à la journée, lien de réservation prérempli (ville et taille)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consigne-amiens-autour": {
+   "titre": "À voir autour, les mains libres.",
+   "role": "carte",
+   "description": "À voir autour : ruban de mots géants des lieux proches qui glisse au défilement, puis la même liste en clair et le lien vers les autres adresses",
+   "animations": [
+    "marquee",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consigne-amiens-fin": {
+   "titre": "Déposez. Flânez.",
+   "role": "appel",
+   "description": "Appel final de l'adresse avec la même porte de casier n° 24 dessinée à droite : elle pivote au défilement et découvre le logo LOCKIN au fond du casier que sur les boîtes à clés",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Une question ? On vous répond.",
+   "role": "contact",
+   "description": "Ouverture courte en trois cartes (support 7 j/7 de 7 h à 24 h, service commercial en semaine, e-mail général et siège d'Annecy), avec la photo de la vitrine d'Annecy le soir en parallaxe",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Écrivez-nous.",
+   "role": "contact",
+   "description": "Formulaire simulé sur fond jaune, sujet prérempli par l'adresse (?sujet=franchise, pro…), erreurs lues ; une enveloppe LOCKIN dont le rabat se ferme au défilement",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "franchise-debut": {
+   "titre": "Ouvrez un LOCKIN dans votre ville.",
+   "role": "ouverture",
+   "description": "Grand titre « Ouvrez un LOCKIN dans votre ville. » sur anthracite, bouton vers le formulaire prérempli, puis un large bandeau photo d'un local en parallaxe",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "franchise-concept": {
+   "titre": "Une bagagerie nouvelle, déjà rodée.",
+   "role": "offre",
+   "description": "Le concept de bagagerie automatisée en texte et quatre rendus de locaux qui entrent en cascade",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "franchise-apport": {
+   "titre": "Ce que vous n'avez pas à créer.",
+   "role": "services",
+   "description": "Ce que LOCKIN apporte au licencié en cinq points sur fond jaune, chacun avec un pictogramme au trait",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "franchise-histoire": {
+   "titre": "De la vieille ville d'Annecy à 8 villes.",
+   "role": "étapes",
+   "description": "L'histoire en frise sur anthracite, de mars 2023 dans la vieille ville d'Annecy à 8 villes aujourd'hui : un trait se trace et quatre dates apparaissent en cascade",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "franchise-fin": {
+   "titre": "On en parle ?",
+   "role": "appel",
+   "description": "Appel final anthracite avec la même porte de casier n° 24 dessinée à droite : elle pivote au défilement et découvre le logo LOCKIN au fond du casier que sur les boîtes à clés",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nos-villes-debut": {
+   "titre": "8 villes. 10 adresses. La gare à quelques minutes.",
+   "role": "ouverture",
+   "description": "Ouverture en index : à côté du titre, les huit villes en grande liste qui entre en cascade, chacune avec son nombre d'adresses et son prix de départ, menant à sa fiche",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nos-villes-adresses": {
+   "titre": "Toutes les adresses.",
+   "role": "services",
+   "description": "Les 10 adresses en fiches qui se retournent (photo de la ville, puis photo du local) : tailles disponibles, nombre de casiers, boîtes à clés, lien vers la page de l'adresse et réservation préremplie ; filtres « petits bagages » et « boîtes à clés » gardés dans l'adresse (?filtre=)",
+   "animations": [
+    "filtre-anime",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nos-villes-partout": {
+   "titre": "Partout, le même casier.",
+   "role": "carte",
+   "description": "Même carte de France que l'accueil, sur anthracite : contour qui se trace, points qui s'allument ; citation, nouvelles villes et lien vers la franchise",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nos-villes-fin": {
+   "titre": "Déposez. Reprenez.",
+   "role": "appel",
+   "description": "Appel final anthracite avec la même porte de casier n° 24 dessinée à droite : elle pivote au défilement et découvre le logo LOCKIN au fond du casier que sur les boîtes à clés",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver-debut": {
+   "titre": "Réservez votre casier.",
+   "role": "outil-interactif",
+   "description": "Réservation simulée, l'outil d'abord : quatre étapes (adresse, date dans un calendrier, casier et nombre, coordonnées) avec erreurs lues, récapitulatif collé qui suit et calcule le total, puis billet de confirmation avec QR code ; préremplie par l'adresse (?ville=lille&taille=M&nombre=2)",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee",
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "le calendrier se met à jour en place : le reconstruire à chaque clic changeait la hauteur de la page et faisait échouer le parcours de l'audit",
+    "les pastilles de taille restent de vrais boutons radio visibles (pas de font-size: 0) et le premier écran garde un bouton d'action"
+   ]
+  },
+  "reserver-bon-a-savoir": {
+   "titre": "Bon à savoir.",
+   "role": "faq",
+   "description": "Trois cartes pratiques (le jour J, paiement, annulation) avec un QR code dessiné en tête",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tailles-et-tarifs-debut": {
+   "titre": "Dès 1,50 €",
+   "role": "ouverture",
+   "description": "Ouverture sur un prix géant « Dès 1,50 € » qui roule à l'arrivée comme un compteur, photo des casiers en parallaxe, bouton vers le calculateur",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tailles-et-tarifs-tailles": {
+   "titre": "Quatre portes, quatre hauteurs.",
+   "role": "produits",
+   "description": "Les quatre tailles en fiches : porte de casier dessinée à l'échelle, dimensions et litres, ce qui y entre, prix à l'heure, à la journée et jour en plus, villes où elle existe, lien pour réserver cette taille",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tailles-et-tarifs-prix": {
+   "titre": "Votre prix, en direct.",
+   "role": "calculateur",
+   "description": "Calculateur sur fond jaune : taille XS à XL, heure ou journée, durée ; le total géant roule, le détail du calcul s'écrit et le bouton réserve avec la taille choisie ; note sur le tarif XL de Lyon",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+   ]
+  },
+  "tailles-et-tarifs-deposer": {
+   "titre": "Ce qui va dans un casier.",
+   "role": "offre",
+   "description": "Ce qu'on peut déposer ou non en deux cartes, rappel de garder ses objets de valeur, photo d'un casier ouvert révélée en rideau",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tailles-et-tarifs-regles": {
+   "titre": "Les règles, sans petites lignes.",
+   "role": "étapes",
+   "description": "Règles en frise sur anthracite : un trait se trace d'un bout à l'autre et les règles (à l'heure de 1 à 5 h, 6 minutes de tolérance, heure entamée, jusqu'à 5 jours) apparaissent en cascade, puis l'annulation",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "section seulement typographique : un visuel animé de plus la porterait"
+   ]
+  },
+  "tailles-et-tarifs-paiement": {
+   "titre": "Payer, en une seconde.",
+   "role": "tarifs",
+   "description": "Payer à la borne (carte, sans contact, Apple Pay) ou en ligne par Stripe, photo d'un casier XL qui se rapproche au défilement, bouton Réserver",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tailles-et-tarifs-fin": {
+   "titre": "Déposez. Flânez.",
+   "role": "appel",
+   "description": "Appel final anthracite avec la même porte de casier n° 24 dessinée à droite : elle pivote au défilement et découvre le logo LOCKIN au fond du casier que sur les boîtes à clés",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

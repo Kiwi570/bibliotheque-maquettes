@@ -1,0 +1,47 @@
+{
+ "id": "lockin-maquette/reserver-debut",
+ "maquette": "lockin-maquette",
+ "page": "reserver",
+ "titre": "Réservez votre casier.",
+ "role": "outil-interactif",
+ "description": "Réservation simulée, l'outil d'abord : quatre étapes (adresse, date dans un calendrier, casier et nombre, coordonnées) avec erreurs lues, récapitulatif collé qui suit et calcule le total, puis billet de confirmation avec QR code ; préremplie par l'adresse (?ville=lille&taille=M&nombre=2)",
+ "animations": [
+  "révélation-texte",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "réservation-simulee",
+  "formulaire-par-étapes"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "reserver.html:109-188",
+  "css": "assets/css/socle.css:39-42,120,270-273,280-287 ; assets/css/site.css:36-40,108-109,172-175,310,334,349,372-379,456,542-573,578-605,638,655-657,661-664,676,688-700,704,710,717,733",
+  "js": "assets/js/site.js:4,96-191,269-301,320-440,443-450,458-466 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5-6,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:3,8,12-32 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/lockin-maquette/reserver-debut-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/reserver-debut-m390.jpg",
+  "video": "medias/lockin-maquette/reserver-debut-p720.mp4"
+ },
+ "pieges": [
+  "le calendrier se met à jour en place : le reconstruire à chaque clic changeait la hauteur de la page et faisait échouer le parcours de l'audit",
+  "les pastilles de taille restent de vrais boutons radio visibles (pas de font-size: 0) et le premier écran garde un bouton d'action"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1307,
+  "hauteur_m390": 1728,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [],
+ "impact": "vivant"
+}

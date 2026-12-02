@@ -1,0 +1,47 @@
+{
+ "id": "lockin-maquette/ca-rentre",
+ "maquette": "lockin-maquette",
+ "page": "index",
+ "titre": "Ça rentre ?",
+ "role": "outil-interactif",
+ "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les bagages tombent dans un casier dessiné qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur mécanique et le bouton réserve la bonne taille",
+ "animations": [
+  "compteur",
+  "apparition-au-défilement",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "calculateur",
+  "simulateur"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:241-302",
+  "css": "assets/css/site.css:38,44,52-53,58,166-199,323-324,727",
+  "js": "assets/js/site.js:95-191,269-301,321-440,458-466"
+ },
+ "medias": {
+  "capture": "medias/lockin-maquette/ca-rentre-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/ca-rentre-m390.jpg",
+  "video": "medias/lockin-maquette/ca-rentre-p720.mp4"
+ },
+ "pieges": [
+  "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1014,
+  "hauteur_m390": 1281,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [],
+ "impact": "vivant"
+}

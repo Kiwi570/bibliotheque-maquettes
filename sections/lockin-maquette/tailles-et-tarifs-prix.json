@@ -1,0 +1,47 @@
+{
+ "id": "lockin-maquette/tailles-et-tarifs-prix",
+ "maquette": "lockin-maquette",
+ "page": "tailles-et-tarifs",
+ "titre": "Votre prix, en direct.",
+ "role": "calculateur",
+ "description": "Calculateur sur fond jaune : taille XS à XL, heure ou journée, durée ; le total géant roule, le détail du calcul s'écrit et le bouton réserve avec la taille choisie ; note sur le tarif XL de Lyon",
+ "animations": [
+  "compteur",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "calculateur"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "tailles-et-tarifs.html:205-225",
+  "css": "assets/css/site.css:38-40,44,52-53,58,172-179,197,408-416,638,725-727",
+  "js": "assets/js/site.js:96-191,269-301,321-440 ; assets/js/socle/defilement.js:34-42"
+ },
+ "medias": {
+  "capture": "medias/lockin-maquette/tailles-et-tarifs-prix-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/tailles-et-tarifs-prix-m390.jpg",
+  "video": "medias/lockin-maquette/tailles-et-tarifs-prix-p720.mp4"
+ },
+ "pieges": [
+  "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+ ],
+ "mesures": {
+  "hauteur_p1440": 732,
+  "hauteur_m390": 840,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "typo-geante"
+ ],
+ "impact": "vivant"
+}
