@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ballon à gonfler · module</title>
+<link rel="stylesheet" href="../../socle/socle.css?v=1">
+<link rel="stylesheet" href="module.css?v=1">
+<style>
+  /* Identité de démonstration : seul endroit où la palette et les polices sont fixées. */
+  :root { --couleur-fond: #2b221e; --couleur-texte: #f3eee7; --couleur-accent: #e8553f; --couleur-secondaire: #bcae9f; --couleur-sur-accent: #141010;
+    --police-titres: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; --rayon: 4px; }
+  body { background: #141010; color: var(--couleur-texte); }
+  .demo-section { background: var(--couleur-fond); overflow: clip; padding-block: clamp(72px, 9vw, 120px); }
+  .demo-grille { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+  .demo-grille h2 { font-family: var(--police-titres); font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1; text-transform: uppercase; margin: 0 0 .4em; }
+  .demo-image { aspect-ratio: 4 / 3; border-radius: var(--rayon); background: radial-gradient(circle at 35% 40%, #d98a3a, #5a2a14 70%); }
+  .demo-bloc { min-height: 80vh; display: grid; align-content: center; gap: 1rem; padding-block: 12vh; }
+  .demo-bloc h2 { font-size: clamp(2rem, 5vw, 3.6rem); }
+  @media (max-width: 760px) { .demo-grille { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header class="socle-entete" data-entete><span>Démonstration</span></header>
+<main>
+  <section class="demo-bloc socle-cadre">
+    <p class="socle-surtitre">Section précédente</p>
+    <h2>Défilez : le ballon monte quand sa section arrive</h2>
+  </section>
+  <section class="demo-section" id="ballon">
+    <div class="socle-cadre demo-grille">
+      <div>
+        <p class="socle-surtitre">Jeune public</p>
+        <h2>Un ballon gonflé à bloc</h2>
+        <p>Appuyez sur le ballon et gardez le doigt dessus : il se gonfle, tremble, puis éclate et repousse.</p>
+      </div>
+      <div class="bag" data-module="ballon-a-gonfler">
+        <button type="button" class="bag__bouton" aria-label="Gonfler le ballon" aria-describedby="bag-aide"></button>
+        <p class="bag__aide" id="bag-aide">Maintenez appuyé pour le gonfler<span class="socle-sr"> (au clavier : Entrée, plusieurs fois)</span></p>
+      </div>
+      <div class="demo-image" role="img" aria-label="Image de démonstration"></div>
+    </div>
+  </section>
+  <section class="demo-bloc socle-cadre" id="suite">
+    <p class="socle-surtitre">Section suivante</p>
+    <h2>Un dernier bloc pour tester le défilement</h2>
+    <p>Un défilement rapide fait balancer le ballon au bout de sa ficelle.</p>
+  </section>
+</main>
+<script type="module">
+  import { init } from './module.js?v=1';
+  // Options : init(el, { max: 1.8, vitesse: .55, degonfle: .4, cran: .2, montee: 110, balancement: 10, pop: 'Pop' })
+  window.__bag = await init(document.querySelector('.bag'));
+</script>
+</body>
+</html>

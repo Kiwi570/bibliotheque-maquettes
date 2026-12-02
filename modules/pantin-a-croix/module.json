@@ -1,0 +1,67 @@
+{
+ "nom": "pantin-a-croix",
+ "titre": "Objet (logo, titre, photo) suspendu par deux fils à une croix de marionnettiste en bois : la croix tangue seule, suit la souris, et l’objet suit en pendule ; un clic le fait sauter",
+ "role": "ouverture",
+ "animations": [
+  "ouverture-orchestrée",
+  "reactif-vitesse"
+ ],
+ "interactions": [
+  "jeu"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "provenance": "projet",
+ "origine": [
+  "panoptikum-maquette/debut"
+ ],
+ "convient_a": [
+  "spectacle",
+  "culture",
+  "artisanat",
+  "formation",
+  "association",
+  "commerce",
+  "média"
+ ],
+ "ambiances": [
+  "sombre",
+  "ludique",
+  "artisanal",
+  "chaleureux",
+  "nocturne"
+ ],
+ "telephone": "adapté",
+ "options": {
+  "suivi": "part du déplacement de la souris reprise par la croix, .16",
+  "gauche": "course maximale de la croix vers la gauche en pixels, 60 (bornée par la marge de l’écran)",
+  "droite": "course maximale vers la droite, 120",
+  "angle": "inclinaison maximale de l’objet sur ordinateur en degrés, 8",
+  "angleTelephone": "inclinaison maximale sur téléphone, 2.5 (un logo large qui penche plus sort de l’écran)",
+  "repos": "tangage de la croix au repos en pixels sur ordinateur, 16",
+  "reposTelephone": "tangage au repos sur téléphone, 6",
+  "zone": "élément où la souris mène la croix ; la section parente par défaut",
+  "variables CSS": "--pac-w (largeur de l’objet, la croix et les fils s’y règlent), --pac-fil (hauteur entre la croix et l’objet), --pac-bois (couleur du bois), --pac-fil-couleur"
+ },
+ "images": [
+  {
+   "role": "objet suspendu (logo détouré, de préférence large et peu haut)",
+   "selecteur": ".pac__objet img",
+   "nombre": "0 ou 1",
+   "ratio": "libre ; le module a été réglé sur un logo de 10:1",
+   "largeur": 1000,
+   "zone_calme": "sans objet : fond transparent (WebP ou SVG), aucun texte posé dessus"
+  }
+ ],
+ "poids_ko": 9,
+ "tests": {
+  "formats": "ok",
+  "sans-webgl": "n/a",
+  "console": "0 erreur",
+  "cls": 0,
+  "scenario": "ok",
+  "texte-12px": "ok",
+  "cibles-44px": "ok"
+ }
+}

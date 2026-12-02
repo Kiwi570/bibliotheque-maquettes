@@ -1,0 +1,838 @@
+{
+ "maquette": {
+  "client": "compagnie bruxelloise de marionnettes et de théâtre d'objet, spectacles adultes et jeune public, en tournée",
+  "activite": [
+   "spectacle",
+   "culture"
+  ],
+  "concept": [
+   "scène",
+   "jeu"
+  ],
+  "ambiance": [
+   "sombre",
+   "nocturne",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "--fond",
+   "texte": "--texte",
+   "accent": "--rouge",
+   "secondaire": "--charbon"
+  },
+  "polices": {
+   "titres": "Bricolage Grotesque",
+   "texte": "Instrument Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "pantin à croix à l'ouverture : la croix de bois tangue, suit la souris, le logo suit en pendule et saute au clic",
+   "tout pend à des fils : titres, cartes, étiquettes et photos se balancent selon la vitesse du défilement et penchent vers la souris",
+   "répertoire suspendu à une perche de bois qui glisse à l'horizontale pendant le défilement",
+   "ballon de Mr Fragile à gonfler en appui long, qui éclate en « Pop » et repousse",
+   "fiches spectacles dans l'ordre d'un programmateur : teaser à côté de Programmer, bande « En pratique », dates repliées",
+   "tournée repliée par année et carte d'Europe qui s'allume dans l'ordre des dates et donne les dates d'une ville"
+  ],
+  "reserves": [
+   "accueil long sur téléphone (11,4 écrans)",
+   "mentions légales et fiches techniques à compléter par la compagnie",
+   "Safari non vérifié"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "galerie-horizontale",
+   "section-fixée",
+   "parallaxe",
+   "compteur",
+   "marquee",
+   "révélation-image",
+   "curseur-personnalisé",
+   "bouton-magnétique",
+   "transition-de-page",
+   "reactif-vitesse",
+   "fil-conducteur",
+   "trace-svg"
+  ],
+  "interactions": [
+   "jeu",
+   "filtres",
+   "carte-interactive",
+   "lecteur-vidéo"
+  ],
+  "change_depuis_audit": "v2 issue d'un audit UX : pantin à croix et ballon à gonfler, fils lisibles attirés par la souris, accueil resserré (11,5 à 9,3 écrans), fiches réordonnées, tournée repliée, palette charbon chaud et moins de rouge",
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "la croix de marionnettiste qui mène le logo ; le ballon à gonfler",
+   "fil": "les fils : tout ce qui compte pend et se balance"
+  },
+  "metier": "compagnie de marionnettes"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur de l'intro sans rendu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "ouverture",
+   "description": "Intro : une poursuite de lumière s'allume, le logo descend au bout de deux fils et rebondit, puis glisse jusqu'au logo de la page ; entre les pages, voile en rideau de théâtre",
+   "animations": [
+    "ouverture-orchestrée",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête : logo, cinq liens, bouton Programmer ; se cache au défilement vers le bas",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran du téléphone, sur fond noir, liens en grandes capitales",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Des marionnettes grinçantes et poétiques",
+   "role": "ouverture",
+   "description": "Photo de SALZA plein écran qui respire ; le logo pend par deux fils à une croix de bois : elle tangue seule, suit la souris, le logo suit en pendule, saute au clic et salue après l'intro ; titre en trois lignes avec « grinçantes » souligné d'un trait dessiné, preuve « 6 éditions du Festival mondial de Charleville »",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "parallaxe",
+    "trace-svg",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": "pantin-a-croix",
+   "pieges": [
+    "sur téléphone, plus de 2,5 degrés d'inclinaison faisaient sortir le logo de l'écran",
+    "un mot souligné dans un span inline-block est mesuré seul par l'audit de contraste, sur la zone la plus claire de la photo : renforcer le dégradé sous tout le titre",
+    "sur un ordinateur bas (1000 × 560), croix et fils poussaient le bouton sous l'écran : pantin compact et paragraphe masqué sous 640 px de haut",
+    "le salut après l'intro se lance en delayedCall, hors de la ligne de temps de l'intro"
+   ]
+  },
+  "repertoire": {
+   "titre": "Le répertoire",
+   "role": "galerie",
+   "description": "Le répertoire : neuf cartes suspendues par des fils à une perche de bois, qui glissent à l'horizontale pendant le défilement (glisser au doigt sur téléphone) ; les cartes se balancent selon la vitesse et penchent vers la souris",
+   "animations": [
+    "galerie-horizontale",
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "rangée non épinglée : au clavier, la carte reçue doit rester visible en hauteur ; la piste est décalée par la propriété translate le temps du clavier"
+   ]
+  },
+  "salza": {
+   "titre": "SALZA, une rêverie inquiétante, drôle et universelle",
+   "role": "galerie",
+   "description": "SALZA en plein écran : la photo s'ouvre d'un cadre arrondi au plein écran pendant que « Au bout » et « des fils » s'écartent, puis la légende et le bouton apparaissent",
+   "animations": [
+    "section-fixée",
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mr-fragile": {
+   "titre": "Mr Fragile, un ballon gonflé à bloc",
+   "role": "outil-interactif",
+   "description": "Mr Fragile : texte, ballon rouge à gonfler en appui long (il tremble, éclate en « Pop », repousse ; au clavier, une touche par cran) et photo du décor ; le ballon monte quand la section arrive",
+   "animations": [
+    "reactif-vitesse",
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": "ballon-a-gonfler",
+   "pieges": [
+    "la montée au défilement doit porter sur le ballon seul : appliquée au bloc, elle faisait couper l'aide par la section"
+   ]
+  },
+  "presse": {
+   "titre": "Ils en ont dit",
+   "role": "témoignages",
+   "description": "Presse sur papier crème : deux citations égales, chacune avec une image du spectacle, étoiles et source liée à la fiche",
+   "animations": [
+    "apparition-au-défilement",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mots": {
+   "titre": "Le ton de la compagnie",
+   "role": "decor",
+   "description": "Ruban de mots géants (« Grotesque · Décalé · Grinçant · Poétique ») qui défile selon le défilement",
+   "animations": [
+    "marquee",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "demarche": {
+   "titre": "La marionnette comme genre théâtral, pas comme accessoire.",
+   "role": "manifeste",
+   "description": "La démarche : titre, chapô, deux points (adultes, jeune public) et tête de marionnette jaune en parallaxe",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tournee": {
+   "titre": "Ils ont joué là",
+   "role": "carte",
+   "description": "Ils ont joué là : compteurs (dates, villes, pays), année qui défile et carte d'Europe dessinée dont les lieux s'allument dans l'ordre des dates ; au survol ou au toucher, une bulle donne la ville, le nombre de dates et les années",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Une scène, une salle, un festival ?",
+   "role": "appel",
+   "description": "Appel aux programmateurs : couronne de The King en zoom, numéro de téléphone et bouton ; la carte du stage pend sous le bouton au bout de deux fils",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Diffusion",
+   "role": "pied-de-page",
+   "description": "Pied de page : marque, diffusion, adresse, sommaire, réseaux, mentions",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ici, plus personne au bout des fils",
+   "role": "page-404",
+   "description": "404 : « Ici, plus personne au bout des fils », image générée d'un pantin abandonné, retour au répertoire",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-debut": {
+   "titre": "La compagnie",
+   "role": "ouverture",
+   "description": "Ouverture de la compagnie : grand titre et bandeau photo d'un spectacle, objet d'arrivée de l'intro",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-demarche": {
+   "titre": "Une démarche",
+   "role": "manifeste",
+   "description": "Démarche détaillée en deux colonnes, adultes et jeune public",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-jean-michel-distexhe": {
+   "titre": "Jean-Michel Distexhe",
+   "role": "équipe",
+   "description": "Le fondateur sur papier crème : portrait de The King, parcours en paragraphes",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-complices": {
+   "titre": "Les complices",
+   "role": "équipe",
+   "description": "Mur des complices : 25 noms tirés des distributions, en rouge ceux de plusieurs créations, avec une légende",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-collaborations": {
+   "titre": "Collaborations",
+   "role": "preuves",
+   "description": "Collaborations et coproductions : cartes suspendues à des fils immobiles",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "compagnie-appel": {
+   "titre": "Travailler ensemble ?",
+   "role": "appel",
+   "description": "Appel « Travailler ensemble ? » avec photo de troupe et bouton",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Programmer un spectacle",
+   "role": "ouverture",
+   "description": "Contact : numéro géant cliquable et dessin du cri suspendu",
+   "animations": [
+    "révélation-texte",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-programmer": {
+   "titre": "Votre demande",
+   "role": "contact",
+   "description": "Formulaire de programmation sur papier : spectacle choisi d'avance depuis la fiche, type de demande (date, dossier), coordonnées",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-lieu": {
+   "titre": "La compagnie",
+   "role": "carte",
+   "description": "Adresse de la compagnie et carte de Belgique dont le tracé se dessine",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-debut": {
+   "titre": "Le répertoire",
+   "role": "ouverture",
+   "description": "Ouverture du répertoire : titre suspendu à des fils, chapô",
+   "animations": [
+    "révélation-texte",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-repertoire": {
+   "titre": "SALZA",
+   "role": "produits",
+   "description": "Grille des neuf spectacles suspendus, filtres par public (tous, jeune public, tout public, adultes et lycéens) avec compteur",
+   "animations": [
+    "apparition-au-défilement",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-tournee": {
+   "titre": "La tournée, année par année",
+   "role": "agenda",
+   "description": "La tournée année par année : carte qui s'allume et donne les dates d'une ville, puis années repliées (la plus récente ouverte) avec nombre de dates et villes",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-appel": {
+   "titre": "Un spectacle vous fait de l'œil ?",
+   "role": "appel",
+   "description": "Appel « Un spectacle vous fait de l'œil ? » sur photo de Blauwkus",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-debut": {
+   "titre": "Blauwkus",
+   "role": "ouverture",
+   "description": "Ouverture de fiche (modèle des huit) : titre géant suspendu, genre, public et durée, Programmer et Voir le teaser, photo en parallaxe ; sur téléphone, photo plus grande que le titre chevauche",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "sur téléphone, la hauteur de la photo dépend du nombre de lignes du titre pour garder Programmer au-dessus de la barre du bas"
+   ]
+  },
+  "spectacles-blauwkus-spectacle": {
+   "titre": "Le spectacle",
+   "role": "manifeste",
+   "description": "Le spectacle : accroche en grand, résumé en colonnes",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-pratique": {
+   "titre": "En pratique",
+   "role": "offre",
+   "description": "Bande « En pratique » sur charbon : public, durée, repères techniques, documents sur demande et bouton dossier, vignette du teaser",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-images": {
+   "titre": "En images",
+   "role": "galerie",
+   "description": "Mosaïque des photos du spectacle, alternance rideau et parallaxe",
+   "animations": [
+    "révélation-image",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-equipe": {
+   "titre": "Distribution et équipe",
+   "role": "équipe",
+   "description": "Distribution et équipe sur papier : rôles et noms, production, soutiens",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-dates": {
+   "titre": "Dates jouées",
+   "role": "agenda",
+   "description": "Dates jouées : les quatre dernières, les autres repliées sous un bouton rond",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-blauwkus-suivant": {
+   "titre": "Spectacle suivant",
+   "role": "appel",
+   "description": "Spectacle suivant : photo plein cadre en zoom et titre géant",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-hamlet-froid-pratique": {
+   "titre": "En pratique",
+   "role": "offre",
+   "description": "« En pratique » avec la fiche technique détaillée et le teaser (même modèle)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-hamlet-froid-presse": {
+   "titre": "Dans la presse",
+   "role": "témoignages",
+   "description": "Citations de presse de Hamlet Froid en grandes lettres condensées, source sous chacune, qui glissent légèrement selon la vitesse du défilement",
+   "animations": [
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-the-king-pratique": {
+   "titre": "En pratique",
+   "role": "offre",
+   "description": "« En pratique » de The King (même modèle)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-the-king-presse": {
+   "titre": "Dans la presse",
+   "role": "témoignages",
+   "description": "Citation de presse de The King en grandes lettres condensées, trois étoiles rouges et source, qui glisse légèrement selon la vitesse du défilement",
+   "animations": [
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-debut": {
+   "titre": "L'Acteur et laMarionnette",
+   "role": "ouverture",
+   "description": "Stage L'Acteur et la Marionnette : titre avec « Marionnette » souligné d'un trait dessiné, photo encadrée suspendue à deux fils",
+   "animations": [
+    "révélation-texte",
+    "trace-svg",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-pour-qui": {
+   "titre": "Pour qui",
+   "role": "services",
+   "description": "Pour qui : comédiens, pédagogues, fabricants",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-axes": {
+   "titre": "Ce qu'on travaille",
+   "role": "méthode",
+   "description": "Ce qu'on travaille : étiquettes suspendues qui se balancent",
+   "animations": [
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-methode": {
+   "titre": "La méthode",
+   "role": "étapes",
+   "description": "La méthode en étapes et citation",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-intervenant": {
+   "titre": "L'intervenant",
+   "role": "équipe",
+   "description": "L'intervenant sur papier crème",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-prevenu": {
+   "titre": "Être prévenu du prochain stage",
+   "role": "contact",
+   "description": "Formulaire « Être prévenu du prochain stage »",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

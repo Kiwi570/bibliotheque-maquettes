@@ -1,0 +1,29 @@
+/* Pantin à croix. Identité par variables : --couleur-texte (fils), --couleur-fond et --couleur-secondaire (bois).
+   --pac-w : largeur de l'objet (la croix et les fils s'y règlent) ; --pac-fil : hauteur entre la croix et l'objet. */
+.pac {
+  --pac-w: clamp(240px, 38vw, 560px);
+  --pac-fil: clamp(84px, 14vh, 150px);
+  --pac-bois: color-mix(in srgb, sienna 62%, var(--couleur-secondaire, sienna));
+  --pac-fil-couleur: color-mix(in srgb, var(--couleur-texte, currentColor) 82%, transparent);
+  position: relative;
+  width: var(--pac-w);
+  padding-top: var(--pac-fil);
+}
+.pac__croix { position: absolute; top: 0; left: 12.22%; z-index: 2; width: 75.56%; height: auto; overflow: visible; transform-origin: 50% 50%; filter: drop-shadow(0 8px 12px color-mix(in srgb, black 45%, transparent)); }
+.pac__bois-1 { stop-color: color-mix(in srgb, var(--pac-bois) 70%, white); }
+.pac__bois-2 { stop-color: var(--pac-bois); }
+.pac__bois-3 { stop-color: color-mix(in srgb, var(--pac-bois) 55%, black); }
+.pac__anneau { fill: none; stroke: color-mix(in srgb, var(--pac-bois) 35%, white); stroke-width: 2; }
+.pac__reflet { fill: white; opacity: .18; }
+.pac__fil { position: absolute; z-index: 1; left: 16%; top: calc(var(--pac-w) * .0586); width: 1.5px; height: calc(var(--pac-fil) - var(--pac-w) * .0586 + 6px); margin-left: -.75px; background: var(--pac-fil-couleur); transform-origin: 50% 0; pointer-events: none; }
+.pac__fil--d { left: 84%; }
+.pac__objet { position: relative; width: 100%; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pac__objet img, .pac__objet svg { display: block; width: 100%; height: auto; -webkit-user-drag: none; user-select: none; }
+.pac__aide { position: absolute; top: 0; left: calc(87.8% + 18px); margin: 0; white-space: nowrap; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; opacity: .78; transition: opacity .6s linear; pointer-events: none; }
+.pac__aide::before { content: "\2190"; margin-right: .55em; }
+.pac[data-etat="mene"] .pac__aide { opacity: 0; }
+@media not ((hover: hover) and (pointer: fine)) { .pac__aide { display: none; } }
+@media (max-width: 1100px) { .pac__aide { display: none; } }
+@media (max-width: 760px) { .pac { --pac-w: min(76vw, 340px); --pac-fil: clamp(52px, 8svh, 88px); } }
+@media (max-height: 640px) and (min-width: 761px) { .pac { --pac-w: clamp(220px, 28vw, 380px); --pac-fil: 46px; } }
+@media (max-height: 500px) { .pac { --pac-w: min(36vw, 300px); --pac-fil: 34px; } }

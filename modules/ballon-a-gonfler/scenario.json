@@ -1,0 +1,80 @@
+{
+ "etapes": [
+  {
+   "defiler": "#ballon"
+  },
+  {
+   "attendre": 1400
+  },
+  {
+   "verifier": ".bag.est-actif"
+  },
+  {
+   "glisser": [
+    ".bag__bouton",
+    [
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.27
+     ],
+     [
+      0.5,
+      0.25
+     ]
+    ],
+    2200
+   ]
+  },
+  {
+   "attendre": 2000
+  },
+  {
+   "verifier": ".bag[data-etat=\"repos\"]"
+  },
+  {
+   "cliquer": ".bag__bouton"
+  },
+  {
+   "verifier": ".bag__bouton:focus"
+  },
+  {
+   "touche": "Enter"
+  },
+  {
+   "verifier": ".bag[data-etat=\"gonfle\"]"
+  },
+  {
+   "touche": "Enter"
+  },
+  {
+   "touche": "Enter"
+  },
+  {
+   "touche": "Enter"
+  },
+  {
+   "verifier": ".bag[data-etat=\"eclate\"]"
+  },
+  {
+   "attendre": 2200
+  }
+ ],
+ "pause": 450,
+ "video": "scenario",
+ "capture": {
+  "attendre": 1200,
+  "etapes": [
+   {
+    "defiler": "#ballon"
+   },
+   {
+    "attendre": 1200
+   }
+  ],
+  "apres": 300
+ }
+}

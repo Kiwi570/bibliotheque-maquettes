@@ -1,0 +1,25 @@
+/* Ballon à gonfler. Identité par variables : --couleur-accent (le ballon), --couleur-texte (ficelle, aide), --police-titres (« Pop »).
+   --bag-w : largeur du ballon ; --bag-place : place au-dessus pour le ballon gonflé (il grandit vers le haut). */
+.bag {
+  --bag-w: clamp(112px, 11vw, 160px);
+  --bag-place: clamp(70px, 9vw, 120px);
+  --bag-couleur: var(--couleur-accent, crimson);
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding-top: var(--bag-place);
+}
+.bag__bouton { position: relative; display: block; width: var(--bag-w); padding: 0; border: 0; background: none; color: inherit; cursor: pointer; touch-action: none; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+.bag__bouton:focus-visible { outline: 3px solid var(--couleur-texte, currentColor); outline-offset: 6px; border-radius: 12px; }
+.bag__svg { display: block; width: 100%; height: auto; overflow: visible; transform-origin: 50% 100%; filter: drop-shadow(0 18px 30px color-mix(in srgb, black 40%, transparent)); }
+.bag__corps { transform-box: fill-box; transform-origin: 50% 100%; }
+.bag__c1 { stop-color: color-mix(in srgb, var(--bag-couleur) 62%, white); }
+.bag__c2 { stop-color: var(--bag-couleur); }
+.bag__c3 { stop-color: color-mix(in srgb, var(--bag-couleur) 55%, black); }
+.bag__noeud { fill: color-mix(in srgb, var(--bag-couleur) 75%, black); }
+.bag__brillant { fill: white; opacity: .35; }
+.bag__ficelle { fill: none; stroke: color-mix(in srgb, var(--couleur-texte, currentColor) 60%, transparent); stroke-width: 1.6; }
+.bag__eclats path { fill: none; stroke: color-mix(in srgb, var(--bag-couleur) 80%, white); stroke-width: 5; stroke-linecap: round; }
+.bag__pop { position: absolute; left: 50%; top: 18%; translate: -50% 0; font-family: var(--police-titres, inherit); font-weight: 800; text-transform: uppercase; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1; color: var(--bag-couleur); opacity: 0; pointer-events: none; }
+.bag__aide { margin: 0; max-width: 13em; text-align: center; font-size: .9rem; line-height: 1.35; opacity: .8; }
+@media (max-width: 760px) { .bag { --bag-w: 104px; --bag-place: 64px; } }

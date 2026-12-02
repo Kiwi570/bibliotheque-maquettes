@@ -1,0 +1,58 @@
+{
+ "nom": "ballon-a-gonfler",
+ "titre": "Ballon-bouton : maintenu appuyé, il se gonfle et tremble, éclate au maximum (« Pop », éclats, ficelle qui tombe) puis repousse ; au clavier il se gonfle d’un cran par touche",
+ "role": "outil-interactif",
+ "animations": [
+  "reactif-vitesse",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "jeu"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "provenance": "projet",
+ "origine": [
+  "panoptikum-maquette/mr-fragile"
+ ],
+ "convient_a": [
+  "spectacle",
+  "culture",
+  "association",
+  "formation",
+  "restauration",
+  "commerce",
+  "tourisme"
+ ],
+ "ambiances": [
+  "ludique",
+  "chaleureux",
+  "sombre",
+  "clair",
+  "énergique"
+ ],
+ "telephone": "adapté",
+ "options": {
+  "max": "taille à laquelle le ballon éclate (1 = repos), 1.8",
+  "vitesse": "vitesse de gonflage à l’appui, .55 par seconde (le gonflage accélère avec la taille)",
+  "degonfle": "vitesse de dégonflage une fois relâché, .4 par seconde",
+  "cran": "gonflage par touche Entrée ou espace, .2 (le ballon attend 1,2 s la touche suivante avant de se dégonfler)",
+  "montee": "montée du bouton quand sa section arrive, en pixels, 110 (0 : aucune)",
+  "balancement": "balancement maximal au défilement rapide, en degrés, 10",
+  "pop": "texte affiché à l’éclatement, « Pop »",
+  "variables CSS": "--bag-w (largeur du ballon), --bag-place (place au-dessus pour le ballon gonflé), --bag-couleur (couleur d’accent par défaut)"
+ },
+ "images": [],
+ "poids_ko": 8.9,
+ "tests": {
+  "formats": "ok",
+  "sans-webgl": "n/a",
+  "console": "0 erreur",
+  "cls": 0.001,
+  "scenario": "ok",
+  "texte-12px": "ok",
+  "cibles-44px": "ok"
+ }
+}

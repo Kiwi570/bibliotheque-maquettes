@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pantin à croix · module</title>
+<link rel="stylesheet" href="../../socle/socle.css?v=1">
+<link rel="stylesheet" href="module.css?v=1">
+<style>
+  /* Identité de démonstration : seul endroit où la palette et les polices sont fixées. */
+  :root { --couleur-fond: #141010; --couleur-texte: #f3eee7; --couleur-accent: #e8553f; --couleur-secondaire: #8a6a4d; --couleur-sur-accent: #141010;
+    --police-titres: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; --rayon: 4px; }
+  body { background: var(--couleur-fond); color: var(--couleur-texte); }
+  .demo-ouverture { min-height: 100svh; display: grid; align-content: end; padding-block: calc(var(--entete-h, 0px) + 4vh) 8vh; background: radial-gradient(ellipse 60% 50% at 30% 30%, #3a2622, transparent 70%), var(--couleur-fond); }
+  .demo-logo { display: block; font-family: var(--police-titres); font-weight: 800; font-size: calc(var(--pac-w) * .115); line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-align: center; padding-block: .1em; }
+  .demo-ouverture h1 { margin: clamp(16px, 3vh, 28px) 0 .3em; font-family: var(--police-titres); font-size: clamp(2.2rem, min(8vw, 11vh), 6.4rem); line-height: .95; text-transform: uppercase; }
+  .demo-ouverture h1 em { font-style: normal; color: var(--couleur-accent); }
+  .demo-bloc { min-height: 80vh; display: grid; align-content: center; gap: 1rem; padding-block: 12vh; }
+  .demo-bloc h2 { font-size: clamp(2rem, 5vw, 3.6rem); }
+</style>
+</head>
+<body>
+<header class="socle-entete" data-entete><span>Démonstration</span></header>
+<main>
+  <section class="demo-ouverture" data-module="pantin-a-croix" aria-labelledby="pac-titre">
+    <div class="socle-cadre">
+      <div class="pac">
+        <div class="pac__objet"><span class="demo-logo">Votre logo</span></div>
+        <p class="pac__aide" aria-hidden="true">Bougez la souris : la croix mène le logo</p>
+      </div>
+      <h1 id="pac-titre">Un titre <em>suspendu</em> au bout des fils</h1>
+      <p>La croix tangue seule ; à la souris, elle suit le pointeur et le logo suit en pendule. Un clic ou un toucher sur le logo le fait sauter.</p>
+      <p><a class="socle-bouton socle-bouton--plein" href="#suite">Action principale</a></p>
+    </div>
+  </section>
+
+  <section class="demo-bloc socle-cadre" id="suite">
+    <p class="socle-surtitre">Section suivante</p>
+    <h2>Titre de la section suivante</h2>
+    <p>Un défilement rapide balance le logo ; hors écran, la boucle s’arrête.</p>
+  </section>
+  <section class="demo-bloc socle-cadre">
+    <p class="socle-surtitre">Encore une section</p>
+    <h2>Un dernier bloc pour tester le défilement</h2>
+    <p>Sur téléphone, la croix tangue moins et le logo ne penche que de 2,5 degrés au plus.</p>
+  </section>
+</main>
+<script type="module">
+  import { init } from './module.js?v=1';
+  // Options : init(el, { suivi: .16, gauche: 60, droite: 120, angle: 8, angleTelephone: 2.5, repos: 16, reposTelephone: 6, zone: section })
+  window.__pac = await init(document.querySelector('.pac'));
+</script>
+</body>
+</html>
