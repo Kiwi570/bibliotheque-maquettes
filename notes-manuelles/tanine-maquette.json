@@ -1,0 +1,662 @@
+{
+ "maquette": {
+  "client": "sommellerie nomade et bar à vins mobile (wine truck)",
+  "activite": [
+   "restauration",
+   "services-b2b"
+  ],
+  "concept": [
+   "scène"
+  ],
+  "ambiance": [
+   "clair",
+   "chaleureux",
+   "artisanal"
+  ],
+  "palette": {
+   "fond": "#FAF6EF",
+   "texte": "#1D1A17",
+   "accent": "#8A0A14",
+   "secondaire": "#DDEDE5"
+  },
+  "polices": {
+   "titres": "Young Serif",
+   "texte": "Figtree",
+   "mono": "Caveat (craie de l'ardoise)"
+  },
+  "points_forts": [
+   "Michel s'ouvre : le camion dessiné en code arrive au défilement, lève son volet sur l'ardoise, la guirlande s'allume et l'ardoise des trois formules (vrais prix) vient en plein écran ; chaque formule mène au devis prérempli",
+   "une petite mise en scène tirée du vin par section (v2) : guirlande qui s'allume et scintille, pictos qui se dessinent et se remplissent, bouchon qui descend le parcours, avis en étiquettes, petit camion qui roule de ville en ville, pastilles qui rebondissent, verres du Grand banquet qui se remplissent",
+   "palette tirée des photos du client : blanc du camion, vert d'eau des tables, rouge du logo",
+   "intro : le verre du logo se remplit de rouge puis glisse vers la photo de Michel ; le même verre se remplit dans l'appel final",
+   "carte cadeau composée en direct, devis en quatre étapes (module formulaire-par-etapes), une ouverture par page"
+  ],
+  "reserves": [
+   "pas de WebGL",
+   "quelques sections de texte sans visuel sur Particuliers et Professionnels",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "apparition-au-défilement",
+   "compteur",
+   "masque",
+   "ouverture-orchestrée",
+   "parallaxe",
+   "progression-fixée",
+   "révélation-image",
+   "révélation-texte",
+   "survol-image",
+   "trace-svg",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "saisie-personnalisee"
+  ],
+  "change_depuis_audit": "v2 : petites animations dans chaque section à la demande de l'utilisateur, qui trouvait la v1 moins vivante que les maquettes de la skill précédente (manager-360).",
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (ce qu'il y a derrière) : Michel, le camion vintage, arrive au défilement, se gare et lève son volet ; l'ardoise des trois formules (Bar à vins dès 15 €/pers., Dégustation dès 350 €, Grand banquet dès 30 €/pers.) vient en plein écran et mène au devis prérempli. Note wouhaou de l'utilisateur : pas encore donnée.",
+   "fil": "le verre du logo qui se remplit de rouge (intro, appel final), le disque rouge tanin du voile"
+  },
+  "metier": "sommelière nomade, wine truck"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du gabarit commun (disque rouge tanin)"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro : le logo TANINE sur fond ivoire, le cœur du verre rougit, le vin monte par un masque tiré du logo lui-même, puis le verre glisse jusqu'à la photo de Michel et la page s'ouvre en cercle.",
+   "animations": [
+    "chargement-orchestré",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "masque du vin calculé par remplissage de l'intérieur du verre dans le PNG du logo (bord du haut fermé avant le remplissage)"
+   ]
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête ivoire, logo-mot du client, liens et bouton Demander un devis.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran rouge tanin, liens en Young Serif.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le vin devientune expérience",
+   "role": "ouverture",
+   "description": "Deux colonnes : titre « Le vin devient une expérience », devis sous 24 à 48 h, et la vraie photo de Michel volet levé, arrondie, sur un disque vert d'eau. Une guirlande d'ampoules au-dessus de la photo s'allume une à une à la fin de l'intro, puis scintille (boucle à l'écran seulement).",
+   "animations": [
+    "chargement-orchestré",
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pretexte": {
+   "titre": "Chez Tanine, le vin est un prétexte.",
+   "role": "manifeste",
+   "description": "« Chez Tanine, le vin est un prétexte » : texte mot à mot, trois promesses à pictogrammes, photo d'un verre et de roses en arche. Les pictos se dessinent (GSAP sur stroke-dashoffset), puis la bouteille, le verre et le camion se remplissent de rose.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image",
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "une transition CSS de stroke-dashoffset (pathLength=1) déclenchée par une classe restait figée dans Chromium : tracer avec GSAP"
+   ]
+  },
+  "formules": {
+   "titre": "Michel arrive, la soirée commence.",
+   "role": "outil-interactif",
+   "description": "LE MOMENT. Scène collante de 4 écrans : ciel qui dore, collines du pays de Caux, Michel (SVG) qui arrive roues tournantes, se gare, lève son volet ; la guirlande s'allume, on s'approche de l'ardoise qui s'ouvre en plein écran avec les trois formules à la craie et leurs vrais prix ; chaque formule est un lien vers le devis prérempli.",
+   "animations": [
+    "progression-fixée",
+    "section-fixée",
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "GSAP transformOrigin sur un groupe SVG décalait l'auvent de toute la hauteur de sa boîte : volet et auvent animés par variables CSS (transform-box: view-box, transform-origin en unités SVG)",
+    "svg { max-width: 100% } du socle bridait la couche des collines plus large que l'écran : max-width: none",
+    "titre de la scène en absolu : sans JavaScript, le repasser dans le flux au-dessus du camion",
+    "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne"
+   ]
+  },
+  "pour-qui": {
+   "titre": "Chez vous, ou pour votre équipe",
+   "role": "services",
+   "description": "Fond vert d'eau, deux grandes cartes photo : particuliers et entreprises, occasions et lien vers chaque page.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "clemence": {
+   "titre": "Clémence Pinna, sommelière",
+   "role": "équipe",
+   "description": "Portrait de la sommelière, texte, parcours en cinq étapes sur un trait vert d'eau qui se trace. Un bouchon descend le trait au défilement et allume les étapes passées.",
+   "animations": [
+    "apparition-au-défilement",
+    "progression-fixée",
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "Ce qu'en disent les invités",
+   "role": "témoignages",
+   "description": "Trois avis réels en étiquettes de bouteille (petit trou en haut) qui se posent en pivotant de 2 degrés au plus, puis les logos des quatre entreprises partenaires.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "route": {
+   "titre": "Où croiser Michel",
+   "role": "carte",
+   "description": "Campagne du pays de Caux en plein cadre (Grok), carte ivoire : zone d'intervention, marchés, dernières dates marquées « Passé ». Ligne « Sur la route de Michel » : un petit camion roule d'Auffay à Rouen au défilement et allume les villes passées.",
+   "animations": [
+    "parallaxe",
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau": {
+   "titre": "Offrir un moment autour du vin",
+   "role": "offre",
+   "description": "La carte cadeau vert d'eau dessinée en code et le lien vers la page qui la compose.",
+   "animations": [
+    "révélation-texte",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Racontez-moi votre événement",
+   "role": "appel",
+   "description": "Appel final rouge tanin : le verre du logo (clair) se remplit de rose au défilement, devis et téléphone.",
+   "animations": [
+    "progression-fixée",
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Contact",
+   "role": "pied-de-page",
+   "description": "Pied rouge tanin profond : logo clair, contact, sommaire, réseaux, mention Loi Évin, mentions légales à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce verre est vide.",
+   "role": "page-404",
+   "description": "« Ce verre est vide. » : verre vide sur un comptoir au crépuscule (Grok), retour à l'accueil.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau-debut": {
+   "titre": "Offrir un momentautour du vin",
+   "role": "ouverture",
+   "description": "Fond vert d'eau, titre et la carte cadeau en très grand, qui se remplit en direct (montant, destinataire).",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau-composer": {
+   "titre": "Composez votre carte",
+   "role": "outil-interactif",
+   "description": "Composeur : montants en pastilles ou montant libre, pour, de la part de, petit mot, e-mail ; la carte bascule et se met à jour à chaque saisie ; commande simulée. À côté, ce que la carte permet.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "saisie-personnalisee",
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau-vins": {
+   "titre": "Les vins d'artisans, sur commande",
+   "role": "produits",
+   "description": "Vins d'artisans sur commande : deux photos superposées, texte, écrire ou appeler.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Racontez-moivotre événement",
+   "role": "ouverture",
+   "description": "Numéro de téléphone en très grand, e-mail, portrait de Clémence en arche.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-devis": {
+   "titre": "Votre demande de devis",
+   "role": "contact",
+   "description": "Devis en quatre étapes (formule en cartes, événement, coordonnées, récapitulatif), formule cochée d'après l'adresse.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "formulaire-par-etapes",
+   "pieges": [
+    "le module attend une icône dans chaque carte de choix (sous 640 px)",
+    "libellés des étapes passés à la ligne au lieu de l'ellipse (texte coupé à 1024 px)"
+   ]
+  },
+  "contact-zone": {
+   "titre": "Où j'interviens",
+   "role": "carte",
+   "description": "Zone d'intervention : photo du pays de Caux, villes, marchés, Instagram.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-debut": {
+   "titre": "Chez vous,le vin fait la fête",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau panoramique du verger (Grok, 21:9) avec le prix d'appel « dès 15 € » en très grand.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-occasions": {
+   "titre": "Pour quelles occasions ?",
+   "role": "services",
+   "description": "Occasions en grandes pastilles typographiques vert d'eau qui tombent et rebondissent (bounce), légèrement penchées au départ.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-formules": {
+   "titre": "Trois façons de recevoir",
+   "role": "tarifs",
+   "description": "Les trois formules en fiches alternées : photo, prix, jauge, vins, durée en pastilles, détail, options, lien vers le devis prérempli.",
+   "animations": [
+    "compteur",
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-compris": {
+   "titre": "Ce qui est compris",
+   "role": "services",
+   "description": "Ce qui est compris : cinq cartes à pictogrammes sur vert d'eau.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-mariage": {
+   "titre": "Pour un mariage",
+   "role": "offre",
+   "description": "Mariages : vin d'honneur (Grok) et texte, lien vers le devis.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-avis": {
+   "titre": "Après la soirée",
+   "role": "témoignages",
+   "description": "Trois autres extraits d'avis réels, filet vert d'eau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "particuliers-appel": {
+   "titre": "Une date, un lieu, un nombre d'invités ?",
+   "role": "appel",
+   "description": "Bande d'appel courte sur vert d'eau soutenu.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-debut": {
+   "titre": "Un vrai momentde partage pour vos équipes",
+   "role": "ouverture",
+   "description": "Plein cadre au crépuscule (cour de manoir, Grok), dégradé sombre à gauche, titre clair.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-occasions": {
+   "titre": "Pour quelle occasion ?",
+   "role": "services",
+   "description": "Six occasions en trois colonnes à filet noir.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-formules": {
+   "titre": "Trois formules, sur devis",
+   "role": "tarifs",
+   "description": "Formules sur devis en tableau (empilé sur téléphone) et photo d'un événement.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-grand-banquet": {
+   "titre": "Le Grand banquet, le jeu d'équipe",
+   "role": "offre",
+   "description": "Le Grand banquet : table du jeu vue de haut (Grok) ; les quatre étapes (déguster, réfléchir, observer, se mesurer) sont quatre verres dessinés qui se remplissent l'un après l'autre au défilement.",
+   "animations": [
+    "apparition-au-défilement",
+    "progression-fixée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-sans-alcool": {
+   "titre": "Avec ou sans alcool",
+   "role": "manifeste",
+   "description": "Avec ou sans alcool : exemple réel, encart repas de fin d'année, photo en arche.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-references": {
+   "titre": "Références",
+   "role": "preuves",
+   "description": "Trois références réelles en cartes et logos partenaires.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "professionnels-appel": {
+   "titre": "Parlons de votre événement",
+   "role": "appel",
+   "description": "Carte d'appel rouge tanin arrondie.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "tanine-maquette/pretexte",
+ "maquette": "tanine-maquette",
+ "page": "index",
+ "titre": "Chez Tanine, le vin est un prétexte.",
+ "role": "manifeste",
+ "description": "« Chez Tanine, le vin est un prétexte » : texte mot à mot, trois promesses à pictogrammes, photo d'un verre et de roses en arche. Les pictos se dessinent (GSAP sur stroke-dashoffset), puis la bouteille, le verre et le camion se remplissent de rose.",
+ "animations": [
+  "apparition-au-défilement",
+  "révélation-image",
+  "révélation-texte",
+  "trace-svg"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:129-146",
+  "css": "assets/css/site.css:91-102,678-683",
+  "js": "assets/js/site.js:26-43 ; assets/js/socle/ouverture.js:22-30"
+ },
+ "medias": {
+  "capture": "medias/tanine-maquette/pretexte-p1440.jpg",
+  "capture_m390": "medias/tanine-maquette/pretexte-m390.jpg",
+  "video": "medias/tanine-maquette/pretexte-p720.mp4"
+ },
+ "pieges": [
+  "une transition CSS de stroke-dashoffset (pathLength=1) déclenchée par une classe restait figée dans Chromium : tracer avec GSAP"
+ ],
+ "mesures": {
+  "hauteur_p1440": 884,
+  "hauteur_m390": 1392,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}
