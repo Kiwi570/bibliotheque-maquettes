@@ -4,16 +4,17 @@
  "page": "consultations",
  "titre": "Au cabinet, à Agadir",
  "role": "tarifs",
- "description": "Bande humus : photo collante du cabinet, liste des soins avec prix en dirhams et contre-indications visibles",
+ "description": "Bande humus : photo collante du cabinet, liste des soins avec prix en dirhams et contre-indications visibles V2 : chaque soin arrive avec son filet ocre qui se tire sous le nom.",
  "animations": [
   "révélation-image",
-  "apparition-au-défilement"
+  "trace-svg"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
  "note_qualite": 4,
@@ -21,21 +22,26 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "consultations.html:214-253",
-  "css": "assets/css/site.css:34-35,274-276,373-388",
-  "js": "assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5"
+  "html": "consultations.html:214-260",
+  "css": "assets/css/site.css:34-35,274-276,373-388,623-625",
+  "js": "assets/js/site.js:160-170,222 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5"
  },
  "medias": {
   "capture": "medias/ursula-pires-maquette/consultations-cabinet-p1440.jpg",
-  "capture_m390": "medias/ursula-pires-maquette/consultations-cabinet-m390.jpg"
+  "capture_m390": "medias/ursula-pires-maquette/consultations-cabinet-m390.jpg",
+  "video": "medias/ursula-pires-maquette/consultations-cabinet-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "Déclencheur sur l'élément de liste qui ne bouge pas, animation sur ses enfants : sinon l'audit relève un décalage de position (9 px) à la fin."
+ ],
  "mesures": {
-  "hauteur_p1440": 1207,
-  "hauteur_m390": 1733,
+  "hauteur_p1440": 1288,
+  "hauteur_m390": 1813,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 7
  },
- "familles": [],
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
  "impact": "vivant"
 }

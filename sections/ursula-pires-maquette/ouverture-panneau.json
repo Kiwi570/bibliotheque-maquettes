@@ -12,7 +12,7 @@
  ],
  "titre": "Intro : la graine",
  "role": "ouverture",
- "description": "Panneau humus : une racine descend, une pousse monte, la signature apparaît, puis la graine glisse jusqu'au portrait et le panneau s'ouvre en cercle (moins de 3 s)",
+ "description": "Panneau humus : une racine descend, une pousse monte, la signature apparaît, puis la graine glisse jusqu'au portrait et le panneau s'ouvre en cercle (moins de 3 s) V2 : les deux feuilles de la pousse s'ouvrent d'un coup élastique au bout de la tige.",
  "animations": [
   "ouverture-orchestrée",
   "trace-svg",
@@ -32,10 +32,12 @@
  "code": {
   "html": "index.html:64-74",
   "css": "assets/css/socle.css:224-227 ; assets/css/site.css:55-67",
-  "js": "assets/js/site.js:100,111-115 ; assets/js/socle/ouverture.js:22-30,160-237"
+  "js": "assets/js/site.js:212,232-236 ; assets/js/socle/ouverture.js:22-30,160-237"
  },
  "medias": {},
- "pieges": [],
+ "pieges": [
+  "Feuilles d'un SVG : pas de scale GSAP sur un path (l'origine se décale et la feuille part loin de la tige) ; transition CSS avec transform-box: fill-box, déclenchée par une classe posée depuis la timeline."
+ ],
  "mesures": {
   "hauteur_p1440": 0,
   "hauteur_m390": null,

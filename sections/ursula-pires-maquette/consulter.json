@@ -4,38 +4,43 @@
  "page": "index",
  "titre": "Deux façons de consulter",
  "role": "services",
- "description": "Deux grandes cartes photo : visio (euros) et cabinet d'Agadir (dirhams) avec leurs tarifs en lignes",
+ "description": "Deux grandes cartes photo : visio (euros) et cabinet d'Agadir (dirhams) avec leurs tarifs en lignes V2 : entre les deux cartes, un trait se tire de la France à Agadir et un point le parcourt au défilement (61 points précalculés).",
  "animations": [
   "révélation-image",
-  "apparition-au-défilement"
+  "trace-svg",
+  "progression-fixée"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
- "reutilisable": false,
+ "note_qualite": 5,
+ "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:190-229",
-  "css": "assets/css/site.css:191-202",
-  "js": null
+  "html": "index.html:196-245",
+  "css": "assets/css/site.css:191-202,585-596",
+  "js": "assets/js/site.js:109-125,217"
  },
  "medias": {
   "capture": "medias/ursula-pires-maquette/consulter-p1440.jpg",
-  "capture_m390": "medias/ursula-pires-maquette/consulter-m390.jpg"
+  "capture_m390": "medias/ursula-pires-maquette/consulter-m390.jpg",
+  "video": "medias/ursula-pires-maquette/consulter-p720.mp4"
  },
  "pieges": [],
  "mesures": {
-  "hauteur_p1440": 1236,
-  "hauteur_m390": 1492,
+  "hauteur_p1440": 1378,
+  "hauteur_m390": 1589,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
- "familles": [],
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
  "impact": "vivant"
 }

@@ -1,8 +1,8 @@
 {
  "depot": "ursula-pires-maquette",
- "commit": "38ec891",
- "date_commit": "2026-12-03T16:31:14+01:00",
- "genere": "2026-12-03T15:39:31.885Z",
+ "commit": "508af0d",
+ "date_commit": "2026-12-03T18:17:08+01:00",
+ "genere": "2026-12-03T17:25:37.302Z",
  "pages": {
   "404": {
    "fichier": "404.html",
@@ -357,7 +357,7 @@
    "code": {
     "html": "index.html:64-74",
     "css": "assets/css/socle.css:224-227 ; assets/css/site.css:55-67",
-    "js": "assets/js/site.js:100,111-115 ; assets/js/socle/ouverture.js:22-30,160-237"
+    "js": "assets/js/site.js:212,232-236 ; assets/js/socle/ouverture.js:22-30,160-237"
    },
    "titre": "",
    "hauteur": 0,
@@ -540,15 +540,15 @@
    "sig": "section#debut.hero",
    "dans_main": true,
    "code": {
-    "html": "index.html:114-130",
-    "css": "assets/css/socle.css:240-245,250,259,266-272 ; assets/css/site.css:77-99",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "html": "index.html:114-133",
+    "css": "assets/css/socle.css:240-245,250,259,266-272 ; assets/css/site.css:77-99,574-577",
+    "js": "assets/js/site.js:82-99,184-208 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Et personne ne trouve d’où ça vient ?",
    "hauteur": 900,
    "hauteur_m390": 962,
    "masque_m390": false,
-   "position": "static",
+   "position": "relative",
    "cache": false,
    "scrolltriggers": [],
    "tweens": 0,
@@ -574,6 +574,9 @@
    "classes_exclusives": [
     "hero",
     "ecran",
+    "hero-feuilles",
+    "feuille-vol",
+    "feuille-vol--large",
     "hero-texte",
     "hero-anime",
     "hero-symptomes",
@@ -587,6 +590,8 @@
     "hero-media"
    ],
    "data": [
+    "data-audit-ignorer",
+    "data-effet",
     "data-anime",
     "data-libelle",
     "data-action-principale",
@@ -608,9 +613,9 @@
    "sig": "section#arbre.arbre",
    "dans_main": true,
    "code": {
-    "html": "index.html:131-163",
+    "html": "index.html:134-166",
     "css": "assets/css/site.css:103-169",
-    "js": "assets/js/site.js:3,12,16-58,61-69,101,106 ; assets/js/socle/voile.js:97-130 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,27,40,151-158,269-283 ; assets/js/socle/entete.js:21-24"
+    "js": "assets/js/site.js:3,12,16-58,213,227 ; assets/js/socle/voile.js:97-130 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/entete.js:21-24"
    },
    "titre": "Ce que l’on voit",
    "hauteur": 3672,
@@ -703,17 +708,26 @@
    "sig": "section#bilan.bilan",
    "dans_main": true,
    "code": {
-    "html": "index.html:164-189",
-    "css": "assets/css/site.css:172-188",
-    "js": "assets/js/site.js:15"
+    "html": "index.html:167-195",
+    "css": "assets/css/site.css:172-188,579-583",
+    "js": "assets/js/site.js:15,101-107"
    },
    "titre": "Le bilan explore ces cinq terrains.",
-   "hauteur": 583,
-   "hauteur_m390": 843,
+   "hauteur": 606,
+   "hauteur_m390": 936,
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 4077,
+     "fin": 5178,
+     "anime": false,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -738,6 +752,8 @@
     "bilan",
     "bilan-grille",
     "bilan-tete",
+    "bilan-terrains",
+    "terrain-point",
     "bilan-offres",
     "offre",
     "offre-lieu",
@@ -747,13 +763,15 @@
    ],
    "data": [
     "data-anime",
+    "data-effet",
     "data-prix",
     "data-libelle",
     "data-survol"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/bilan-p1440.jpg",
-    "capture_m390": "medias/ursula-pires-maquette/bilan-m390.jpg"
+    "capture_m390": "medias/ursula-pires-maquette/bilan-m390.jpg",
+    "video": "medias/ursula-pires-maquette/bilan-p720.mp4"
    }
   },
   {
@@ -765,17 +783,26 @@
    "sig": "section#consulter.consulter",
    "dans_main": true,
    "code": {
-    "html": "index.html:190-229",
-    "css": "assets/css/site.css:191-202",
-    "js": null
+    "html": "index.html:196-245",
+    "css": "assets/css/site.css:191-202,585-596",
+    "js": "assets/js/site.js:109-125,217"
    },
    "titre": "Deux façons de consulter",
-   "hauteur": 1236,
-   "hauteur_m390": 1492,
+   "hauteur": 1378,
+   "hauteur_m390": 1589,
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": 0.5,
+     "debut": 4678,
+     "fin": 5221,
+     "anime": false,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -798,6 +825,15 @@
    },
    "classes_exclusives": [
     "consulter",
+    "rives",
+    "rive",
+    "rive--france",
+    "rives-trace",
+    "rives-pointilles",
+    "rives-ligne",
+    "rives-bout",
+    "rives-mobile",
+    "rive--agadir",
     "consulter-grille",
     "voie-carte",
     "voie-media",
@@ -806,13 +842,16 @@
    ],
    "data": [
     "data-anime",
+    "data-visuel",
+    "data-effet",
     "data-grok",
     "data-prix",
     "data-libelle"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/consulter-p1440.jpg",
-    "capture_m390": "medias/ursula-pires-maquette/consulter-m390.jpg"
+    "capture_m390": "medias/ursula-pires-maquette/consulter-m390.jpg",
+    "video": "medias/ursula-pires-maquette/consulter-p720.mp4"
    }
   },
   {
@@ -824,9 +863,9 @@
    "sig": "section#packs.packs",
    "dans_main": true,
    "code": {
-    "html": "index.html:230-262",
+    "html": "index.html:246-278",
     "css": "assets/css/site.css:191,205-216",
-    "js": "assets/js/site.js:3 ; assets/js/rendez-vous.js:7-95"
+    "js": "assets/js/site.js:3 ; assets/js/rendez-vous.js:7-95 ; assets/js/panier.js:41-150"
    },
    "titre": "Un accompagnement dans la durée",
    "hauteur": 806,
@@ -885,22 +924,30 @@
    "sig": "section#qui.qui",
    "dans_main": true,
    "code": {
-    "html": "index.html:263-283",
-    "css": "assets/css/socle.css:49 ; assets/css/site.css:191,219-230",
-    "js": "assets/js/site.js:107 ; assets/js/socle/voile.js:53,97-130 ; assets/js/socle/etat.js:8 ; assets/js/socle/gouttiere.js:6-8,26-27,94 ; assets/js/socle/apparitions.js:2,35-56 ; assets/js/socle/effets.js:5-8,11-21,25,28,39,236-269,286 ; assets/js/socle/onde.js:5 ; assets/js/socle/boucles.js:2 ; assets/js/socle/defilement.js:99 ; assets/js/socle/lecture.js:1 ; assets/js/socle/formulaires.js:8 ; assets/js/socle/entete.js:5,84-165"
+    "html": "index.html:279-302",
+    "css": "assets/css/socle.css:49 ; assets/css/site.css:191,219-230,599-601",
+    "js": "assets/js/site.js:81,128-132,161-170,228 ; assets/js/socle/voile.js:53,97-130 ; assets/js/socle/etat.js:8 ; assets/js/socle/gouttiere.js:6-8,26-27,94 ; assets/js/socle/apparitions.js:2,35-56 ; assets/js/socle/effets.js:5-8,11-21,25,28,39-40,236-269,286 ; assets/js/socle/onde.js:5 ; assets/js/socle/boucles.js:2 ; assets/js/socle/defilement.js:99 ; assets/js/socle/compteurs.js:1,6-36 ; assets/js/socle/lecture.js:1 ; assets/js/socle/formulaires.js:8 ; assets/js/socle/entete.js:5,84-165"
    },
    "titre": "Une naturopathe qui cherche la cause, avec méthode.",
-   "hauteur": 919,
-   "hauteur_m390": 1010,
+   "hauteur": 963,
+   "hauteur_m390": 1054,
    "masque_m390": false,
    "position": "static",
    "cache": false,
    "scrolltriggers": [
     {
      "pin": false,
+     "scrub": null,
+     "debut": 7048,
+     "fin": 8326,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
      "scrub": true,
-     "debut": 6519,
-     "fin": 7894,
+     "debut": 6707,
+     "fin": 8082,
      "anime": true,
      "toggle": false
     }
@@ -925,7 +972,7 @@
     "details": 0,
     "onglets": 0,
     "deplies": 0,
-    "images": 2,
+    "images": 3,
     "liens": 1
    },
    "classes_exclusives": [
@@ -935,12 +982,16 @@
     "qui-texte",
     "chiffres",
     "qui-chiffres",
-    "qui-citation"
+    "qui-citation",
+    "qui-pied",
+    "qui-signature"
    ],
    "data": [
     "data-fx",
     "data-fx-force",
     "data-anime",
+    "data-compteur",
+    "data-effet",
     "data-libelle"
    ],
    "medias": {
@@ -958,17 +1009,26 @@
    "sig": "section#temoignages.temoignages",
    "dans_main": true,
    "code": {
-    "html": "index.html:284-294",
-    "css": "assets/css/site.css:191,234-239",
-    "js": null
+    "html": "index.html:303-313",
+    "css": "assets/css/site.css:191,234-239,603-608",
+    "js": "assets/js/site.js:134-144"
    },
    "titre": "Ils et elles témoignent",
-   "hauteur": 622,
-   "hauteur_m390": 755,
+   "hauteur": 660,
+   "hauteur_m390": 869,
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 7696,
+     "fin": 8985,
+     "anime": false,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -992,14 +1052,20 @@
    "classes_exclusives": [
     "temoignages",
     "temoins",
+    "temoin",
+    "temoin-filet",
+    "guillemet",
     "temoin-nom"
    ],
    "data": [
-    "data-anime"
+    "data-anime",
+    "data-visuel",
+    "data-effet"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/temoignages-p1440.jpg",
-    "capture_m390": "medias/ursula-pires-maquette/temoignages-m390.jpg"
+    "capture_m390": "medias/ursula-pires-maquette/temoignages-m390.jpg",
+    "video": "medias/ursula-pires-maquette/temoignages-p720.mp4"
    }
   },
   {
@@ -1011,9 +1077,9 @@
    "sig": "section#ressources.etagere",
    "dans_main": true,
    "code": {
-    "html": "index.html:295-336",
-    "css": "assets/css/site.css:191,242-251,444,462",
-    "js": "assets/js/socle/effets.js:358-402"
+    "html": "index.html:314-355",
+    "css": "assets/css/site.css:191,242-251,444,462,610",
+    "js": "assets/js/site.js:146-151,220 ; assets/js/socle/effets.js:358-402"
    },
    "titre": "Commencer à comprendre votre corps",
    "hauteur": 662,
@@ -1021,7 +1087,16 @@
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 8400,
+     "fin": 9647,
+     "anime": false,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -1056,13 +1131,15 @@
    "data": [
     "data-anime",
     "data-libelle",
+    "data-effet",
     "data-survol",
     "data-survol-force",
     "data-prix"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/ressources-p1440.jpg",
-    "capture_m390": "medias/ursula-pires-maquette/ressources-m390.jpg"
+    "capture_m390": "medias/ursula-pires-maquette/ressources-m390.jpg",
+    "video": "medias/ursula-pires-maquette/ressources-p720.mp4"
    }
   },
   {
@@ -1074,7 +1151,7 @@
    "sig": "section#questions.faq",
    "dans_main": true,
    "code": {
-    "html": "index.html:337-347",
+    "html": "index.html:356-366",
     "css": "assets/css/site.css:191,254-263",
     "js": null
    },
@@ -1129,13 +1206,13 @@
    "sig": "section#appel.fin",
    "dans_main": true,
    "code": {
-    "html": "index.html:348-369",
-    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:41,266-279,485",
-    "js": "assets/js/rendez-vous.js:7-95 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:7,18,185,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+    "html": "index.html:367-393",
+    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:41,266-279,485,612-621",
+    "js": "assets/js/site.js:154-158 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:7,18,185,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Prêt(e) à prendre soin de vous ?",
-   "hauteur": 732,
-   "hauteur_m390": 887,
+   "hauteur": 737,
+   "hauteur_m390": 975,
    "masque_m390": false,
    "position": "relative",
    "cache": false,
@@ -1143,9 +1220,17 @@
     {
      "pin": false,
      "scrub": 0.4,
-     "debut": 9062,
-     "fin": 9878,
+     "debut": 9309,
+     "fin": 10128,
      "anime": true,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 9669,
+     "fin": 10947,
+     "anime": false,
      "toggle": false
     }
    ],
@@ -1176,6 +1261,11 @@
     "fin-fond",
     "fin-grille",
     "fin-texte",
+    "fin-pousse",
+    "fin-tige",
+    "fin-feuille",
+    "fin-feuille--g",
+    "fin-feuille--d",
     "lettre",
     "lettre-titre",
     "champ",
@@ -1186,6 +1276,8 @@
     "data-grok",
     "data-fx",
     "data-fx-force",
+    "data-visuel",
+    "data-effet",
     "data-anime",
     "data-libelle",
     "data-survol",
@@ -1212,7 +1304,7 @@
    "sig": "footer#pied.pied",
    "dans_main": false,
    "code": {
-    "html": "index.html:371-397",
+    "html": "index.html:395-421",
     "css": "assets/css/socle.css:310-315 ; assets/css/site.css:283-293",
     "js": "assets/js/socle/mesures.js:42-78 ; assets/js/socle/transitions.js:16-23"
    },
@@ -1271,7 +1363,7 @@
    "code": {
     "html": "404.html:114-126",
     "css": "assets/css/socle.css:120,276-283 ; assets/css/site.css:31-33,201,302-306,563-570",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:184-208 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Cette page n’a pas pris racine.",
    "hauteur": 900,
@@ -1333,7 +1425,7 @@
    "code": {
     "html": "a-propos.html:114-128",
     "css": "assets/css/socle.css:266-271 ; assets/css/site.css:28-30,35,98,302-311,398-405",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:184-208 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Chercher la cause, pas juste soulager le symptôme.",
    "hauteur": 900,
@@ -1717,7 +1809,7 @@
    "code": {
     "html": "consultations.html:114-138",
     "css": "assets/css/site.css:302-304,309-310,316-339,402",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:184-208 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Consultations et tarifs",
    "hauteur": 754,
@@ -1898,7 +1990,7 @@
    "code": {
     "html": "consultations.html:175-213",
     "css": "assets/css/site.css:191,205-216,359-371",
-    "js": "assets/js/site.js:3,61-69 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/voile.js:33 ; assets/js/socle/etat.js:28 ; assets/js/socle/gouttiere.js:1-2,20 ; assets/js/socle/effets.js:27,40,151-158,236-267 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/defilement.js:48-86 ; assets/js/socle/lecture.js:1-2,5-30 ; assets/js/socle/transitions.js:54-72 ; assets/js/socle/entete.js:42-56"
+    "js": "assets/js/site.js:3,61-69 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/voile.js:33 ; assets/js/socle/etat.js:28 ; assets/js/socle/gouttiere.js:1-2,20 ; assets/js/socle/effets.js:151-158,236-267 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/defilement.js:48-86 ; assets/js/socle/lecture.js:1-2,5-30 ; assets/js/socle/transitions.js:54-72 ; assets/js/socle/entete.js:42-56 ; assets/js/panier.js:41-150"
    },
    "titre": "Les packs d’accompagnement",
    "hauteur": 1139,
@@ -1975,17 +2067,74 @@
    "sig": "section#cabinet.cabinet",
    "dans_main": true,
    "code": {
-    "html": "consultations.html:214-253",
-    "css": "assets/css/site.css:34-35,274-276,373-388",
-    "js": "assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5"
+    "html": "consultations.html:214-260",
+    "css": "assets/css/site.css:34-35,274-276,373-388,623-625",
+    "js": "assets/js/site.js:160-170,222 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5"
    },
    "titre": "Au cabinet, à Agadir",
-   "hauteur": 1207,
-   "hauteur_m390": 1733,
+   "hauteur": 1288,
+   "hauteur_m390": 1813,
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 2413,
+     "fin": 3375,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 2565,
+     "fin": 3500,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 2690,
+     "fin": 3680,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 2870,
+     "fin": 3866,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 3056,
+     "fin": 3991,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 3181,
+     "fin": 4116,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
+     "debut": 3306,
+     "fin": 4271,
+     "anime": false,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -2015,16 +2164,19 @@
     "soins",
     "soin",
     "soin-tete",
+    "soin-filet",
     "soin-contre",
     "soin-duree"
    ],
    "data": [
     "data-anime",
-    "data-prix"
+    "data-prix",
+    "data-effet"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/consultations-cabinet-p1440.jpg",
-    "capture_m390": "medias/ursula-pires-maquette/consultations-cabinet-m390.jpg"
+    "capture_m390": "medias/ursula-pires-maquette/consultations-cabinet-m390.jpg",
+    "video": "medias/ursula-pires-maquette/consultations-cabinet-p720.mp4"
    }
   },
   {
@@ -2036,7 +2188,7 @@
    "sig": "section#sejours.sejours",
    "dans_main": true,
    "code": {
-    "html": "consultations.html:254-272",
+    "html": "consultations.html:261-279",
     "css": "assets/css/site.css:341,389-395",
     "js": "assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190"
    },
@@ -2050,8 +2202,8 @@
     {
      "pin": false,
      "scrub": true,
-     "debut": 3727,
-     "fin": 5132,
+     "debut": 3807,
+     "fin": 5212,
      "anime": true,
      "toggle": false
     }
@@ -2109,7 +2261,7 @@
    "sig": "section#questions.faq",
    "dans_main": true,
    "code": {
-    "html": "consultations.html:273-283",
+    "html": "consultations.html:280-290",
     "css": "assets/css/site.css:191,254-263",
     "js": null
    },
@@ -2164,7 +2316,7 @@
    "sig": "section#appel.bande-fin",
    "dans_main": true,
    "code": {
-    "html": "consultations.html:284-289",
+    "html": "consultations.html:291-296",
     "css": "assets/css/site.css:296-299",
     "js": null
    },
@@ -2220,7 +2372,7 @@
    "code": {
     "html": "contact.html:114-131",
     "css": "assets/css/socle.css:120,266-271,276-283 ; assets/css/site.css:302-305,309-310,402,501-516,570",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:184-208 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Prendre rendez-vous",
    "hauteur": 812,
@@ -2370,8 +2522,8 @@
    "dans_main": true,
    "code": {
     "html": "contact.html:191-215",
-    "css": "assets/css/site.css:31-35,201,274-276,313,545-560",
-    "js": "assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5 ; assets/js/socle/formulaires.js:8-9,26-32"
+    "css": "assets/css/site.css:31-35,201,274-276,313,545-560,629",
+    "js": "assets/js/site.js:61-69,173-181 ; assets/js/rendez-vous.js:7-95 ; assets/js/socle/gouttiere.js:5 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/formulaires.js:8-9,26-32"
    },
    "titre": "Coordonnées",
    "hauteur": 765,
@@ -2420,13 +2572,15 @@
     "reseaux",
     "lieu-carte",
     "carte-cote",
+    "agadir-onde",
     "lieu-note",
     "lien-fleche",
     "lien-fleche--clair"
    ],
    "data": [
     "data-anime",
-    "data-fx"
+    "data-fx",
+    "data-effet"
    ],
    "medias": {
     "capture": "medias/ursula-pires-maquette/contact-coordonnees-p1440.jpg",
@@ -2445,7 +2599,7 @@
    "code": {
     "html": "ressources.html:114-140",
     "css": "assets/css/site.css:302-303,309-310,402,439-451",
-    "js": "assets/js/site.js:72-96 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:184-208 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Ressources",
    "hauteur": 452,
@@ -2505,7 +2659,7 @@
    "code": {
     "html": "ressources.html:141-261",
     "css": "assets/css/socle.css:39-42 ; assets/css/site.css:312,341,452-474",
-    "js": "assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78 ; assets/js/panier.js:1,22-126"
+    "js": "assets/js/site.js:61-69 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/mesures.js:42-78 ; assets/js/panier.js:1,22-150"
    },
    "titre": "Le catalogue",
    "hauteur": 1491,
@@ -2559,6 +2713,7 @@
     "data-filtre",
     "data-panier-ouvrir",
     "data-panier-compte",
+    "data-effet",
     "data-produits",
     "data-type",
     "data-prix",
@@ -2583,7 +2738,7 @@
    "code": {
     "html": "ressources.html:262-278",
     "css": "assets/css/site.css:28,34-35,274-276,475-483",
-    "js": "assets/js/socle/gouttiere.js:5 ; assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190"
+    "js": "assets/js/socle/gouttiere.js:5 ; assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190 ; assets/js/panier.js:41-150"
    },
    "titre": "Le guide Candida albicans en détail",
    "hauteur": 733,
@@ -2704,7 +2859,7 @@
    "code": {
     "html": "ressources.html:291-300",
     "css": "assets/css/site.css:486-497",
-    "js": "assets/js/panier.js:1-3,9-20,41-126"
+    "js": "assets/js/panier.js:1-3,9-20,41-150"
    },
    "titre": "Votre panier",
    "hauteur": 0,

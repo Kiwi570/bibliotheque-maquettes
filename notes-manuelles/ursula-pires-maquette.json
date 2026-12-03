@@ -27,26 +27,30 @@
   "points_forts": [
    "direction « Sous la surface » : lichen, humus, mousse et ocre ; Newsreader en titres, un seul mot en italique sur l'ouverture ; signature manuscrite de la cliente détourée en logo",
    "le moment : l'arbre plein écran ; en défilant, on descend du feuillage (cinq symptômes en étiquettes) au sol (la devise de la cliente), puis sous la surface où le fond devient humus et les cinq racines se tracent jusqu'aux terrains du bilan ; il débouche sur le bilan (70 € en visio, 500 DHS au cabinet)",
+   "V2 : un petit geste tiré du métier dans chaque section de l'accueil : feuilles qui tombent autour du titre, cinq terrains du bilan qui s'allument, trait de la France à Agadir parcouru au défilement, chiffres qui comptent et signature qui s'écrit, guillemet qui bascule, livres qui tombent sur l'étagère, pousse au-dessus de l'appel final ; ailleurs, filets des soins, couverture qui s'envole vers le panier, onde sur Agadir",
    "intro : la graine dans la terre, une racine descend, une pousse monte, la signature apparaît, puis la graine glisse jusqu'au portrait et la page s'ouvre en cercle ; voile en iris avec la pousse",
    "deux mondes rangés clairement : visio en euros, cabinet d'Agadir en dirhams avec contre-indications visibles ; barres du prix par séance des packs (70 → 54 €)",
    "six ouvertures différentes dans un seul système : portrait, grand titre puis bandeau de plantes avec la bande des prix, plein cadre du patio, couvertures qui tombent sur l'étagère, porte en arche qui s'ouvre, jeune pousse",
    "boutique filtrable (filtres dans l'adresse) avec panier simulé synchronisé entre onglets, demande de rendez-vous en trois étapes préremplie par l'adresse"
   ],
   "reserves": [
-   "portraits de la cliente tirés d'une vidéo GIF de 640 px (agrandis 1,5 fois) ; premier écran immobile ; version prudente sur la santé (analyseur quantique retiré, témoignages en extraits sans « diagnostic ») ; mentions légales et horaires à fournir ; 8 illustrations générées"
+   "portraits de la cliente tirés d'une vidéo GIF de 640 px (agrandis 1,5 fois) ; version prudente sur la santé (analyseur quantique retiré, témoignages en extraits sans « diagnostic ») ; mentions légales et horaires à fournir ; 8 illustrations générées ; Safari non vérifié"
   ],
   "animations": [
+   "apparition-au-défilement",
+   "bouton-magnétique",
+   "compteur",
+   "empilement-de-fiches",
+   "masque",
    "ouverture-orchestrée",
+   "parallaxe",
    "progression-fixée",
+   "reactif-vitesse",
+   "révélation-image",
+   "révélation-texte",
    "section-fixée",
    "trace-svg",
-   "révélation-texte",
-   "révélation-image",
-   "apparition-au-défilement",
-   "parallaxe",
-   "transition-de-page",
-   "bouton-magnétique",
-   "masque"
+   "transition-de-page"
   ],
   "interactions": [
    "filtres",
@@ -87,7 +91,7 @@
   "ouverture-panneau": {
    "titre": "Intro : la graine",
    "role": "ouverture",
-   "description": "Panneau humus : une racine descend, une pousse monte, la signature apparaît, puis la graine glisse jusqu'au portrait et le panneau s'ouvre en cercle (moins de 3 s)",
+   "description": "Panneau humus : une racine descend, une pousse monte, la signature apparaît, puis la graine glisse jusqu'au portrait et le panneau s'ouvre en cercle (moins de 3 s) V2 : les deux feuilles de la pousse s'ouvrent d'un coup élastique au bout de la tige.",
    "animations": [
     "ouverture-orchestrée",
     "trace-svg",
@@ -100,7 +104,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "Feuilles d'un SVG : pas de scale GSAP sur un path (l'origine se décale et la feuille part loin de la tige) ; transition CSS avec transform-box: fill-box, déclenchée par une classe posée depuis la timeline."
+   ]
   },
   "header": {
    "titre": "En-tête",
@@ -137,7 +143,7 @@
   "debut": {
    "titre": "Et personne ne trouve d'où ça vient ?",
    "role": "ouverture",
-   "description": "Ouverture scindée : symptômes en italique, la question en trois lignes de Newsreader, bouton d'appel découverte, portrait de la cliente à droite, objet d'arrivée de l'intro",
+   "description": "Ouverture scindée : symptômes en italique, la question en trois lignes de Newsreader, bouton d'appel découverte, portrait de la cliente à droite, objet d'arrivée de l'intro V2 : sept feuilles tombent en boucle lente autour du titre et du portrait : le premier écran bouge seul après l'intro.",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte",
@@ -147,7 +153,7 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -177,9 +183,10 @@
   "bilan": {
    "titre": "Le bilan explore ces cinq terrains.",
    "role": "offre",
-   "description": "Juste sous les racines, sur humus : deux cartes de bilan (visio 70 €, cabinet 500 DHS) et l'appel découverte",
+   "description": "Juste sous les racines, sur humus : deux cartes de bilan (visio 70 €, cabinet 500 DHS) et l'appel découverte V2 : les cinq terrains (alimentation, sommeil, émotions, intestin, mouvement) s'allument un à un, dans l'ordre des racines.",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "révélation-texte"
    ],
    "interactions": [
     "aucune"
@@ -193,17 +200,18 @@
   "consulter": {
    "titre": "Deux façons de consulter",
    "role": "services",
-   "description": "Deux grandes cartes photo : visio (euros) et cabinet d'Agadir (dirhams) avec leurs tarifs en lignes",
+   "description": "Deux grandes cartes photo : visio (euros) et cabinet d'Agadir (dirhams) avec leurs tarifs en lignes V2 : entre les deux cartes, un trait se tire de la France à Agadir et un point le parcourt au défilement (61 points précalculés).",
    "animations": [
     "révélation-image",
-    "apparition-au-défilement"
+    "trace-svg",
+    "progression-fixée"
    ],
    "interactions": [
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
+   "note_qualite": 5,
+   "reutilisable": true,
    "module": null,
    "pieges": []
   },
@@ -226,9 +234,28 @@
   "qui": {
    "titre": "Une naturopathe qui cherche la cause, avec méthode.",
    "role": "équipe",
-   "description": "Photo de la cliente, parcours en un paragraphe, trois chiffres réels, citation",
+   "description": "Photo de la cliente, parcours en un paragraphe, trois chiffres réels, citation V2 : 25 ans et 3 métiers comptent, puis la signature de la cliente s'écrit (clip-path).",
    "animations": [
     "parallaxe",
+    "révélation-texte",
+    "compteur",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "temoignages": {
+   "titre": "Ils et elles témoignent",
+   "role": "témoignages",
+   "description": "Trois extraits fidèles en Newsreader, filet ocre V2 : un filet ocre se tire sous chaque extrait et un guillemet dessiné en SVG bascule en place.",
+   "animations": [
+    "trace-svg",
     "révélation-texte"
    ],
    "interactions": [
@@ -238,36 +265,22 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
-  },
-  "temoignages": {
-   "titre": "Ils et elles témoignent",
-   "role": "témoignages",
-   "description": "Trois extraits fidèles en Newsreader, filet ocre",
-   "animations": [
-    "apparition-au-défilement"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 3,
-   "reutilisable": false,
-   "module": null,
-   "pieges": []
+   "pieges": [
+    "Guillemet en glyphe de la police : chevauche le texte et sort à l'audit de contraste ; le dessiner en SVG décoratif (aria-hidden)."
+   ]
   },
   "ressources": {
    "titre": "Commencer à comprendre votre corps",
    "role": "produits",
-   "description": "Étagère : trois vraies couvertures posées sur un rayon, inclinaison au survol, prix",
+   "description": "Étagère : trois vraies couvertures posées sur un rayon, inclinaison au survol, prix V2 : les couvertures tombent sur le rayon l'une après l'autre et rebondissent.",
    "animations": [
-    "apparition-au-défilement"
+    "empilement-de-fiches"
    ],
    "interactions": [
     "galerie-cliquable"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -291,10 +304,11 @@
   "appel": {
    "titre": "Prêt(e) à prendre soin de vous ?",
    "role": "appel",
-   "description": "Appel final sur photo sombre de tisane (zoom), lettre d'information simulée",
+   "description": "Appel final sur photo sombre de tisane (zoom), lettre d'information simulée V2 : une pousse se dessine au-dessus du titre : la tige se trace, puis les deux feuilles s'ouvrent.",
    "animations": [
     "parallaxe",
-    "révélation-texte"
+    "révélation-texte",
+    "trace-svg"
    ],
    "interactions": [
     "formulaire-par-étapes"
@@ -504,10 +518,10 @@
   "consultations-cabinet": {
    "titre": "Au cabinet, à Agadir",
    "role": "tarifs",
-   "description": "Bande humus : photo collante du cabinet, liste des soins avec prix en dirhams et contre-indications visibles",
+   "description": "Bande humus : photo collante du cabinet, liste des soins avec prix en dirhams et contre-indications visibles V2 : chaque soin arrive avec son filet ocre qui se tire sous le nom.",
    "animations": [
     "révélation-image",
-    "apparition-au-défilement"
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -516,7 +530,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "Déclencheur sur l'élément de liste qui ne bouge pas, animation sur ses enfants : sinon l'audit relève un décalage de position (9 px) à la fin."
+   ]
   },
   "consultations-sejours": {
    "titre": "Séjours bien-être à Agadir",
@@ -604,7 +620,7 @@
   "contact-coordonnees": {
    "titre": "Coordonnées",
    "role": "contact",
-   "description": "Bande humus : numéros France et Maroc en grand, e-mail sélectionnable, réseaux, côte atlantique tracée et cabinet",
+   "description": "Bande humus : numéros France et Maroc en grand, e-mail sélectionnable, réseaux, côte atlantique tracée et cabinet V2 : une onde part en boucle du point d'Agadir sur la côte tracée.",
    "animations": [
     "trace-svg"
    ],
@@ -612,7 +628,7 @@
     "carte-interactive"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -636,7 +652,7 @@
   "ressources-catalogue": {
    "titre": "Le catalogue",
    "role": "produits",
-   "description": "Filtres collants (gardés dans l'adresse), cartes produits avec couverture ou pack dessiné, ajout au panier",
+   "description": "Filtres collants (gardés dans l'adresse), cartes produits avec couverture ou pack dessiné, ajout au panier V2 : la couverture du produit ajouté s'envole jusqu'au bouton du panier, qui sursaute.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -645,7 +661,7 @@
     "panier-simule"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": []

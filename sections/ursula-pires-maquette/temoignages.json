@@ -4,36 +4,44 @@
  "page": "index",
  "titre": "Ils et elles témoignent",
  "role": "témoignages",
- "description": "Trois extraits fidèles en Newsreader, filet ocre",
+ "description": "Trois extraits fidèles en Newsreader, filet ocre V2 : un filet ocre se tire sous chaque extrait et un guillemet dessiné en SVG bascule en place.",
  "animations": [
-  "apparition-au-défilement"
+  "trace-svg",
+  "révélation-texte"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
+ "note_qualite": 4,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:284-294",
-  "css": "assets/css/site.css:191,234-239",
-  "js": null
+  "html": "index.html:303-313",
+  "css": "assets/css/site.css:191,234-239,603-608",
+  "js": "assets/js/site.js:134-144"
  },
  "medias": {
-  "capture": "medias/ursula-pires-maquette/temoignages-p1440.jpg"
+  "capture": "medias/ursula-pires-maquette/temoignages-p1440.jpg",
+  "capture_m390": "medias/ursula-pires-maquette/temoignages-m390.jpg",
+  "video": "medias/ursula-pires-maquette/temoignages-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "Guillemet en glyphe de la police : chevauche le texte et sort à l'audit de contraste ; le dessiner en SVG décoratif (aria-hidden)."
+ ],
  "mesures": {
-  "hauteur_p1440": 622,
-  "hauteur_m390": 755,
+  "hauteur_p1440": 660,
+  "hauteur_m390": 869,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
- "familles": [],
- "impact": "calme"
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
 }
