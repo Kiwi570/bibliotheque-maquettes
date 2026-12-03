@@ -1,0 +1,3 @@
+# Leçons · 6cantons
+
+- 2026-12-03 · 6cantons · problème : 30 des 56 échecs du premier audit venaient de pastilles numérotées (niveaux de sentiers) : texte à 10,6 px et contraste de 1:1 sur les losanges noirs · cause : la forme colorée était dessinée par un pseudo-élément ::before (l'audit et axe mesurent le fond de l'élément lui-même, transparent) et la taille réduite à .66rem dans une liste · règle : une forme colorée derrière un chiffre ou un texte est le fond de l'élément lui-même (clip-path pour un losange ou une étiquette), jamais un pseudo-élément ; et jamais sous .75rem, même dans une liste compacte.

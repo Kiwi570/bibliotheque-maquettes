@@ -1,0 +1,52 @@
+{
+ "id": "6cantons-maquette/carte-du-temps",
+ "maquette": "6cantons-maquette",
+ "page": "index",
+ "titre": "Combien de temps avez-vous ?",
+ "role": "outil-interactif",
+ "description": "Moment de l'accueil : scène collante (sticky, 470svh) où l'horloge avance au défilement de 0 h 10 à 2 h 55 ; les 13 sentiers du réseau se tracent dans l'ordre de leur durée sur une carte SVG (courbes de niveau, lacs, route, chalets), la caméra (viewBox) suit les tracés et s'ouvre jusqu'à La Rose ; panneau avec horloge, sentier en cours, compteur de km et liste ; sur téléphone panneau en bas.",
+ "animations": [
+  "section-fixée",
+  "trace-svg",
+  "compteur",
+  "progression-fixée"
+ ],
+ "interactions": [
+  "carte-interactive"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:136-164",
+  "css": "assets/css/socle.css:39-42 ; assets/css/site.css:32,49-53,128-201,370-374",
+  "js": "assets/js/site.js:2,91,95-186 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:17,29,32,50,85-107,151-158,171,269-283 ; assets/js/socle/onde.js:17,36-37,67-190 ; assets/js/socle/boucles.js:3 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:34-42,100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/6cantons-maquette/carte-du-temps-p1440.jpg",
+  "capture_m390": "medias/6cantons-maquette/carte-du-temps-m390.jpg",
+  "video": "medias/6cantons-maquette/carte-du-temps-p720.mp4"
+ },
+ "pieges": [
+  "tailles des étiquettes et des traits en calc(var(--k) * Npx), --k = unités par pixel, mis à jour avec la caméra",
+  "points des tracés précalculés (61 par tracé) : jamais getPointAtLength pendant le défilement",
+  "sans JS et en secours : carte entière et liste, rien d'épinglé"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4230,
+  "hauteur_m390": 3967,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}
