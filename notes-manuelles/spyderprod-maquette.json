@@ -26,26 +26,28 @@
    "mono": ""
   },
   "points_forts": [
-   "Moment de l'accueil : un quiz à la zapette sur un grand écran (quatre questions chronométrées, réponses A B C D aux couleurs du vrai quiz du client) qui apprend en jouant l'essentiel de la FAQ : fin vers 4 h, 20 zapettes, 500 vinyles, 30 % d'acompte, puis ajoute le quiz au devis.",
-   "Fontaines d'étincelles froides animées en WebGL, calées sur la photo d'ouverture (object-fit et object-position réels) et qui penchent vers la souris.",
-   "Une ouverture par page : photo plein cadre, grand titre puis bande panoramique, index des animations avec prix en grand, planche où le prénom se grave en direct, carnet et deux contacts.",
+   "Moment de l'accueil : un quiz à la zapette sur un grand écran (quatre questions chronométrées, réponses A B C D aux couleurs du vrai quiz du client) qui apprend en jouant l'essentiel de la FAQ, puis ajoute le quiz au devis.",
+   "V2 : une petite animation tirée du métier dans chaque section : faders de console pour les repères, un geste par carte d'animation (lyres, flash et tirage, vinyle, REC, buzzer, enceinte), avis qui tombent sur la pile, néon du Feeling, prénom gravé au laser sur une planche, horloge de la soirée, bande de tirage du photobooth.",
+   "Fontaines d'étincelles froides animées en WebGL, calées sur la photo d'ouverture et qui penchent vers la souris.",
    "Les prix cachés dans les affiches du site actuel passés en texte : formules du photobooth, bar à vinyles, vidéo, location, offre APE en tableau."
   ],
   "reserves": [
-   "Sections de pied de page intérieures en bandes courtes assez semblables (Mariages et Gravure finissent toutes deux par une bande cyan).",
    "Photos réelles du client moyennes (rose, flash) : les grandes images sont surtout générées.",
+   "Mariages et Gravure finissent toutes deux par une bande cyan.",
    "Safari non vérifié."
   ],
   "animations": [
-   "ouverture-orchestrée",
-   "webgl-particules",
-   "transition-de-page",
-   "révélation-texte",
    "apparition-au-défilement",
-   "parallaxe",
-   "trace-svg",
+   "canvas-2d",
+   "compteur",
    "empilement-de-fiches",
-   "canvas-2d"
+   "ouverture-orchestrée",
+   "parallaxe",
+   "progression-fixée",
+   "révélation-texte",
+   "trace-svg",
+   "transition-de-page",
+   "webgl-particules"
   ],
   "interactions": [
    "quiz",
@@ -158,17 +160,17 @@
   "spyder": {
    "titre": "Spyder, c'est Stéphane",
    "role": "équipe",
-   "description": "Texte de présentation, portrait du DJ et de Sabine en parallaxe, trois repères soulignés de cyan (25 ans, 4,9 sur 5, jeudi et vendredi au Feeling).",
+   "description": "Texte de présentation, portrait du DJ et de Sabine en parallaxe, trois repères soulignés de cyan (25 ans, 4,9 sur 5, jeudi et vendredi au Feeling). V2 : un fader de console par repère monte au défilement jusqu'à son niveau (25 ans, 4,9, jeudi et vendredi).",
    "animations": [
     "révélation-texte",
     "parallaxe",
-    "apparition-au-défilement"
+    "progression-fixée"
    ],
    "interactions": [
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -176,7 +178,7 @@
   "animations": {
    "titre": "Tout pour votre soirée",
    "role": "offre",
-   "description": "Mosaïque de six cartes (une large, une bande horizontale) avec photo, titre, prix de départ et phrase, inclinaison au survol, lien vers la section de la page Animations.",
+   "description": "Mosaïque de six cartes (une large, une bande horizontale) avec photo, titre, prix de départ et phrase, inclinaison au survol, lien vers la section de la page Animations. V2 : chaque carte a un geste dessiné en CSS dans un badge, joué à son arrivée puis au survol : faisceaux de lyre, flash et tirage du photobooth, vinyle qui tourne, point REC, buzzer, enceinte qui pulse.",
    "animations": [
     "apparition-au-défilement",
     "survol-image"
@@ -185,8 +187,8 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
+   "note_qualite": 5,
+   "reutilisable": true,
    "module": null,
    "pieges": []
   },
@@ -217,7 +219,7 @@
   "avis": {
    "titre": "43 avis, 4,9 sur 5",
    "role": "témoignages",
-   "description": "Pile de cartes d'avis courts, légèrement tournées ; « Avis suivant » envoie la carte du dessus derrière la pile.",
+   "description": "Pile de cartes d'avis courts, légèrement tournées ; « Avis suivant » envoie la carte du dessus derrière la pile. V2 : les cartes tombent une à une sur la pile à l'arrivée, puis les étoiles apparaissent ; la cinquième est remplie à 90 % (4,9 sur 5).",
    "animations": [
     "empilement-de-fiches",
     "révélation-texte"
@@ -226,17 +228,18 @@
     "galerie-cliquable"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "Pas de data-anime=cascade sur la pile : sa règle .vu > * { transform: none } écrase l'empilement."
+    "Pas de data-anime=cascade sur la pile : sa règle .vu > * { transform: none } écrase l'empilement.",
+    "Chute des cartes avec gsap.from (la fin vient de la transformation CSS de la pile) et l'opacité à part, sinon la pile saute à la fin."
    ]
   },
   "feeling": {
    "titre": "Spyder au Feeling",
    "role": "preuves",
-   "description": "Bande cyan : logo du Feeling dans une pastille nuit, horaires de la résidence et lien vers le club.",
+   "description": "Bande cyan : logo du Feeling dans une pastille nuit, horaires de la résidence et lien vers le club. V2 : l'enseigne s'allume comme un néon (deux clignotements, moins de trois par seconde).",
    "animations": [
     "apparition-au-défilement",
     "masque"
@@ -253,15 +256,16 @@
   "sabprod": {
    "titre": "Gravé par Sabine",
    "role": "produits",
-   "description": "Trois produits en escalier et appel vers la page Gravure.",
+   "description": "Trois produits en escalier et appel vers la page Gravure. V2 : « Sabine » se grave au laser sur une planche en bois (contours de la police des titres tracés au défilement).",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -337,7 +341,7 @@
   "animations-photobooth": {
    "titre": "Photobooth SpyBox",
    "role": "tarifs",
-   "description": "Photo réelle du photobooth (recadrée depuis l'affiche) et vignette de l'écran, trois formules en cartes de prix, options et inclus en listes.",
+   "description": "Photo réelle du photobooth (recadrée depuis l'affiche) et vignette de l'écran, trois formules en cartes de prix, options et inclus en listes. V2 : une bande de tirage (couleur, sépia, noir et blanc) s'imprime au défilement à côté du photobooth.",
    "animations": [
     "masque",
     "apparition-au-défilement"
@@ -346,7 +350,7 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -626,7 +630,7 @@
   "mariages-deroule": {
    "titre": "La soirée, moment par moment",
    "role": "étapes",
-   "description": "Sept moments de la soirée sur un fil cyan qui se trace au défilement, photo du premier slow dans la fumée lourde collée à côté.",
+   "description": "Sept moments de la soirée sur un fil cyan qui se trace au défilement, photo du premier slow dans la fumée lourde collée à côté. V2 : une horloge posée sur la photo avance avec les moments et finit sur 4 h.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement",
@@ -636,7 +640,7 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": []

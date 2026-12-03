@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "43 avis, 4,9 sur 5",
  "role": "témoignages",
- "description": "Pile de cartes d'avis courts, légèrement tournées ; « Avis suivant » envoie la carte du dessus derrière la pile.",
+ "description": "Pile de cartes d'avis courts, légèrement tournées ; « Avis suivant » envoie la carte du dessus derrière la pile. V2 : les cartes tombent une à une sur la pile à l'arrivée, puis les étoiles apparaissent ; la cinquième est remplie à 90 % (4,9 sur 5).",
  "animations": [
   "empilement-de-fiches",
   "révélation-texte"
@@ -13,29 +13,33 @@
   "galerie-cliquable"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
+ "note_qualite": 4,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:313-345",
-  "css": "assets/css/site.css:230-244",
-  "js": "assets/js/site.js:3,258-278"
+  "html": "index.html:317-349",
+  "css": "assets/css/site.css:230-244,729-730",
+  "js": "assets/js/site.js:3,258-278,308-320"
  },
  "medias": {
-  "capture": "medias/spyderprod-maquette/avis-p1440.jpg"
+  "capture": "medias/spyderprod-maquette/avis-p1440.jpg",
+  "capture_m390": "medias/spyderprod-maquette/avis-m390.jpg",
+  "video": "medias/spyderprod-maquette/avis-p720.mp4"
  },
  "pieges": [
-  "Pas de data-anime=cascade sur la pile : sa règle .vu > * { transform: none } écrase l'empilement."
+  "Pas de data-anime=cascade sur la pile : sa règle .vu > * { transform: none } écrase l'empilement.",
+  "Chute des cartes avec gsap.from (la fin vient de la transformation CSS de la pile) et l'opacité à part, sinon la pile saute à la fin."
  ],
  "mesures": {
   "hauteur_p1440": 600,
   "hauteur_m390": 702,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
  "familles": [
   "empilement"

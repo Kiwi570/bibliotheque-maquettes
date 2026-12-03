@@ -4,7 +4,7 @@
  "page": "animations",
  "titre": "Photobooth SpyBox",
  "role": "tarifs",
- "description": "Photo réelle du photobooth (recadrée depuis l'affiche) et vignette de l'écran, trois formules en cartes de prix, options et inclus en listes.",
+ "description": "Photo réelle du photobooth (recadrée depuis l'affiche) et vignette de l'écran, trois formules en cartes de prix, options et inclus en listes. V2 : une bande de tirage (couleur, sépia, noir et blanc) s'imprime au défilement à côté du photobooth.",
  "animations": [
   "masque",
   "apparition-au-défilement"
@@ -13,28 +13,30 @@
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
+ "note_qualite": 5,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "animations.html:126-160",
-  "css": "assets/css/site.css:34-35,396-408,413",
-  "js": "assets/js/pages.js:65-80 ; assets/js/modules/formulaire-par-etapes.js:37-38 ; assets/js/modules/texte-grave-en-direct.js:74-75"
+  "html": "animations.html:126-175",
+  "css": "assets/css/site.css:34-35,396-408,413,755-763",
+  "js": "assets/js/site.js:4,339-346,357 ; assets/js/pages.js:65-80 ; assets/js/modules/formulaire-par-etapes.js:37-38 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/modules/texte-grave-en-direct.js:74-75"
  },
  "medias": {
   "capture": "medias/spyderprod-maquette/animations-photobooth-p1440.jpg",
-  "capture_m390": "medias/spyderprod-maquette/animations-photobooth-m390.jpg"
+  "capture_m390": "medias/spyderprod-maquette/animations-photobooth-m390.jpg",
+  "video": "medias/spyderprod-maquette/animations-photobooth-p720.mp4"
  },
  "pieges": [],
  "mesures": {
   "hauteur_p1440": 1276,
-  "hauteur_m390": 1767,
+  "hauteur_m390": 1775,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
  "familles": [
   "masque"
