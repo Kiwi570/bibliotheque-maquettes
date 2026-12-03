@@ -1,0 +1,645 @@
+{
+ "maquette": {
+  "client": "réseau de praticiennes bien-être et spiritualité (Annecy)",
+  "activite": [
+   "bien-être",
+   "association"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "montagne"
+  ],
+  "palette": {
+   "fond": "#F8F1EA",
+   "texte": "#1D2742",
+   "accent": "#B24C29",
+   "secondaire": "#1D2742"
+  },
+  "polices": {
+   "titres": "Gloock",
+   "texte": "Hanken Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "direction « L'aube sur le lac » : lait d'aube, heure bleue et orange d'aurore ; Gloock très grand, Josefin Sans fine pour le logotype",
+   "moment de l'accueil : le jour se lève sur un lac dessiné en code au défilement, un des cinq domaines s'éclaire à chaque palier avec ses pratiques et ses praticiennes",
+   "le symbole du logo (soleil, axe aux quatre cercles) redessiné en SVG : intro qui glisse jusqu'au soleil de la page, voile, rail du moment, favicon",
+   "annuaire filtrable par domaine et ville (filtres dans l'adresse), fiche de chaque praticienne dans un panneau avec son lien",
+   "agenda calculé à l'heure de Paris : prochain 20 en très grand, calendrier du mois, dates passées « Terminé »"
+  ],
+  "reserves": [
+   "carte du réseau de la page contact fine et peu lisible",
+   "portraits du client petits (400 px) pour deux praticiennes"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "section-fixée",
+   "progression-fixée",
+   "webgl-shader",
+   "révélation-texte",
+   "révélation-image",
+   "parallaxe",
+   "apparition-au-défilement",
+   "trace-svg"
+  ],
+  "interactions": [
+   "filtres",
+   "schema-interactif",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "journee",
+  "grille": {
+   "objet": "Moment (le temps qui passe) : le jour se lève sur le lac en défilant et éclaire un à un les cinq domaines. Phrase : le visiteur fait se lever le jour sur le lac en descendant ; à chaque palier, un domaine s'éclaire avec ses vraies pratiques et ses praticiennes ; il comprend que le réseau accompagne toute une vie ; il peut ensuite ouvrir le domaine et trouver la bonne personne. Note wouhaou : pas encore donnée (maquette validée le 3 décembre 2026 sans avoir été vue en ligne).",
+   "fil": "le symbole du logo, soleil et axe aux quatre cercles : intro, en-tête, voile en iris, rail du moment, favicon"
+  },
+  "metier": "annuaire de praticiennes de l'éveil"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile heure bleue en disque de lumière (iris) qui s'ouvre sur l'objet d'ouverture de la page d'arrivée, avec le symbole du logo et le nom de la page.",
+   "animations": [
+    "transition-de-page",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro : le logo se lève",
+   "role": "decor",
+   "description": "Nuit, une étoile, puis les rayons, l'axe et le disque du logo apparaissent ; le logo glisse jusqu'au soleil de l'ouverture et le panneau s'ouvre en cercle depuis lui (versObjet).",
+   "animations": [
+    "ouverture-orchestrée",
+    "chargement-orchestré"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Symbole du logo redessiné et nom en Josefin Sans espacée, liens, bouton « Nous écrire ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran heure bleue, liens en Gloock.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "À la rencontre de soi",
+   "role": "ouverture",
+   "description": "Lac de montagne à l'heure bleue (Grok) plein cadre, onde WebGL au défilement, titre « À la rencontre de soi » très grand, symbole du logo en soleil dont la lueur suit doucement la souris, prochaine Happy 20's calculée.",
+   "animations": [
+    "ouverture-orchestrée",
+    "webgl-shader",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "l'information clé (prochain 20) change après le chargement : la changer pendant que l'élément est encore caché par l'intro"
+   ]
+  },
+  "ame": {
+   "titre": "Qu'est-ce qu'une âme éveillée ?",
+   "role": "manifeste",
+   "description": "Photo en arche d'une femme de dos face au lac au lever du jour, texte « Qu'est-ce qu'une âme éveillée ? » et encart « Incarner les changements ».",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aube": {
+   "titre": "Le jour se lève sur les cinq domaines",
+   "role": "services",
+   "description": "Moment de l'accueil : scène collante de 5 écrans, ciel en quatre couches (nuit, heure bleue, aurore, jour), soleil aux rayons du logo qui monte, montagnes qui s'éclaircissent, reflet sur le lac ; un panneau crème montre le domaine du palier (pratiques, praticiennes en liens), un rail de cinq cercles (l'axe du logo) mène à chaque palier.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "axe mesure le texte du panneau contre le fond de la section quand la scène est hors écran : donner un fond propre aux textes courts du panneau",
+    "liens des praticiennes en ligne : liste avec virgules en ::after, sinon la virgule passe seule en début de ligne"
+   ],
+   "particularites": [
+    "ciel en couches CSS dont l'opacité est pilotée au défilement, montagnes en SVG dont la couleur est animée (color + currentColor)"
+   ]
+  },
+  "praticiennes": {
+   "titre": "Les praticiennes du réseau",
+   "role": "équipe",
+   "description": "Six portraits en arche sur une rangée, nom en Gloock, métier et ville en aurore ; chaque carte ouvre la fiche dans l'annuaire.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous": {
+   "titre": "Se retrouver",
+   "role": "agenda",
+   "description": "Bande heure bleue : « 20 » géant en Gloock (Happy 20's), date du prochain 20 calculée, encart des séances de la fondatrice.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "chiffre géant en Gloock : interligne d'au moins 1,2, sinon sa boîte chevauche le surtitre et la date"
+   ]
+  },
+  "mots": {
+   "titre": "Les mots de la 5D",
+   "role": "manifeste",
+   "description": "Trois mots du lexique de la 5D en colonnes séparées par des filets.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reseau": {
+   "titre": "« Créer du lien, quelle plus jolie mission ? »",
+   "role": "équipe",
+   "description": "Portrait de la fondatrice en arche inversée, citation « Créer du lien, quelle plus jolie mission ? », boutons Rejoindre le réseau et Sa fiche.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Belle route !",
+   "role": "appel",
+   "description": "Le même lac en plein jour (Grok) avec « Belle route ! » très grand sur un voile crème, zoom au défilement.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Heure bleue : symbole, coordonnées, horaires, sommaire, précaution « accompagnement de bien-être », mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce chemin ne mène nulle part",
+   "role": "page-404",
+   "description": "« Ce chemin ne mène nulle part » à côté d'un vieux portail ouvert sur un chemin au matin (Grok).",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agenda-debut": {
+   "titre": "Happy 20's",
+   "role": "ouverture",
+   "description": "Panneau heure bleue avec « Happy 20's » et un « 20 » géant, date du prochain 20 ; à droite la salle prête pour la rencontre du soir (Grok) avec zoom.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agenda-ce-mois": {
+   "titre": "Ce mois-ci",
+   "role": "agenda",
+   "description": "Calendrier du mois calculé à l'heure de Paris : jours passés barrés, aujourd'hui cerclé, le 20 en aurore.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agenda-toute-l-annee": {
+   "titre": "Toute l'année",
+   "role": "agenda",
+   "description": "Trois cartes blanches : séances, pack 21 jours (12 €), atelier sur demande.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agenda-deja-vecus": {
+   "titre": "Déjà vécus",
+   "role": "agenda",
+   "description": "Dates passées en liste avec la pastille « Terminé ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agenda-organiser": {
+   "titre": "Organiser un événement ?",
+   "role": "appel",
+   "description": "Bande heure bleue « Organiser un événement ? » avec le numéro.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Nous écrire",
+   "role": "ouverture",
+   "description": "« Nous écrire », statut « joignable » calculé (jours fériés exclus) et carte schématique du réseau (Annecy, Chambéry, Fayence, médaillon Martinique) dont les liens se tracent.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "texte SVG : au moins 18 unités dans un viewBox de 420 pour rester au-dessus de 12 px sur un téléphone de 320 px"
+   ]
+  },
+  "contact-coordonnees": {
+   "titre": "Coordonnées",
+   "role": "contact",
+   "description": "Trois cartes : téléphone et e-mail, horaires avec le jour courant en aurore, renvoi vers l'annuaire.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé sur fond heure bleue, objet prérempli par l'adresse (?sujet=rejoindre…), mention des données.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-debut": {
+   "titre": "Prendre soin de…",
+   "role": "ouverture",
+   "description": "« Prendre soin de… » avec l'index des cinq domaines en Gloock et une photo en arche de rosée au premier soleil (Grok).",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-corps": {
+   "titre": "votre corps",
+   "role": "services",
+   "description": "Un domaine (image à côté, collée pendant la lecture) : intro, citation du site, pratiques définies avec les praticiennes, lien vers l'annuaire filtré ou appel à rejoindre le réseau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-lieu": {
+   "titre": "votre lieu de vie",
+   "role": "services",
+   "description": "Un domaine (bandeau large 21:9 puis titre et pratiques côte à côte) : intro, citation du site, pratiques définies avec les praticiennes, lien vers l'annuaire filtré ou appel à rejoindre le réseau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-alimentation": {
+   "titre": "votre alimentation",
+   "role": "services",
+   "description": "Un domaine (image à côté, inversée) : intro, citation du site, pratiques définies avec les praticiennes, lien vers l'annuaire filtré ou appel à rejoindre le réseau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-mission": {
+   "titre": "votre mission de vie",
+   "role": "services",
+   "description": "Un domaine (bandeau large 21:9) : intro, citation du site, pratiques définies avec les praticiennes, lien vers l'annuaire filtré ou appel à rejoindre le réseau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-spiritualite": {
+   "titre": "votre spiritualité",
+   "role": "services",
+   "description": "Un domaine (fond heure bleue, image en portrait) : intro, citation du site, pratiques définies avec les praticiennes, lien vers l'annuaire filtré ou appel à rejoindre le réseau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaines-suite": {
+   "titre": "Précaution et appel",
+   "role": "appel",
+   "description": "Phrase de précaution (accompagnement de bien-être) et bouton vers l'annuaire.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "praticiennes-debut": {
+   "titre": "Les praticiennes",
+   "role": "ouverture",
+   "description": "Titre « Les praticiennes » et compteur ; l'annuaire suit directement.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "praticiennes-annuaire": {
+   "titre": "Annuaire filtrable",
+   "role": "équipe",
+   "description": "Filtres par domaine et par ville (gardés dans l'adresse, compteur), portraits en arc comme un soleil qui se lève, chaque carte ouvre la fiche dans un panneau (?praticienne=…).",
+   "animations": [
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "filtres en rangée qui défile sur téléphone : colonne en minmax(0, 1fr) et largeur 100 %, sinon la page déborde"
+   ]
+  },
+  "praticiennes-fiches": {
+   "titre": "Céline Andreo",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "fiches listées sans JavaScript ; avec JavaScript elles s'ouvrent dans le panneau de l'annuaire"
+  },
+  "praticiennes-tiroir": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "panneau de fiche, vide tant qu'aucune fiche n'est ouverte"
+  },
+  "praticiennes-rejoindre": {
+   "titre": "Vous accompagnez des âmes en chemin ?",
+   "role": "appel",
+   "description": "Bande heure bleue « Vous accompagnez des âmes en chemin ? » et bouton Rejoindre le réseau.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
