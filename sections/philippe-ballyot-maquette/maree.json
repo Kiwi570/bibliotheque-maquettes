@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "Marée basse",
  "role": "outil-interactif",
- "description": "Le moment : panorama du passage du Gois (dessin en code rendu en WebP, 5900×900) qui défile dans un cadre collant ; une eau en SVG à bord fondu se retire devant la caméra ; la caméra s'arrête à chacune des neuf balises-refuges où une aquarelle entière se pose avec son cartel ; frise Continent → Barbâtre en bas ; panneau final vers la galerie et les expositions.",
+ "description": "Le moment : le passage du Gois en quatre plans WebP dessinés en code (nuages 0,3, large 0,6 avec deux voiles, estran et route 1, premier plan 1,25) dans un cadre collant ; une voiture générique traverse (roues tournées selon la distance, carrosserie qui penche, bouffées, moteur qui tremble à l'arrêt) ; la caméra ralentit et s'arrête devant chacune des neuf balises où une aquarelle apparaît en lavis (masque radial) puis s'envole ; eau à bord fondu qui se retire, houle et nuages vivants même à l'arrêt ; frise où la voiture avance ; panneau final.",
  "animations": [
   "section-fixée",
   "progression-fixée",
@@ -24,9 +24,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:141-240",
-  "css": "assets/css/site.css:96-141",
-  "js": "assets/js/site.js:2,19-84,223 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "html": "index.html:142-263",
+  "css": "assets/css/site.css:96-155",
+  "js": "assets/js/site.js:2,20-131,330 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/philippe-ballyot-maquette/maree-p1440.jpg",
@@ -38,7 +38,8 @@
   "dessin riche en SVG avec filtres : le rendre une fois en image (sharp), ne laisser en SVG que l'eau qui bouge"
  ],
  "particularites": [
-  "caméra par paliers : chaque segment = 30 % de marche puis arrêt, l'œuvre visible seulement à l'arrêt (retour utilisateur : les images partaient trop vite)"
+  "caméra continue par segments : 55 % de marche en sinus, 45 % d'arrêt devant l'œuvre (retours de l'utilisateur : d'abord trop rapide, puis pas assez fluide)",
+  "voiture SVG : rotation des roues avec svgOrigin (sinon elles orbitent), y d'inactivité en sinus rapide"
  ],
  "mesures": {
   "hauteur_p1440": 7920,

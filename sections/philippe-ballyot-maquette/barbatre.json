@@ -7,13 +7,15 @@
  "description": "Dernière exposition sur une fiche blanche (dates, salle, horaires, Terminée), 18 expositions en grand chiffre, trois affiches en vignettes tournées.",
  "animations": [
   "révélation-texte",
+  "compteur",
   "apparition-au-défilement"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
  "note_qualite": 3,
@@ -21,19 +23,22 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:300-330",
-  "css": "assets/css/site.css:27,160-174",
-  "js": "assets/js/site.js:203-219 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/compteurs.js:3"
+  "html": "index.html:323-354",
+  "css": "assets/css/site.css:27,174-188,407-414",
+  "js": "assets/js/site.js:250-266,285-298 ; assets/js/socle/effets.js:40 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/compteurs.js:1-3,6-36"
  },
  "medias": {
   "capture": "medias/philippe-ballyot-maquette/barbatre-p1440.jpg"
  },
  "pieges": [],
+ "particularites": [
+  "affiches épinglées sur un fil à linge (SVG courbe et pinces) : elles se balancent en elastic.out puis se calment ; balancier CSS au survol"
+ ],
  "mesures": {
   "hauteur_p1440": 747,
-  "hauteur_m390": 939,
+  "hauteur_m390": 987,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
  "familles": [],
  "impact": "vivant"

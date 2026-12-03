@@ -25,26 +25,28 @@
    "mono": ""
   },
   "points_forts": [
-   "moment « Marée basse » : le passage du Gois dessiné en code, la mer se retire au défilement, la caméra s'arrête à chacune des neuf balises-refuges (réelles) où une aquarelle entière se pose, jusqu'à Barbâtre où il expose",
+   "moment « Marée basse » : le passage du Gois en quatre plans de profondeur (nuages, large, estran, premier plan), une petite voiture rouge traverse, roues qui tournent selon la distance, arrêt moteur tremblant devant chacune des neuf balises-refuges (réelles) où une aquarelle se pose en lavis puis s'envole, jusqu'à Barbâtre",
    "œuvres jamais recadrées : feuille blanche en passe-partout, légère rotation, ombre douce, sur tout le site",
    "intro : la signature s'écrit, un trait de pinceau se trace, le papier s'ouvre en cercle sur l'aquarelle d'ouverture qui apparaît en lavis (masque radial, sans filtre)",
    "galerie en cinq salles avec sommaire collant, visionneuse avec loupe, flèches, glissement et lien propre à chaque œuvre ; « Demander cette aquarelle » préremplit le contact",
    "frise des dix-huit expositions de Barbâtre lue sur les affiches (dates, salles, horaires, co-exposants), affiches en vignettes qui s'ouvrent",
-   "une seule palette papier, sable, bleu de Prusse ; chaque page a sa composition d'ouverture (lavis, papier déchiré, plein cadre photo, date géante, écran partagé)"
+   "une seule palette papier, sable, bleu de Prusse ; chaque page a sa composition d'ouverture (lavis, papier déchiré, plein cadre photo, date géante, écran partagé)",
+   "une petite animation tirée du contenu dans chaque section (v4) : feuilles distribuées sur la table, affiches qui se balancent sur un fil à linge, compteur des 18 expositions, année qui défile de 2008 à 2026, icônes des lieux qui se dessinent, papier qui se déchire à l'ouverture de la galerie, bateau en papier à l'envoi du formulaire"
   ],
   "reserves": [
-   "panorama du Gois en illustration plate assez simple (matière aquarelle discrète)",
+   "décor du Gois en illustration plate dessinée en code (rendue en WebP), sans WebGL",
    "œuvres sans titres ni dimensions sur le site du client : numéros et descriptions en attendant",
    "plusieurs sections volontairement typographiques sur L'artiste et Expositions"
   ],
   "animations": [
-   "ouverture-orchestrée",
-   "révélation-texte",
    "apparition-au-défilement",
-   "section-fixée",
-   "progression-fixée",
+   "compteur",
    "masque",
+   "ouverture-orchestrée",
    "parallaxe",
+   "progression-fixée",
+   "révélation-texte",
+   "section-fixée",
    "trace-svg",
    "transition-de-page"
   ],
@@ -55,7 +57,7 @@
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
-   "objet": "Moment (le trajet et le temps qui passe) : le visiteur fait baisser la marée en défilant, la route du Gois sort de l'eau balise après balise et une aquarelle se pose à chacune des neuf balises ; il comprend que son travail vient de l'île peinte depuis trente ans ; il peut ensuite traverser jusqu'à Barbâtre (dix-huit expositions depuis 2008). Note wouhaou de l'utilisateur : pas encore donnée.",
+   "objet": "Moment (le trajet et le temps qui passe) : le visiteur fait traverser le Gois à une petite voiture en défilant, la marée baisse, la route du Gois sort de l'eau balise après balise et une aquarelle se pose à chacune des neuf balises ; il comprend que son travail vient de l'île peinte depuis trente ans ; il peut ensuite traverser jusqu'à Barbâtre (dix-huit expositions depuis 2008). Note wouhaou de l'utilisateur : pas encore donnée.",
    "fil": "le bleu de Prusse et la feuille blanche en passe-partout"
   },
   "metier": "peintre aquarelliste"
@@ -152,7 +154,8 @@
    "description": "La phrase de l'artiste en italique bleu, son parcours en trois lignes, sa photo du chevalet face au port en parallaxe.",
    "animations": [
     "révélation-texte",
-    "parallaxe"
+    "parallaxe",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -166,7 +169,7 @@
   "maree": {
    "titre": "Marée basse",
    "role": "outil-interactif",
-   "description": "Le moment : panorama du passage du Gois (dessin en code rendu en WebP, 5900×900) qui défile dans un cadre collant ; une eau en SVG à bord fondu se retire devant la caméra ; la caméra s'arrête à chacune des neuf balises-refuges où une aquarelle entière se pose avec son cartel ; frise Continent → Barbâtre en bas ; panneau final vers la galerie et les expositions.",
+   "description": "Le moment : le passage du Gois en quatre plans WebP dessinés en code (nuages 0,3, large 0,6 avec deux voiles, estran et route 1, premier plan 1,25) dans un cadre collant ; une voiture générique traverse (roues tournées selon la distance, carrosserie qui penche, bouffées, moteur qui tremble à l'arrêt) ; la caméra ralentit et s'arrête devant chacune des neuf balises où une aquarelle apparaît en lavis (masque radial) puis s'envole ; eau à bord fondu qui se retire, houle et nuages vivants même à l'arrêt ; frise où la voiture avance ; panneau final.",
    "animations": [
     "section-fixée",
     "progression-fixée",
@@ -185,7 +188,8 @@
     "dessin riche en SVG avec filtres : le rendre une fois en image (sharp), ne laisser en SVG que l'eau qui bouge"
    ],
    "particularites": [
-    "caméra par paliers : chaque segment = 30 % de marche puis arrêt, l'œuvre visible seulement à l'arrêt (retour utilisateur : les images partaient trop vite)"
+    "caméra continue par segments : 55 % de marche en sinus, 45 % d'arrêt devant l'œuvre (retours de l'utilisateur : d'abord trop rapide, puis pas assez fluide)",
+    "voiture SVG : rotation des roues avec svgOrigin (sinon elles orbitent), y d'inactivité en sinus rapide"
    ]
   },
   "salles": {
@@ -202,7 +206,10 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [],
+   "particularites": [
+    "feuilles distribuées sur la table : chaque carte part du centre, tournée, et retombe en back.out, une à une"
+   ]
   },
   "barbatre": {
    "titre": "Barbâtre, au mois d'août",
@@ -210,6 +217,7 @@
    "description": "Dernière exposition sur une fiche blanche (dates, salle, horaires, Terminée), 18 expositions en grand chiffre, trois affiches en vignettes tournées.",
    "animations": [
     "révélation-texte",
+    "compteur",
     "apparition-au-défilement"
    ],
    "interactions": [
@@ -219,7 +227,10 @@
    "note_qualite": 3,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [],
+   "particularites": [
+    "affiches épinglées sur un fil à linge (SVG courbe et pinces) : elles se balancent en elastic.out puis se calment ; balancier CSS au survol"
+   ]
   },
   "fin": {
    "titre": "Une aquarelle vous plaît ?",
@@ -284,7 +295,10 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [],
+   "particularites": [
+    "papier d'aquarelle généré qui se dévoile comme déchiré (clip-path de gauche à droite) à l'ouverture"
+   ]
   },
   "aquarelles-salles-nav": {
    "titre": "Les cinq salles",
@@ -452,7 +466,10 @@
    "note_qualite": 3,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [],
+   "particularites": [
+    "à l'envoi simulé, un bateau en papier traverse une bande d'eau sous le formulaire"
+   ]
   },
   "expositions-debut": {
    "titre": "Barbâtre, au mois d'août",
@@ -468,7 +485,10 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [],
+   "particularites": [
+    "l'année géante défile de 2008 (première exposition) à 2026 à l'ouverture"
+   ]
   },
   "expositions-frise": {
    "titre": "Dix-huit étés",
@@ -574,7 +594,8 @@
    "role": "méthode",
    "description": "Où il peint : quatre lieux en colonnes sur fond bleu de Prusse.",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
