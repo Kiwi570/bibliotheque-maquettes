@@ -1,0 +1,52 @@
+{
+ "id": "ursula-pires-maquette/arbre",
+ "maquette": "ursula-pires-maquette",
+ "page": "index",
+ "titre": "L'arbre : ce que l'on voit, ce que l'on cherche",
+ "role": "outil-interactif",
+ "description": "Le moment : cadre collant plein écran, la colonne (278 svh) monte en défilant ; feuillage dessiné avec cinq symptômes en étiquettes, la devise au ras du sol, puis le fond passe à l'humus et cinq racines se tracent jusqu'aux terrains du bilan (alimentation, sommeil, stress, émotions, histoire de vie)",
+ "animations": [
+  "progression-fixée",
+  "section-fixée",
+  "trace-svg",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:131-163",
+  "css": "assets/css/site.css:103-169",
+  "js": "assets/js/site.js:3,12,16-58,61-69,101,106 ; assets/js/socle/voile.js:97-130 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,27,40,151-158,269-283 ; assets/js/socle/entete.js:21-24"
+ },
+ "medias": {
+  "capture": "medias/ursula-pires-maquette/arbre-p1440.jpg",
+  "capture_m390": "medias/ursula-pires-maquette/arbre-m390.jpg",
+  "video": "medias/ursula-pires-maquette/arbre-p720.mp4"
+ },
+ "pieges": [
+  "le texte posé sur la partie humus doit porter son propre fond : l'audit mesure le contraste avec le fond de la section (lichen), pas avec un bloc frère positionné",
+  "étiquettes des racines : largeur bornée par la largeur de la voie (--voie-l), sinon elles se touchent en 1000×560 sans JavaScript"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3672,
+  "hauteur_m390": 3207,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine",
+  "ambiance-qui-change"
+ ],
+ "impact": "spectaculaire"
+}
