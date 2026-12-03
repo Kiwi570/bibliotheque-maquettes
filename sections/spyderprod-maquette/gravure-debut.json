@@ -1,0 +1,46 @@
+{
+ "id": "spyderprod-maquette/gravure-debut",
+ "maquette": "spyderprod-maquette",
+ "page": "gravure",
+ "titre": "Gravé à votre prénom",
+ "role": "ouverture",
+ "description": "Ouverture claire : le visiteur tape un prénom qui se grave au laser sur une planche apéro dessinée en canvas (module texte-grave-en-direct), prix dès 6 €.",
+ "animations": [
+  "canvas-2d",
+  "ouverture-orchestrée"
+ ],
+ "interactions": [
+  "saisie-personnalisee"
+ ],
+ "dependances": [
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": "texte-grave-en-direct",
+ "modules": [
+  "texte-grave-en-direct"
+ ],
+ "code": {
+  "html": "gravure.html:108-138",
+  "css": "assets/css/socle.css:240-245,250,259,266-272 ; assets/css/site.css:67-70,74-84,88-92,277-278,303-304,314,322-325,330-337,342,496-517,668,673,678",
+  "js": "assets/js/site.js:4,103-255,281-282 ; assets/js/pages.js:57-80 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/transitions.js:25-46 ; assets/js/modules/texte-grave-en-direct.js:58,77-82,438"
+ },
+ "medias": {
+  "capture": "medias/spyderprod-maquette/gravure-debut-p1440.jpg",
+  "capture_m390": "medias/spyderprod-maquette/gravure-debut-m390.jpg",
+  "video": "medias/spyderprod-maquette/gravure-debut-p720.mp4"
+ },
+ "pieges": [
+  "Un form qui contient un champ name=\"style\" casse GSAP (form.style renvoie le champ) : animer un conteneur autour du formulaire, jamais le form."
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 939,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [],
+ "impact": "spectaculaire"
+}

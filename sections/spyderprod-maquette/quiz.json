@@ -1,0 +1,52 @@
+{
+ "id": "spyderprod-maquette/quiz",
+ "maquette": "spyderprod-maquette",
+ "page": "index",
+ "titre": "Le quiz de Spyder",
+ "role": "outil-interactif",
+ "description": "Moment de l'accueil : grand écran de quiz (barre de temps, points, son) qui s'allume au défilement dans le faisceau d'un vidéoprojecteur, quatre réponses A B C D en couleurs, explication vraie après chaque réponse, score final et bouton vers le devis prérempli ; zapette dessinée dont les touches s'allument ; clavier A à D.",
+ "animations": [
+  "section-fixée",
+  "masque",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "quiz",
+  "jeu",
+  "ambiance-sonore"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:234-312",
+  "css": "assets/css/site.css:144-226,281",
+  "js": "assets/js/site.js:2,102-255,287"
+ },
+ "medias": {
+  "capture": "medias/spyderprod-maquette/quiz-p1440.jpg",
+  "capture_m390": "medias/spyderprod-maquette/quiz-m390.jpg",
+  "video": "medias/spyderprod-maquette/quiz-p720.mp4"
+ },
+ "pieges": [
+  "Les réponses sont de vrais boutons, la zapette est décorative (aria-hidden) mais répond au pointeur.",
+  "Le chronomètre ne tourne que quand l'écran est allumé et à l'écran ; le temps écoulé révèle la réponse sans passer seul à la suite.",
+  "Le faisceau en conique passe au-dessus du titre : z-index sur l'en-tête de section (audit « élément recouvert »)."
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 844,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "masque"
+ ],
+ "impact": "vivant"
+}

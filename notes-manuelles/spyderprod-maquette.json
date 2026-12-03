@@ -1,0 +1,693 @@
+{
+ "maquette": {
+  "client": "Spyder Prod, animateur DJ multi-services à Tours (mariages, soirées, photobooth, bar à vinyles, vidéo, jeux, location) et SabProd, gravure et flocage",
+  "activite": [
+   "spectacle",
+   "artisanat"
+  ],
+  "concept": [
+   "scène",
+   "jeu"
+  ],
+  "ambiance": [
+   "sombre",
+   "nocturne",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#070b1f",
+   "texte": "#eef1f8",
+   "accent": "#2fd3ff",
+   "secondaire": "#f3efe6"
+  },
+  "polices": {
+   "titres": "Archivo (étendu, 125 %)",
+   "texte": "Manrope",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment de l'accueil : un quiz à la zapette sur un grand écran (quatre questions chronométrées, réponses A B C D aux couleurs du vrai quiz du client) qui apprend en jouant l'essentiel de la FAQ : fin vers 4 h, 20 zapettes, 500 vinyles, 30 % d'acompte, puis ajoute le quiz au devis.",
+   "Fontaines d'étincelles froides animées en WebGL, calées sur la photo d'ouverture (object-fit et object-position réels) et qui penchent vers la souris.",
+   "Une ouverture par page : photo plein cadre, grand titre puis bande panoramique, index des animations avec prix en grand, planche où le prénom se grave en direct, carnet et deux contacts.",
+   "Les prix cachés dans les affiches du site actuel passés en texte : formules du photobooth, bar à vinyles, vidéo, location, offre APE en tableau."
+  ],
+  "reserves": [
+   "Sections de pied de page intérieures en bandes courtes assez semblables (Mariages et Gravure finissent toutes deux par une bande cyan).",
+   "Photos réelles du client moyennes (rose, flash) : les grandes images sont surtout générées.",
+   "Safari non vérifié."
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "webgl-particules",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "empilement-de-fiches",
+   "canvas-2d"
+  ],
+  "interactions": [
+   "quiz",
+   "jeu",
+   "formulaire-par-étapes",
+   "filtres",
+   "saisie-personnalisee",
+   "ambiance-sonore"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (famille : le geste) : le quiz à la zapette. Le visiteur prend la zapette et répond au quiz de Spyder sur le grand écran, quatre questions chronométrées A B C D. Il comprend comment ses invités joueront (20 zapettes, équipe ou solo) et apprend l'essentiel (fin vers 4 h, 30 % d'acompte, plus de 500 vinyles). Il peut ensuite ajouter le quiz à sa demande de devis. Note wouhaou de l'utilisateur : pas encore donnée (validée avant de l'avoir vue en ligne).",
+   "fil": "aucun fil : étincelles froides à l'ouverture et à l'appel final"
+  },
+  "metier": "DJ animateur de mariages",
+  "besoins": [
+   "devis",
+   "réserver",
+   "catalogue"
+  ]
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur technique sans contenu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "ouverture",
+   "description": "Panneau de nuit : une étincelle s'allume, file au-dessus du logo qui s'écrit (clip-path), trait cyan, puis le logo glisse jusqu'à l'objet d'ouverture et le cercle s'ouvre.",
+   "animations": [
+    "chargement-orchestré",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête nuit opaque, logo en mots dessiné depuis la police des titres (chemins SVG), quatre liens, bouton cyan.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran du socle, liens en capitales larges.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Votre soirée, jusqu'au bout de la nuit",
+   "role": "ouverture",
+   "description": "Photo générée plein cadre (piste de mariage sous les lyres) avec deux fontaines d'étincelles froides en WebGL posées sur celles de la photo, titre en capitales étendues sur trois lignes, deux boutons et l'horaire du Feeling.",
+   "animations": [
+    "webgl-particules",
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les fontaines se calent dans le repère de l'image : mesurer object-fit cover et object-position réels et passer aux positions téléphone quand currentSrc est la version portrait.",
+    "data-audit-ignorer sur le canvas : l'aperçu ne compte alors pas son mouvement dans « bouge seul »."
+   ]
+  },
+  "spyder": {
+   "titre": "Spyder, c'est Stéphane",
+   "role": "équipe",
+   "description": "Texte de présentation, portrait du DJ et de Sabine en parallaxe, trois repères soulignés de cyan (25 ans, 4,9 sur 5, jeudi et vendredi au Feeling).",
+   "animations": [
+    "révélation-texte",
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations": {
+   "titre": "Tout pour votre soirée",
+   "role": "offre",
+   "description": "Mosaïque de six cartes (une large, une bande horizontale) avec photo, titre, prix de départ et phrase, inclinaison au survol, lien vers la section de la page Animations.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "quiz": {
+   "titre": "Le quiz de Spyder",
+   "role": "outil-interactif",
+   "description": "Moment de l'accueil : grand écran de quiz (barre de temps, points, son) qui s'allume au défilement dans le faisceau d'un vidéoprojecteur, quatre réponses A B C D en couleurs, explication vraie après chaque réponse, score final et bouton vers le devis prérempli ; zapette dessinée dont les touches s'allument ; clavier A à D.",
+   "animations": [
+    "section-fixée",
+    "masque",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "quiz",
+    "jeu",
+    "ambiance-sonore"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Les réponses sont de vrais boutons, la zapette est décorative (aria-hidden) mais répond au pointeur.",
+    "Le chronomètre ne tourne que quand l'écran est allumé et à l'écran ; le temps écoulé révèle la réponse sans passer seul à la suite.",
+    "Le faisceau en conique passe au-dessus du titre : z-index sur l'en-tête de section (audit « élément recouvert »)."
+   ]
+  },
+  "avis": {
+   "titre": "43 avis, 4,9 sur 5",
+   "role": "témoignages",
+   "description": "Pile de cartes d'avis courts, légèrement tournées ; « Avis suivant » envoie la carte du dessus derrière la pile.",
+   "animations": [
+    "empilement-de-fiches",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pas de data-anime=cascade sur la pile : sa règle .vu > * { transform: none } écrase l'empilement."
+   ]
+  },
+  "feeling": {
+   "titre": "Spyder au Feeling",
+   "role": "preuves",
+   "description": "Bande cyan : logo du Feeling dans une pastille nuit, horaires de la résidence et lien vers le club.",
+   "animations": [
+    "apparition-au-défilement",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sabprod": {
+   "titre": "Gravé par Sabine",
+   "role": "produits",
+   "description": "Trois produits en escalier et appel vers la page Gravure.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Votre date est-elle libre ?",
+   "role": "appel",
+   "description": "Grande photo générée (fin de soirée, confettis, une fontaine) avec étincelles WebGL, titre à gauche, devis et téléphone.",
+   "animations": [
+    "webgl-particules",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo, contacts de Spyder et de Sabine, sommaire, réseaux et Etsy, mentions à compléter en texte.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "La piste est vide",
+   "role": "page-404",
+   "description": "Piste vide après la fête, pied de micro seul.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-debut": {
+   "titre": "Tout ce qui fait une soirée",
+   "role": "ouverture",
+   "description": "Index des six animations avec leurs prix en or, en lignes cliquables vers les sections ; image générée en parallaxe à droite ; sur écran bas, l'index passe en deux colonnes.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur 1000×560 et 1280×720 sans JavaScript, l'index pousse le bouton hors du premier écran : deux colonnes sous 740 px de haut, index masqué sur petit téléphone."
+   ]
+  },
+  "animations-photobooth": {
+   "titre": "Photobooth SpyBox",
+   "role": "tarifs",
+   "description": "Photo réelle du photobooth (recadrée depuis l'affiche) et vignette de l'écran, trois formules en cartes de prix, options et inclus en listes.",
+   "animations": [
+    "masque",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-vinyles": {
+   "titre": "Bar à vinyles",
+   "role": "services",
+   "description": "Prix en pastille, texte, image générée de bacs de vinyles en zoom.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-video": {
+   "titre": "Film de mariage",
+   "role": "services",
+   "description": "Image générée de caméra sur stabilisateur, prix, livre d'or vidéo avec vignette, lien YouTube.",
+   "animations": [
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-jeux": {
+   "titre": "Le quiz et les jeux",
+   "role": "services",
+   "description": "Deux photos réelles d'invités au quiz, quatre jeux en cartes (le quiz en premier, lien vers le quiz de l'accueil).",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-effets": {
+   "titre": "Son, lumière, étincelles",
+   "role": "services",
+   "description": "Listes du matériel son et lumière et deux vignettes d'étincelles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-location": {
+   "titre": "Location de matériel",
+   "role": "offre",
+   "description": "Image générée d'une sono installée, prix dès 50 €, conditions et bouton vers le devis prérempli.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "animations-composer": {
+   "titre": "Composez votre soirée",
+   "role": "appel",
+   "description": "Carte nuit sur fond ivoire vers le devis.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Parlons de votre soirée",
+   "role": "ouverture",
+   "description": "Texte, bouton, puis deux cartes de contact (Spyder, Sabine) ; image générée d'un carnet et d'un casque.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-devis": {
+   "titre": "Votre demande de devis",
+   "role": "contact",
+   "description": "Module formulaire-par-étapes : événement en cartes avec icônes, date et lieu, animations en pastilles, coordonnées, récapitulatif ; prérempli par ?sujet= et ?options=.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "formulaire-par-etapes",
+   "pieges": [
+    "Noms d'étapes longs : texte coupé ou débordement à 1000 px ; n'afficher que le nom de l'étape active.",
+    "Le remplaçant de pret() doit fournir rafraichir."
+   ]
+  },
+  "contact-feeling": {
+   "titre": "Spyder au Feeling",
+   "role": "preuves",
+   "description": "Bande nuit courte avec l'adresse et le lien du Feeling.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "gravure-debut": {
+   "titre": "Gravé à votre prénom",
+   "role": "ouverture",
+   "description": "Ouverture claire : le visiteur tape un prénom qui se grave au laser sur une planche apéro dessinée en canvas (module texte-grave-en-direct), prix dès 6 €.",
+   "animations": [
+    "canvas-2d",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "texte-grave-en-direct",
+   "pieges": [
+    "Un form qui contient un champ name=\"style\" casse GSAP (form.style renvoie le champ) : animer un conteneur autour du formulaire, jamais le form."
+   ]
+  },
+  "gravure-creations": {
+   "titre": "Les créations",
+   "role": "produits",
+   "description": "Onze créations SabProd en grille, filtres Maison, Mariage, Textile, Cadeaux gardés dans l'adresse.",
+   "animations": [
+    "apparition-au-défilement",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "gravure-ape": {
+   "titre": "Offre spéciale APE",
+   "role": "tarifs",
+   "description": "Tableau des prix APE et conseillés, photos des articles à colorier, conditions (20 articles, dessin d'enfant).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "gravure-marches": {
+   "titre": "Sur les marchés de Noël",
+   "role": "agenda",
+   "description": "Dates des marchés avec statut automatique à l'heure de Paris (à venir, aujourd'hui, passé barré), photo de Sabine au stand sur fond d'atelier généré.",
+   "animations": [
+    "masque",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "gravure-sabine": {
+   "titre": "Écrire à Sabine",
+   "role": "contact",
+   "description": "Bande cyan : téléphone, courriel, Etsy et bouton vers le devis.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-debut": {
+   "titre": "Du vin d'honneur au dernier slow",
+   "role": "ouverture",
+   "description": "Grand titre et texte en deux colonnes, puis bande panoramique d'une salle de mariage générée qui se resserre (zoom).",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-preparation": {
+   "titre": "On prépare tout ensemble",
+   "role": "méthode",
+   "description": "Trois titres qui comptent (entrée, gâteau, première danse) en pastilles avec un petit disque, photo de la régie en rideau.",
+   "animations": [
+    "révélation-texte",
+    "masque",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-deroule": {
+   "titre": "La soirée, moment par moment",
+   "role": "étapes",
+   "description": "Sept moments de la soirée sur un fil cyan qui se trace au défilement, photo du premier slow dans la fumée lourde collée à côté.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reserver": {
+   "titre": "Réserver sans mauvaise surprise",
+   "role": "preuves",
+   "description": "Quatre garanties en cartes (30 %, remplaçant, secours, assuré).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-questions": {
+   "titre": "Vos questions",
+   "role": "faq",
+   "description": "Huit questions de la FAQ du client en accordéon, titre collant.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-date": {
+   "titre": "Votre date est-elle libre ?",
+   "role": "appel",
+   "description": "Bande cyan courte vers le devis prérempli Mariage.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
