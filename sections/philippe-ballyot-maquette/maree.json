@@ -1,0 +1,54 @@
+{
+ "id": "philippe-ballyot-maquette/maree",
+ "maquette": "philippe-ballyot-maquette",
+ "page": "index",
+ "titre": "Marée basse",
+ "role": "outil-interactif",
+ "description": "Le moment : panorama du passage du Gois (dessin en code rendu en WebP, 5900×900) qui défile dans un cadre collant ; une eau en SVG à bord fondu se retire devant la caméra ; la caméra s'arrête à chacune des neuf balises-refuges où une aquarelle entière se pose avec son cartel ; frise Continent → Barbâtre en bas ; panneau final vers la galerie et les expositions.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "apparition-au-défilement",
+  "masque"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:141-240",
+  "css": "assets/css/site.css:96-141",
+  "js": "assets/js/site.js:2,19-84,223 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/philippe-ballyot-maquette/maree-p1440.jpg",
+  "capture_m390": "medias/philippe-ballyot-maquette/maree-m390.jpg",
+  "video": "medias/philippe-ballyot-maquette/maree-p720.mp4"
+ },
+ "pieges": [
+  "une visibilité calculée sur la seule distance à la balise montre chaque œuvre un instant : faire s'arrêter la caméra",
+  "dessin riche en SVG avec filtres : le rendre une fois en image (sharp), ne laisser en SVG que l'eau qui bouge"
+ ],
+ "particularites": [
+  "caméra par paliers : chaque segment = 30 % de marche puis arrêt, l'œuvre visible seulement à l'arrêt (retour utilisateur : les images partaient trop vite)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 7920,
+  "hauteur_m390": 7427,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "masque"
+ ],
+ "impact": "spectaculaire"
+}

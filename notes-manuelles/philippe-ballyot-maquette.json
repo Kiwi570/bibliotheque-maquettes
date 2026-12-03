@@ -1,0 +1,621 @@
+{
+ "maquette": {
+  "client": "Philippe Ballyot, peintre aquarelliste autodidacte : aquarelles de l'île de Noirmoutier (et des Yvelines, de l'Oise), expositions d'été à Barbâtre depuis 2008",
+  "activite": [
+   "culture"
+  ],
+  "concept": [
+   "galerie",
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "océanique",
+   "doux"
+  ],
+  "palette": {
+   "fond": "#F7F4EE",
+   "texte": "#1B2A33",
+   "accent": "#1F5A80",
+   "secondaire": "#16344A"
+  },
+  "polices": {
+   "titres": "Castoro",
+   "texte": "Albert Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "moment « Marée basse » : le passage du Gois dessiné en code, la mer se retire au défilement, la caméra s'arrête à chacune des neuf balises-refuges (réelles) où une aquarelle entière se pose, jusqu'à Barbâtre où il expose",
+   "œuvres jamais recadrées : feuille blanche en passe-partout, légère rotation, ombre douce, sur tout le site",
+   "intro : la signature s'écrit, un trait de pinceau se trace, le papier s'ouvre en cercle sur l'aquarelle d'ouverture qui apparaît en lavis (masque radial, sans filtre)",
+   "galerie en cinq salles avec sommaire collant, visionneuse avec loupe, flèches, glissement et lien propre à chaque œuvre ; « Demander cette aquarelle » préremplit le contact",
+   "frise des dix-huit expositions de Barbâtre lue sur les affiches (dates, salles, horaires, co-exposants), affiches en vignettes qui s'ouvrent",
+   "une seule palette papier, sable, bleu de Prusse ; chaque page a sa composition d'ouverture (lavis, papier déchiré, plein cadre photo, date géante, écran partagé)"
+  ],
+  "reserves": [
+   "panorama du Gois en illustration plate assez simple (matière aquarelle discrète)",
+   "œuvres sans titres ni dimensions sur le site du client : numéros et descriptions en attendant",
+   "plusieurs sections volontairement typographiques sur L'artiste et Expositions"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "section-fixée",
+   "progression-fixée",
+   "masque",
+   "parallaxe",
+   "trace-svg",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (le trajet et le temps qui passe) : le visiteur fait baisser la marée en défilant, la route du Gois sort de l'eau balise après balise et une aquarelle se pose à chacune des neuf balises ; il comprend que son travail vient de l'île peinte depuis trente ans ; il peut ensuite traverser jusqu'à Barbâtre (dix-huit expositions depuis 2008). Note wouhaou de l'utilisateur : pas encore donnée.",
+   "fil": "le bleu de Prusse et la feuille blanche en passe-partout"
+  },
+  "metier": "peintre aquarelliste"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition du gabarit commun"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Panneau d'intro papier : logo, nom en italique qui s'écrit, trait de pinceau qui se trace, puis le papier s'ouvre en cercle depuis l'aquarelle d'ouverture (versObjet).",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête papier opaque : logo rond (balise sur la mer), nom en Castoro, quatre liens et bouton Écrire.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran bleu de Prusse, e-mail en clair.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "L'île de Noirmoutier,à l'aquarelle",
+   "role": "ouverture",
+   "description": "Titre en Castoro romain et italique à gauche, l'aquarelle n° 01 entière à droite dans une feuille blanche légèrement tournée, révélée par un lavis (masque radial qui s'étend), information clé sur l'exposition d'été.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "GSAP absorbe un translateY(105%) posé en CSS comme y en px : animer avec yPercent et y: 0 dans le from et le to"
+   ]
+  },
+  "lumiere": {
+   "titre": "Trente ans de lumière",
+   "role": "manifeste",
+   "description": "La phrase de l'artiste en italique bleu, son parcours en trois lignes, sa photo du chevalet face au port en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "maree": {
+   "titre": "Marée basse",
+   "role": "outil-interactif",
+   "description": "Le moment : panorama du passage du Gois (dessin en code rendu en WebP, 5900×900) qui défile dans un cadre collant ; une eau en SVG à bord fondu se retire devant la caméra ; la caméra s'arrête à chacune des neuf balises-refuges où une aquarelle entière se pose avec son cartel ; frise Continent → Barbâtre en bas ; panneau final vers la galerie et les expositions.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "apparition-au-défilement",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "une visibilité calculée sur la seule distance à la balise montre chaque œuvre un instant : faire s'arrêter la caméra",
+    "dessin riche en SVG avec filtres : le rendre une fois en image (sharp), ne laisser en SVG que l'eau qui bouge"
+   ],
+   "particularites": [
+    "caméra par paliers : chaque segment = 30 % de marche puis arrêt, l'œuvre visible seulement à l'arrêt (retour utilisateur : les images partaient trop vite)"
+   ]
+  },
+  "salles": {
+   "titre": "Cinq salles",
+   "role": "galerie",
+   "description": "Cinq cartes-feuilles légèrement tournées, une aquarelle par salle avec son nom et le nombre d'œuvres, sur fond sable.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "barbatre": {
+   "titre": "Barbâtre, au mois d'août",
+   "role": "agenda",
+   "description": "Dernière exposition sur une fiche blanche (dates, salle, horaires, Terminée), 18 expositions en grand chiffre, trois affiches en vignettes tournées.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Une aquarelle vous plaît ?",
+   "role": "appel",
+   "description": "Grand appel final sur sa photo de soleil couchant sur l'estran, voile dégradé sombre, deux boutons.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied bleu de Prusse : signature en italique avec trait de pinceau qui se trace, sommaire, e-mail, mentions à compléter en texte simple.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Partie avec la marée",
+   "role": "page-404",
+   "description": "« Partie avec la marée » sur une image générée de chevalet vide au bout d'un ponton à marée basse.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-debut": {
+   "titre": "Trente-six aquarelles",
+   "role": "ouverture",
+   "description": "Grand titre posé sur un papier d'aquarelle généré au bord déchiré, bouton et « Prix sur demande ».",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-salles-nav": {
+   "titre": "Les cinq salles",
+   "role": "barre-fixe",
+   "description": "Sommaire collant des cinq salles, salle en cours en pastille bleu de Prusse.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-voiles": {
+   "titre": "Voiles et ports",
+   "role": "galerie",
+   "description": "Salle d'œuvres en colonnes : chaque aquarelle entière dans sa feuille blanche, numéro, description et « Prix sur demande » ; clic : visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-plages": {
+   "titre": "Plages et dunes",
+   "role": "galerie",
+   "description": "Salle d'œuvres en colonnes : chaque aquarelle entière dans sa feuille blanche, numéro, description et « Prix sur demande » ; clic : visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-bois": {
+   "titre": "Bois et chemins",
+   "role": "galerie",
+   "description": "Salle d'œuvres en colonnes : chaque aquarelle entière dans sa feuille blanche, numéro, description et « Prix sur demande » ; clic : visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-marais": {
+   "titre": "Marais et moulins",
+   "role": "galerie",
+   "description": "Salle d'œuvres en colonnes : chaque aquarelle entière dans sa feuille blanche, numéro, description et « Prix sur demande » ; clic : visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-soir": {
+   "titre": "Lumières du soir",
+   "role": "galerie",
+   "description": "Salle d'œuvres en colonnes : chaque aquarelle entière dans sa feuille blanche, numéro, description et « Prix sur demande » ; clic : visionneuse.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-fin": {
+   "titre": "Une aquarelle vous plaît ?",
+   "role": "appel",
+   "description": "Bande courte : demander une aquarelle, e-mail en clair.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "aquarelles-visionneuse": {
+   "titre": "Aquarelle en grand",
+   "role": "outil-interactif",
+   "description": "Visionneuse plein écran : œuvre entière sur passe-partout, loupe ronde à la souris, flèches, glissement, Échap, lien #oeuvre-NN, bouton qui préremplit le contact.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "jamais de balise img sans source : créer l'image à la première ouverture"
+   ]
+  },
+  "contact-debut": {
+   "titre": "Une aquarelle vous plaît ?",
+   "role": "ouverture",
+   "description": "Écran partagé : titre, texte, e-mail en clair et bouton à gauche ; table d'atelier générée (boîte d'aquarelle, feuille blanche, mer) à droite.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé (sujet, aquarelle concernée préremplie par l'adresse, nom, e-mail, message) et « Le rencontrer » avec le dessin de Barbâtre tiré du panorama du Gois.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "expositions-debut": {
+   "titre": "Barbâtre, au mois d'août",
+   "role": "ouverture",
+   "description": "La date en très grand : « 2026 » géant en Castoro bleu, fiche blanche Terminée avec dates et salle, affiche en vignette ; prochaine exposition pas encore annoncée.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "expositions-frise": {
+   "titre": "Dix-huit étés",
+   "role": "agenda",
+   "description": "Frise de 2026 à 2008 : année géante, dates, salle, horaires et co-exposants lus sur les affiches, affiche en vignette qui s'ouvre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un id cible d'un lien profond ne porte pas data-anime : le mettre sur les enfants"
+   ]
+  },
+  "expositions-salles": {
+   "titre": "Les salles de Barbâtre",
+   "role": "carte",
+   "description": "Les trois salles de Barbâtre en fiches blanches avec les années.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "expositions-fin": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande sable : être prévenu de la prochaine exposition.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "expositions-visionneuse": {
+   "titre": "Voir l'affiche de l'exposition",
+   "role": "outil-interactif",
+   "description": "Affiche en grand dans la même visionneuse que les œuvres.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "l-artiste-debut": {
+   "titre": "À l'atelier et sur le motif",
+   "role": "ouverture",
+   "description": "Plein cadre sur la photo du chevalet face au port, voile sombre en bas, titre « À l'atelier et sur le motif ».",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "l-artiste-autodidacte": {
+   "titre": "Autodidacte",
+   "role": "manifeste",
+   "description": "Grande citation en italique bleu mot à mot, texte court sur l'autodidacte.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "l-artiste-lieux": {
+   "titre": "Où il peint",
+   "role": "méthode",
+   "description": "Où il peint : quatre lieux en colonnes sur fond bleu de Prusse.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "l-artiste-photos": {
+   "titre": "Son île en photos",
+   "role": "galerie",
+   "description": "Mosaïque de douze photos de l'île prises par l'artiste (cheval dans la brume, balise au couchant, marais, épaves).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "l-artiste-fin": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande bleu de Prusse vers les aquarelles et les expositions.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
