@@ -1,0 +1,51 @@
+{
+ "id": "auxameseveillees-maquette/aube",
+ "maquette": "auxameseveillees-maquette",
+ "page": "index",
+ "titre": "Le jour se lève sur les cinq domaines",
+ "role": "services",
+ "description": "Moment de l'accueil : scène collante de 5 écrans, ciel en quatre couches (nuit, heure bleue, aurore, jour), soleil aux rayons du logo qui monte, montagnes qui s'éclaircissent, reflet sur le lac ; un panneau crème montre le domaine du palier (pratiques, praticiennes en liens), un rail de cinq cercles (l'axe du logo) mène à chaque palier.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:144-209",
+  "css": "assets/css/site.css:108-191",
+  "js": "assets/js/site.js:3,36-81,271 ; assets/js/socle/voile.js:97-130 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/auxameseveillees-maquette/aube-p1440.jpg",
+  "capture_m390": "medias/auxameseveillees-maquette/aube-m390.jpg",
+  "video": "medias/auxameseveillees-maquette/aube-p720.mp4"
+ },
+ "pieges": [
+  "axe mesure le texte du panneau contre le fond de la section quand la scène est hors écran : donner un fond propre aux textes courts du panneau",
+  "liens des praticiennes en ligne : liste avec virgules en ::after, sinon la virgule passe seule en début de ligne"
+ ],
+ "particularites": [
+  "ciel en couches CSS dont l'opacité est pilotée au défilement, montagnes en SVG dont la couleur est animée (color + currentColor)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4680,
+  "hauteur_m390": 4726,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee"
+ ],
+ "impact": "spectaculaire"
+}
