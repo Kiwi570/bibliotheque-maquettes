@@ -1,0 +1,56 @@
+{
+ "id": "ac-toiture-maquette/tempete",
+ "maquette": "ac-toiture-maquette",
+ "page": "index",
+ "titre": "Ce que le vent fait à un toit",
+ "role": "outil-interactif",
+ "description": "Le moment : scène collante de 4,6 écrans. Maison dessinée en SVG (tuiles générées rang par rang, mousse, gouttière, faîtières), ciel en trois couches (calme, orage, éclaircie), nuages et pluie au vent, arbre qui plie, anémomètre à aiguille. La progression du défilement fixe tout l'état (vent par paliers 0, 76, 100, 120 km/h, tuiles qui battent puis s'envolent, gouttière qui se décroche, fenêtres qui s'allument, bâche, soleil qui se lève, tuiles qui reviennent). Panneau des cinq étapes à hauteur fixe, texte de l'étape en cours empilé.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "canvas-2d",
+  "trace-svg"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:190-250",
+  "css": "assets/css/site.css:95-151,244,262-272,288-289,298-302,306-310",
+  "js": "assets/js/site.js:3-4,18-138,247 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/ac-toiture-maquette/tempete-p1440.jpg",
+  "capture_m390": "medias/ac-toiture-maquette/tempete-m390.jpg",
+  "video": "medias/ac-toiture-maquette/tempete-p720.mp4"
+ },
+ "pieges": [
+  "textes d'étapes empilés en grille (visibility) plutôt que dépliés : pas de CLS au défilement",
+  "sans JavaScript, remettre la scène en flux (position relative, décors masqués) sinon chevauchements à 320×568",
+  "tout calculer à partir de la progression (retour arrière, rechargement au milieu) et lisser dans une boucle qui ne tourne qu'à l'écran"
+ ],
+ "particularites": [
+  "scène dessinée en code pilotée par une seule progression, battement des tuiles au temps"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4140,
+  "hauteur_m390": 3629,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}

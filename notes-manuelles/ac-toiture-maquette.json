@@ -1,0 +1,638 @@
+{
+ "maquette": {
+  "client": "couvreur aux Clayes-sous-Bois (78), couvreurs de père en fils",
+  "activite": [
+   "bâtiment",
+   "artisanat"
+  ],
+  "concept": [
+   "affiche"
+  ],
+  "ambiance": [
+   "clair",
+   "chaleureux",
+   "artisanal"
+  ],
+  "palette": {
+   "fond": "#e9eef1",
+   "texte": "#14202b",
+   "accent": "#d32a17",
+   "secondaire": "#142230"
+  },
+  "polices": {
+   "titres": "Archivo Expanded",
+   "texte": "Hanken Grotesk",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « Coup de vent » tirée du logo : ciel de traîne, nuit d'orage pour les bandes fortes, rouge du toit et soleil du logo pour agir et repérer",
+   "moment : la tempête que le visiteur fait souffler en défilant, maison dessinée en SVG, anémomètre jusqu'à 120 km/h, mousse qui se soulève, gouttière qui se décroche, rive et faîtage qui s'envolent, bâche, éclaircie et tuiles qui reviennent",
+   "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au disque « 48 h » de l'ouverture, voile rouge en iris",
+   "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord",
+   "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes"
+  ],
+  "reserves": [
+   "aucune vraie photo du client (site sans images) : 18 illustrations Grok",
+   "ouverture immobile (0 % bouge seul), sobre",
+   "trois sections de l'accueil purement typographiques (prix, méthode, questions)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "canvas-2d",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "recherche",
+   "schema-interactif"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment « la tempête » (le temps qui passe, la mesure) : le visiteur fait souffler la tempête en défilant ; l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage) ; il comprend où un toit lâche en premier et ce que couvre l'assurance (plus de 100 km/h) ; il peut appeler l'urgence (bâche sous 48 h). Note wouhaou de l'utilisateur : 2",
+   "fil": "le soleil du logo : intro, disque « 48 h », éclaircie de la tempête"
+  },
+  "metier": "couvreur"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition du socle"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro : le toit du logo",
+   "role": "transition-de-page",
+   "description": "Panneau ciel de traîne : le toit rouge du logo se trace en un trait, le soleil jaune se lève en rebond, le nom et « Couvreurs de père en fils » apparaissent, puis le soleil glisse jusqu'au disque « 48 h » de l'ouverture et la page s'ouvre en cercle depuis lui.",
+   "animations": [
+    "chargement-orchestré",
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "mesurer l'objet de l'intro (soleil) à taille réelle avant versObjet : un état de départ en scale fausse l'échelle d'arrivée"
+   ]
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête blanc opaque, logo transparent tiré du JPG du client, liens sur une rangée, bouton rouge Diagnostic gratuit.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran nuit d'orage, liens en Archivo Expanded.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Votre toit tient bon, on y veille.",
+   "role": "ouverture",
+   "description": "Photo plein cadre d'une maison en meulière sous un ciel qui s'éclaircit, dégradé nuit à gauche, titre en Archivo Expanded, deux boutons, et un disque jaune (le soleil du logo) « 48 h, bâche posée en urgence », objet d'ouverture en iris.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services": {
+   "titre": "Six métiers, un seul interlocuteur",
+   "role": "services",
+   "description": "Six cartes photo blanches (rénovation, démoussage, étanchéité, isolation, zinguerie, gouttières), lien vers chaque section de la page Services ; rail à faire glisser sur téléphone.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "simplifié",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tempete": {
+   "titre": "Ce que le vent fait à un toit",
+   "role": "outil-interactif",
+   "description": "Le moment : scène collante de 4,6 écrans. Maison dessinée en SVG (tuiles générées rang par rang, mousse, gouttière, faîtières), ciel en trois couches (calme, orage, éclaircie), nuages et pluie au vent, arbre qui plie, anémomètre à aiguille. La progression du défilement fixe tout l'état (vent par paliers 0, 76, 100, 120 km/h, tuiles qui battent puis s'envolent, gouttière qui se décroche, fenêtres qui s'allument, bâche, soleil qui se lève, tuiles qui reviennent). Panneau des cinq étapes à hauteur fixe, texte de l'étape en cours empilé.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "canvas-2d",
+    "trace-svg"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "textes d'étapes empilés en grille (visibility) plutôt que dépliés : pas de CLS au défilement",
+    "sans JavaScript, remettre la scène en flux (position relative, décors masqués) sinon chevauchements à 320×568",
+    "tout calculer à partir de la progression (retour arrière, rechargement au milieu) et lisser dans une boucle qui ne tourne qu'à l'écran"
+   ],
+   "particularites": [
+    "scène dessinée en code pilotée par une seule progression, battement des tuiles au temps"
+   ]
+  },
+  "entretien": {
+   "titre": "Le pack entretien 2026",
+   "role": "offre",
+   "description": "Pack entretien 2026 : photo d'une brosse dans la mousse, encart « 30 % de durée de vie en moins sans entretien », six inclusions cochées au soleil, conditions pratiques et bouton prérempli.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prix": {
+   "titre": "Des prix repères, avant même le devis",
+   "role": "tarifs",
+   "description": "Bande nuit : quatre prix repères en grands chiffres (diagnostic gratuit, réparation 150 à 600 €, bâchage 200 à 500 €, réfection ≈ 150 €/m²) et la note sur le devis.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode": {
+   "titre": "Comment se passe un chantier",
+   "role": "étapes",
+   "description": "Faîtage rouge qui se trace au-dessus de cinq cartes numérotées (appel, diagnostic, devis par poste, travaux, réception), puis engagements en pastilles.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zone": {
+   "titre": "Dans les Yvelines et toute l'Île-de-France",
+   "role": "carte",
+   "description": "Carte de l'Île-de-France en SVG (contours des départements, 5 départements servis en blanc), siège et 5 points de rendez-vous numérotés, liste numérotée à côté.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "étiquettes de villes trop proches sur la carte : remplacées par des numéros repris dans la liste"
+   ]
+  },
+  "questions": {
+   "titre": "Les questions qu'on nous pose",
+   "role": "faq",
+   "description": "Six questions dépliables sur cartes blanches.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Un doute sur votre toit ? On monte voir.",
+   "role": "appel",
+   "description": "Photo des toits au couchant, couche d'orage qui se dissipe au défilement, carte nuit avec titre « Un doute sur votre toit ? On monte voir. » et deux boutons.",
+   "animations": [
+    "masque",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Le site",
+   "role": "pied-de-page",
+   "description": "Pied nuit d'orage : logo clair, signature, coordonnées, sommaire, services et mentions « à compléter » en texte simple.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette page s'est envolée avec la dernière tempête.",
+   "role": "page-404",
+   "description": "Une tuile seule dans l'herbe : « Cette page s'est envolée avec la dernière tempête. »",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-debut": {
+   "titre": "Le toit, mot à mot",
+   "role": "ouverture",
+   "description": "Bande photo d'une noue, carte blanche qui la chevauche avec le titre, l'action et une grande recherche dans le glossaire.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "recherche"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-guides": {
+   "titre": "Les guides",
+   "role": "articles",
+   "description": "Six guides dépliables tirés des articles du client, quatre points chacun et un lien vers la section du site.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-glossaire": {
+   "titre": "Glossaire de la toiture",
+   "role": "outil-interactif",
+   "description": "Glossaire A–Z en colonnes, lettres d'accès, filtrage sans accents, majuscules ni pluriels, gardé dans l'adresse.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "recherche",
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-fin": {
+   "titre": "Une question sur votre toit ?",
+   "role": "appel",
+   "description": "Carte nuit courte : poser sa question.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Demandez votre diagnostic gratuit",
+   "role": "contact",
+   "description": "Formulaire de diagnostic en trois étapes dès l'ouverture (besoin en pastilles, toit et commune, coordonnées), hauteur animée, récapitulatif en direct sur une carte nuit collée, bouton urgence au soleil.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "action principale sur le lien téléphone sous le titre : le bouton Continuer sortait du premier écran"
+   ]
+  },
+  "contact-coordonnees": {
+   "titre": "Nous joindre",
+   "role": "contact",
+   "description": "Trois cartes : numéro en grand, délais, siège et points de rendez-vous.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-debut": {
+   "titre": "Fuite, tempête : on vient vite.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : colonne nuit avec le numéro d'urgence en très grand au soleil, pastille « sous 24 à 48 h » ; photo des toits sous l'orage avec une averse en canvas qui faiblit au défilement.",
+   "animations": [
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-fuite": {
+   "titre": "Votre toit fuit : six réflexes",
+   "role": "étapes",
+   "description": "Six réflexes en cas de fuite sur cartes, les deux « ne pas » bordés de rouge.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-tempete": {
+   "titre": "Après une tempête",
+   "role": "preuves",
+   "description": "Bande nuit : ce qu'on regarde après une tempête, et carte blanche « généralement couvert / pas couvert » par l'assurance.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-pack": {
+   "titre": "Le pack entretien 2026",
+   "role": "offre",
+   "description": "Pack entretien détaillé : six inclusions, déroulé en cinq temps reliés, conditions et bouton prérempli.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-calendrier": {
+   "titre": "Le calendrier d'un toit en bonne santé",
+   "role": "étapes",
+   "description": "Quatre saisons d'entretien avec pictogrammes dessinés en CSS.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entretien-urgence-fin": {
+   "titre": "Fuite en cours ?",
+   "role": "appel",
+   "description": "Bande nuit courte : « Fuite en cours ? » et numéro.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-debut": {
+   "titre": "Tout le toit, du démoussage à la réfection",
+   "role": "ouverture",
+   "description": "Grand titre, texte et action, puis bande photo du couvreur de dos sur le toit (parallaxe) et sommaire des six métiers en pastilles.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-renovation": {
+   "titre": "Rénovation de toiture",
+   "role": "étapes",
+   "description": "Frise de la rénovation : sept étapes en barres sur une règle de 14 jours, puis photo, signes qu'il faut refaire et budgets repères.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "particularites": [
+    "diagramme de Gantt en HTML (variables --de et --a), lisible sans JavaScript"
+   ]
+  },
+  "services-materiaux": {
+   "titre": "Ardoise ou tuile ?",
+   "role": "tarifs",
+   "description": "Bande nuit : ardoise ou tuile, deux textures légendées et un tableau comparatif (durée de vie, prix posé, poids, pose, entretien).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-demoussage": {
+   "titre": "Démoussage",
+   "role": "méthode",
+   "description": "Photo des tuiles perlées d'eau et les quatre passes du démoussage en cartes numérotées.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-etancheite-isolation": {
+   "titre": "Étanchéité",
+   "role": "services",
+   "description": "Deux grandes cartes côte à côte : étanchéité (membranes SBS et APP) et isolation (trois techniques, isolants, aides).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-zinguerie": {
+   "titre": "Zinguerie et gouttières",
+   "role": "tarifs",
+   "description": "Deux photos décalées en parallaxe, éléments de zinguerie et tableau des gouttières au mètre.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-fin": {
+   "titre": "Un projet, une question ?",
+   "role": "appel",
+   "description": "Bande rouge courte : un projet, une question.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
