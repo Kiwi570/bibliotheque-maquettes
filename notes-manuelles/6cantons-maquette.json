@@ -30,7 +30,8 @@
    "moment de l'accueil : la carte du temps, scène collante de 4,7 écrans ; l'horloge avance au défilement et les 13 sentiers se tracent dans l'ordre de leur durée (L'Enfer 10 min → La Rose 2 h 55), la caméra s'ouvre jusqu'au réseau entier, compteur de sentiers et de km (58,8)",
    "intro : badge blanc qui se pose, slogan manuscrit du client qui s'écrit, puis le badge glisse sur celui de l'ouverture et le panneau s'ouvre en cercle ; neige en canvas sur la photo du refuge",
    "toutes les infos cachées en images sur le site actuel (tarifs 2026-2027, horaires, cartes, état des sentiers) devenues du texte et des outils : plan filtrable qui s'allume, « Combien êtes-vous ? » avec prix, calculateur de journée, réservation en trois étapes préremplie avec total nuit par nuit",
-   "dates pilotes calculées à l'heure du lieu : décompte jusqu'à l'ouverture, prévente qui disparaît après le 15 décembre, statut des horaires"
+   "dates pilotes calculées à l'heure du lieu : décompte jusqu'à l'ouverture, prévente qui disparaît après le 15 décembre, statut des horaires",
+   "v2 (demandée par l'utilisateur, plus de petites animations) : un petit effet tiré du métier par section de l'accueil et par page intérieure, joué une fois à l'entrée dans l'écran : prix qui roulent comme un compteur mécanique, traces de skis et pas de raquettes qui se dessinent, refuge qui se trace avec sa fenêtre qui s'allume et sa fumée, pictogrammes animés (goutte, flamme, horloge, patte), avis qui se balancent comme des panneaux de sentier, horloge à l'heure du lieu, slogan qui s'écrit, plan qui se trace, silhouettes des places, billet qui s'imprime, voiture qui descend l'itinéraire"
   ],
   "reserves": [
    "tracés de la carte redessinés à la main d'après la carte officielle, un peu raides",
@@ -47,7 +48,10 @@
    "parallaxe",
    "compteur",
    "transition-de-page",
-   "apparition-au-défilement"
+   "apparition-au-défilement",
+   "bouton-magnétique",
+   "survol-image",
+   "rature"
   ],
   "interactions": [
    "carte-interactive",
@@ -158,10 +162,12 @@
   "prevente": {
    "titre": "Prévente des passes saison : 10 % de rabais",
    "role": "offre",
-   "description": "Bande rouge chalet : prévente des passes saison −10 % jusqu'au 15 décembre, quatre prix calculés et barrés, décompte, disparaît d'elle-même après la date.",
+   "description": "Bande rouge chalet : prévente des passes saison −10 % jusqu'au 15 décembre, quatre prix calculés et barrés, décompte, disparaît d'elle-même après la date. v2 : les prix roulent comme un compteur mécanique, puis l'ancien prix se barre.",
    "animations": [
     "révélation-texte",
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "compteur",
+    "rature"
    ],
    "interactions": [
     "aucune"
@@ -198,10 +204,12 @@
   "activites": {
    "titre": "Ski de fond, raquette",
    "role": "services",
-   "description": "Ski de fond et raquette en deux grandes cartes photo 4:3 avec chiffres du réseau, prix d'accès et de location.",
+   "description": "Ski de fond et raquette en deux grandes cartes photo 4:3 avec chiffres du réseau, prix d'accès et de location. v2 : deux traces de skis avec les coups de bâton se dessinent sous la carte ski, des pas de raquettes se posent un par un sous l'autre ; cartes inclinées au survol.",
    "animations": [
     "révélation-image",
-    "révélation-texte"
+    "révélation-texte",
+    "trace-svg",
+    "survol-image"
    ],
    "interactions": [
     "aucune"
@@ -215,10 +223,11 @@
   "dormir": {
    "titre": "Une nuit en forêt, au bout de la trace",
    "role": "offre",
-   "description": "Fond vert sapin : Le Cap en vedette (photo aérienne, prix semaine et fin de semaine), les quatre autres hébergements en lignes avec vignette et prix, bandeau « bon à savoir » (pas d'eau courante, toilettes sèches, bagages, chiens).",
+   "description": "Fond vert sapin : Le Cap en vedette (photo aérienne, prix semaine et fin de semaine), les quatre autres hébergements en lignes avec vignette et prix, bandeau « bon à savoir » (pas d'eau courante, toilettes sèches, bagages, chiens). v2 : à côté du Cap, le refuge se dessine, sa fenêtre s'allume et trois bouffées de fumée sortent de la cheminée ; pictogrammes animés dans le bon à savoir (goutte qui tombe, flamme qui vacille, horloge à 14 h, patte qui se pose).",
    "animations": [
     "parallaxe",
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -234,10 +243,11 @@
   "avis": {
    "titre": "Ce qu'en disent les visiteurs",
    "role": "témoignages",
-   "description": "Trois avis réels en grandes citations bordées de rouge, à côté d'une photo d'enfants dans la neige.",
+   "description": "Trois avis réels en grandes citations bordées de rouge, à côté d'une photo d'enfants dans la neige. v2 : chaque citation arrive comme un panneau de sentier qui se balance au bout de son poteau rouge.",
    "animations": [
     "parallaxe",
-    "révélation-texte"
+    "révélation-texte",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
@@ -251,9 +261,10 @@
   "venir": {
    "titre": "À 30 minutes du Mont-Tremblant",
    "role": "contact",
-   "description": "Accès depuis Mont-Tremblant et horaires de la saison dernière avec statut calculé à l'heure de Rivière-Rouge.",
+   "description": "Accès depuis Mont-Tremblant et horaires de la saison dernière avec statut calculé à l'heure de Rivière-Rouge. v2 : horloge dont les aiguilles tournent jusqu'à l'heure de Rivière-Rouge.",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
@@ -267,10 +278,12 @@
   "fin": {
    "titre": "La trace vous attend",
    "role": "appel",
-   "description": "Grand appel final sur une image générée de forêt à l'heure bleue, slogan manuscrit, titre et deux boutons.",
+   "description": "Grand appel final sur une image générée de forêt à l'heure bleue, slogan manuscrit, titre et deux boutons. v2 : le slogan manuscrit s'écrit, la neige tombe sur le crépuscule.",
    "animations": [
     "parallaxe",
-    "révélation-texte"
+    "révélation-texte",
+    "canvas-2d",
+    "masque"
    ],
    "interactions": [
     "aucune"
@@ -300,9 +313,10 @@
   "404-debut": {
    "titre": "Vous êtes hors piste",
    "role": "page-404",
-   "description": "« Vous êtes hors piste » sur une trace de ski dans la neige (image générée), deux boutons.",
+   "description": "« Vous êtes hors piste » sur une trace de ski dans la neige (image générée), deux boutons. v2 : neige gris-bleu qui tombe sur la trace.",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "canvas-2d"
    ],
    "interactions": [
     "aucune"
@@ -333,9 +347,10 @@
   "chalets-et-refuges-choisir": {
    "titre": "Combien êtes-vous ?",
    "role": "outil-interactif",
-   "description": "Barre collante vert sapin « Combien êtes-vous ? » (personnes, nuit de semaine ou de fin de semaine, chien) qui signale les fiches qui conviennent, calcule le prix et prérempli le lien de réservation ; cinq fiches alternées avec photos, couchage, inclus, équipements.",
+   "description": "Barre collante vert sapin « Combien êtes-vous ? » (personnes, nuit de semaine ou de fin de semaine, chien) qui signale les fiches qui conviennent, calcule le prix et prérempli le lien de réservation ; cinq fiches alternées avec photos, couchage, inclus, équipements. v2 : une silhouette par place dans chaque fiche, remplies selon le groupe (pointillés jusqu'au minimum, +N au-delà du maximum), qui sautillent quand le nombre change.",
    "animations": [
-    "révélation-image"
+    "révélation-image",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "filtres",
@@ -434,7 +449,7 @@
   "contact-itineraire": {
    "titre": "Depuis Montréal",
    "role": "carte",
-   "description": "Itinéraire depuis Montréal en six étapes à côté d'un schéma SVG qui se trace (Montréal, Mont-Tremblant, Labelle, Rivière-Rouge, chemin de La Macaza).",
+   "description": "Itinéraire depuis Montréal en six étapes à côté d'un schéma SVG qui se trace (Montréal, Mont-Tremblant, Labelle, Rivière-Rouge, chemin de La Macaza). v2 : une petite voiture rouge descend l'itinéraire avec le défilement et allume chaque étape à son passage.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -499,9 +514,10 @@
   "reserver-formulaire": {
    "titre": "Votre séjour",
    "role": "outil-interactif",
-   "description": "Réservation en trois étapes (hébergement en cartes photo, dates et groupe, coordonnées), préremplie depuis l'adresse, récapitulatif vert sapin collant avec total nuit par nuit (semaine / fin de semaine) et chien.",
+   "description": "Réservation en trois étapes (hébergement en cartes photo, dates et groupe, coordonnées), préremplie depuis l'adresse, récapitulatif vert sapin collant avec total nuit par nuit (semaine / fin de semaine) et chien. v2 : le récapitulatif s'imprime comme un billet, son total roule.",
    "animations": [
-    "aucune"
+    "masque",
+    "compteur"
    ],
    "interactions": [
     "formulaire-par-étapes",
@@ -539,9 +555,10 @@
   "sentiers-ski": {
    "titre": "Treize sentiers, trois niveaux",
    "role": "carte",
-   "description": "Plan du réseau en SVG collant à côté d'une liste filtrable (niveau, durée) : survoler ou toucher un sentier l'allume sur le plan.",
+   "description": "Plan du réseau en SVG collant à côté d'une liste filtrable (niveau, durée) : survoler ou toucher un sentier l'allume sur le plan. v2 : les treize tracés du plan se dessinent l'un après l'autre, puis les refuges apparaissent.",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "trace-svg"
    ],
    "interactions": [
     "carte-interactive",
@@ -654,9 +671,10 @@
   "tarifs-et-horaires-calculateur": {
    "titre": "Votre journée",
    "role": "calculateur",
-   "description": "Calculateur de la journée sur vert sapin : activité, adultes, enfants, résidents, location, total rouge collant.",
+   "description": "Calculateur de la journée sur vert sapin : activité, adultes, enfants, résidents, location, total rouge collant. v2 : le total roule comme un compteur à chaque changement.",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "compteur"
    ],
    "interactions": [
     "calculateur"
@@ -686,9 +704,10 @@
   "tarifs-et-horaires-horaires": {
    "titre": "Quand venir",
    "role": "agenda",
-   "description": "Horaires de la saison dernière avec statut et renvoi vers les nuits en refuge dès 50 $.",
+   "description": "Horaires de la saison dernière avec statut et renvoi vers les nuits en refuge dès 50 $. v2 : horloge à l'heure de Rivière-Rouge.",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"

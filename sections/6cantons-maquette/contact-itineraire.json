@@ -4,7 +4,7 @@
  "page": "contact",
  "titre": "Depuis Montréal",
  "role": "carte",
- "description": "Itinéraire depuis Montréal en six étapes à côté d'un schéma SVG qui se trace (Montréal, Mont-Tremblant, Labelle, Rivière-Rouge, chemin de La Macaza).",
+ "description": "Itinéraire depuis Montréal en six étapes à côté d'un schéma SVG qui se trace (Montréal, Mont-Tremblant, Labelle, Rivière-Rouge, chemin de La Macaza). v2 : une petite voiture rouge descend l'itinéraire avec le défilement et allume chaque étape à son passage.",
  "animations": [
   "trace-svg",
   "apparition-au-défilement"
@@ -13,7 +13,8 @@
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
  "note_qualite": 4,
@@ -21,20 +22,21 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "contact.html:123-136",
-  "css": "assets/css/site.css:599-610,698",
-  "js": "assets/js/socle/effets.js:151-158,214-234"
+  "html": "contact.html:123-137",
+  "css": "assets/css/site.css:599-610,698,856-864",
+  "js": "assets/js/site.js:129-154 ; assets/js/socle/effets.js:151-158"
  },
  "medias": {
   "capture": "medias/6cantons-maquette/contact-itineraire-p1440.jpg",
-  "capture_m390": "medias/6cantons-maquette/contact-itineraire-m390.jpg"
+  "capture_m390": "medias/6cantons-maquette/contact-itineraire-m390.jpg",
+  "video": "medias/6cantons-maquette/contact-itineraire-p720.mp4"
  },
  "pieges": [],
  "mesures": {
   "hauteur_p1440": 857,
   "hauteur_m390": 1158,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
  "familles": [
   "trait-qui-se-dessine"

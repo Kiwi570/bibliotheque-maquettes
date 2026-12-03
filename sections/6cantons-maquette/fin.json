@@ -4,17 +4,20 @@
  "page": "index",
  "titre": "La trace vous attend",
  "role": "appel",
- "description": "Grand appel final sur une image générée de forêt à l'heure bleue, slogan manuscrit, titre et deux boutons.",
+ "description": "Grand appel final sur une image générée de forêt à l'heure bleue, slogan manuscrit, titre et deux boutons. v2 : le slogan manuscrit s'écrit, la neige tombe sur le crépuscule.",
  "animations": [
   "parallaxe",
-  "révélation-texte"
+  "révélation-texte",
+  "canvas-2d",
+  "masque"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
   "gsap",
-  "scrolltrigger"
+  "scrolltrigger",
+  "canvas"
  ],
  "telephone": "adapté",
  "note_qualite": 4,
@@ -22,9 +25,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:312-324",
-  "css": "assets/css/site.css:288-296",
-  "js": "assets/js/site.js:247-275,298-359 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/compteurs.js:6-36"
+  "html": "index.html:330-343",
+  "css": "assets/css/site.css:288-296,820-823",
+  "js": "assets/js/site.js:341-389,412-473 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/compteurs.js:6-36"
  },
  "medias": {
   "capture": "medias/6cantons-maquette/fin-p1440.jpg",
@@ -38,6 +41,8 @@
   "epinglee": false,
   "scrolltriggers": 1
  },
- "familles": [],
+ "familles": [
+  "masque"
+ ],
  "impact": "vivant"
 }

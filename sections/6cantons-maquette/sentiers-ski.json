@@ -4,9 +4,10 @@
  "page": "sentiers",
  "titre": "Treize sentiers, trois niveaux",
  "role": "carte",
- "description": "Plan du réseau en SVG collant à côté d'une liste filtrable (niveau, durée) : survoler ou toucher un sentier l'allume sur le plan.",
+ "description": "Plan du réseau en SVG collant à côté d'une liste filtrable (niveau, durée) : survoler ou toucher un sentier l'allume sur le plan. v2 : les treize tracés du plan se dessinent l'un après l'autre, puis les refuges apparaissent.",
  "animations": [
-  "révélation-texte"
+  "révélation-texte",
+  "trace-svg"
  ],
  "interactions": [
   "carte-interactive",
@@ -22,8 +23,8 @@
  "modules": [],
  "code": {
   "html": "sentiers.html:125-159",
-  "css": "assets/css/site.css:132-153,206-208,330-333,366-384,431-432,506-507,691-692",
-  "js": "assets/js/site.js:95-186,189-227,247-275,279-295 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78"
+  "css": "assets/css/site.css:132-153,206-208,330-333,366-384,431-432,506-507,691-692,826-829",
+  "js": "assets/js/site.js:4,67,70-88,157-183,189-280,283-321,341-389,393-409 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/mesures.js:42-78"
  },
  "medias": {
   "capture": "medias/6cantons-maquette/sentiers-ski-p1440.jpg",
@@ -36,6 +37,8 @@
   "epinglee": false,
   "scrolltriggers": 0
  },
- "familles": [],
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
  "impact": "vivant"
 }

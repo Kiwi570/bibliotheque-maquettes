@@ -1,8 +1,8 @@
 {
  "depot": "6cantons-maquette",
- "commit": "e0930b8",
- "date_commit": "2026-12-03T17:16:15+01:00",
- "genere": "2026-12-03T16:24:04.521Z",
+ "commit": "13787fe",
+ "date_commit": "2026-12-03T18:32:02+01:00",
+ "genere": "2026-12-03T17:37:21.870Z",
  "pages": {
   "404": {
    "fichier": "404.html",
@@ -394,7 +394,7 @@
    "code": {
     "html": "index.html:63-66",
     "css": "assets/css/socle.css:224-227 ; assets/css/site.css:71-74",
-    "js": "assets/js/site.js:379-381"
+    "js": "assets/js/site.js:497-499"
    },
    "titre": "",
    "hauteur": 0,
@@ -571,7 +571,7 @@
    "code": {
     "html": "index.html:105-123",
     "css": "assets/css/site.css:32,79-110,640-646",
-    "js": "assets/js/site.js:22-35,383-385,391-392,395-397 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38,501-503,510-511,514-516 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Où le temps s'arrête",
    "hauteur": 900,
@@ -647,8 +647,8 @@
    "dans_main": true,
    "code": {
     "html": "index.html:124-135",
-    "css": "assets/css/site.css:42-43,113-125",
-    "js": "assets/js/site.js:22-35"
+    "css": "assets/css/site.css:42-43,113-125,718-721",
+    "js": "assets/js/site.js:25-38,478"
    },
    "titre": "Prévente des passes saison : 10 % de rabais",
    "hauteur": 359,
@@ -693,8 +693,12 @@
     "data-jours",
     "data-demain",
     "data-aujourdhui",
+    "data-effet",
+    "data-joue",
     "data-prix",
-    "data-libelle"
+    "data-rouleau",
+    "data-libelle",
+    "data-survol"
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/prevente-p1440.jpg",
@@ -711,8 +715,8 @@
    "dans_main": true,
    "code": {
     "html": "index.html:136-164",
-    "css": "assets/css/socle.css:39-42 ; assets/css/site.css:32,49-53,128-201,370-374",
-    "js": "assets/js/site.js:2,91,95-186 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:17,29,32,50,85-107,151-158,171,269-283 ; assets/js/socle/onde.js:17,36-37,67-190 ; assets/js/socle/boucles.js:3 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:34-42,100-108 ; assets/js/socle/entete.js:84-165"
+    "css": "assets/css/socle.css:39-42 ; assets/css/site.css:32,49-53,128-201,370-374,828-829",
+    "js": "assets/js/site.js:2,93-119,185,189-280 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:17,29,32,50,85-107,151-158,171,269-283 ; assets/js/socle/onde.js:17,36-37,67-190 ; assets/js/socle/boucles.js:3 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:34-42,100-108 ; assets/js/socle/entete.js:84-165"
    },
    "titre": "Combien de temps avez-vous ?",
    "hauteur": 4230,
@@ -802,7 +806,8 @@
     "data-courant-km",
     "data-total-n",
     "data-total-km",
-    "data-libelle"
+    "data-libelle",
+    "data-survol"
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/carte-du-temps-p1440.jpg",
@@ -819,13 +824,13 @@
    "sig": "section#activites.activites",
    "dans_main": true,
    "code": {
-    "html": "index.html:165-200",
-    "css": "assets/css/site.css:211-222",
-    "js": "assets/js/site.js:279-295"
+    "html": "index.html:165-203",
+    "css": "assets/css/site.css:211-222,724-732",
+    "js": "assets/js/site.js:393-409"
    },
    "titre": "Ski de fond, raquette",
-   "hauteur": 1224,
-   "hauteur_m390": 1460,
+   "hauteur": 1262,
+   "hauteur_m390": 1536,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -856,12 +861,20 @@
     "activite",
     "activite-media",
     "activite-texte",
+    "trace-neige",
+    "tn-ligne",
+    "tn-baton",
     "activite-chiffre",
     "activite-prix",
+    "tn-pas",
     "activites-pied"
    ],
    "data": [
     "data-anime",
+    "data-survol",
+    "data-survol-force",
+    "data-effet",
+    "data-joue",
     "data-prix",
     "data-grok",
     "data-libelle"
@@ -880,8 +893,8 @@
    "sig": "section#dormir.dormir",
    "dans_main": true,
    "code": {
-    "html": "index.html:201-274",
-    "css": "assets/css/site.css:206-208,225-258,624-625",
+    "html": "index.html:204-287",
+    "css": "assets/css/site.css:206-208,225-258,624-625,735-746,754-773,867",
     "js": null
    },
    "titre": "Une nuit en forêt, au bout de la trace",
@@ -894,8 +907,8 @@
     {
      "pin": false,
      "scrub": true,
-     "debut": 6169,
-     "fin": 7636,
+     "debut": 6207,
+     "fin": 7674,
      "anime": true,
      "toggle": false
     }
@@ -930,6 +943,12 @@
     "dormir-vedette",
     "dormir-vedette-media",
     "dormir-vedette-texte",
+    "chalet-anime",
+    "ca-fumee",
+    "ca-trait",
+    "ca-fenetre",
+    "ca-fin",
+    "ca-sol",
     "dormir-type",
     "dormir-prix",
     "prix-groupe",
@@ -940,11 +959,22 @@
     "dormir-ligne-texte",
     "dormir-ligne-prix",
     "dormir-taxes",
-    "savoir"
+    "savoir",
+    "picto",
+    "picto--eau",
+    "pi-goutte",
+    "pi-rond",
+    "picto--feu",
+    "pi-flamme",
+    "pi-braise"
    ],
    "data": [
     "data-anime",
+    "data-survol",
+    "data-survol-force",
     "data-fx",
+    "data-effet",
+    "data-joue",
     "data-prix",
     "data-libelle"
    ],
@@ -963,8 +993,8 @@
    "sig": "section#avis.avis",
    "dans_main": true,
    "code": {
-    "html": "index.html:275-291",
-    "css": "assets/css/site.css:261-269",
+    "html": "index.html:288-304",
+    "css": "assets/css/site.css:261-269,791-796",
     "js": null
    },
    "titre": "Ce qu'en disent les visiteurs",
@@ -977,8 +1007,8 @@
     {
      "pin": false,
      "scrub": true,
-     "debut": 7665,
-     "fin": 9169,
+     "debut": 7703,
+     "fin": 9207,
      "anime": true,
      "toggle": false
     }
@@ -1015,7 +1045,9 @@
    ],
    "data": [
     "data-fx",
-    "data-anime"
+    "data-anime",
+    "data-effet",
+    "data-joue"
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/avis-p1440.jpg",
@@ -1032,13 +1064,13 @@
    "sig": "section#venir.venir",
    "dans_main": true,
    "code": {
-    "html": "index.html:292-311",
-    "css": "assets/css/site.css:272-285",
-    "js": "assets/js/site.js:4,39-61 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:85"
+    "html": "index.html:305-329",
+    "css": "assets/css/site.css:272-285,807-817",
+    "js": "assets/js/site.js:2,7,42-64,121-126,189-280 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:85"
    },
    "titre": "À 30 minutes du Mont-Tremblant",
    "hauteur": 753,
-   "hauteur_m390": 1026,
+   "hauteur_m390": 1051,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1068,6 +1100,12 @@
     "venir-grille",
     "venir-adresse",
     "horaires",
+    "horloge",
+    "ho-cadran",
+    "ho-graduation",
+    "ho-h",
+    "ho-m",
+    "ho-centre",
     "horaires-statut",
     "horaires-note"
    ],
@@ -1081,6 +1119,8 @@
     "data-ouvre",
     "data-ouvre-demain",
     "data-ferme",
+    "data-effet",
+    "data-joue",
     "data-statut",
     "data-jour",
     "data-horaires-donnees"
@@ -1099,9 +1139,9 @@
    "sig": "section#fin.fin",
    "dans_main": true,
    "code": {
-    "html": "index.html:312-324",
-    "css": "assets/css/site.css:288-296",
-    "js": "assets/js/site.js:247-275,298-359 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/compteurs.js:6-36"
+    "html": "index.html:330-343",
+    "css": "assets/css/site.css:288-296,820-823",
+    "js": "assets/js/site.js:341-389,412-473 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/compteurs.js:6-36"
    },
    "titre": "La trace vous attend",
    "hauteur": 828,
@@ -1113,8 +1153,8 @@
     {
      "pin": false,
      "scrub": 0.4,
-     "debut": 9149,
-     "fin": 10013,
+     "debut": 9187,
+     "fin": 10051,
      "anime": true,
      "toggle": false
     }
@@ -1125,7 +1165,9 @@
    ],
    "boucles_css": 0,
    "animations_css": 0,
-   "canvas": [],
+   "canvas": [
+    "2d"
+   ],
    "decoupe": 0,
    "sticky": 0,
    "elements": {
@@ -1144,6 +1186,7 @@
    "classes_exclusives": [
     "fin",
     "fin-media",
+    "fin-neige",
     "fin-contenu",
     "fin-slogan",
     "fin-actions"
@@ -1151,8 +1194,12 @@
    "data": [
     "data-grok",
     "data-fx",
+    "data-effet",
+    "data-audit-ignorer",
+    "data-joue",
     "data-anime",
-    "data-libelle"
+    "data-libelle",
+    "data-survol"
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/fin-p1440.jpg",
@@ -1175,7 +1222,7 @@
    "sig": "footer#pied.pied",
    "dans_main": false,
    "code": {
-    "html": "index.html:326-353",
+    "html": "index.html:345-372",
     "css": "assets/css/socle.css:310-315 ; assets/css/site.css:299-313",
     "js": "assets/js/socle/mesures.js:42-78 ; assets/js/socle/transitions.js:16-23"
    },
@@ -1231,9 +1278,9 @@
    "sig": "section#debut.hors-piste",
    "dans_main": true,
    "code": {
-    "html": "404.html:105-117",
-    "css": "assets/css/socle.css:120,240-245,250,259,272,276-283 ; assets/css/site.css:32-33,226,296,319-326,420,429,466,503,616,630,660,695",
-    "js": "assets/js/site.js:22-35 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "html": "404.html:105-118",
+    "css": "assets/css/socle.css:120,240-245,250,259,272,276-283 ; assets/css/site.css:32-33,226,296,319-326,420,429,466,503,616,630,660,695,820",
+    "js": "assets/js/site.js:25-38,93-99,157-183 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,27,40,151-158,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Vous êtes hors piste",
    "hauteur": 900,
@@ -1246,7 +1293,9 @@
    "proprietes": [],
    "boucles_css": 0,
    "animations_css": 0,
-   "canvas": [],
+   "canvas": [
+    "2d"
+   ],
    "decoupe": 0,
    "sticky": 0,
    "elements": {
@@ -1268,12 +1317,16 @@
     "media",
     "hors-piste-media",
     "mention-ia",
+    "hors-piste-neige",
     "hors-piste-texte",
     "surtitre",
     "hors-piste-actions"
    ],
    "data": [
     "data-grok",
+    "data-effet",
+    "data-couleur",
+    "data-audit-ignorer",
     "data-anime",
     "data-iris-centre",
     "data-info-cle",
@@ -1282,7 +1335,8 @@
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/404-debut-p1440.jpg",
-    "capture_m390": "medias/6cantons-maquette/404-debut-m390.jpg"
+    "capture_m390": "medias/6cantons-maquette/404-debut-m390.jpg",
+    "video": "medias/6cantons-maquette/404-debut-p720.mp4"
    }
   },
   {
@@ -1296,7 +1350,7 @@
    "code": {
     "html": "chalets-et-refuges.html:105-118",
     "css": "assets/css/socle.css:240-245,250,259,266-272 ; assets/css/site.css:40-41,356,415-423,645",
-    "js": "assets/js/site.js:22-35 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Dormir au cœur des sentiers",
    "hauteur": 900,
@@ -1358,13 +1412,13 @@
    "sig": "section#choisir.ch-choisir",
    "dans_main": true,
    "code": {
-    "html": "chalets-et-refuges.html:119-272",
-    "css": "assets/css/site.css:331-339,424-464,505-507,624-628,675",
-    "js": "assets/js/site.js:190-227,247-275,279-295,298-359 ; assets/js/socle/mesures.js:42-78"
+    "html": "chalets-et-refuges.html:119-277",
+    "css": "assets/css/site.css:331-339,424-464,505-507,624-628,675,832-841",
+    "js": "assets/js/site.js:4,67,70-88,157-183,284-321,341-389,393-409,412-473 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Combien êtes-vous ?",
-   "hauteur": 3527,
-   "hauteur_m390": 5494,
+   "hauteur": 3703,
+   "hauteur_m390": 5661,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1406,6 +1460,8 @@
     "ch-fiche-media",
     "ch-fiche-texte",
     "ch-fiche-type",
+    "ch-places",
+    "ch-place",
     "ch-fiche-statut",
     "ch-fiche-prix",
     "prix-groupe",
@@ -1433,6 +1489,8 @@
     "data-semaine",
     "data-fin",
     "data-anime",
+    "data-effet",
+    "data-joue",
     "data-statut-fiche",
     "data-prix",
     "data-pour",
@@ -1454,7 +1512,7 @@
    "sig": "section#savoir.ch-savoir",
    "dans_main": true,
    "code": {
-    "html": "chalets-et-refuges.html:273-280",
+    "html": "chalets-et-refuges.html:278-285",
     "css": "assets/css/site.css:465-471",
     "js": null
    },
@@ -1506,7 +1564,7 @@
    "sig": "section#chiens.ch-chiens",
    "dans_main": true,
    "code": {
-    "html": "chalets-et-refuges.html:281-296",
+    "html": "chalets-et-refuges.html:286-301",
     "css": "assets/css/site.css:472-478",
     "js": null
    },
@@ -1520,8 +1578,8 @@
     {
      "pin": false,
      "scrub": true,
-     "debut": 4338,
-     "fin": 5998,
+     "debut": 4514,
+     "fin": 6174,
      "anime": true,
      "toggle": false
     }
@@ -1575,7 +1633,7 @@
    "sig": "section#reglements.ch-regles",
    "dans_main": true,
    "code": {
-    "html": "chalets-et-refuges.html:297-309",
+    "html": "chalets-et-refuges.html:302-314",
     "css": "assets/css/site.css:206-208,479-490",
     "js": null
    },
@@ -1634,7 +1692,7 @@
    "sig": "section#fin.carte-fin",
    "dans_main": true,
    "code": {
-    "html": "chalets-et-refuges.html:310-319",
+    "html": "chalets-et-refuges.html:315-324",
     "css": "assets/css/site.css:491-496",
     "js": null
    },
@@ -1690,7 +1748,7 @@
    "code": {
     "html": "contact.html:105-122",
     "css": "assets/css/socle.css:120,266-271,276-279 ; assets/css/site.css:346-350,356-363,592-598,629,634-636,647,654-655,659-661,666-674,678,682-689",
-    "js": "assets/js/site.js:22-35 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Nous joindre",
    "hauteur": 900,
@@ -1750,9 +1808,9 @@
    "sig": "section#itineraire.ct-route",
    "dans_main": true,
    "code": {
-    "html": "contact.html:123-136",
-    "css": "assets/css/site.css:599-610,698",
-    "js": "assets/js/socle/effets.js:151-158,214-234"
+    "html": "contact.html:123-137",
+    "css": "assets/css/site.css:599-610,698,856-864",
+    "js": "assets/js/site.js:129-154 ; assets/js/socle/effets.js:151-158"
    },
    "titre": "Depuis Montréal",
    "hauteur": 857,
@@ -1760,7 +1818,16 @@
    "masque_m390": false,
    "position": "static",
    "cache": false,
-   "scrolltriggers": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": 0.5,
+     "debut": 247,
+     "fin": 1240,
+     "anime": true,
+     "toggle": false
+    }
+   ],
    "tweens": 0,
    "proprietes": [],
    "boucles_css": 0,
@@ -1789,17 +1856,22 @@
     "ct-schema-trait",
     "ct-arret",
     "ct-route-nom",
-    "ct-arret--fin"
+    "ct-arret--fin",
+    "ct-auto",
+    "ct-auto-corps",
+    "ct-auto-vitre",
+    "ct-auto-phare"
    ],
    "data": [
     "data-anime",
-    "data-fx",
+    "data-effet",
     "data-visuel",
-    "data-fx-trait"
+    "data-auto"
    ],
    "medias": {
     "capture": "medias/6cantons-maquette/contact-itineraire-p1440.jpg",
-    "capture_m390": "medias/6cantons-maquette/contact-itineraire-m390.jpg"
+    "capture_m390": "medias/6cantons-maquette/contact-itineraire-m390.jpg",
+    "video": "medias/6cantons-maquette/contact-itineraire-p720.mp4"
    }
   },
   {
@@ -1811,13 +1883,13 @@
    "sig": "section#ecrire.ct-ecrire",
    "dans_main": true,
    "code": {
-    "html": "contact.html:137-170",
-    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:275-284,564-570,588,611-614,699",
-    "js": "assets/js/site.js:4,39-61 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+    "html": "contact.html:138-176",
+    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:275-284,564-570,588,611-614,699,807-817",
+    "js": "assets/js/site.js:2-4,7,42-64,67,70-88,121-126,189-280 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Une question ?",
    "hauteur": 991,
-   "hauteur_m390": 1473,
+   "hauteur_m390": 1497,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1846,6 +1918,12 @@
     "ct-ecrire",
     "ct-ecrire-grille",
     "horaires",
+    "horloge",
+    "ho-cadran",
+    "ho-graduation",
+    "ho-h",
+    "ho-m",
+    "ho-centre",
     "horaires-statut",
     "horaires-note",
     "formulaire",
@@ -1861,6 +1939,8 @@
     "data-ouvre",
     "data-ouvre-demain",
     "data-ferme",
+    "data-effet",
+    "data-joue",
     "data-statut",
     "data-jour",
     "data-horaires-donnees",
@@ -1881,7 +1961,7 @@
    "sig": "section#gestion.ct-gestion",
    "dans_main": true,
    "code": {
-    "html": "contact.html:171-176",
+    "html": "contact.html:177-182",
     "css": "assets/css/site.css:615-621",
     "js": null
    },
@@ -1935,7 +2015,7 @@
    "code": {
     "html": "reserver.html:105-123",
     "css": "assets/css/socle.css:266-271 ; assets/css/site.css:32-33,226,348,356,420,429,466,503,536-546,616,637,660,695",
-    "js": "assets/js/site.js:22-35,298-359 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38,412-473 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Votre nuit en forêt",
    "hauteur": 515,
@@ -1996,8 +2076,8 @@
    "dans_main": true,
    "code": {
     "html": "reserver.html:124-213",
-    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:44-46,251,329,338-339,489-490,547-588,613",
-    "js": "assets/js/site.js:247-275,298-359 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+    "css": "assets/css/socle.css:286-293 ; assets/css/site.css:44-46,251,329,338-339,489-490,547-588,613,844-853",
+    "js": "assets/js/site.js:4,67,70-88,157-183,341-389,412-473,478 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Votre séjour",
    "hauteur": 817,
@@ -2062,6 +2142,8 @@
     "data-precedent",
     "data-message-envoi",
     "data-recap",
+    "data-effet",
+    "data-joue",
     "data-semaine",
     "data-fin",
     "data-r-heberg",
@@ -2069,6 +2151,7 @@
     "data-r-chien",
     "data-r-lignes",
     "data-r-total",
+    "data-rouleau",
     "data-r-vide",
     "data-libelle"
    ],
@@ -2088,7 +2171,7 @@
    "code": {
     "html": "sentiers.html:105-124",
     "css": "assets/css/socle.css:266-271 ; assets/css/site.css:346-363,647-650,656-663,669-670,677-682,688-689",
-    "js": "assets/js/site.js:22-35 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "58,8 km de ski, 23,8 km de raquette",
    "hauteur": 900,
@@ -2164,8 +2247,8 @@
    "dans_main": true,
    "code": {
     "html": "sentiers.html:125-159",
-    "css": "assets/css/site.css:132-153,206-208,330-333,366-384,431-432,506-507,691-692",
-    "js": "assets/js/site.js:95-186,189-227,247-275,279-295 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78"
+    "css": "assets/css/site.css:132-153,206-208,330-333,366-384,431-432,506-507,691-692,826-829",
+    "js": "assets/js/site.js:4,67,70-88,157-183,189-280,283-321,341-389,393-409 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Treize sentiers, trois niveaux",
    "hauteur": 1323,
@@ -2228,6 +2311,8 @@
    "data": [
     "data-explorateur",
     "data-anime",
+    "data-effet",
+    "data-joue",
     "data-visuel",
     "data-sentier",
     "data-filtre-niveau",
@@ -2311,7 +2396,7 @@
    "code": {
     "html": "sentiers.html:178-199",
     "css": "assets/css/site.css:393-401,694-697",
-    "js": "assets/js/site.js:230-244"
+    "js": "assets/js/site.js:324-338 ; assets/js/socle/index.js:13 ; assets/js/socle/effets.js:24-25,40,358-402"
    },
    "titre": "Avant de partir",
    "hauteur": 617,
@@ -2350,6 +2435,8 @@
    ],
    "data": [
     "data-anime",
+    "data-survol",
+    "data-survol-force",
     "data-visionneuse",
     "data-visionneuse-alt"
    ],
@@ -2476,7 +2563,7 @@
    "code": {
     "html": "sentiers.html:214-217",
     "css": "assets/css/site.css:409-412",
-    "js": "assets/js/site.js:230-244,369"
+    "js": "assets/js/site.js:324-338,486"
    },
    "titre": "Agrandir la carte",
    "hauteur": 0,
@@ -2527,7 +2614,7 @@
    "code": {
     "html": "tarifs-et-horaires.html:105-119",
     "css": "assets/css/socle.css:266-271 ; assets/css/site.css:346-350,355-363,499-501,647,651-665,669-670,678,682-683,688-689",
-    "js": "assets/js/site.js:22-35 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:25-38 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Une journée en forêt",
    "hauteur": 900,
@@ -2605,7 +2692,7 @@
    "code": {
     "html": "tarifs-et-horaires.html:120-165",
     "css": "assets/css/site.css:331-337,430-432,502-515",
-    "js": "assets/js/site.js:190-227,247-275,279-295 ; assets/js/socle/mesures.js:42-78"
+    "js": "assets/js/site.js:284-321,341-389,393-409,478 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Votre journée",
    "hauteur": 699,
@@ -2658,8 +2745,11 @@
     "data-pas",
     "data-valeur",
     "data-location",
+    "data-effet",
+    "data-joue",
     "data-prix",
     "data-total",
+    "data-rouleau",
     "data-detail",
     "data-modele"
    ],
@@ -2735,13 +2825,13 @@
    "sig": "section#horaires.tf-horaires",
    "dans_main": true,
    "code": {
-    "html": "tarifs-et-horaires.html:190-215",
-    "css": "assets/css/site.css:44-46,251,275-284,526-533,586",
-    "js": "assets/js/site.js:4,39-61"
+    "html": "tarifs-et-horaires.html:190-220",
+    "css": "assets/css/site.css:44-46,251,275-284,526-533,586,807-817",
+    "js": "assets/js/site.js:2,7,42-64,121-126,189-280"
    },
    "titre": "Quand venir",
    "hauteur": 753,
-   "hauteur_m390": 1016,
+   "hauteur_m390": 1040,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -2773,6 +2863,12 @@
     "tf-nuit-media",
     "lien-fleche",
     "horaires",
+    "horloge",
+    "ho-cadran",
+    "ho-graduation",
+    "ho-h",
+    "ho-m",
+    "ho-centre",
     "horaires-statut",
     "horaires-note"
    ],
@@ -2786,6 +2882,8 @@
     "data-ouvre",
     "data-ouvre-demain",
     "data-ferme",
+    "data-effet",
+    "data-joue",
     "data-statut",
     "data-jour",
     "data-horaires-donnees"
@@ -2804,7 +2902,7 @@
    "sig": "section#fin.bande-fin",
    "dans_main": true,
    "code": {
-    "html": "tarifs-et-horaires.html:216-221",
+    "html": "tarifs-et-horaires.html:221-226",
     "css": "assets/css/site.css:340-343",
     "js": null
    },
