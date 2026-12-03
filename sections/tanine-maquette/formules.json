@@ -1,0 +1,55 @@
+{
+ "id": "tanine-maquette/formules",
+ "maquette": "tanine-maquette",
+ "page": "index",
+ "titre": "Michel arrive, la soirée commence.",
+ "role": "outil-interactif",
+ "description": "LE MOMENT. Scène collante de 4 écrans : ciel qui dore, collines du pays de Caux, Michel (SVG) qui arrive roues tournantes, se gare, lève son volet ; la guirlande s'allume, on s'approche de l'ardoise qui s'ouvre en plein écran avec les trois formules à la craie et leurs vrais prix ; chaque formule est un lien vers le devis prérempli.",
+ "animations": [
+  "progression-fixée",
+  "section-fixée",
+  "masque",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "splittext"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:147-232",
+  "css": "assets/css/site.css:105-176,659-665",
+  "js": "assets/js/site.js:4-5,17-24,111-163,231 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/tanine-maquette/formules-p1440.jpg",
+  "capture_m390": "medias/tanine-maquette/formules-m390.jpg",
+  "video": "medias/tanine-maquette/formules-p720.mp4"
+ },
+ "pieges": [
+  "GSAP transformOrigin sur un groupe SVG décalait l'auvent de toute la hauteur de sa boîte : volet et auvent animés par variables CSS (transform-box: view-box, transform-origin en unités SVG)",
+  "svg { max-width: 100% } du socle bridait la couche des collines plus large que l'écran : max-width: none",
+  "titre de la scène en absolu : sans JavaScript, le repasser dans le flux au-dessus du camion",
+  "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3780,
+  "hauteur_m390": 3038,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "plein-ecran",
+  "scene-epinglee",
+  "masque"
+ ],
+ "impact": "spectaculaire"
+}

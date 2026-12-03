@@ -1,0 +1,186 @@
+{
+ "projet": "tanine-maquette",
+ "client": "Tanine",
+ "siteActuel": "https://www.tanine.fr",
+ "versions": [
+  {
+   "version": 1,
+   "skill": "v11.2",
+   "perimetre": [
+    "accueil",
+    "particuliers",
+    "professionnels",
+    "carte-cadeau",
+    "contact",
+    "404"
+   ],
+   "etapes": [
+    {
+     "etape": "analyse, bibliothèque et questions",
+     "budget": 15,
+     "debut": "2026-12-03T15:48:56+01:00",
+     "fin": "2026-12-03T15:57:00+01:00"
+    },
+    {
+     "etape": "plans, images du site et document Grok",
+     "budget": 5,
+     "debut": "2026-12-03T15:58:59+01:00",
+     "fin": "2026-12-03T16:03:00+01:00"
+    },
+    {
+     "etape": "construction : le moment de l'accueil",
+     "budget": 15,
+     "debut": "2026-12-03T16:04:00+01:00",
+     "fin": "2026-12-03T16:14:00+01:00"
+    },
+    {
+     "etape": "construction : reste de l'accueil",
+     "budget": 25,
+     "debut": "2026-12-03T16:14:00+01:00",
+     "fin": "2026-12-03T16:19:00+01:00"
+    },
+    {
+     "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+     "budget": 5,
+     "debut": "2026-12-03T16:19:00+01:00",
+     "fin": "2026-12-03T16:34:00+01:00"
+    },
+    {
+     "etape": "construction : pages d'onglet",
+     "budget": 20,
+     "debut": "2026-12-03T16:20:00+01:00",
+     "fin": "2026-12-03T16:24:00+01:00"
+    },
+    {
+     "etape": "construction : contact et page de catégorie",
+     "budget": 10,
+     "debut": "2026-12-03T16:24:00+01:00",
+     "fin": "2026-12-03T16:27:00+01:00"
+    },
+    {
+     "etape": "audit, regard neuf et corrections",
+     "budget": 40,
+     "debut": "2026-12-03T16:36:00+01:00",
+     "fin": "2026-12-03T17:24:30+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-03T17:25:00+01:00",
+     "fin": "2026-12-03T17:30:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "images du site",
+     "debut": "2026-12-03T15:50:00+01:00",
+     "fin": "2026-12-03T15:51:00+01:00"
+    },
+    {
+     "pour": "réponses aux questions",
+     "debut": "2026-12-03T15:57:00+01:00",
+     "fin": "2026-12-03T15:58:30+01:00"
+    },
+    {
+     "pour": "images Grok",
+     "debut": "2026-12-03T16:02:30+01:00",
+     "fin": "2026-12-03T16:07:00+01:00"
+    },
+    {
+     "pour": "réponse sur l'aperçu de l'accueil",
+     "debut": "2026-12-03T16:34:00+01:00",
+     "fin": "2026-12-03T16:35:30+01:00"
+    }
+   ],
+   "allersRetours": 3,
+   "modules": [
+    "formulaire-par-etapes"
+   ],
+   "moment": {
+    "famille": "ce qu'il y a derrière (le volet de Michel)",
+    "phrase": "Le visiteur fait arriver Michel en défilant : le camion se gare, le volet se lève et l'ardoise apparaît, guirlande allumée, avec les trois formules à la craie. Il comprend ce que Tanine apporte et ce que ça coûte (Bar à vins dès 15 €/pers. pour 6 à 60 invités, Dégustation dès 350 € jusqu'à 12, Grand banquet dès 30 €/pers. pour 8 à 40). Il peut ensuite toucher une formule pour demander son devis, déjà rempli.",
+    "forme": "scène épinglée",
+    "minutes": 10
+   },
+   "wouhaou": null,
+   "audit": {
+    "niveau": "standard + passe des formats (complet, mesures et écran) + relances ciblées",
+    "echecsPremierPassage": 52,
+    "passes": 5,
+    "minutesDePasses": 52,
+    "relances": 3,
+    "corrections": [
+     "images de partage générées",
+     "lignes des titres découpées par clip-path (accents coupés)",
+     "contraste du pied de page",
+     "titre de la scène sans JavaScript",
+     "prix d'appel et numéro : interlignes",
+     "zones tactiles du téléphone et de l'e-mail",
+     "ouverture Professionnels tenue dans le premier écran",
+     "tableau Pro sans débordement de 800 à 1080 px",
+     "décodage synchrone des images prioritaires (retour arrière)",
+     "attribut data-effet de la carte cadeau",
+     "ardoise en une colonne sur tablette, prix qui passent à la ligne",
+     "étapes du devis lisibles à 1024 px"
+    ]
+   },
+   "effetsRetires": [],
+   "notes": "Volet et auvent de Michel animés par variables CSS (transform-box: view-box) : GSAP sur un groupe SVG avec transformOrigin décalait l'auvent de toute la hauteur de sa boîte."
+  },
+  {
+   "version": 2,
+   "skill": "v11.2",
+   "perimetre": [
+    "accueil",
+    "particuliers",
+    "professionnels",
+    "carte-cadeau",
+    "contact",
+    "404"
+   ],
+   "demande": "plus de petites animations fun, comme les maquettes de la skill précédente (exemple : manager-360)",
+   "etapes": [
+    {
+     "etape": "petites mises en scène (guirlande, pictos, bouchon, étiquettes, tournée, occasions, verres du banquet, survols)",
+     "budget": 25,
+     "debut": "2026-12-03T18:08:00+01:00",
+     "fin": "2026-12-03T18:15:00+01:00"
+    },
+    {
+     "etape": "audit, corrections",
+     "budget": 15,
+     "debut": "2026-12-03T18:16:00+01:00",
+     "fin": "2026-12-03T18:41:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-03T18:41:00+01:00",
+     "fin": "2026-12-03T18:44:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "réponse sur la v2",
+     "debut": "2026-12-03T17:41:00+01:00",
+     "fin": "2026-12-03T18:07:00+01:00"
+    }
+   ],
+   "allersRetours": 1,
+   "modules": [
+    "formulaire-par-etapes"
+   ],
+   "wouhaou": null,
+   "audit": {
+    "niveau": "standard + passe des formats (complet, mesures et écran)",
+    "echecsPremierPassage": 0,
+    "passes": 2,
+    "minutesDePasses": 27,
+    "relances": 0,
+    "corrections": []
+   },
+   "effetsRetires": [],
+   "notes": "Transition CSS de stroke-dashoffset (pathLength=1) restée figée à 1px dans Chromium : traits animés par GSAP."
+  }
+ ]
+}
