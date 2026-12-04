@@ -1,5 +1,23 @@
 {
- "maquette": { "wouhaou": 2, "moment": {"nom":"Michel arrive, la soirée commence","section":"formules","famille":"derriere-dessous","forme":"defilement-et-main","voit":"Le visiteur fait arriver Michel en défilant : le camion se gare, le volet se lève et l'ardoise apparaît, guirlande allumée, avec les trois formules à la craie.","comprend":"Il comprend ce que Tanine apporte et ce que ça coûte (Bar à vins dès 15 €/pers. pour 6 à 60 invités, Dégustation dès 350 € jusqu'à 12, Grand banquet dès 30 €/pers. pour 8 à 40).","ensuite":"Il peut ensuite toucher une formule pour demander son devis, déjà rempli.","mecanique":"scène collante de 4 écrans, camion SVG qui se gare et lève son volet, ardoise qui s'ouvre en plein écran, formules cliquables","pour":["restauration","services-b2b","commerce","artisanat","spectacle"]},
+ "maquette": {
+  "wouhaou": 2,
+  "moment": {
+   "nom": "Michel arrive, la soirée commence",
+   "section": "formules",
+   "famille": "derriere-dessous",
+   "forme": "defilement-et-main",
+   "voit": "Le visiteur fait arriver Michel en défilant : le camion se gare, le volet se lève et l'ardoise apparaît, guirlande allumée, avec les trois formules à la craie.",
+   "comprend": "Il comprend ce que Tanine apporte et ce que ça coûte (Bar à vins dès 15 €/pers. pour 6 à 60 invités, Dégustation dès 350 € jusqu'à 12, Grand banquet dès 30 €/pers. pour 8 à 40).",
+   "ensuite": "Il peut ensuite toucher une formule pour demander son devis, déjà rempli.",
+   "mecanique": "scène collante de 4 écrans, camion SVG qui se gare et lève son volet, ardoise qui s'ouvre en plein écran, formules cliquables",
+   "pour": [
+    "restauration",
+    "services-b2b",
+    "commerce",
+    "artisanat",
+    "spectacle"
+   ]
+  },
   "client": "sommellerie nomade et bar à vins mobile (wine truck)",
   "activite": [
    "restauration",
@@ -29,11 +47,11 @@
    "une petite mise en scène tirée du vin par section (v2) : guirlande qui s'allume et scintille, pictos qui se dessinent et se remplissent, bouchon qui descend le parcours, avis en étiquettes, petit camion qui roule de ville en ville, pastilles qui rebondissent, verres du Grand banquet qui se remplissent",
    "palette tirée des photos du client : blanc du camion, vert d'eau des tables, rouge du logo",
    "intro : le verre du logo se remplit de rouge puis glisse vers la photo de Michel ; le même verre se remplit dans l'appel final",
-   "carte cadeau composée en direct, devis en quatre étapes (module formulaire-par-etapes), une ouverture par page"
+   "carte cadeau composée en direct avec un aperçu collant à côté du formulaire, devis en quatre étapes (module formulaire-par-etapes) avec Clémence de vive voix à côté, une ouverture par page"
   ],
   "reserves": [
    "pas de WebGL",
-   "quelques sections de texte sans visuel sur Particuliers et Professionnels",
+   "sections de texte de Particuliers et Professionnels sans photo, animées par des pictogrammes dessinés",
    "Safari non vérifié ici"
   ],
   "animations": [
@@ -53,11 +71,11 @@
    "formulaire-par-étapes",
    "saisie-personnalisee"
   ],
-  "change_depuis_audit": "v2 : petites animations dans chaque section à la demande de l'utilisateur, qui trouvait la v1 moins vivante que les maquettes de la skill précédente (manager-360).",
+  "change_depuis_audit": "v3 : audit d'expérience puis corrections (ardoise dont les formules apparaissaient dans le désordre, prix d'appel sous l'écran, carte cadeau composée sans la voir, colonne vide à côté du devis, appel pro décalé) et quatre petites animations de plus (pictos dessinés, verres qui trinquent, verre de l'appel pro) ; v2 : petites animations dans chaque section à la demande de l'utilisateur, qui trouvait la v1 moins vivante que les maquettes de la skill précédente (manager-360).",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
-   "objet": "Moment (ce qu'il y a derrière) : Michel, le camion vintage, arrive au défilement, se gare et lève son volet ; l'ardoise des trois formules (Bar à vins dès 15 €/pers., Dégustation dès 350 €, Grand banquet dès 30 €/pers.) vient en plein écran et mène au devis prérempli. Note wouhaou de l'utilisateur : pas encore donnée.",
+   "objet": "Moment (ce qu'il y a derrière) : Michel, le camion vintage, arrive au défilement, se gare et lève son volet ; l'ardoise des trois formules (Bar à vins dès 15 €/pers., Dégustation dès 350 €, Grand banquet dès 30 €/pers.) vient en plein écran et mène au devis prérempli. Note wouhaou de l'utilisateur : 2.",
    "fil": "le verre du logo qui se remplit de rouge (intro, appel final), le disque rouge tanin du voile"
   },
   "metier": "sommelière nomade"
@@ -177,7 +195,8 @@
     "GSAP transformOrigin sur un groupe SVG décalait l'auvent de toute la hauteur de sa boîte : volet et auvent animés par variables CSS (transform-box: view-box, transform-origin en unités SVG)",
     "svg { max-width: 100% } du socle bridait la couche des collines plus large que l'écran : max-width: none",
     "titre de la scène en absolu : sans JavaScript, le repasser dans le flux au-dessus du camion",
-    "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne"
+    "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne",
+    "fromTo avec stagger dans une timeline scrubée : l'état de départ n'était posé que sur la première formule, les deux autres apparaissaient trop tôt puis clignotaient ; un set au temps 0 et un fromTo par formule (immediateRender: false) en v3"
    ]
   },
   "pour-qui": {
@@ -337,7 +356,7 @@
   "carte-cadeau-composer": {
    "titre": "Composez votre carte",
    "role": "outil-interactif",
-   "description": "Composeur : montants en pastilles ou montant libre, pour, de la part de, petit mot, e-mail ; la carte bascule et se met à jour à chaque saisie ; commande simulée. À côté, ce que la carte permet.",
+   "description": "Composeur : montants en pastilles ou montant libre, pour, de la part de, petit mot, e-mail ; à côté, un aperçu de la carte qui reste collant à l'écran et se met à jour (léger basculement) à chaque saisie (v3, caché sous 900 px où la carte de l'ouverture est juste au-dessus) ; commande simulée.",
    "animations": [
     "révélation-texte",
     "apparition-au-défilement"
@@ -388,7 +407,7 @@
   "contact-devis": {
    "titre": "Votre demande de devis",
    "role": "contact",
-   "description": "Devis en quatre étapes (formule en cartes, événement, coordonnées, récapitulatif), formule cochée d'après l'adresse.",
+   "description": "Devis en quatre étapes (formule en cartes, événement, coordonnées, récapitulatif), formule cochée d'après l'adresse ; à gauche, colonne collante avec « Plutôt de vive voix ? », photo ronde de Clémence et son numéro (v3).",
    "animations": [
     "révélation-texte"
    ],
@@ -424,7 +443,7 @@
   "particuliers-debut": {
    "titre": "Chez vous,le vin fait la fête",
    "role": "ouverture",
-   "description": "Grand titre puis bandeau panoramique du verger (Grok, 21:9) avec le prix d'appel « dès 15 € » en très grand.",
+   "description": "Grand titre puis bandeau panoramique du verger (Grok, 21:9) avec le prix d'appel « dès 15 € » en très grand, posé en haut du bandeau pour rester dans le premier écran (v3 : en bas, il tombait sous la ligne de flottaison).",
    "animations": [
     "ouverture-orchestrée",
     "parallaxe"
@@ -441,7 +460,7 @@
   "particuliers-occasions": {
    "titre": "Pour quelles occasions ?",
    "role": "services",
-   "description": "Occasions en grandes pastilles typographiques vert d'eau qui tombent et rebondissent (bounce), légèrement penchées au départ.",
+   "description": "Occasions en grandes pastilles typographiques vert d'eau qui tombent et rebondissent (bounce), légèrement penchées au départ ; sur ordinateur, titre et texte à gauche, pastilles à droite (v3).",
    "animations": [
     "révélation-texte",
     "apparition-au-défilement"
@@ -476,10 +495,11 @@
   "particuliers-compris": {
    "titre": "Ce qui est compris",
    "role": "services",
-   "description": "Ce qui est compris : cinq cartes à pictogrammes sur vert d'eau.",
+   "description": "Ce qui est compris : cinq cartes sur vert d'eau dont les pictogrammes se dessinent au trait puis se remplissent de rose (v3, même geste que les promesses de l'accueil).",
    "animations": [
     "révélation-texte",
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -526,9 +546,10 @@
   "particuliers-appel": {
    "titre": "Une date, un lieu, un nombre d'invités ?",
    "role": "appel",
-   "description": "Bande d'appel courte sur vert d'eau soutenu.",
+   "description": "Bande d'appel courte sur vert d'eau soutenu ; deux verres dessinés en SVG trinquent avec un petit éclat quand la bande arrive, puis au survol (v3).",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
@@ -559,10 +580,11 @@
   "professionnels-occasions": {
    "titre": "Pour quelle occasion ?",
    "role": "services",
-   "description": "Six occasions en trois colonnes à filet noir.",
+   "description": "Six occasions en trois colonnes à filet noir, chacune avec un pictogramme qui se dessine au trait et se remplit de rose : deux verres, bouteille étoilée, Michel, coupe, pomme normande, cadeau (v3).",
    "animations": [
     "révélation-texte",
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -645,9 +667,27 @@
   "professionnels-appel": {
    "titre": "Parlons de votre événement",
    "role": "appel",
-   "description": "Carte d'appel rouge tanin arrondie.",
+   "description": "Carte d'appel rouge tanin pleine largeur, avec le verre du logo qui se remplit au défilement, comme l'appel final de l'accueil (v3).",
    "animations": [
-    "révélation-texte"
+    "révélation-texte",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau-offre": {
+   "titre": "Ce que la carte permet",
+   "role": "services",
+   "description": "Bande vert d'eau : trois cartes claires (cours de dégustation, événement, vins de la cave), sorties de la colonne du composeur en v3.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
