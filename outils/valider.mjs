@@ -18,6 +18,8 @@ const fiche = f => { const s = fs.statSync(f).size; if (s > 10 * 1024) err.push(
 const modules = new Set(liste(path.join(RACINE, 'modules')).filter(m => fs.existsSync(path.join(RACINE, 'modules', m, 'module.json'))));
 const depots = new Set(liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)));
 let nSec = 0, nAPart = 0; const avecMoment = new Map();
+// Le moment est attendu pour une maquette faite avec la skill v11.2 ou une suivante (version écrite au journal du projet).
+const skillAvecMoment = (m) => { const v = m.journal ? lireJson(path.join(RACINE, m.journal.fichier), {})?.versions?.at(-1)?.skill : null; const n = /(\d+)\.(\d+)/.exec(v || ''); return !!n && (+n[1] > 11 || (+n[1] === 11 && +n[2] >= 2)); };
 for (const f of liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.json'))) {
   const m = fiche(path.join(RACINE, 'maquettes', f)); const ou = 'maquettes/' + f;
   verifie(ou, 'activite', m.activite, 'activite', 1); verifie(ou, 'concept', m.concept, 'concept', 1); verifie(ou, 'ambiance', m.ambiance, 'ambiance', 1);
@@ -46,7 +48,7 @@ for (const f of liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.j
     if (!m.sections.includes(m.moment.section)) err.push(`${ou} : moment.section « ${m.moment.section} » n'est pas une section de la maquette`);
     if (!m.moment.nom) avert.push(`${ou} : moment sans nom`);
     avecMoment.set(m.depot, m);
-  } else if ((m.date_commit || '') >= '2026-12-03') avert.push(`${ou} : moment de l'accueil non noté (notes-manuelles, maquette.moment ; format en tête de outils/moments.mjs)`);
+  } else if (skillAvecMoment(m)) avert.push(`${ou} : moment de l'accueil non noté (notes-manuelles, maquette.moment ; format en tête de outils/moments.mjs)`);
   if (m.titres != null && !TAXO.titres.includes(m.titres)) err.push(`${ou} : titres « ${m.titres} » hors taxonomie (${TAXO.titres.join(', ')})`);
   if (m.wouhaou != null && ![1, 2, 3].includes(m.wouhaou)) err.push(`${ou} : wouhaou « ${m.wouhaou} » (1, 2 ou 3 : la note de l'utilisateur, ou null)`);
   for (const id of m.sections) {

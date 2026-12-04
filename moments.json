@@ -2,6 +2,58 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "lacavesablaise-maquette",
+   "section": "lacavesablaise-maquette/kit",
+   "nom": "Votre bouteille, la plage en plus",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur choisit sa bouteille fraîche dans la vraie cave (Muscadet Château de la Noë 6,90 €, Rosé d'Enfer 9,90 €, Champagne EPC Brut 45,90 €) et le kit de plage se compose autour d'elle au défilement, de la cave au sable : ice-bag, deux verres, tire-bouchon, plaid, puis la vraie photo du kit.",
+   "comprend": "Il comprend que la cave lui prête de quoi boire son vin sur la plage, à quelques mètres.",
+   "ensuite": "Il peut ensuite réserver son kit avec la bouteille déjà choisie.",
+   "forme": "defilement-et-main",
+   "mecanique": "scène collante de 3,6 écrans, décor SVG qui défile de la cave à la plage, kit qui se compose autour de la bouteille choisie (trois vrais boutons avec prix), réservation préremplie",
+   "pour": [
+    "restauration",
+    "commerce",
+    "tourisme",
+    "hébergement",
+    "artisanat"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (journal)",
+   "famille_au_projet": "le geste",
+   "images": [
+    "moments/lacavesablaise-maquette/kit-1.jpg",
+    "moments/lacavesablaise-maquette/kit-2.jpg"
+   ]
+  },
+  {
+   "depot": "leloma-maquette",
+   "section": "leloma-maquette/regie",
+   "nom": "La régie : trois plateaux à l'antenne",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur pousse le levier de la régie en défilant : le programme passe d'un studio à l'autre, en fondu puis en volet.",
+   "comprend": "Il comprend les trois studios, leurs mesures et leurs prix (LOMA135 : 110 m² de plateau, 5 m, 850 € HT la journée ; LOMA58 : 6 × 9,7 m, 425 € HT ; studio photo : 60 € HT l'heure).",
+   "ensuite": "Il peut ensuite demander un devis pour ce studio, déjà choisi dans le formulaire.",
+   "forme": "defilement",
+   "mecanique": "scène collante de 4,3 écrans, écran programme et levier du mélangeur, fondu puis volet d'un studio à l'autre, plan coté SVG qui se trace, devis prérempli",
+   "pour": [
+    "média",
+    "culture",
+    "spectacle",
+    "formation",
+    "services-b2b"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (journal)",
+   "famille_au_projet": "le geste",
+   "images": [
+    "moments/leloma-maquette/regie-1.jpg",
+    "moments/leloma-maquette/regie-2.jpg"
+   ]
+  },
+  {
    "depot": "6cantons-maquette",
    "section": "6cantons-maquette/carte-du-temps",
    "nom": "La carte du temps",
