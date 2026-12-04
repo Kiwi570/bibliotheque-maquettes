@@ -29,12 +29,12 @@
   },
   "points_forts": [
    "direction « Mains libres » : blanc des portes de casier, anthracite et jaune de la marque, Archivo large en capitales et Figtree ; lettres LOCKIN et pictogrammes tirés des vrais locaux, vraies photos des adresses en grand",
-   "ouverture : quatre portes de casier XS à XL à leur vraie hauteur (40 à 90 cm) qui pivotent devant le mur d'Annecy, respirent au repos et s'ouvrent plus au défilement ; l'intro écrit LOCKIN puis la valise du logo file vers la porte XL ; voile en deux battants de porte",
-   "outils qui répondent aux vraies questions : « Ça rentre ? » (bagages qui tombent dans le casier conseillé, prix qui roule), calculateur, fiches de villes qui se retournent avec filtres gardés dans l'adresse, réservation simulée en quatre étapes avec calendrier et billet",
-   "v2 : un modèle de page d'adresse pour 10 adresses (duo de photos, trajet depuis la gare qui se trace, casiers du lieu, mots géants des lieux à voir) et une page franchise ; une porte de casier s'ouvre en fin de chaque page"
+   "ouverture : quatre casiers XS à XL à leur vraie hauteur dont les portes s'ouvrent sur les bagages qui y entrent et le prix, qui s'ouvrent en grand au survol et mènent à leur fiche ; l'intro écrit LOCKIN puis la valise du logo file vers la porte XL ; voile en deux battants de porte",
+   "outils qui répondent aux vraies questions : « Ça rentre ? » (bagages qui tombent dans le casier conseillé, prix qui roule), calculateur, fiches de villes qui se retournent avec filtres gardés dans l'adresse, réservation simulée en quatre étapes avec mur des casiers et billet",
+   "un modèle de page d'adresse pour 10 adresses (duo de photos, trajet depuis la gare qui passe par chaque étape, casiers du lieu, carte postale de la ville) et une page franchise ; une porte de casier s'ouvre en fin de chaque page"
   ],
   "reserves": [
-   "Safari non vérifié (ouverture, voile et menu iPhone) ; formules des boîtes à clés et règles des tarifs sans image ; aucun objet à attraper sur l'accueil (choix de sobriété) ; incohérences du site actuel listées dans le README (Nancy, prix de Lyon, horaires des boîtes à clés, Amiens)"
+   "Safari non vérifié (ouverture, voile et menu iPhone) ; quatre sections sans image (formules des boîtes à clés, règles des tarifs, apport et histoire de la franchise) ; accueil de 11,4 écrans pour 8 à 10 visés ; incohérences du site actuel listées dans le README (Nancy, prix de Lyon, horaires des boîtes à clés, Amiens)"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -53,6 +53,7 @@
    "bouton-magnétique"
   ],
   "interactions": [
+   "schema-interactif",
    "calculateur",
    "simulateur",
    "filtres",
@@ -60,12 +61,12 @@
    "réservation-simulee",
    "formulaire-par-étapes"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v3 (4 décembre 2026), après un audit complet de l'expérience : portes de l'ouverture sur les bagages et le prix, titres des adresses plafonnés, trajet qui passe par chaque étape, carte postale « à voir autour », fiche seule en pleine largeur, mur des casiers dans la réservation, pied de page et index sur téléphone, halos de la carte corrigés",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
-   "objet": "les quatre portes de casier XS à XL à leur vraie hauteur, qui s'ouvrent devant le mur LOCKIN",
-   "fil": "la porte de casier : intro vers la porte XL, voile en deux battants, porte « ? » de la FAQ, porte n° 24 en fin de page"
+   "objet": "les quatre casiers XS à XL à leur vraie hauteur, portes qui s'ouvrent sur les bagages qui y entrent et le prix",
+   "fil": "la porte de casier : intro vers la porte XL, voile en deux battants, portes des fiches qui s'ouvrent, porte « ? » de la FAQ, porte n° 24 en fin de page"
   }
  },
  "sections": {
@@ -140,15 +141,14 @@
   "debut": {
    "titre": "Voyagez les mains libres.",
    "role": "ouverture",
-   "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite le vrai mur de casiers d'Annecy, devant lequel quatre portes blanches XS, S, M, XL à leur vraie hauteur (40, 60, 70, 90 cm, pictogramme du bagage qui y entre) pivotent l'une après l'autre, respirent au repos et s'ouvrent davantage au défilement : l'information et l'effet ne font qu'un",
+   "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite quatre casiers XS, S, M, XL à leur vraie hauteur (40 à 90 cm), dont la porte anthracite s'ouvre sur l'intérieur dessiné : les bagages qui y entrent (sac à dos, valises cabine, moyenne, soute) et le prix à l'heure ; les bagages se posent à l'ouverture, la porte s'ouvre en grand et les bagages sautillent au survol, une porte se referme à moitié de temps en temps pour inviter à jouer ; chaque casier mène à sa fiche, la hauteur s'affiche sous lui",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte",
-    "parallaxe",
     "bouton-magnétique"
    ],
    "interactions": [
-    "aucune"
+    "schema-interactif"
    ],
    "telephone": "adapté",
    "note_qualite": 5,
@@ -156,6 +156,8 @@
    "module": null,
    "pieges": [
     "la respiration des portes passe par boucle() du socle (arrêtée hors écran et onglet caché), jamais par une boucle GSAP infinie",
+    "porte ouverte à 76-82° : à 62° elle cachait la moitié de l'intérieur, au-delà de 88° on verrait son dos (angle plafonné)",
+    "prix dans un casier étroit : requêtes de conteneur (sans « /h » sous 100 px de large, masqué sous 64 px) pour rester à 12 px au moins",
     "sur un téléphone court (568 px de haut) le premier écran débordait : surtitre et intro masqués sous une hauteur donnée (classes masque-ecran-bas, masque-ecran-tres-bas)"
    ]
   },
@@ -195,7 +197,7 @@
   "villes": {
    "titre": "8 villes, 10 adresses, toutes près de la gare.",
    "role": "carte",
-   "description": "Carte de France dessinée en SVG dont le contour se trace et les points des villes s'allument puis respirent (halos), à côté de la liste des huit villes : nombre d'adresses, gare à quelques minutes, prix de départ, chaque ligne menant à sa fiche",
+   "description": "Titre et carte de France à gauche, liste des huit villes à droite dès la hauteur du titre (nombre d'adresses, gare à quelques minutes, prix de départ, chaque ligne menant à sa fiche) ; le contour de la carte se trace, les points des villes s'allument puis leurs halos respirent",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -208,13 +210,14 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "la carte reste décorative (aria-hidden, groupes sans lien) : des liens dans le SVG donnaient 16 liens morts, 15 éléments recouverts et des zones tactiles trop petites à l'audit ; les liens vont dans la liste HTML voisine"
+    "la carte reste décorative (aria-hidden, groupes sans lien) : des liens dans le SVG donnaient 16 liens morts, 15 éléments recouverts et des zones tactiles trop petites à l'audit ; les liens vont dans la liste HTML voisine",
+    "échelle GSAP sur un cercle SVG : transformOrigin '50% 50%' obligatoire, sinon le halo grandit depuis le coin de la carte et glisse"
    ]
   },
   "ca-rentre": {
    "titre": "Ça rentre ?",
    "role": "outil-interactif",
-   "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les bagages tombent dans un casier dessiné qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur mécanique et le bouton réserve la bonne taille",
+   "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les mêmes bagages dessinés que l'ouverture tombent dans un casier qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur et le bouton réserve la bonne taille ; sur téléphone, la réponse (« 1 casier M · 5 € ») s'affiche sous les boutons",
    "animations": [
     "compteur",
     "apparition-au-défilement",
@@ -229,7 +232,8 @@
    "reutilisable": true,
    "module": null,
    "pieges": [
-    "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+    "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur",
+    "les bagages dessinés viennent d'un <template> de la page (clonés par le script) : un seul dessin pour l'ouverture et l'outil"
    ]
   },
   "gestes": {
@@ -343,7 +347,7 @@
   "pied": {
    "titre": "",
    "role": "pied-de-page",
-   "description": "Pied de page anthracite : grandes lettres LOCKIN, phrase de la marque, statut ouvert ou fermé calculé à l'heure de Paris, sommaire, WhatsApp, e-mail et réseaux, retour en haut",
+   "description": "Pied de page anthracite : grandes lettres LOCKIN, phrase de la marque, statut ouvert ou fermé calculé à l'heure de Paris, sommaire, WhatsApp, e-mail et réseaux, retour en haut ; sur téléphone sommaire et contact côte à côte",
    "animations": [
     "aucune"
    ],
@@ -514,14 +518,14 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "un nom de ville long débordait à 320 px : titre en clamp(1.9rem, 9.2vw, 3rem) sur téléphone",
+    "un nom de quartier long était rogné (« CATHÉDRALI ») : taille du titre plafonnée par le mot le plus long, min(taille voulue, 100cqi / (longueur × 0,83)), colonne en container-type: inline-size",
     "chaque page d'adresse écrit son objet page en toutes lettres (export const page = {…}) : partage.mjs ne lit pas un objet rendu par une fonction et l'image de partage manquait"
    ]
   },
   "consigne-amiens-acces": {
    "titre": "Y aller à pied.",
    "role": "carte",
-   "description": "Y aller à pied sur anthracite : repères en minutes (gare, centre) et itinéraire depuis la gare dont le trait se dessine au défilement d'une étape à l'autre jusqu'à la porte LOCKIN",
+   "description": "Y aller à pied sur anthracite : repères en minutes (gare, centre) et itinéraire depuis la gare ; le script trace une courbe qui passe par le centre de chaque étape et elle se dessine au défilement jusqu'à la porte LOCKIN",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -533,12 +537,14 @@
    "note_qualite": 4,
    "reutilisable": true,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "le tracé est recalculé depuis la position des pastilles (ResizeObserver) : un SVG étiré en preserveAspectRatio none passait à côté des points"
+   ]
   },
   "consigne-amiens-casiers": {
    "titre": "Les casiers de cette adresse.",
    "role": "produits",
-   "description": "Les casiers de l'adresse : porte dessinée en petit par taille disponible, litres, contenu, prix à l'heure et à la journée, lien de réservation prérempli (ville et taille)",
+   "description": "Les casiers de l'adresse : porte dessinée en petit par taille disponible, qui s'ouvre sur les bagages, litres, contenu, prix à l'heure et à la journée, lien de réservation prérempli (ville et taille)",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -554,19 +560,22 @@
   "consigne-amiens-autour": {
    "titre": "À voir autour, les mains libres.",
    "role": "carte",
-   "description": "À voir autour : ruban de mots géants des lieux proches qui glisse au défilement, puis la même liste en clair et le lien vers les autres adresses",
+   "description": "À voir autour : ruban de mots géants des lieux proches qui glisse au défilement, liste numérotée en jaune, et à droite une carte postale de la ville (photo, « Souvenir d'Amiens », timbre LOCKIN posé sur le coin de la photo) qui se redresse au défilement pendant que le timbre se tamponne",
    "animations": [
     "marquee",
+    "parallaxe",
     "apparition-au-défilement"
    ],
    "interactions": [
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
-   "reutilisable": false,
+   "note_qualite": 4,
+   "reutilisable": true,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "timbre posé dans la légende : « SOUVENIR D'ARCACHON » le poussait hors de l'écran à 320 px ; timbre en position absolue sur le coin de la photo"
+   ]
   },
   "consigne-amiens-fin": {
    "titre": "Déposez. Flânez.",
@@ -719,12 +728,14 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "sur téléphone l'index en deux colonnes coupait « ARCACHO / N » : une colonne, nom et détail sur une ligne"
+   ]
   },
   "nos-villes-adresses": {
    "titre": "Toutes les adresses.",
    "role": "services",
-   "description": "Les 10 adresses en fiches qui se retournent (photo de la ville, puis photo du local) : tailles disponibles, nombre de casiers, boîtes à clés, lien vers la page de l'adresse et réservation préremplie ; filtres « petits bagages » et « boîtes à clés » gardés dans l'adresse (?filtre=)",
+   "description": "Les 10 adresses en fiches qui se retournent (photo de la ville, puis photo du local) : tailles disponibles, nombre de casiers, boîtes à clés, lien vers la page de l'adresse et réservation préremplie ; filtres « petits bagages » et « boîtes à clés » gardés dans l'adresse (?filtre=) ; une fiche seule sur la dernière rangée prend toute la largeur, photo à gauche, après chaque filtre",
    "animations": [
     "filtre-anime",
     "apparition-au-défilement"
@@ -737,7 +748,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "fiche seule sur sa rangée (10 fiches en 3 colonnes) : le script compte les colonnes de la grille et les fiches visibles après chaque filtre et pose la classe fiche-seule"
+   ]
   },
   "nos-villes-partout": {
    "titre": "Partout, le même casier.",
@@ -776,7 +789,7 @@
   "reserver-debut": {
    "titre": "Réservez votre casier.",
    "role": "outil-interactif",
-   "description": "Réservation simulée, l'outil d'abord : quatre étapes (adresse, date dans un calendrier, casier et nombre, coordonnées) avec erreurs lues, récapitulatif collé qui suit et calcule le total, puis billet de confirmation avec QR code ; préremplie par l'adresse (?ville=lille&taille=M&nombre=2)",
+   "description": "Réservation simulée, l'outil d'abord : quatre étapes (adresse, date dans un calendrier, casier et nombre, coordonnées) avec erreurs lues, récapitulatif collé qui calcule le total et, dessous, un mur des quatre casiers : tailles absentes de l'adresse grisées, porte du casier choisi ouverte sur ses bagages ; billet de confirmation avec QR code ; sur téléphone la barre du bas affiche le total en direct ; préremplie par l'adresse (?ville=lille&taille=M&nombre=2)",
    "animations": [
     "révélation-texte",
     "apparition-au-défilement"
@@ -791,7 +804,8 @@
    "module": null,
    "pieges": [
     "le calendrier se met à jour en place : le reconstruire à chaque clic changeait la hauteur de la page et faisait échouer le parcours de l'audit",
-    "les pastilles de taille restent de vrais boutons radio visibles (pas de font-size: 0) et le premier écran garde un bouton d'action"
+    "les pastilles de taille restent de vrais boutons radio visibles (pas de font-size: 0) et le premier écran garde un bouton d'action",
+    "objet d'ouverture (data-iris-centre) sur le formulaire : le récapitulatif est sous le premier écran sur téléphone"
    ]
   },
   "reserver-bon-a-savoir": {
@@ -832,7 +846,7 @@
   "tailles-et-tarifs-tailles": {
    "titre": "Quatre portes, quatre hauteurs.",
    "role": "produits",
-   "description": "Les quatre tailles en fiches : porte de casier dessinée à l'échelle, dimensions et litres, ce qui y entre, prix à l'heure, à la journée et jour en plus, villes où elle existe, lien pour réserver cette taille",
+   "description": "Les quatre tailles en fiches : porte de casier dessinée à l'échelle qui s'ouvre quand la fiche arrive à l'écran et montre les bagages qui y entrent, dimensions et litres, prix à l'heure, à la journée et jour en plus, villes où elle existe, lien pour réserver cette taille",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -843,7 +857,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "l'ouverture des portes dessinées passe par un IntersectionObserver, pas par un ScrollTrigger par fiche (enfants d'une cascade data-anime)"
+   ]
   },
   "tailles-et-tarifs-prix": {
    "titre": "Votre prix, en direct.",

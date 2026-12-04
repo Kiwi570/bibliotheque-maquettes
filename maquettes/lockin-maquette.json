@@ -61,18 +61,19 @@
   "tailles-et-tarifs",
   "404"
  ],
- "commit": "084e412",
- "date_commit": "2026-12-01",
- "note": 89,
+ "commit": "980b321",
+ "date_commit": "2026-12-04",
+ "change_depuis_audit": "v3 (4 décembre 2026), après un audit complet de l'expérience : portes de l'ouverture sur les bagages et le prix, titres des adresses plafonnés, trajet qui passe par chaque étape, carte postale « à voir autour », fiche seule en pleine largeur, mur des casiers dans la réservation, pied de page et index sur téléphone, halos de la carte corrigés",
+ "note": 93,
  "verdict": "Prête à envoyer",
  "points_forts": [
   "direction « Mains libres » : blanc des portes de casier, anthracite et jaune de la marque, Archivo large en capitales et Figtree ; lettres LOCKIN et pictogrammes tirés des vrais locaux, vraies photos des adresses en grand",
-  "ouverture : quatre portes de casier XS à XL à leur vraie hauteur (40 à 90 cm) qui pivotent devant le mur d'Annecy, respirent au repos et s'ouvrent plus au défilement ; l'intro écrit LOCKIN puis la valise du logo file vers la porte XL ; voile en deux battants de porte",
-  "outils qui répondent aux vraies questions : « Ça rentre ? » (bagages qui tombent dans le casier conseillé, prix qui roule), calculateur, fiches de villes qui se retournent avec filtres gardés dans l'adresse, réservation simulée en quatre étapes avec calendrier et billet",
-  "v2 : un modèle de page d'adresse pour 10 adresses (duo de photos, trajet depuis la gare qui se trace, casiers du lieu, mots géants des lieux à voir) et une page franchise ; une porte de casier s'ouvre en fin de chaque page"
+  "ouverture : quatre casiers XS à XL à leur vraie hauteur dont les portes s'ouvrent sur les bagages qui y entrent et le prix, qui s'ouvrent en grand au survol et mènent à leur fiche ; l'intro écrit LOCKIN puis la valise du logo file vers la porte XL ; voile en deux battants de porte",
+  "outils qui répondent aux vraies questions : « Ça rentre ? » (bagages qui tombent dans le casier conseillé, prix qui roule), calculateur, fiches de villes qui se retournent avec filtres gardés dans l'adresse, réservation simulée en quatre étapes avec mur des casiers et billet",
+  "un modèle de page d'adresse pour 10 adresses (duo de photos, trajet depuis la gare qui passe par chaque étape, casiers du lieu, carte postale de la ville) et une page franchise ; une porte de casier s'ouvre en fin de chaque page"
  ],
  "reserves": [
-  "Safari non vérifié (ouverture, voile et menu iPhone) ; formules des boîtes à clés et règles des tarifs sans image ; aucun objet à attraper sur l'accueil (choix de sobriété) ; incohérences du site actuel listées dans le README (Nancy, prix de Lyon, horaires des boîtes à clés, Amiens)"
+  "Safari non vérifié (ouverture, voile et menu iPhone) ; quatre sections sans image (formules des boîtes à clés, règles des tarifs, apport et histoire de la franchise) ; accueil de 11,4 écrans pour 8 à 10 visés ; incohérences du site actuel listées dans le README (Nancy, prix de Lyon, horaires des boîtes à clés, Amiens)"
  ],
  "animations": [
   "ouverture-orchestrée",
@@ -91,6 +92,7 @@
   "bouton-magnétique"
  ],
  "interactions": [
+  "schema-interactif",
   "calculateur",
   "simulateur",
   "filtres",
@@ -105,10 +107,13 @@
  ],
  "grille": {
   "voile": "rideau",
-  "objet": "les quatre portes de casier XS à XL à leur vraie hauteur, qui s'ouvrent devant le mur LOCKIN",
-  "fil": "la porte de casier : intro vers la porte XL, voile en deux battants, porte « ? » de la FAQ, porte n° 24 en fin de page",
+  "objet": "les quatre casiers XS à XL à leur vraie hauteur, portes qui s'ouvrent sur les bagages qui y entrent et le prix",
+  "fil": "la porte de casier : intro vers la porte XL, voile en deux battants, portes des fiches qui s'ouvrent, porte « ? » de la FAQ, porte n° 24 en fin de page",
   "intro_vers_objet": true,
-  "marques": []
+  "marques": [
+   "fil",
+   "retour"
+  ]
  },
  "journal": {
   "fichier": "journaux/lockin-maquette.json",
@@ -126,6 +131,20 @@
     "budget": 70,
     "attente": 0,
     "allers_retours": 0
+   },
+   {
+    "version": 3,
+    "travail": 130,
+    "budget": 155,
+    "attente": 0,
+    "allers_retours": 0
+   },
+   {
+    "version": 4,
+    "travail": 8,
+    "budget": 20,
+    "attente": 0,
+    "allers_retours": 1
    }
   ]
  },

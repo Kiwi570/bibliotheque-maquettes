@@ -4,15 +4,14 @@
  "page": "index",
  "titre": "Voyagez les mains libres.",
  "role": "ouverture",
- "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite le vrai mur de casiers d'Annecy, devant lequel quatre portes blanches XS, S, M, XL à leur vraie hauteur (40, 60, 70, 90 cm, pictogramme du bagage qui y entre) pivotent l'une après l'autre, respirent au repos et s'ouvrent davantage au défilement : l'information et l'effet ne font qu'un",
+ "description": "« Voyagez les mains libres. » en Archivo capitales, « libres. » en jaune, statut ouvert et prix « dès 1,50 €/h » ; à droite quatre casiers XS, S, M, XL à leur vraie hauteur (40 à 90 cm), dont la porte anthracite s'ouvre sur l'intérieur dessiné : les bagages qui y entrent (sac à dos, valises cabine, moyenne, soute) et le prix à l'heure ; les bagages se posent à l'ouverture, la porte s'ouvre en grand et les bagages sautillent au survol, une porte se referme à moitié de temps en temps pour inviter à jouer ; chaque casier mène à sa fiche, la hauteur s'affiche sous lui",
  "animations": [
   "ouverture-orchestrée",
   "révélation-texte",
-  "parallaxe",
   "bouton-magnétique"
  ],
  "interactions": [
-  "aucune"
+  "schema-interactif"
  ],
  "dependances": [
   "gsap",
@@ -24,9 +23,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:109-152",
-  "css": "assets/css/socle.css:263-265 ; assets/css/site.css:102-112,118-134,317-319,348-349,353-363,396,704",
-  "js": "assets/js/site.js:2,47-55,95-191,269-318,321-440,443-450,458-466,483 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+  "html": "index.html:109-167",
+  "css": "assets/css/socle.css:263-265 ; assets/css/site.css:102-112,118-154,355-358,387-388,392-402,435,767",
+  "js": "assets/js/site.js:2,44-87,123-224,369-418,421-552,555-562,570-578,597 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
  },
  "medias": {
   "capture": "medias/lockin-maquette/debut-p1440.jpg",
@@ -35,14 +34,16 @@
  },
  "pieges": [
   "la respiration des portes passe par boucle() du socle (arrêtée hors écran et onglet caché), jamais par une boucle GSAP infinie",
+  "porte ouverte à 76-82° : à 62° elle cachait la moitié de l'intérieur, au-delà de 88° on verrait son dos (angle plafonné)",
+  "prix dans un casier étroit : requêtes de conteneur (sans « /h » sous 100 px de large, masqué sous 64 px) pour rester à 12 px au moins",
   "sur un téléphone court (568 px de haut) le premier écran débordait : surtitre et intro masqués sous une hauteur donnée (classes masque-ecran-bas, masque-ecran-tres-bas)"
  ],
  "mesures": {
   "hauteur_p1440": 900,
   "hauteur_m390": 834,
   "epinglee": false,
-  "scrolltriggers": 2
+  "scrolltriggers": 1
  },
  "familles": [],
- "impact": "vivant"
+ "impact": "spectaculaire"
 }

@@ -16,9 +16,10 @@
  ],
  "titre": "À voir autour, les mains libres.",
  "role": "carte",
- "description": "À voir autour : ruban de mots géants des lieux proches qui glisse au défilement, puis la même liste en clair et le lien vers les autres adresses",
+ "description": "À voir autour : ruban de mots géants des lieux proches qui glisse au défilement, liste numérotée en jaune, et à droite une carte postale de la ville (photo, « Souvenir d'Amiens », timbre LOCKIN posé sur le coin de la photo) qui se redresse au défilement pendant que le timbre se tamponne",
  "animations": [
   "marquee",
+  "parallaxe",
   "apparition-au-défilement"
  ],
  "interactions": [
@@ -29,24 +30,28 @@
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
- "reutilisable": false,
+ "note_qualite": 4,
+ "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "consigne-amiens.html:182-191",
-  "css": "assets/css/site.css:138-142,305-307,724,766-772",
-  "js": "assets/js/socle/effets.js:19,151-158,315-331 ; assets/js/socle/compteurs.js:2"
+  "html": "consigne-amiens.html:185-206",
+  "css": "assets/css/site.css:158-162,787,832-850,874",
+  "js": "assets/js/site.js:293-321 ; assets/js/socle/effets.js:19,151-158,315-331 ; assets/js/socle/compteurs.js:2"
  },
  "medias": {
-  "capture": "medias/lockin-maquette/consigne-amiens-autour-p1440.jpg"
+  "capture": "medias/lockin-maquette/consigne-amiens-autour-p1440.jpg",
+  "capture_m390": "medias/lockin-maquette/consigne-amiens-autour-m390.jpg",
+  "video": "medias/lockin-maquette/consigne-amiens-autour-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "timbre posé dans la légende : « SOUVENIR D'ARCACHON » le poussait hors de l'écran à 320 px ; timbre en position absolue sur le coin de la photo"
+ ],
  "mesures": {
-  "hauteur_p1440": 550,
-  "hauteur_m390": 397,
+  "hauteur_p1440": 831,
+  "hauteur_m390": 900,
   "epinglee": false,
-  "scrolltriggers": 1
+  "scrolltriggers": 3
  },
  "familles": [
   "typo-geante"

@@ -4,7 +4,7 @@
  "page": "tailles-et-tarifs",
  "titre": "Quatre portes, quatre hauteurs.",
  "role": "produits",
- "description": "Les quatre tailles en fiches : porte de casier dessinée à l'échelle, dimensions et litres, ce qui y entre, prix à l'heure, à la journée et jour en plus, villes où elle existe, lien pour réserver cette taille",
+ "description": "Les quatre tailles en fiches : porte de casier dessinée à l'échelle qui s'ouvre quand la fiche arrive à l'écran et montre les bagages qui y entrent, dimensions et litres, prix à l'heure, à la journée et jour en plus, villes où elle existe, lien pour réserver cette taille",
  "animations": [
   "apparition-au-défilement"
  ],
@@ -20,17 +20,19 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "tailles-et-tarifs.html:127-204",
-  "css": "assets/css/site.css:55-58,134,301,389-407,504,631,640-642,771-773",
-  "js": null
+  "html": "tailles-et-tarifs.html:127-212",
+  "css": "assets/css/site.css:55-58,139,149-154,339,428-451,555,655-656,690,699-701,849-851",
+  "js": "assets/js/site.js:53-56,78-87,280-290"
  },
  "medias": {
   "capture": "medias/lockin-maquette/tailles-et-tarifs-tailles-p1440.jpg",
   "capture_m390": "medias/lockin-maquette/tailles-et-tarifs-tailles-m390.jpg"
  },
- "pieges": [],
+ "pieges": [
+  "l'ouverture des portes dessinées passe par un IntersectionObserver, pas par un ScrollTrigger par fiche (enfants d'une cascade data-anime)"
+ ],
  "mesures": {
-  "hauteur_p1440": 1009,
+  "hauteur_p1440": 979,
   "hauteur_m390": 2112,
   "epinglee": false,
   "scrolltriggers": 0
