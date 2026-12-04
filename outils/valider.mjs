@@ -119,7 +119,8 @@ if (fs.existsSync(path.join(RACINE, 'moments.json'))) {
     // La fiche maquette et le catalogue disent la même chose (node outils/moments.mjs --synchroniser, ou --vers-notes).
     for (const [d, e] of principaux) {
       const m = avecMoment.get(d);
-      if (!m) { if (depots.has(d)) err.push(`moments.json : ${d} a un moment principal au catalogue mais pas dans sa fiche (node outils/moments.mjs --vers-notes)`); continue; }
+      // Avertissement et non erreur : une fiche réécrite par les outils d'une skill d'avant la v11.2.3 perd son champ moment.
+      if (!m) { if (depots.has(d)) avert.push(`moments.json : ${d} a un moment principal au catalogue mais pas dans sa fiche (node outils/moments.mjs --vers-notes le remet)`); continue; }
       for (const k of ['section', 'famille', 'forme']) if (m.moment[k] !== e[k]) err.push(`moments.json : ${d}, ${k} « ${e[k]} » au catalogue et « ${m.moment[k]} » dans la fiche`);
       if ((m.moment.famille_2 ?? null) !== (e.famille_2 ?? null)) err.push(`moments.json : ${d}, famille_2 différente entre le catalogue et la fiche`);
       if ((m.wouhaou ?? null) !== (e.wouhaou ?? null)) err.push(`moments.json : ${d}, wouhaou ${e.wouhaou ?? 'vide'} au catalogue et ${m.wouhaou ?? 'vide'} dans la fiche (node outils/moments.mjs ${d} --wouhaou <note>)`);
