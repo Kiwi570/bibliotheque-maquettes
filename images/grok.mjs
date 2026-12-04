@@ -40,11 +40,18 @@ const dansGrok = s => s && /(^|\/)grok\//.test(s);
 const existe = s => fs.existsSync(path.resolve(path.dirname(fPlan), s)) || fs.existsSync(path.resolve(path.dirname(fPlan), s).replace(/\.[^.]+$/, '') + '.webp');
 const ROLE_GABARIT = { ouverture: 'ouverture', 'section-fond': 'section-fond', '404': '404', portrait: 'portrait-generique' };
 const PRIORITE = { ouverture: 'Indispensable', 'section-fond': 'Indispensable', '404': 'Conseillée' };
-// Pièges repérés dans la scène : la parade de commun.json est ajoutée à la consigne.
-const PIEGES = [[/\bhands?\b(?!-)|\bfingers?\b|\bholding\b|\bkneading\b|\bshaping\b/i, 'mains en trop'], [/\bscreens?\b|laptop|phone|tablet|monitor/i, 'écrans'],
-  [/scaffold/i, 'échafaudages et chantiers'], [/\b(car|van|truck|bus|vehicle|bike|bicycle|motorbike)s?\b/i, 'véhicules'],
-  [/brake|chain\b|gears?\b|engine|mechanism|valve|gauge|binding|derailleur|hinge|clockwork/i, 'mécanismes'], [/\b(book|page|notebook|sign|label|letter|poster|map|menu)s?\b/i, 'texte parasite'],
-  [/\b(child|children|kid|kids)\b/i, 'enfants'], [/\bpeople|person|woman|man|surfer|rider|crowd|group\b/i, 'visages']];
+// Pièges repérés dans la scène : la parade de commun.json est ajoutée à la consigne. Mots entiers seulement (4 décembre 2026) : « man »
+// se trouvait dans « many », « manual » et « romantic », « phone » dans « microphone » et « saxophone », « engine » dans « engineer »,
+// « river » dans « driver », et la consigne recevait la parade d'un piège que la scène n'avait pas.
+const PIEGES = [[/\bhands?\b(?!-)|\bfingers?\b|\bholding\b|\bkneading\b|\bshaping\b/i, 'mains en trop'], [/\b(screens?|laptops?|(?:smart)?phones?|tablets?|monitors?)\b/i, 'écrans'],
+  [/\bscaffold(?:s|ing)?\b/i, 'échafaudages et chantiers'], [/\b(car|van|truck|bus|vehicle|bike|bicycle|motorbike)s?\b/i, 'véhicules'],
+  [/\b(brakes?|chains?|gears?|engines?|mechanisms?|valves?|gauges?|bindings?|derailleurs?|hinges?|clockwork)\b/i, 'mécanismes'], [/\b(book|page|notebook|sign|label|letter|poster|map|menu)s?\b/i, 'texte parasite'],
+  [/\b(child|children|kid|kids)\b/i, 'enfants'], [/\b(people|persons?|(?:crafts|fisher|work|business|sales)?(?:wo)?m[ae]n|surfers?|riders?|crowds?|groups?)\b/i, 'visages']];
+const PAYSAGE = /\b(landscapes?|beach(?:es)?|coast(?:line)?s?|shores?|dunes?|mountains?|forests?|valleys?|countryside|fields?|lakes?|rivers?|sea|seaside)\b/i;
+// La parade « paysage qui dérive » n'exclut jamais ce que la scène demande : un lac de montagne recevait « no high mountains ».
+const CONTRAIRES = [[/no tea plantation/i, /\btea\b/i], [/no rice terraces/i, /\brice\b|\bterraces?\b/i], [/no high mountains/i, /\bmountains?\b|\balp(?:s|ine)?\b|\bpeaks?\b|\bsummits?\b/i],
+  [/no tropical vegetation/i, /\btropical\b|\bpalms?\b|\bjungle\b/i], [/no power lines/i, /\bpower lines?\b/i], [/no pylons/i, /\bpylons?\b/i], [/no modern buildings/i, /\bmodern (?:buildings?|architecture|houses?)\b/i]];
+const sansContradiction = (texte, scene) => CONTRAIRES.reduce((t, [interdit, demande]) => (demande.test(scene) ? t.replace(new RegExp(`,?\\s*${interdit.source}`, 'i'), '') : t), texte).replace(/:\s*,\s*/, ': ');
 const parade = sujet => C.pieges.find(p => p.sujet === sujet)?.parade;
 
 const manque = new Set();
@@ -70,12 +77,12 @@ function consigne(e, cible, mobile) {
   const format = [C.formats[ratio] || `aspect ratio ${ratio}`, recadre ? 'main subject well inside the central area with generous margins on every side, so the image can be cropped' : '', zone ? C.zone_texte[zone] : ''].filter(Boolean).join(', ');
   // On cherche les pièges dans ce que l'image montre, pas dans ce qu'elle exclut (« no cars, no hands »).
   const scene = `${e.scene || ''}, ${e.consigne_scene || remplir(r.consigne)}`.replace(/\b(no|without|nothing|never|not)\b[^,.;]*/gi, '');
-  const paysage = gab === 'lieu' || gab === 'ouverture' ? /landscape|beach|coast|shore|dune|mountain|forest|valley|countryside|field|lake|river|sea\b/i.test(scene) : false;
+  const paysage = gab === 'lieu' || gab === 'ouverture' ? PAYSAGE.test(scene) : false;
   const pieges = [...new Set([...PIEGES.filter(([re]) => re.test(scene)).map(([, p]) => p), ...(paysage ? ['paysage qui dérive'] : []), ...(e.pieges || [])])];
   // Une scène fournie quand le gabarit n'a pas de {sujet} remplace la scène du gabarit (le reste de la consigne est gardé).
   let base = e.consigne_scene || (r.consigne.includes('{sujet}') || !e.scene ? remplir(r.consigne) : e.scene);
   base = base.replace(/\b(\w+)\s+\1\b/gi, '$1');                  // « hands hands » quand la scène reprend le mot du gabarit
-  const texte = [base, format, remplir(G.style), G.interdits, ...pieges.map(p => remplir(parade(p) || '')), C.interdits_toujours].map(phrase).filter(Boolean).join(' ');
+  const texte = [base, format, remplir(G.style), G.interdits, ...pieges.map(p => (p === 'paysage qui dérive' ? sansContradiction(remplir(parade(p) || ''), scene) : remplir(parade(p) || ''))), C.interdits_toujours].map(phrase).filter(Boolean).join(' ');
   return { gabarit: gab, ratio, grok, consigne: texte.replace(/\s+/g, ' '), pieges };
 }
 

@@ -38,8 +38,12 @@ const fFiche = path.join(RACINE, 'donnees', 'images.json');
 const ancienne = lireJson(fFiche, {});
 const LARGEURS_MOBILE = [640, 1080];
 const AGRANDISSEMENT_MAX = 1.5;
+/* Largeur gardée après recadrage en dessous de laquelle une image à qui il manque des largeurs est « faible » (même seuil que
+   l'analyse et que l'audit de la skill). Au-dessus, les grandes largeurs manquent sans que l'image soit faible : une image Grok
+   de 1 168 px donne 640 et 1 280, pas 1 920, et le navigateur l'agrandit sur les très grands écrans. */
+const LARGEUR_GARDEE_MIN = 1100;
 const SIZES = { ouverture: '100vw', 'section-fond': '100vw', '404': '100vw', 'carte-service': '(max-width: 760px) 100vw, 33vw', galerie: '(max-width: 760px) 100vw, 50vw',
-  portrait: '(max-width: 760px) 100vw, 40vw', produit: '(max-width: 760px) 50vw, 25vw', vignette: '(max-width: 760px) 50vw, 25vw', logo: '240px' };
+  portrait: '(max-width: 760px) 100vw, 40vw', produit: '(max-width: 760px) 50vw, 25vw', vignette: '(max-width: 760px) 50vw, 25vw', logo: '240px', 'logo-client': '160px' };
 
 const borne = (v, a, b) => Math.min(b, Math.max(a, v));
 const ratioNum = r => { if (typeof r === 'number') return r; const m = String(r).match(/(\d+(?:\.\d+)?)\s*[:/x×]\s*(\d+(?:\.\d+)?)/); return m ? m[1] / m[2] : null; };
@@ -128,12 +132,14 @@ for (const e of plan) {
   if (!fs.existsSync(source)) { console.log(`ECHEC ${e.nom} : source introuvable (${e.source})`); erreurs++; continue; }
   const role = e.role || 'galerie';
   const em = EMPL[role] || {};
-  const logo = role === 'logo' || em.recadrer === false;
+  // logo : le logo de la marque (le seul que partage.mjs pose sur les images de partage) ; logo-client : le logo d'un client, d'un
+  // partenaire ou d'un label montré dans la page (portfolio, références). Ni l'un ni l'autre n'est recadré ni noté.
+  const logo = role === 'logo' || role === 'logo-client' || em.recadrer === false;
   const svg = /\.svg$/i.test(source);
   const st = fs.statSync(source);
   const stM = e.source_mobile && fs.existsSync(path.resolve(path.dirname(fPlan), e.source_mobile)) ? fs.statSync(path.resolve(path.dirname(fPlan), e.source_mobile)) : null;
   const reglages = JSON.stringify({ e: { ...e, beaute: undefined }, em, v: 4 }); // la note de beauté ne refait pas l'image
-  const empreinte = crypto.createHash('sha1').update(`v5|${source}|${st.size}|${st.mtimeMs}|${stM?.size}|${stM?.mtimeMs}|${reglages}`).digest('hex').slice(0, 16);
+  const empreinte = crypto.createHash('sha1').update(`v6|${source}|${st.size}|${st.mtimeMs}|${stM?.size}|${stM?.mtimeMs}|${reglages}`).digest('hex').slice(0, 16);
   const avant = ancienne[e.nom];
   if (!opts.forcer && avant?.empreinte === empreinte && avant.fichiers.every(f => fs.existsSync(path.join(RACINE, 'assets', 'images', f)))) {
     fiche[e.nom] = { ...avant, beaute: e.beaute ?? null }; inchangees++; console.log(`= ${e.nom} inchangée`); continue;
@@ -182,9 +188,14 @@ for (const e of plan) {
     }
     const fichiers = [...faites.map(f => f.fichier), ...(mobile?.faites || []).map(f => f.fichier)];
     nettoyer(e.nom, fichiers);
-    const faible = retirees.length > 0 || !!a?.qualite?.faible;
+    // Faible : un défaut de l'analyse (floue, compression, bruit, trop petite), ou des largeurs retirées quand la source garde moins
+    // de 1 100 px après recadrage. La raison « px de large » d'une ancienne analyse (seuil de 1 280 px) est réévaluée ici.
+    const raisonsAnalyse = (a?.qualite?.raisons || []).filter(r => !(/px de large$/.test(String(r)) && Math.max(W, H) >= LARGEUR_GARDEE_MIN));
+    const tropEtroite = !logo && retirees.length > 0 && rect.width < LARGEUR_GARDEE_MIN;
+    const faible = tropEtroite || raisonsAnalyse.length > 0;
     // À regarder sans être rédhibitoire : largeur téléphone manquante, agrandissement, recadrage fort d'une image à texte.
     const avertissements = [];
+    if (retirees.length && !tropEtroite && !logo) avertissements.push(`sans ${retirees.join(', ')} px (source de ${rect.width} px de large après recadrage) : agrandie par le navigateur sur les très grands écrans`);
     if (mobile?.retirees.length) avertissements.push(`version téléphone sans ${mobile.retirees.join(', ')} px (source trop petite)`);
     const agr = logo || !faites.length ? 1 : Math.max(...faites.map(f => f.largeur)) / rect.width;
     if (agr > 1.05) avertissements.push(`agrandie ${String(Math.round(agr * 100) / 100).replace('.', ',')} fois (source de ${rect.width} px après recadrage)`);
@@ -199,11 +210,11 @@ for (const e of plan) {
     fiche[e.nom] = { ...base, ratio: r, largeurs: faites.map(f => f.largeur), mobile: mobile ? { ratio: mobile.ratio, largeurs: mobile.faites.map(f => f.largeur), cadrage: cadrageMobile } : null,
       cadrage, sujet: sujet && !logo ? sujetDans(rect, sujet, W, H) : null, zones_calmes: a?.zones_calmes?.map(z => ({ cote: z.cote, score: z.score, ton: z.ton })) || null,
       zone_texte: zone, recadrage: logo ? null : { ...rect, source: [W, H] }, faible,
-      raisons_faible: [...(retirees.length ? [`largeurs retirées (source trop petite) : ${retirees.join(', ')}`] : []), ...(a?.qualite?.raisons || [])],
+      raisons_faible: [...(tropEtroite ? [`largeurs retirées (source trop petite) : ${retirees.join(', ')}`] : []), ...raisonsAnalyse],
       avertissements,
       fichiers, poids: Object.fromEntries([...faites, ...(mobile?.faites || [])].map(f => [f.fichier, f.poids])), media: `c.media({ ${appel} })` };
     for (const f of [...faites, ...(mobile?.faites || [])]) console.log(`OK ${f.fichier} ${f.largeur}x${f.hauteur} ${ko(f.poids)}${f.poids > 300_000 ? '  (plus de 300 Ko)' : ''}`);
-    if (retirees.length) console.log(`   ${e.nom} : ${retirees.join(', ')} retirées du srcset (source ${rect.width} px de large après recadrage) : faible`);
+    if (tropEtroite) console.log(`   ${e.nom} : ${retirees.join(', ')} retirées du srcset (source ${rect.width} px de large après recadrage) : faible`);
     for (const x of avertissements) console.log(`   A REGARDER ${e.nom} : ${x}`);
     refaites++;
   } catch (err) {
@@ -216,11 +227,11 @@ ecrireJson(fFiche, fiche);
 const GRANDS = new Set(['ouverture', 'section-fond', '404']);
 const nonNotees = [], tropFaibles = [];
 for (const e of plan) {
-  const f = fiche[e.nom]; if (!f || f.role === 'logo' || /\.svg$/i.test(e.source || '')) continue;
+  const f = fiche[e.nom]; if (!f || /^logo/.test(f.role) || /\.svg$/i.test(e.source || '')) continue;
   const b = Number(e.beaute);
   if (!(b >= 1 && b <= 5)) nonNotees.push(e.nom);
   else if (GRANDS.has(f.role) && (b <= 3 || f.faible)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5${f.faible ? ', faible' : ''})`);
-  else if (b <= 2 && !['vignette', 'produit', 'logo'].includes(f.role)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5 : en vignette seulement, ou à remplacer)`);
+  else if (b <= 2 && !['vignette', 'produit'].includes(f.role)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5 : en vignette seulement, ou à remplacer)`);
 }
 if (nonNotees.length) console.log(`A REGARDER : ${nonNotees.length} image(s) sans note de beauté (« beaute » de 1 à 5 dans le plan) : ${nonNotees.join(', ')}`);
 if (tropFaibles.length) console.log(`A REGARDER : image(s) trop faibles pour leur emplacement (une ouverture ou un fond veut 4 ou 5 : meilleure photo du client ou image Grok) :\n   ${tropFaibles.join('\n   ')}`);
