@@ -1,0 +1,51 @@
+{
+ "id": "lacavesablaise-maquette/kit",
+ "maquette": "lacavesablaise-maquette",
+ "page": "index",
+ "titre": "Votre bouteille, la plage en plus",
+ "role": "outil-interactif",
+ "description": "LE MOMENT : scène collante de 3,6 écrans ; le décor (cave, remblai, plage, dessinés en SVG) défile pendant que le kit se compose autour de la bouteille choisie (trois vrais boutons avec prix), cases cochées en direct, vraie photo du kit en fin, lien de réservation prérempli.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée"
+ ],
+ "interactions": [
+  "configurateur"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:208-273",
+  "css": "assets/css/site.css:33,120-197,461-462",
+  "js": "assets/js/site.js:32-64 ; assets/js/pages.js:210-241 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/lacavesablaise-maquette/kit-p1440.jpg",
+  "capture_m390": "medias/lacavesablaise-maquette/kit-m390.jpg",
+  "video": "medias/lacavesablaise-maquette/kit-p720.mp4"
+ },
+ "pieges": [
+  "objets SVG animés par variables CSS posées sur la section (transform-box: view-box) ; GSAP n'anime que les variables",
+  "sur téléphone : hauteur du décor limitée (--decor-h) et objets calés sur son sol, carte de texte au-dessus de la barre fixe (--barres-h)",
+  "sans JavaScript : scène remise en flux, décor masqué, kit complet"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3240,
+  "hauteur_m390": 3038,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "scene-epinglee",
+  "objet-manipulable",
+  "defilement-horizontal"
+ ],
+ "impact": "spectaculaire"
+}
