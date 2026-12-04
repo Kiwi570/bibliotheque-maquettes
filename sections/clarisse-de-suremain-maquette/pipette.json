@@ -8,7 +8,7 @@
  ],
  "titre": "Six wines, drawn one by one",
  "role": "produits",
- "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau. v2 : cave voûtée (Grok) en fondu derrière les fûts, goutte qui tombe et surface du vin qui ondule, index des six vins en boutons qui font filer la scène jusqu'au vin choisi.",
+ "description": "Le moment de l'accueil (v3, « la planche de dégustation ») : section haute (environ 4,9 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (fûts sur un chantier, pipette en verre) au-dessus d'une planche en chêne où attendent six verres vides, à droite la fiche de la cuvée. Au défilement, la rangée glisse au fût suivant, la pipette plonge, se remplit de la couleur du vin, passe au-dessus du verre suivant et le remplit ; les verres restent pleins, la gamme se construit de gauche à droite, du blanc doré au rubis. Le premier vin prend son temps, les suivants s'enchaînent plus vite ; une lueur derrière la scène passe de l'or au rouge. Final : la pipette monte et s'efface, la cave s'assombrit, les six verres se soulèvent doucement, et une septième fiche « Six verres, côte à côte » propose de demander les disponibilités ou de voir les six vins. Verres, fûts et index se touchent et font filer la scène jusqu'au vin. Sur téléphone : index en six tirets, dessin en pleine largeur (haut de la cave coupé), fiche en bandeau ; sur les petits écrans, surtitre et texte de la fiche finale masqués.",
  "animations": [
   "progression-fixée",
   "section-fixée",
@@ -27,9 +27,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:133-260",
-  "css": "assets/css/site.css:29,95-188,546-549",
-  "js": "assets/js/site.js:45-112 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "html": "index.html:133-291",
+  "css": "assets/css/site.css:29,95-189,547-550,624-649",
+  "js": "assets/js/site.js:45-149 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/clarisse-de-suremain-maquette/pipette-p1440.jpg",
@@ -39,15 +39,20 @@
  "pieges": [
   "rangée de fûts qui débordait du viewBox sur la colonne des fiches : masque en dégradé horizontal et overflow hidden sur le SVG",
   "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé",
-  "mention « Illustration générée » du fond de cave : le masque en dégradé se pose sur l'image seule (pas sur la figure), sinon la mention disparaît avec lui"
+  "mention « Illustration générée » du fond de cave : le masque en dégradé se pose sur l'image seule (pas sur la figure), sinon la mention disparaît avec lui",
+  "GSAP qui anime y sur un <g> SVG portant un attribut transform remplace cet attribut : les verres sautaient en haut à gauche au final ; animer un groupe intérieur (.ps-verre-in)",
+  "cadre collant en grille sur téléphone : toutes les fiches occupent la même zone, la plus haute (la fiche finale avec texte et deux boutons) fixe la hauteur ; à 320×568 la scène tombait à 25 px de haut. Masquer surtitre et texte final sous 700 px de haut et passer le SVG en preserveAspectRatio xMidYMax slice quand le cadre est plus large que 0,8 fois sa hauteur",
+  "mention « Illustration générée » dans une figure en z-index -1 : la pipette passait dessus ; figure en z-index auto, image en -1, mention en 3",
+  "lueur en ::after à inset négatif : sans JavaScript (pas de cadre en overflow clip), la page s'élargissait de 10 px ; overflow-x: clip sur la section"
  ],
  "particularites": [
-  "une étape par unité de timeline (glisse, plonge, remplit, passe, verse, arrêt), fiche choisie par floor(u - 0,45) pour ne changer qu'une fois le vin tiré",
-  "liquide en rect animé par attributs y et height dans un clipPath de l'intérieur de la pipette ; couleur du vin par une variable CSS posée sur le SVG"
+  "durées par vin décroissantes (1 puis 0,62) ; vin courant = dernier i tel que u ≥ début + 0,5 × durée, fiche finale après le final ; boutons et clics sur un verre visent début + 0,92 × durée",
+  "liquide de la pipette en rect animé par attributs y et height dans un clipPath ; chaque verre a son propre rect de vin et sa surface dans un clipPath de la coupe ; couleur par variable CSS --teinte",
+  "lueur de la scène par une variable CSS --lueur sur .pipette-scene, animée par GSAP vers la teinte du vin (alpha .26 pour les blancs, .34 pour les rouges)"
  ],
  "mesures": {
-  "hauteur_p1440": 4968,
-  "hauteur_m390": 4659,
+  "hauteur_p1440": 4410,
+  "hauteur_m390": 4136,
   "epinglee": false,
   "scrolltriggers": 1
  },
