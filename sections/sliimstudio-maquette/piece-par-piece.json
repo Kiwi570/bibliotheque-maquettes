@@ -1,0 +1,51 @@
+{
+ "id": "sliimstudio-maquette/piece-par-piece",
+ "maquette": "sliimstudio-maquette",
+ "page": "index",
+ "titre": "Du patron à la pièce portée",
+ "role": "outil-interactif",
+ "description": "Le moment : section de 430svh, cadre collant ; une planche de coupe en kraft 3:4 ; pour chaque pièce, des morceaux de patron en SVG dispersés se posent en place (GSAP sur des g), la photo studio s'ouvre en cercle (clip-path), le patron s'efface et cinq étiquettes de détails réels apparaissent ; texte, onglets et prix de l'étape à gauche, ajout au panier sur place",
+ "animations": [
+  "progression-fixée",
+  "section-fixée",
+  "masque",
+  "révélation-image"
+ ],
+ "interactions": [
+  "panier-simule"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:153-207",
+  "css": "assets/css/site.css:116-174,346",
+  "js": "assets/js/site.js:2,78-121,135-178 ; assets/js/pages.js:18-115 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/sliimstudio-maquette/piece-par-piece-p1440.jpg",
+  "capture_m390": "medias/sliimstudio-maquette/piece-par-piece-m390.jpg",
+  "video": "medias/sliimstudio-maquette/piece-par-piece-p720.mp4"
+ },
+ "pieges": [
+  "Les étapes de texte sont empilées dans la même cellule de grille, seule la courante est visible (pas de CLS)",
+  "Photos studio de moins de 1280 px signalées faibles en grand : agrandies à 1320 px avant produire.mjs"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3870,
+  "hauteur_m390": 3545,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "masque"
+ ],
+ "impact": "spectaculaire"
+}
