@@ -1,6 +1,6 @@
 {
  "version": 6,
- "note": "Listes fermées. Toute valeur hors liste est refusée par outils/valider.mjs. v2 : rôles decor, barre-fixe et texte-legal ajoutés. v3 : rôle articles, animations reactif-vitesse, fil-conducteur, trace-svg et rature, interactions ambiance-sonore, schema-interactif, saisie-personnalisee et visite-guidee, dépendance drawsvg-morphsvg. Les mécaniques rares (une seule maquette) vont dans le champ libre particularites des fiches, pas ici. v4 : axes luminosite, ton et univers (la liste ambiance reste, c'est leur réunion), besoin (ce que le site doit faire), impact (calme, vivant, spectaculaire) et famille (familles d'effets de la grille wouahou), tous déduits automatiquement par outils/deduire.mjs ; carte des métiers voisins (voisins) utilisée par la recherche. v5 : plan (comment se lit la page d accueil, 11 plans, avec plan_convient : les activités pour lesquelles chaque plan est une piste) et 12 familles d effets de plus (22 en tout), pour que deux maquettes à la suite ne se ressemblent pas (outils/intention.mjs vérifie le déjà vu sur les trois dernières). v6 : famille_moment (les six familles du moment de l accueil, skill v11.2) et forme_moment (qui fait avancer le moment : le défilement, la main, les deux, ou personne), avec leurs libellés (libelles) ; utilisées par moments.json, le champ moment des fiches maquettes, chercher.mjs --moments et diversite.mjs.",
+ "note": "Listes fermées. Toute valeur hors liste est refusée par outils/valider.mjs. v2 : rôles decor, barre-fixe et texte-legal ajoutés. v3 : rôle articles, animations reactif-vitesse, fil-conducteur, trace-svg et rature, interactions ambiance-sonore, schema-interactif, saisie-personnalisee et visite-guidee, dépendance drawsvg-morphsvg. Les mécaniques rares (une seule maquette) vont dans le champ libre particularites des fiches, pas ici. v4 : axes luminosite, ton et univers (la liste ambiance reste, c'est leur réunion), besoin (ce que le site doit faire), impact (calme, vivant, spectaculaire) et famille (familles d'effets de la grille wouahou), tous déduits automatiquement par outils/deduire.mjs ; carte des métiers voisins (voisins) utilisée par la recherche. v5 : plan (comment se lit la page d accueil, 11 plans, avec plan_convient : les activités pour lesquelles chaque plan est une piste) et 12 familles d effets de plus (22 en tout), pour que deux maquettes à la suite ne se ressemblent pas (outils/intention.mjs vérifie le déjà vu sur les trois dernières). v6 : famille_moment (les six familles du moment de l accueil, skill v11.2) et forme_moment (qui fait avancer le moment : le défilement, la main, les deux, ou personne), avec leurs libellés (libelles) ; titres (traitement des titres de l accueil, mesuré par outils/identite.mjs ou noté à la main) ; utilisées par moments.json, le champ moment des fiches maquettes, chercher.mjs --moments et diversite.mjs.",
  "activite": [
   "restauration",
   "hébergement",
@@ -234,7 +234,8 @@
   "plan_convient": "activités pour lesquelles chaque plan de page est une piste (jamais une obligation)",
   "famille_points_fixes": "familles qui réalisent les points 1, 4 et 6 de la grille wouahou (présentes sur toutes les maquettes) : elles ne comptent pas parmi les trois familles modernes du point 8 ni dans le déjà vu",
   "famille_moment": "axe de maquette : famille du moment de l accueil (l endroit où le visiteur voit ou essaie quelque chose qui n existe que dans ce métier), notée à la main : trajet (un mobile suit un tracé), derriere-dessous (une surface s ouvre), temps-qui-passe (une journée, une saison, un cycle avance), geste (un objet du métier se tourne, se gratte, se pose, se compose), matiere-vivante (eau, feu, lumière qui bougent et répondent), outil-utile (ce que le visiteur vient chercher devient le spectacle)",
-  "forme_moment": "axe de maquette : qui fait avancer le moment, noté à la main : defilement (scène qui avance quand on fait défiler), main (objet que l on manipule au pointeur, au doigt ou au clavier), defilement-et-main (les deux), seul (joue tout seul)"
+  "forme_moment": "axe de maquette : qui fait avancer le moment, noté à la main : defilement (scène qui avance quand on fait défiler), main (objet que l on manipule au pointeur, au doigt ou au clavier), defilement-et-main (les deux), seul (joue tout seul)",
+  "titres": "axe de maquette : traitement des titres de l accueil (h1 et h2), mesuré par outils/identite.mjs, ou noté à la main (notes-manuelles, maquette.titres) : unis (aucun mot marqué), capitales (titres en capitales, aucun mot marqué), mot-marque-parfois (un mot en italique ou en couleur sur l ouverture ou sur quelques titres, la moitié au plus), mot-marque-partout (un mot marqué dans plus de la moitié des titres : le tic des maquettes de novembre 2026)"
  },
  "luminosite": [
   "clair",
@@ -519,6 +520,12 @@
   "defilement-et-main",
   "seul"
  ],
+ "titres": [
+  "unis",
+  "capitales",
+  "mot-marque-parfois",
+  "mot-marque-partout"
+ ],
  "libelles": {
   "famille_moment": {
    "trajet": "le trajet",
@@ -533,6 +540,12 @@
    "main": "répond à la main",
    "defilement-et-main": "défilement et main",
    "seul": "joue tout seul"
+  },
+  "titres": {
+   "unis": "titres unis",
+   "capitales": "titres en capitales",
+   "mot-marque-parfois": "un mot marqué sur quelques titres",
+   "mot-marque-partout": "un mot marqué dans presque chaque titre"
   }
  }
 }

@@ -15,6 +15,7 @@
 //                            "famille_2": "temps-qui-passe" (facultatif), "forme": "defilement" (taxonomie : forme_moment : qui fait avancer le moment),
 //                            "voit": "Le visiteur …", "comprend": "Il comprend …", "ensuite": "Il peut ensuite …" (la phrase à trois temps des directions),
 //                            "mecanique": "comment c'est fait, en une ligne", "pour": ["activités où l'idée se transpose"]},
+//                 "titres": "unis" (facultatif, taxonomie : titres ; sans lui, la mesure d'outils/identite.mjs sur l'accueil),
 //                 "wouhaou": 2 (la note de l'utilisateur, de 1 à 3, jamais celle de Claude ; à défaut, celle du journal du projet) },
 //   La fiche maquette garde le résumé du moment (nom, section, famille, forme) et la note ; outils/moments.mjs reporte le moment entier
 //   dans le catalogue moments.json (lancé par ajouter.mjs).
@@ -114,6 +115,8 @@ for (const depot of process.argv.slice(2)) {
     palette: Object.fromEntries(Object.entries(nm.palette).map(([k, v]) => [k, couleur(v)])),
     metier: null, luminosite: null, ton: [], univers: [], besoins: [], // remplis juste après (deduire.mjs)
     polices: nm.polices,
+    // Traitement des titres de l'accueil (taxonomie : titres) : noté à la main, sinon mesuré par outils/identite.mjs.
+    ...(nm.titres || idt.titres?.traitement ? { titres: nm.titres || idt.titres.traitement } : {}),
     pages: resumerPages(Object.keys(inv.pages).sort((a, b) => (a === 'index' ? -1 : b === 'index' ? 1 : a === '404' ? 1 : b === '404' ? -1 : a.localeCompare(b)))),
     commit: inv.commit, date_commit: inv.date_commit.slice(0, 10),
     ...(nm.change_depuis_audit ? { change_depuis_audit: nm.change_depuis_audit } : {}),

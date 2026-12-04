@@ -44,6 +44,20 @@ export function lireMoments() {
 }
 export const libFamille = (x) => (x ? TAXO.libelles?.famille_moment?.[x] || x : 'non notée');
 export const libForme = (x) => (x ? TAXO.libelles?.forme_moment?.[x] || x : 'non notée');
+export const libTitres = (x) => (x ? TAXO.libelles?.titres?.[x] || x : 'non mesuré');
+/* Famille du fond dominant d'une maquette, d'après sa couleur (palette.fond de la fiche) : sombre, crème ou beige, blanc ou gris
+   clair, clair teinté (bleuté, vert), ou fond de couleur. Les maquettes de novembre 2026 étaient à 76 % en crème ou beige. */
+export const FONDS = { sombre: 'fond sombre', 'creme-beige': 'fond crème ou beige', 'blanc-gris': 'fond blanc ou gris clair', 'clair-teinte': 'fond clair teinté (bleuté, vert)', couleur: 'fond de couleur' };
+export function classeFond(hex) {
+  const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || ''); if (!m) return null;
+  const [r, g, b] = m.slice(1).map((x) => parseInt(x, 16) / 255), max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
+  const sat = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  let t = d === 0 ? 0 : max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4; t = (t * 60 + 360) % 360;
+  if (l < 0.35) return 'sombre';
+  if (l < 0.75) return sat > 0.25 ? 'couleur' : 'blanc-gris';
+  if (sat < 0.08) return 'blanc-gris';
+  return t >= 15 && t <= 70 ? 'creme-beige' : 'clair-teinte';
+}
 export const lireJson = (f, defaut) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { if (defaut !== undefined) return defaut; throw new Error('JSON illisible : ' + f); } };
 export const ecrireJson = (f, o, compact = false) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, compact ? 0 : 1) + '\n'); };
 
@@ -174,6 +188,7 @@ export function dernieresMaquettes(n, sauf = []) {
     return { depot: m.depot, date: m.date_commit, client: m.client, activite: m.activite, plan: m.plan || null,
       familles_accueil: familles.filter((x) => !fixes.has(x)), points_fixes: familles.filter((x) => fixes.has(x)),
       modules: [...mods].sort(), voile: m.grille?.voile ?? null, objet: m.grille?.objet ?? null, fil: m.grille?.fil ?? null, url: m.url,
+      luminosite: m.luminosite || null, fond: m.palette?.fond || null, fond_famille: classeFond(m.palette?.fond), titres: m.titres || null, police_titres: m.polices?.titres || null, wouhaou: m.wouhaou ?? null,
       moment: ((x) => (x ? { nom: x.nom || null, famille: x.famille || null, famille_2: x.famille_2 || null, forme: x.forme || null } : null))(m.moment || catalogue.find((e) => e.depot === m.depot && e.principal)) };
   });
 }

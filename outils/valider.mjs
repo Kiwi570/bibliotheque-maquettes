@@ -47,6 +47,7 @@ for (const f of liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.j
     if (!m.moment.nom) avert.push(`${ou} : moment sans nom`);
     avecMoment.set(m.depot, m);
   } else if ((m.date_commit || '') >= '2026-12-03') avert.push(`${ou} : moment de l'accueil non noté (notes-manuelles, maquette.moment ; format en tête de outils/moments.mjs)`);
+  if (m.titres != null && !TAXO.titres.includes(m.titres)) err.push(`${ou} : titres « ${m.titres} » hors taxonomie (${TAXO.titres.join(', ')})`);
   if (m.wouhaou != null && ![1, 2, 3].includes(m.wouhaou)) err.push(`${ou} : wouhaou « ${m.wouhaou} » (1, 2 ou 3 : la note de l'utilisateur, ou null)`);
   for (const id of m.sections) {
     const fs_ = path.join(RACINE, 'sections', id + '.json');

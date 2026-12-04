@@ -1,4 +1,4 @@
-// Palette et polices d'une maquette, lues dans le CSS (variables :root, @font-face) et dans les styles calculés.
+// Palette, polices et traitement des titres d'une maquette, lus dans le CSS (variables :root, @font-face) et dans les styles calculés.
 // node outils/identite.mjs <depot>  → inventaire/<depot>-identite.json
 import fs from 'node:fs';
 import path from 'node:path';
@@ -26,6 +26,21 @@ const id = await pg.evaluate(() => {
   const police = s => { const e = document.querySelector(s); return e ? getComputedStyle(e).fontFamily.split(',')[0].replace(/["']/g, '').trim() : null; };
   const fond = (() => { for (const e of [document.querySelector('main'), document.body, document.documentElement]) { const c = e && hex(getComputedStyle(e).backgroundColor); if (c && c !== 'transparent') return c; } return null; })();
   const bouton = document.querySelector('main .btn, main .button, main [class*="btn--primary"], main a[class*="btn"], main button');
+  // Traitement des titres de l'accueil (h1 et h2 visibles) : un titre est « marqué » quand il mêle deux styles de texte (un mot en
+  // italique ou d'une autre couleur). Sert à outils/diversite.mjs : un mot marqué dans chaque titre était le tic des maquettes de
+  // novembre 2026. Les découpes d'animation (lignes, mots, lettres) ne comptent pas : elles gardent le style du titre.
+  const titres = (() => {
+    const hs = [...document.querySelectorAll(document.querySelector('main') ? 'main h1, main h2' : 'h1, h2')].filter((h) => { const r = h.getBoundingClientRect(); return r.width > 0 && r.height > 0 && h.textContent.trim().length > 2; });
+    if (!hs.length) return null;
+    const styles = (h) => { const par = {}; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let n;
+      while ((n = w.nextNode())) { const t = n.textContent.replace(/\s+/g, ''); if (!t || !n.parentElement) continue; const cs = getComputedStyle(n.parentElement); const k = cs.color + '|' + cs.fontStyle; par[k] = (par[k] || 0) + t.length; }
+      return Object.values(par).sort((x, y) => y - x); };
+    const marque = (h) => { const l = styles(h); return l.length > 1 && l.slice(1).reduce((x, y) => x + y, 0) >= 2; };
+    const capitales = (h) => getComputedStyle(h).textTransform === 'uppercase' || (/[A-ZÀ-Ý]/.test(h.textContent) && h.textContent === h.textContent.toUpperCase());
+    const n = hs.length, marques = hs.filter(marque).length, caps = hs.filter(capitales).length, h1 = hs.find((h) => h.tagName === 'H1');
+    const traitement = marques / n > 0.5 ? 'mot-marque-partout' : marques > 0 ? 'mot-marque-parfois' : caps / n > 0.5 ? 'capitales' : 'unis';
+    return { titres: n, marques, capitales: caps, ouverture_marquee: h1 ? marque(h1) : null, traitement };
+  })();
   return {
     fond, texte: hex(getComputedStyle(document.body).color),
     bouton: bouton ? { fond: hex(getComputedStyle(bouton).backgroundColor), texte: hex(getComputedStyle(bouton).color) } : null,
@@ -33,6 +48,7 @@ const id = await pg.evaluate(() => {
     variables_couleur: couleurs,
     polices: { titres: police('h1') || police('h2'), texte: police('main p') || police('body'), mono: police('code, .mono, [class*="mono"], kbd') },
     font_face: [...familles],
+    titres,
   };
 });
 await nav.close(); await srv.fermer();
