@@ -1,0 +1,46 @@
+{
+ "id": "lacavesablaise-maquette/debut",
+ "maquette": "lacavesablaise-maquette",
+ "page": "index",
+ "titre": "Une cave à vin pas comme les autres, sur le remblai.",
+ "role": "ouverture",
+ "description": "Plein cadre lumineux : la plage vue du remblai (illustration), grand titre Gloock en trois lignes, statut d'ouverture calculé à l'heure de Paris, pastille du logo dont le texte « Du vin, des copains ! » tourne ; la photo respire et une houle blanche glisse.",
+ "animations": [
+  "ouverture-orchestrée",
+  "révélation-texte",
+  "bouton-magnétique"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:108-130",
+  "css": "assets/css/site.css:55-68,72-102",
+  "js": "assets/js/site.js:137-145 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/boucles.js:5-6,54-77 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/lacavesablaise-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/lacavesablaise-maquette/debut-m390.jpg",
+  "video": "medias/lacavesablaise-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "un état CSS de départ en translation % est lu par GSAP comme y en px : animer avec y: 0 et yPercent dans le from et le to",
+  "texte de la pastille sur un cercle : un seul passage avec textLength, sinon les deux passages se chevauchent"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 766,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [],
+ "impact": "vivant"
+}

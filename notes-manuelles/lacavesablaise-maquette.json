@@ -1,0 +1,650 @@
+{
+ "maquette": {
+  "client": "cave à vin et bar à manger sur le remblai d'une station balnéaire",
+  "activite": [
+   "restauration",
+   "commerce",
+   "tourisme"
+  ],
+  "concept": [
+   "vitrine",
+   "catalogue"
+  ],
+  "ambiance": [
+   "clair",
+   "océanique",
+   "chaleureux"
+  ],
+  "palette": {
+   "fond": "--ecume",
+   "texte": "--encre",
+   "accent": "--vin",
+   "secondaire": "--ocean"
+  },
+  "polices": {
+   "titres": "Gloock",
+   "texte": "Instrument Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "direction « Grande Plage » : écume, océan, sable et rouge vin du logo, Gloock en grand, photos réelles du client partout",
+   "le moment : le kit de plage se compose au défilement autour de la bouteille choisie (vrais prix), le décor passe de la cave au remblai puis à la plage, la vraie photo du kit arrive en fin",
+   "les bouteilles du client photographiées face à la mer deviennent l'identité de la cave : rangée qui roule comme la houle",
+   "une petite animation par section : étiquettes de producteurs qui se balancent, verres qui trinquent, trait de livraison, point de la cave qui tombe sur le plan, soleil qui se couche, jauge 40 % de poissons, parasol qui s'ouvre",
+   "catalogue de 94 références filtrable (type, région, prix, Coin des Vendéens) avec panier simulé synchronisé entre onglets, carte cadeau qui se compose, calendrier des 14 jours d'ouverture"
+  ],
+  "reserves": [
+   "bar à manger sans prix (absents du site actuel)",
+   "catalogue partiel : 37 bouteilles photographiées sur 94, les autres dessinées",
+   "note wouhaou de l'utilisateur pas encore donnée"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "progression-fixée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "filtres",
+   "recherche",
+   "panier-simule",
+   "réservation-simulee",
+   "configurateur",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (le geste) : le visiteur choisit sa bouteille (Muscadet Château de la Noë 6,90 €, Rosé d'Enfer 9,90 €, Champagne EPC Brut 45,90 €) et le kit de plage se compose autour d'elle au défilement, de la cave au remblai puis à la plage (ice-bag, verres, tire-bouchon, plaid), jusqu'à la vraie photo du kit ; il comprend que la cave fournit de quoi boire sa bouteille sur le sable, à quelques mètres ; il peut ensuite réserver son kit, bouteille déjà choisie. Note wouhaou de l'utilisateur : pas encore donnée (pas encore vu).",
+   "fil": "le logo rond rouge du client : intro, pastille dont le texte tourne, voile en rideau"
+  },
+  "metier": "cave à vin et bar à manger"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro sur fond d'écume : le logo rond rouge se pose en tournant, la ligne d'horizon se trace, puis le logo glisse jusqu'à la pastille de l'ouverture.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "en-tête du socle"
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "menu du socle"
+  },
+  "debut": {
+   "titre": "Une cave à vin pas comme les autres, sur le remblai.",
+   "role": "ouverture",
+   "description": "Plein cadre lumineux : la plage vue du remblai (illustration), grand titre Gloock en trois lignes, statut d'ouverture calculé à l'heure de Paris, pastille du logo dont le texte « Du vin, des copains ! » tourne ; la photo respire et une houle blanche glisse.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un état CSS de départ en translation % est lu par GSAP comme y en px : animer avec y: 0 et yPercent dans le from et le to",
+    "texte de la pastille sur un cercle : un seul passage avec textLength, sinon les deux passages se chevauchent"
+   ]
+  },
+  "bar": {
+   "titre": "À table dès 11 h 30, en continu",
+   "role": "produits",
+   "description": "Huit assiettes en grille (vraies photos), chacune avec une étiquette kraft du producteur qui se balance à l'arrivée.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "kit": {
+   "titre": "Votre bouteille, la plage en plus",
+   "role": "outil-interactif",
+   "description": "LE MOMENT : scène collante de 3,6 écrans ; le décor (cave, remblai, plage, dessinés en SVG) défile pendant que le kit se compose autour de la bouteille choisie (trois vrais boutons avec prix), cases cochées en direct, vraie photo du kit en fin, lien de réservation prérempli.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "configurateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "objets SVG animés par variables CSS posées sur la section (transform-box: view-box) ; GSAP n'anime que les variables",
+    "sur téléphone : hauteur du décor limitée (--decor-h) et objets calés sur son sol, carte de texte au-dessus de la barre fixe (--barres-h)",
+    "sans JavaScript : scène remise en flux, décor masqué, kit complet"
+   ],
+   "familles": [
+    "scene-epinglee",
+    "objet-manipulable",
+    "defilement-horizontal"
+   ],
+   "impact": "spectaculaire"
+  },
+  "cave": {
+   "titre": "Chaque bouteille pose face à la mer",
+   "role": "produits",
+   "description": "Fond océan : les vraies photos du client, chaque bouteille posée face à la mer, en rangée qui glisse au défilement et roule comme la houle, prix en jaune soleil, pastille Coin des Vendéens.",
+   "animations": [
+    "galerie-horizontale",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "rangée qui glisse dans un conteneur qui coupe ses bords : data-galerie sur le conteneur, sinon « textes coupés » à l'audit"
+   ]
+  },
+  "copains": {
+   "titre": "Du vin, des copains !",
+   "role": "équipe",
+   "description": "Portrait illustré de Juliette et Steeve révélé en rideau, devise « Du vin, des copains ! » dont les mots montent, trait qui se dessine et deux verres qui trinquent.",
+   "animations": [
+    "révélation-image",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir": {
+   "titre": "Offrir, livrer, privatiser",
+   "role": "services",
+   "description": "Trois cartes : offrir (cadeau), livrer (trait des Sables à La Roche-sur-Yon qui se dessine), privatiser (verres).",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "venir": {
+   "titre": "Sur le remblai, à côté du Casino des Atlantes",
+   "role": "carte",
+   "description": "Fond sable : adresse, statut du jour, jours d'ouverture, parkings ; plan schématique du remblai où le trait de la promenade se dessine et le point de la cave tombe avec une onde.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "À tout à l'heure sur le remblai",
+   "role": "appel",
+   "description": "Grand appel final au coucher du soleil (illustration), soleil qui descend au défilement, deux boutons.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied océan : logo, devise, coordonnées, jours, sommaire, mention loi Évin, mentions légales à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "La marée a emporté cette page",
+   "role": "page-404",
+   "description": "« La marée a emporté cette page » : verre vide dans le sable (illustration), grand 404 rouge vin.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bar-a-manger-debut": {
+   "titre": "À table dès 11 h 30, sur le remblai",
+   "role": "ouverture",
+   "description": "Texte à gauche, photo réelle d'une assiette en terrasse dans une grande arche à droite.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bar-a-manger-carte": {
+   "titre": "Huit assiettes, autant de producteurs",
+   "role": "produits",
+   "description": "La carte en huit cartes photo numérotées avec leurs producteurs ; jauge « 40 % de poissons » qui se remplit sur la soupe.",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bar-a-manger-producteurs": {
+   "titre": "Les producteurs de la carte",
+   "role": "preuves",
+   "description": "Fond océan : quatre producteurs (Vendée Crustacés, La Sablaise, Beillevaire, Carré Gourmand), petit soleil qui se lève sur l'arrivage du matin, photo de la terrasse en rideau.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bar-a-manger-verre": {
+   "titre": "Un verre, une bière, un café",
+   "role": "manifeste",
+   "description": "Photo de la salle aux nappes vichy qui se resserre, « Un verre, une bière, un café ».",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bar-a-manger-fin": {
+   "titre": "Une table en terrasse ?",
+   "role": "appel",
+   "description": "Bande courte sur sable : parasol rouge qui s'ouvre, « Une table en terrasse ? », bouton.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cave-debut": {
+   "titre": "110 références, de 5,90 € à 59,90 €",
+   "role": "ouverture",
+   "description": "Très grand titre « 110 références, de 5,90 € à 59,90 € », puis bandeau de casiers en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cave-catalogue": {
+   "titre": "Les bouteilles",
+   "role": "produits",
+   "description": "Catalogue filtrable de 94 références (type, région, prix, Coin des Vendéens, disponibles, recherche sans accents ni pluriels), filtres gardés dans l'adresse, bouteille qui s'envole vers le panier.",
+   "animations": [
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "recherche",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un compteur coloré dans un bouton de barre fixe semi-transparente échoue au contraste « sur image » : barre opaque, compteur sans fond"
+   ]
+  },
+  "cave-offrir": {
+   "titre": "Une bouteille dans son sac cadeau",
+   "role": "offre",
+   "description": "Fond sable : photo des rayons, sac cadeau à 1 € où une bouteille tombe en rebondissant.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cave-panier": {
+   "titre": "Votre panier",
+   "role": "outil-interactif",
+   "description": "Panier en tiroir simulé : quantités, sac cadeau, retrait ou livraison, commande simulée qui vide le panier, synchronisé entre onglets.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cave-visuellement-cache": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "annonce pour lecteurs d'écran"
+  },
+  "contact-debut": {
+   "titre": "Juliette et Steeve vous attendent sur le remblai",
+   "role": "ouverture",
+   "description": "Texte et téléphone en très grand à gauche, portrait illustré de Juliette et Steeve à droite avec une bulle « Du vin, des copains ! ».",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-reserver": {
+   "titre": "Votre table sur le remblai",
+   "role": "outil-interactif",
+   "description": "Fond sable : les quatorze prochains jours (lundi barré, mardi à confirmer hors vacances scolaires) qui apparaissent un à un et remplissent le formulaire de réservation simulée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-venir": {
+   "titre": "Sur le remblai, à côté du Casino des Atlantes",
+   "role": "carte",
+   "description": "Photo de la promenade en parallaxe (illustration) sous une carte d'accès : voiture, deux-roues, à pied, itinéraire.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Une question, une envie ?",
+   "role": "contact",
+   "description": "Formulaire préréglé par l'adresse (?sujet=), enveloppe qui se ferme et reçoit son cachet.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-debut": {
+   "titre": "La plus belle des terrasses est à quelques mètres",
+   "role": "ouverture",
+   "description": "Plein cadre : plaid sur le sable avec sac isotherme et verres (illustration), titre tiré du site du client.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-kit": {
+   "titre": "Vous choisissez la bouteille, la cave fournit le reste",
+   "role": "offre",
+   "description": "Vraie photo du kit sur le sable, quatre éléments qui se cochent un à un, formulaire de réservation du kit prérempli par l'adresse (?bouteille=).",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-privatisation": {
+   "titre": "La cave rien que pour vous",
+   "role": "services",
+   "description": "Table de fête (illustration) révélée en rideau, texte et bouton.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-livraison": {
+   "titre": "Livré sur le secteur sablais et à La Roche-sur-Yon",
+   "role": "carte",
+   "description": "Fond océan : petit camion qui roule au défilement sur le trait des Sables-d'Olonne à La Roche-sur-Yon.",
+   "animations": [
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-entreprises": {
+   "titre": "Des cadeaux qui ont le goût d'ici",
+   "role": "services",
+   "description": "Coffrets kraft (illustration) qui se resserrent, liste en pastilles.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "extras-carte-cadeau": {
+   "titre": "Offrez le montant de votre choix",
+   "role": "calculateur",
+   "description": "Carte cadeau rouge vin qui pivote à l'arrivée et suit le montant choisi (montants rapides ou libre, quantité), ajout au panier simulé.",
+   "animations": [
+    "flip"
+   ],
+   "interactions": [
+    "configurateur",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
