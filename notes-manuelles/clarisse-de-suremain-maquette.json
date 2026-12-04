@@ -1,0 +1,529 @@
+{
+ "maquette": {
+  "client": "domaine viticole familial de 2,5 ha en bio et biodynamie, dans les Maranges (Côte de Beaune) : six cuvées, cavistes dans huit pays, visites sur rendez-vous, site bilingue",
+  "activite": [
+   "artisanat",
+   "commerce",
+   "tourisme"
+  ],
+  "concept": [
+   "scène"
+  ],
+  "ambiance": [
+   "sombre",
+   "chaleureux",
+   "artisanal"
+  ],
+  "palette": {
+   "fond": "#16110E",
+   "texte": "#F3EDE4",
+   "accent": "#C9A55C",
+   "secondaire": "#F2ECE2"
+  },
+  "polices": {
+   "titres": "Gloock",
+   "texte": "Schibsted Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "le moment « À la pipette » : au défilement, la pipette plonge dans chaque fût, se remplit de la couleur du vin et verse au verre ; la fiche de chacune des six cuvées s'affiche avec un bouton de demande prérempli",
+   "logo du client vectorisé (signature) et chêne à la corde détouré pour fond sombre : intro où le chêne pousse puis glisse sur la photo, voile en vague, tampon « Distributeurs bienvenus »",
+   "une petite animation tirée du métier dans chaque section : poussière dorée et photo qui respire, clavier de piano qui devient des rangs de vigne, trait de la Côte du nord au sud, « additifs chimiques » rayés, épingles des huit pays, étagère des bouteilles, 2,5 ha qui compte, corde des passeurs",
+   "Où trouver : treize adresses réelles dans huit pays, carte aux arcs depuis Sampigny, filtres par pays gardés dans l'adresse",
+   "loi Évin : message sanitaire fixe et mention sur les mineurs dans chaque pied de page"
+  ],
+  "reserves": [
+   "pas de WebGL",
+   "quatre bouteilles dessinées en attendant les photos",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "chargement-orchestré",
+   "ouverture-orchestrée",
+   "progression-fixée",
+   "section-fixée",
+   "trace-svg",
+   "rature",
+   "compteur",
+   "parallaxe",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "canvas-2d",
+   "transition-de-page",
+   "masque"
+  ],
+  "interactions": [
+   "filtres",
+   "formulaire-par-étapes",
+   "carte-interactive"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (le geste) : le visiteur fait descendre la pipette dans les fûts en défilant ; elle tire chacune des six cuvées (Pernand-Vergelesses 2024, Maranges blanc 2023, Arpète 2025, Monthelie 1er Cru Les Clous 2024, Monthelie Les Sous Cours 2024, Les Noces 2023), la verse au verre, et la fiche s'affiche ; il comprend la gamme (trois blancs, trois rouges, quatre cépages) ; il peut ensuite demander ce vin, formulaire prérempli. Note wouhaou de l'utilisateur : pas encore donnée (maquette pas encore vue en ligne).",
+   "fil": "le chêne et la corde dorée du logo : intro, voile, pied de page, corde sous l'appel final et entre les passeurs, tampon"
+  },
+  "metier": "domaine viticole bio, vigneronne"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du gabarit commun (vague brun de cave, chêne du logo)"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro : sur fond de cave, le chêne du logo pousse de bas en haut (découpe clip-path), la signature vectorisée apparaît, puis le chêne glisse jusqu'à la photo de la cuve et la page s'ouvre en cercle depuis elle.",
+   "animations": [
+    "chargement-orchestré",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "logo du client en JPEG sur fond blanc : chêne et corde détourés par la luminance et la saturation en WebP transparent, signature vectorisée avec potrace (paquet npm), pas de binaire potrace ici"
+   ]
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête brun de cave opaque, signature vectorisée du client, liens, langue et bouton Book a visit.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran brun de cave, liens en Gloock, bouton Écrire au domaine (pas de téléphone : il est tronqué sur le site actuel).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Clarisse de Suremain",
+   "role": "ouverture",
+   "description": "Le nom en Gloock très grand à gauche, sur deux lignes dans des masques ; à droite la vraie photo de Clarisse versant le moût rouge dans la cuve. Poussière dorée en canvas et photo qui respire lentement (premier écran qui bouge seul). Sur téléphone, la photo passe en plein cadre derrière le texte avec un dégradé.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "titre géant dans un h1 en overflow: clip signalé « texte coupé » : chaque ligne dans son propre masque en clip-path débordant, ligne qui part de 135 %",
+    "poussière dorée sous le dégradé du téléphone : le premier écran ne bougeait qu'à 1 % ; canvas passé au-dessus du dégradé (z-index dans un contexte d'empilement sur .hero-visuel) et photo qui respire par une échelle lente (14 % qui bouge)"
+   ]
+  },
+  "pipette": {
+   "titre": "Six wines, drawn one by one",
+   "role": "produits",
+   "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau.",
+   "animations": [
+    "progression-fixée",
+    "section-fixée",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "rangée de fûts qui débordait du viewBox sur la colonne des fiches : masque en dégradé horizontal et overflow hidden sur le SVG",
+    "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé"
+   ],
+   "particularites": [
+    "une étape par unité de timeline (glisse, plonge, remplit, passe, verse, arrêt), fiche choisie par floor(u - 0,45) pour ne changer qu'une fois le vin tiré",
+    "liquide en rect animé par attributs y et height dans un clipPath de l'intérieur de la pipette ; couleur du vin par une variable CSS posée sur le SVG"
+   ]
+  },
+  "clarisse": {
+   "titre": "From the piano to the vines",
+   "role": "équipe",
+   "description": "Du piano à la vigne : la photo noir et blanc du pigeage en parallaxe, le parcours de Clarisse en trois paragraphes, et un clavier de piano vu d'en haut dont les touches s'affinent en rangs de vigne où poussent des feuilles, avec « 2019 · premières parcelles ».",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "maranges": {
+   "titre": "The Maranges, at the southern tip",
+   "role": "manifeste",
+   "description": "Les Maranges en plein cadre (image Grok des coteaux), texte sur dégradé sombre, et un cartouche « La Côte de Beaune, du nord au sud » : un trait sinueux qui se dessine avec les villages des vins en or et le domaine qui bat à la pointe sud.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bio": {
+   "titre": "Organic, biodynamic, and nothing added",
+   "role": "méthode",
+   "description": "Bio, biodynamie et rien d'ajouté, sur fond lin : « Dans la bouteille : le raisin de deux hectares et demi, et le temps », puis « Les intrants chimiques. » rayés d'un double trait de stylo rouge vigne ; trois engagements et le logo bio UE avec le lien vers l'Agence Bio.",
+   "animations": [
+    "rature",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pays": {
+   "titre": "Poured in eight countries",
+   "role": "carte",
+   "description": "Servis dans huit pays : carte du monde dessinée en code (world-atlas, Natural Earth), épingles qui se posent l'une après l'autre avec les noms des pays, liste des huit pays en pastilles, boutons Trouver un caviste et Devenir distributeur.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "noms des pays qui se chevauchent sur une petite carte (France, États-Unis à 844×390) : masqués sous 1100 px, la liste en pastilles les remplace"
+   ]
+  },
+  "visite": {
+   "titre": "Visits by appointment",
+   "role": "appel",
+   "description": "Visites sur rendez-vous : photo de Clarisse au pressoir en plein cadre, carte sombre avec titre, corde dorée qui se dessine dessous, bouton prérempli et e-mail sélectionnable.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Address",
+   "role": "pied-de-page",
+   "description": "Pied de page : chêne et signature, adresse, e-mail et Instagram, plan du site, logo bio UE, message sanitaire de la loi Évin (en français, traduit sur la version anglaise), mention sur les mineurs, mentions légales à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "This page stayed in the cellar",
+   "role": "page-404",
+   "description": "« Cette page est restée en cave » sur une image Grok d'un chai voûté où manque un fût, retour à l'accueil.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaine-debut": {
+   "titre": "Two and a half hectares",
+   "role": "ouverture",
+   "description": "Le domaine : rangs d'automne en plein cadre (Grok), un très grand « 2,5 ha » en or qui compte de 0 à 2,5 pendant que des rangs se tracent dessous, titre « Deux hectares et demi », bouton de visite et « Premières parcelles en 2019 ».",
+   "animations": [
+    "compteur",
+    "trace-svg",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "chiffre géant en Gloock qui chevauchait le titre : interligne 1,28 et marge en px, la boîte de la police dépasse l'interligne"
+   ]
+  },
+  "domaine-histoire": {
+   "titre": "A pianist, a meeting, a domaine",
+   "role": "équipe",
+   "description": "L'histoire : une pianiste, une rencontre, un domaine ; photo de Clarisse dans la cuverie révélée par un rideau.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaine-passeurs": {
+   "titre": "Four names behind the wines",
+   "role": "équipe",
+   "description": "Quatre noms derrière les vins (Éric de Suremain, David Didon, Thomas Pico, Richard Leroy) reliés par une corde dorée qui se déroule au défilement, nœuds qui se posent ; sur téléphone, la corde devient un fil vertical.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaine-terroir": {
+   "titre": "Raspberry red, blackcurrant bud",
+   "role": "manifeste",
+   "description": "Les Maranges dans le verre : sol argilo-calcaire (Grok) en parallaxe, texte du site sur la robe et le nez, trois taches de couleur qui s'étalent (robe framboise, bourgeon de cassis, fruits rouges épicés).",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "domaine-bio": {
+   "titre": "Organic and biodynamic",
+   "role": "preuves",
+   "description": "Bio et biodynamie : texte, logo bio UE et lien vers la fiche de l'Agence Bio, photo de la pipette en taille moyenne.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "photo de la pipette notée faible (compression) refusée en grand par l'audit : colonne réduite à 420 px"
+   ]
+  },
+  "fr-ou-trouver-debut": {
+   "titre": "Treize adresses dans huit pays",
+   "role": "ouverture",
+   "description": "Treize adresses dans huit pays : titre et bouton Choisir son pays à gauche, carte du monde où des arcs pointillés partent de Sampigny vers chaque pays avant que les épingles se posent.",
+   "animations": [
+    "trace-svg",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fr-ou-trouver-liste": {
+   "titre": "Cavistes et importateurs",
+   "role": "carte",
+   "description": "Cavistes et importateurs : filtres par pays (nombre d'adresses), cartes sur fond lin avec pays et continent, lien vers le site du caviste ou « Pas de site indiqué ».",
+   "animations": [
+    "apparition-au-défilement",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fr-ou-trouver-distributeurs": {
+   "titre": "Votre pays n'est pas dans la liste ?",
+   "role": "appel",
+   "description": "Votre pays n'est pas dans la liste ? Tampon rond « Distributeurs bienvenus » avec le chêne du logo qui se pose d'un coup sec, texte et bouton prérempli Distribution.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "tampon qui part d'une échelle 1,6 : débordement horizontal à 320 px tant qu'il n'est pas posé ; overflow: clip sur la section"
+   ]
+  },
+  "fr-vins-debut": {
+   "titre": "Trois blancs, trois rouges",
+   "role": "ouverture",
+   "description": "Trois blancs, trois rouges : six silhouettes de bouteilles bourguignonnes dessinées (couleur du vin, étiquette blanche) qui tombent l'une après l'autre sur une étagère en chêne, avec leur millésime.",
+   "animations": [
+    "ouverture-orchestrée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fr-vins-catalogue": {
+   "titre": "Pernand-Vergelesses",
+   "role": "produits",
+   "description": "Les six fiches sur fond lin, filtrables Blancs ou Rouges (filtre gardé dans l'adresse) : photo quand elle existe, sinon bouteille dessinée, cépage, millésime, origine, prix sur demande, Demander ce vin (formulaire prérempli) et Trouver un caviste. Sur téléphone, fiche en deux colonnes.",
+   "animations": [
+    "apparition-au-défilement",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "photo de bouteille 963 px notée faible affichée à 48 % de l'écran sur téléphone : fiche passée en deux colonnes (visuel à 42 %)"
+   ]
+  },
+  "fr-vins-pro": {
+   "titre": "Travailler avec le domaine",
+   "role": "appel",
+   "description": "Travailler avec le domaine : texte pour importateurs et distributeurs, bouton prérempli, corde dorée qui se dessine sur toute la largeur.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fr-visites-debut": {
+   "titre": "Sur rendez-vous uniquement",
+   "role": "ouverture",
+   "description": "Sur rendez-vous uniquement : titre à gauche, e-mail sélectionnable et « Pas de visite sans rendez-vous », à droite une entrée de cave voûtée (Grok) qui se resserre.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fr-visites-formulaire": {
+   "titre": "Votre demande",
+   "role": "contact",
+   "description": "Formulaire simulé (objet, vin, nom, e-mail, pays, société, dates, message) prérempli par ?sujet= et ?vin=, mention RGPD ; carte sombre avec l'adresse, Instagram et le trait de la Côte où Sampigny-lès-Maranges bat.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "select d'un nom de vin long qui élargissait la page à 320 px : width 100 % et min-width 0 sur les champs"
+   ]
+  },
+  "visites-debut": {
+   "ignorer": "version anglaise de la même section (fiche sur la version française)"
+  },
+  "visites-formulaire": {
+   "ignorer": "version anglaise de la même section (fiche sur la version française)"
+  }
+ }
+}

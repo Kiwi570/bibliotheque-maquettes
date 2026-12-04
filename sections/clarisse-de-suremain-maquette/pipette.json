@@ -1,0 +1,58 @@
+{
+ "id": "clarisse-de-suremain-maquette/pipette",
+ "maquette": "clarisse-de-suremain-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "fr/index"
+ ],
+ "titre": "Six wines, drawn one by one",
+ "role": "produits",
+ "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau.",
+ "animations": [
+  "progression-fixée",
+  "section-fixée",
+  "masque"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:133-253",
+  "css": "assets/css/site.css:29,95-179,536",
+  "js": "assets/js/site.js:45-99 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/clarisse-de-suremain-maquette/pipette-p1440.jpg",
+  "capture_m390": "medias/clarisse-de-suremain-maquette/pipette-m390.jpg",
+  "video": "medias/clarisse-de-suremain-maquette/pipette-p720.mp4"
+ },
+ "pieges": [
+  "rangée de fûts qui débordait du viewBox sur la colonne des fiches : masque en dégradé horizontal et overflow hidden sur le SVG",
+  "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé"
+ ],
+ "particularites": [
+  "une étape par unité de timeline (glisse, plonge, remplit, passe, verse, arrêt), fiche choisie par floor(u - 0,45) pour ne changer qu'une fois le vin tiré",
+  "liquide en rect animé par attributs y et height dans un clipPath de l'intérieur de la pipette ; couleur du vin par une variable CSS posée sur le SVG"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4968,
+  "hauteur_m390": 4659,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "masque"
+ ],
+ "impact": "spectaculaire"
+}
