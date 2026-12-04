@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "8 villes, 10 adresses, toutes près de la gare.",
  "role": "carte",
- "description": "Carte de France dessinée en SVG dont le contour se trace et les points des villes s'allument puis respirent (halos), à côté de la liste des huit villes : nombre d'adresses, gare à quelques minutes, prix de départ, chaque ligne menant à sa fiche",
+ "description": "Titre et carte de France à gauche, liste des huit villes à droite dès la hauteur du titre (nombre d'adresses, gare à quelques minutes, prix de départ, chaque ligne menant à sa fiche) ; le contour de la carte se trace, les points des villes s'allument puis leurs halos respirent",
  "animations": [
   "trace-svg",
   "apparition-au-défilement"
@@ -22,9 +22,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:158-240",
-  "css": "assets/css/site.css:145-163,314,320-322,479-481,690",
-  "js": "assets/js/site.js:3,62-78,233 ; assets/js/socle/effets.js:21,25,214-267"
+  "html": "index.html:173-255",
+  "css": "assets/css/site.css:165-185,352,359-361,530-532,753",
+  "js": "assets/js/site.js:3,89-106,292-323 ; assets/js/socle/effets.js:21,25,214-267"
  },
  "medias": {
   "capture": "medias/lockin-maquette/villes-p1440.jpg",
@@ -32,10 +32,11 @@
   "video": "medias/lockin-maquette/villes-p720.mp4"
  },
  "pieges": [
-  "la carte reste décorative (aria-hidden, groupes sans lien) : des liens dans le SVG donnaient 16 liens morts, 15 éléments recouverts et des zones tactiles trop petites à l'audit ; les liens vont dans la liste HTML voisine"
+  "la carte reste décorative (aria-hidden, groupes sans lien) : des liens dans le SVG donnaient 16 liens morts, 15 éléments recouverts et des zones tactiles trop petites à l'audit ; les liens vont dans la liste HTML voisine",
+  "échelle GSAP sur un cercle SVG : transformOrigin '50% 50%' obligatoire, sinon le halo grandit depuis le coin de la carte et glisse"
  ],
  "mesures": {
-  "hauteur_p1440": 1486,
+  "hauteur_p1440": 1346,
   "hauteur_m390": 1696,
   "epinglee": false,
   "scrolltriggers": 2

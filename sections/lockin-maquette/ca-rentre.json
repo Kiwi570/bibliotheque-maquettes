@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "Ça rentre ?",
  "role": "outil-interactif",
- "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les bagages tombent dans un casier dessiné qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur mécanique et le bouton réserve la bonne taille",
+ "description": "Outil « Ça rentre ? » sur fond jaune : on compte ses bagages (sac à dos, valise cabine, moyenne, soute), on choisit l'heure ou la journée et la durée ; les mêmes bagages dessinés que l'ouverture tombent dans un casier qui prend la hauteur de la taille conseillée, le prix total roule comme un compteur et le bouton réserve la bonne taille ; sur téléphone, la réponse (« 1 casier M · 5 € ») s'affiche sous les boutons",
  "animations": [
   "compteur",
   "apparition-au-défilement",
@@ -24,9 +24,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:241-302",
-  "css": "assets/css/site.css:38,44,52-53,58,166-199,323-324,727",
-  "js": "assets/js/site.js:95-191,269-301,321-440,458-466"
+  "html": "index.html:256-319",
+  "css": "assets/css/site.css:38,44,52-53,58,188-220,362-363,790",
+  "js": "assets/js/site.js:57-87,123-224,279,369-401,421-552,570-578"
  },
  "medias": {
   "capture": "medias/lockin-maquette/ca-rentre-p1440.jpg",
@@ -34,11 +34,12 @@
   "video": "medias/lockin-maquette/ca-rentre-p720.mp4"
  },
  "pieges": [
-  "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur"
+  "un déclencheur « une seule fois » vise la section, jamais un élément data-anime : mesuré pendant qu'il est encore décalé de 1,2rem, il laissait des positions fausses de 17 px après un changement de hauteur",
+  "les bagages dessinés viennent d'un <template> de la page (clonés par le script) : un seul dessin pour l'ouverture et l'outil"
  ],
  "mesures": {
-  "hauteur_p1440": 1014,
-  "hauteur_m390": 1281,
+  "hauteur_p1440": 984,
+  "hauteur_m390": 1364,
   "epinglee": false,
   "scrolltriggers": 1
  },
