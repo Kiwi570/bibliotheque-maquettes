@@ -1,0 +1,697 @@
+{
+ "maquette": {
+  "client": "tiers-lieu audiovisuel à Massy : studios de tournage, studio photo, coworking, bureaux, productions et ateliers d'éducation à l'image",
+  "activite": [
+   "média",
+   "culture",
+   "services-b2b",
+   "formation"
+  ],
+  "concept": [
+   "cockpit"
+  ],
+  "ambiance": [
+   "sombre",
+   "énergique",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#16161D",
+   "texte": "#F3F1EC",
+   "accent": "#D92D22",
+   "secondaire": "#F3F1EC"
+  },
+  "polices": {
+   "titres": "League Spartan",
+   "texte": "Instrument Sans",
+   "mono": "IBM Plex Mono"
+  },
+  "points_forts": [
+   "La régie (moment de l'accueil, scène épinglée) : le défilement pousse le levier du mélangeur, LOMA135 puis LOMA58 (fondu) puis le studio photo (volet) passent à l'antenne, chacun avec son plan coté qui se dessine, ses mesures et ses prix réels ; boutons CAM 1-2-3 au doigt",
+   "Le point rouge du logo LE L●MA devient le voyant REC : décompte d'antenne en intro, viseur de caméra avec collimateur et time-code, voile en iris",
+   "Tarifs et fiches techniques des studios, publiés en images sur le site actuel, passés en vrai texte",
+   "Une petite animation du métier par section : tête de lecture du conducteur, levier des tarifs, piste de montage, ON AIR, prompteur, clap, table traçante, pellicule, projecteurs, 30 chaises, incrustation sur fond vert, frise des écrans, tirage des rôles, badge plateau, mire de la 404",
+   "Devis en trois étapes prérempli selon le bouton d'origine, avec récapitulatif"
+  ],
+  "reserves": [
+   "pas de WebGL",
+   "photos du client correctes mais sombres",
+   "Studios, Espaces et Éducation finissent sur la même bande courte",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "masque",
+   "canvas-2d",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "schema-interactif",
+   "comparateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "ecran-partage",
+  "grille": {
+   "objet": "Moment (le geste) : la régie. Le visiteur pousse le levier du mélangeur en défilant ; LOMA135, LOMA58 et le studio photo passent à l'antenne avec plan coté, mesures et prix (850 € HT, 425 € HT la journée, 60 € HT l'heure) ; il peut ensuite demander un devis pour ce studio. Note wouhaou de l'utilisateur : pas encore donnée (maquette validée sans l'avoir encore vue).",
+   "fil": "le point rouge du logo, voyant REC de l'intro au viseur et au voile en iris"
+  },
+  "metier": "tiers-lieu audiovisuel (studios, coworking, ateliers)"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du gabarit commun (iris rouge)"
+  },
+  "ouverture-panneau": {
+   "ignorer": "panneau de l'intro du gabarit commun (décompte, logo dont le point glisse vers le voyant REC)"
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête opaque plateau : logo LE L●MA en mot (le O en point rouge), liens, bouton Demander un devis rouge.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran sur fond plateau, liens en League Spartan, bouton Appeler.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le terrain de jeuaudiovisuelde Massy",
+   "role": "ouverture",
+   "description": "Écran partagé : titre en capitales serrées (de Massy en rouge), prix d'appel en mono, et viseur de caméra sur une image générée (coins, croix, collimateur qui cherche son sujet, voyant REC de 64 px objet de l'intro, time-code 25 i/s, halo des projecteurs qui respire).",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "le premier écran ne bougeait pas assez seul après l'intro (0 % mesuré) : boucle de collimateur et de halo ajoutée",
+    "translateY en % posé en CSS : animer avec y: 0 et yPercent, sinon GSAP garde un décalage en px"
+   ]
+  },
+  "regie": {
+   "titre": "Trois plateaux à l'antenne",
+   "role": "outil-interactif",
+   "description": "Le moment : scène collante de 4,3 écrans. Écran programme (PGM) avec cadre rouge, trois sources en vignettes (boutons CAM), levier du mélangeur, fiche du studio à l'antenne (plan coté SVG tracé au défilement, mesures, prix, devis prérempli). Fondu LOMA135 vers LOMA58, volet vers le studio photo ; fiches et bandeaux titres changent par classe, sans fondu de texte.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg",
+    "masque"
+   ],
+   "interactions": [
+    "schema-interactif",
+    "comparateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "sans JavaScript : fiches empilées (grid-area seulement en JS) et écran programme en aspect-ratio, sinon tout se superpose",
+    "photo faible en grand dans le PGM : photo débruitée (médiane, redimensionnement) pour passer l'analyse",
+    "texte des plans SVG à 12 px au moins (computed font-size)"
+   ]
+  },
+  "programme": {
+   "titre": "Création, production et apprentissage, sous le même toit",
+   "role": "services",
+   "description": "Conducteur sur papier : cinq activités en lignes, tête de lecture rouge qui descend au défilement, la ligne croisée passe à l'antenne et l'écran collant à gauche change de photo.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "titres h3 trop larges à 320 px dans la grille vignette plus texte : réduire la taille sur téléphone"
+   ]
+  },
+  "espaces": {
+   "titre": "Un bureau au milieu des plateaux",
+   "role": "tarifs",
+   "description": "Trois cartes blanches sur papier (coworking, bureaux, salle) ; levier jour, semaine, mois qui fait un aller-retour seul à l'entrée puis obéit.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "comparateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "curseur rouge qui glisse sous un texte blanc : contraste mesuré à mi-course, passer à un curseur blanc cerclé et un texte toujours sombre"
+   ]
+  },
+  "productions": {
+   "titre": "On tourne aussi pour vous",
+   "role": "offre",
+   "description": "Six formats sur une piste de montage : la tête de lecture traverse les clips au défilement, le moniteur et la fiche changent ; mire de barres pour le format sans photo.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "clips trop étroits sous 1000 px : passer en deux rangées, sans ellipse"
+   ]
+  },
+  "education": {
+   "titre": "Apprendre à lire les images",
+   "role": "services",
+   "description": "Voyant ON AIR qui s'allume quand la section arrive, trois ateliers en cartes photo.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "voyant éteint trop sombre pour l'audit : garder 3:1 même éteint"
+   ]
+  },
+  "acces": {
+   "titre": "9 rue René Cassin, Massy",
+   "role": "contact",
+   "description": "Façade en parallaxe et prompteur : un repère rouge descend ligne à ligne et les lignes lues s'allument.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "une fenêtre de prompteur qui fait défiler le texte coupe des lignes et les fait chevaucher les boutons : garder le texte entier et faire bouger un repère"
+   ]
+  },
+  "action": {
+   "titre": "Silence plateau. Action !",
+   "role": "appel",
+   "description": "Grand appel final sur rouge REC : clap dessiné dont le bras s'ouvre puis claque à l'entrée, Silence plateau. Action !",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied plateau : logo, soutien de la Région Île-de-France, accès, sommaire, réseaux, mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Coupez ! Cette prise n'existe pas.",
+   "role": "page-404",
+   "description": "Coupez ! sur une mire de barres qui sautille doucement.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "bouton hors du premier écran à 320×568 : réduire la mire"
+   ]
+  },
+  "contact-debut": {
+   "titre": "Venez tourner au LOMA",
+   "role": "ouverture",
+   "description": "Numéro en très grand souligné de rouge, façade en 4:5 qui se resserre.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-devis": {
+   "titre": "Votre demande de devis",
+   "role": "contact",
+   "description": "Demande de devis en trois étapes (projet, quand et combien, vous), préremplie par ?projet=, récapitulatif collant en direct.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Accès",
+   "role": "contact",
+   "description": "Accès en liste et badge plateau qui se balance au bout de son cordon.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "education-a-l-image-debut": {
+   "titre": "De l'autre côté de l'écran",
+   "role": "ouverture",
+   "description": "Grand titre, voyant ON AIR allumé (objet d'ouverture), puis bandeau photo de la régie des enfants en parallaxe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "education-a-l-image-principe": {
+   "titre": "Former des spectateurs critiques, et des créateurs",
+   "role": "manifeste",
+   "description": "Bande papier typographique : grand titre en capitales et texte sur la démarche des ateliers, sans photo, pour reposer l'œil entre l'ouverture et les ateliers.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "education-a-l-image-fond-vert": {
+   "titre": "Le fond vert",
+   "role": "outil-interactif",
+   "description": "Incrustation calculée une fois en canvas 2D (clé verte sur la vraie photo, ciel étoilé et Lune dessinés), révélée en volet au défilement.",
+   "animations": [
+    "canvas-2d",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "object-position lu sur l'image affichée pour caler le décor"
+   ],
+   "particularites": [
+    "incrustation chroma key sur une photo du client, calculée une fois"
+   ]
+  },
+  "education-a-l-image-histoire": {
+   "titre": "L'histoire de l'image",
+   "role": "étapes",
+   "description": "Frise du feu de camp au streaming : un point avance au défilement et allume les étapes.",
+   "animations": [
+    "progression-fixée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "education-a-l-image-plateau": {
+   "titre": "Le plateau TV",
+   "role": "services",
+   "description": "Rôles du plateau TV qui se retournent un à un (rotateX).",
+   "animations": [
+    "flip",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "education-a-l-image-organiser": {
+   "titre": "Un groupe, une classe, une équipe ?",
+   "role": "appel",
+   "description": "Bande de fin courte à filet rouge : question au groupe, phrase d'aide, bouton Organiser un atelier et numéro de téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "même bande sur trois pages"
+   ]
+  },
+  "espaces-de-travail-debut": {
+   "titre": "Travailler au milieu des plateaux",
+   "role": "ouverture",
+   "description": "Photo générée plein cadre et prix en très grand (17 €).",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "prix géant et unité qui se chevauchent à 1920 px : écart sous le chiffre"
+   ]
+  },
+  "espaces-de-travail-coworking": {
+   "titre": "Le coworking",
+   "role": "tarifs",
+   "description": "Deux photos superposées (rideau, inclinaison à la vitesse) et grand levier des tarifs.",
+   "animations": [
+    "révélation-image",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "comparateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "espaces-de-travail-bureaux": {
+   "titre": "Les bureaux",
+   "role": "offre",
+   "description": "Bureaux de 10 à 27 m², prix dès 300 € HT.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "espaces-de-travail-salle": {
+   "titre": "La salle de réunion",
+   "role": "tarifs",
+   "description": "Trente chaises qui se placent une à une, tableau des tarifs, photo qui se resserre.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "espaces-de-travail-services": {
+   "titre": "Compris dans chaque espace",
+   "role": "offre",
+   "description": "Services compris en pastilles, cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "espaces-de-travail-reserver": {
+   "titre": "Une table, un bureau ou une salle ?",
+   "role": "appel",
+   "description": "Bande de fin courte à filet rouge : question, phrase d'aide, bouton Demander un devis et numéro de téléphone en lien.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "studios-debut": {
+   "titre": "Trois plateaux, une adresse",
+   "role": "ouverture",
+   "description": "Les trois plans à la même échelle sur une table traçante : tracés à l'arrivée, tête rouge qui balaie en boucle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "fond en dégradé (grille) sous du texte SVG : l'audit le prend pour une image et mesure un contraste de 1:1 ; fond uni",
+    "trait de 2 px jugé caché par l'audit du mouvement : bande de 80 px"
+   ]
+  },
+  "studios-loma135": {
+   "titre": "LOMA135",
+   "role": "offre",
+   "description": "Fiche studio : photo en rideau, tarifs semaine et week-end en cartes sombres, mesures en tableau, usages en pastilles, plan coté tracé au défilement.",
+   "animations": [
+    "révélation-image",
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "deux-points écrit en dur dans un gabarit : la typographie française ne s'y applique pas"
+   ]
+  },
+  "studios-loma58": {
+   "titre": "LOMA58",
+   "role": "offre",
+   "description": "Même fiche, disposition inversée.",
+   "animations": [
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "studios-studio-photo": {
+   "titre": "Studio photo",
+   "role": "offre",
+   "description": "Même fiche, coupe du cyclo à la place du plan au sol.",
+   "animations": [
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "studios-tournages": {
+   "titre": "Ce qui s'y tourne",
+   "role": "galerie",
+   "description": "Pellicule à perforations qui glisse à l'horizontale pendant que la section passe (sans épinglage).",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "sans JavaScript, la bande doit défiler (overflow-x) avec tabindex, rôle region et nom, retirés en JS",
+    "légendes au bord : data-galerie"
+   ]
+  },
+  "studios-kit": {
+   "titre": "Kit d'éclairage",
+   "role": "offre",
+   "description": "Fond généré de projecteurs en parallaxe, liste du kit dont les lampes s'allument une à une.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "studios-inclus": {
+   "titre": "Inclus dans tous les studios",
+   "role": "offre",
+   "description": "Inclus en pastilles blanches, cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "studios-reserver": {
+   "titre": "Une date en tête ?",
+   "role": "appel",
+   "description": "Bande de fin courte à filet rouge : Une date en tête ?, phrase d'aide, bouton Bloquer le plateau et numéro de téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
