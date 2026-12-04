@@ -7,9 +7,19 @@
 //   --ton, --univers, --ambiance, --concept   l'ambiance visée (taxonomie), répétables
 //   --depot      dépôt de la maquette en cours : sert de graine (même projet = même vitrine) et l'exclut s'il est déjà classé
 //   --sans       dépôts à écarter (« a,b ») ; --nombre 6 ; --sortie _suivi/vitrine.jpg ; --json : la sélection seule, sans planche
-//   --favoris    les maquettes favorites de l'utilisateur seulement (favoris.json) : 4 par défaut, les plus proches du client puis des
-//                styles différents ; une ligne par maquette avec l'ouverture et une section de l'accueil, l'ouverture et une section
-//                d'une page intérieure (le niveau visé sur tout le site, pas seulement l'accueil) ; sortie _suivi/favoris.jpg par défaut
+//   --favoris    les maquettes favorites de l'utilisateur seulement (favoris.json) : 4 par défaut, deux proches du client au plus puis
+//                d'autres, tirées au sort pour ce projet ; une ligne par maquette avec l'accueil, LE MOMENT de l'accueil en deux images
+//                prises en cours de route (catalogue moments.json : sa famille, sa forme, sa phrase à trois temps), puis l'ouverture
+//                et une section d'une page intérieure (le niveau visé sur tout le site) ; sortie _suivi/favoris.jpg par défaut
+//
+// Pourquoi le moment et le tirage (4 décembre 2026). La planche montrait pour chaque favorite l'ouverture et une section quelconque :
+// des images fixes, où l'on ne voit pas ce que le visiteur fait (la coupe que l'on descend, le soleil que l'on déplace). On en
+// retenait la palette et le grand titre. Et les mêmes favorites revenaient : en rejouant la planche pour les 30 dernières maquettes,
+// Nolanis sortait 24 fois sur 30 (seule favorite au style « clair », elle gagnait à chaque fois la règle des styles différents),
+// Artic, BVComm et Skapelys une fois. Désormais : deux proches du client au plus, tirées au sort dans leur rang (même métier, puis
+// même activité, puis activité proche), et les autres tirées au sort, la variété (forme et famille du moment, style, activité) ne
+// servant plus qu'à départager. Mesuré sur les mêmes 30 maquettes : la favorite la plus fréquente sort 11 fois sur 30 au lieu de 24,
+// la moins fréquente 2 fois au lieu de 1, et deux projets qui se suivent ont 0,86 favorite en commun sur 4 au lieu de 1,21.
 //
 // Pourquoi --favoris (13 novembre 2026) : l'utilisateur a désigné ses maquettes les plus réussies (belles, harmonieuses, fluides,
 // petites animations fun). Elles disent mieux que toute règle le niveau visé ; l'accueil seul ne suffisait pas (Sandra Barba :
@@ -29,7 +39,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { RACINE, TAXO, lireJson, ecrireJson, motsMetier, metierCommun, lireFavoris } from './commun.mjs';
+import { RACINE, TAXO, lireJson, ecrireJson, motsMetier, metierCommun, lireFavoris, lireMoments, libFamille, libForme } from './commun.mjs';
 
 const args = process.argv.slice(2);
 const activites = [], metierMots = [], sans = [];
@@ -156,47 +166,75 @@ if (favoris) {
   }
   if (!fc.length) { console.error('Aucune favorite dans la bibliothèque (favoris.json vide ou maquettes absentes) : node outils/favori.mjs <nom> --pourquoi "…"'); process.exit(1); }
   for (const c of fc) { Object.assign(c, proximite(c)); c.alea = hasard(); c.lumiere = await lumiere(c.m); }
-  // Les plus proches du client d'abord (la moitié au plus), puis des styles et des activités différents.
-  const choix = fc.filter((x) => x.p >= 2.5).sort((a, b) => b.p + b.alea * 0.4 - (a.p + a.alea * 0.4)).slice(0, Math.ceil(nombre / 2));
+  // Le moment principal de chaque favorite (catalogue moments.json) et ses images.
+  const catalogue = lireMoments();
+  for (const c of fc) c.moment = catalogue.find((e) => e.depot === c.m.depot && e.principal) || null;
+  // 1. Proches du client, la moitié au plus : même métier, puis même activité, puis activité proche ; dans un même rang, le tirage
+  //    du projet décide (deux projets de la même activité ne voient pas les mêmes).
+  const rang = (c) => (c.raisons.includes('même métier') ? 3 : c.raisons.includes('même activité') ? 2 : c.raisons.includes('activité proche') ? 1 : 0);
+  const choix = fc.filter((x) => rang(x) > 0).sort((a, b) => rang(b) - rang(a) || b.alea - a.alea).slice(0, Math.ceil(nombre / 2));
+  // 2. Les autres : le tirage du projet d'abord, puis la variété. Une forme ou une famille de moment déjà sur la planche passe
+  //    derrière (la planche montre des moments différents, dont un qui répond à la main quand il y en a), comme un style de lumière
+  //    ou une activité déjà là.
   while (choix.length < Math.min(nombre, fc.length)) {
     let meilleur = null, max = -Infinity;
     for (const c of fc.filter((x) => !choix.includes(x))) {
-      let g = c.alea * 3 + 0.4 * Math.min(6, c.p) - 1.5 * choix.filter((x) => x.lumiere.style === c.lumiere.style).length;
-      if ((c.m.activite || []).some((a) => choix.some((x) => (x.m.activite || []).includes(a)))) g -= 0.6;
+      let g = c.alea * 3 - 0.3 * choix.filter((x) => x.lumiere.style === c.lumiere.style).length;
+      if (c.moment) g -= 0.5 * choix.filter((x) => x.moment?.forme === c.moment.forme).length + 0.4 * choix.filter((x) => x.moment?.famille === c.moment.famille).length;
+      if ((c.m.activite || []).some((a) => choix.some((x) => (x.m.activite || []).includes(a)))) g -= 0.3;
       if (g > max) { max = g; meilleur = c; }
     }
     choix.push(meilleur);
   }
   const STYLE_F = { clair: 'clair', sombre: 'sombre', mixte: 'clair et sombre alternés' };
   const enLigne = (m, page) => (m.url ? m.url + (page && page !== 'accueil' ? '/' + page : '') : null);
-  const sortieF = choix.map((c, i) => ({
-    rang: i + 1, maquette: c.m.depot, client: c.m.client, metier: c.m.metier, pourquoi: c.pourquoi, proche: c.raisons,
-    lumiere: c.lumiere.style, note_maquette: c.m.note ?? null, en_ligne: c.m.url || null,
-    vues: c.vues.map(([page, s]) => ({ page, role: s.role, id: s.id, note_section: s.note_qualite, titre: s.titre, capture: s.medias.capture,
-      video: existe(s.medias.video) ? s.medias.video : null, fiche: `sections/${s.id}.json`, en_ligne: enLigne(c.m, page) })),
-  }));
-  const resumeF = { explication: "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures. Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin.",
+  const sortieF = choix.map((c, i) => {
+    const vues = c.vues.map(([page, s]) => ({ page, role: s.role, id: s.id, note_section: s.note_qualite, titre: s.titre, capture: s.medias.capture,
+      video: existe(s.medias.video) ? s.medias.video : null, fiche: `sections/${s.id}.json`, en_ligne: enLigne(c.m, page) }));
+    const mo = c.moment, images = (mo?.images || []).filter(existe).slice(0, 2);
+    const sMo = mo ? fiche(mo.section) : null;
+    // Cinq cases : l'accueil, le moment en deux images, puis la page intérieure (ouverture et une section). Quand le moment est
+    // l'ouverture elle-même, la première case montre une autre section de l'accueil ; avec une seule image du moment, la troisième aussi.
+    const accueil = vues.filter((v) => v.page === 'accueil' && v.id !== mo?.section), interieur = vues.filter((v) => v.page !== 'accueil');
+    const cases = images.length
+      ? [accueil[0], ...images.map((im, k) => ({ moment: true, capture: im, legende: `le moment · ${k + 1}/${images.length}` })), ...(images.length < 2 ? [accueil[1]] : []), ...interieur].filter(Boolean).slice(0, 5)
+      : vues;
+    return { rang: i + 1, maquette: c.m.depot, client: c.m.client, metier: c.m.metier, pourquoi: c.pourquoi, proche: c.raisons,
+      lumiere: c.lumiere.style, note_maquette: c.m.note ?? null, en_ligne: c.m.url || null,
+      moment: mo ? { nom: mo.nom, famille: mo.famille, famille_2: mo.famille_2 || null, forme: mo.forme, voit: mo.voit, comprend: mo.comprend, ensuite: mo.ensuite, mecanique: mo.mecanique,
+        images, fiche: `sections/${mo.section}.json`, video: existe(sMo?.medias?.video) ? sMo.medias.video : null } : null,
+      vues, cases };
+  });
+  const resumeF = { explication: "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
     activite: activites, metier: metierBrut, ...client, depot: depot || null, favorites_dans_la_bibliotheque: fc.length, favorites: sortieF };
   if (json) { await new Promise((r) => process.stdout.write(JSON.stringify(resumeF, null, 1) + '\n', r)); process.exit(0); }
 
-  // Planche : une ligne par favorite, quatre captures (accueil : ouverture et une section ; page intérieure : ouverture et une section).
+  // Planche : une ligne par favorite, cinq cases (accueil, le moment en deux images, page intérieure : ouverture et une section).
   const esc = (t) => String(t ?? '').replace(/[<>&"]/g, (x) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[x]));
-  const CL = 344, CH = 215, TETE = 46, LEGF = 24, E = 8, TITREF = 64, NC = 4;
-  const WF = NC * CL + (NC + 1) * E, HL = TETE + CH + LEGF + E, HF = TITREF + sortieF.length * HL + E;
+  const NC = Math.max(4, ...sortieF.map((e) => e.cases.length)), CL = NC > 4 ? 300 : 344, CH = Math.round(CL * 0.625), LEGF = 24, E = 8, TITREF = 64;
+  const WF = NC * CL + (NC + 1) * E, CAR = Math.floor((WF - 2 * E - 16) / 6.6);
+  // La phrase à trois temps tient sur deux lignes au plus, coupée entre deux mots.
+  const lignes = (t, n) => { const out = []; let l = ''; for (const w of String(t || '').split(/\s+/)) { if ((l + ' ' + w).trim().length > CAR) { out.push(l); l = w; } else l = (l + ' ' + w).trim(); } if (l) out.push(l); return out.length > n ? [...out.slice(0, n - 1), out[n - 1].slice(0, CAR - 2) + ' …'] : out; };
+  const blocs = sortieF.map((e) => { const ph = e.moment ? lignes(`${e.moment.voit} ${e.moment.comprend} ${e.moment.ensuite}`, 2) : []; return { ph, tete: 46 + (e.moment ? 22 + ph.length * 17 + 4 : 0) }; });
+  const HF = TITREF + E + blocs.reduce((n, b) => n + b.tete + CH + LEGF + E, 0);
   const couchesF = [{ left: 0, top: 0, input: Buffer.from(`<svg width="${WF}" height="${TITREF}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#1c1d20"/>
     <text x="${E + 4}" y="27" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f4f2ee">${esc(`Favorites pour ${metierBrut || activites.join(', ') || 'ce projet'} : le niveau visé, sur tout le site`)}</text>
-    <text x="${E + 4}" y="50" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#b9b6ae">${esc("Accueil (ouverture, une section) puis une page intérieure (ouverture, une section). Même harmonie et même soin, jamais la même idée.")}</text></svg>`) }];
+    <text x="${E + 4}" y="50" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#b9b6ae">${esc("L'accueil, son moment en deux images (ce que le visiteur y voit ou y essaie), puis une page intérieure. Même harmonie et même soin, jamais la même idée ni la même forme de moment.")}</text></svg>`) }];
+  let y = TITREF + E;
   for (const [i, e] of sortieF.entries()) {
-    const y = TITREF + E + i * HL;
-    couchesF.push({ left: E, top: y, input: Buffer.from(`<svg width="${WF - 2 * E}" height="${TETE}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/>
+    const { ph, tete } = blocs[i];
+    couchesF.push({ left: E, top: y, input: Buffer.from(`<svg width="${WF - 2 * E}" height="${tete}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/>
       <text x="8" y="19" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1c1d20">${esc(`${e.rang}. ${e.maquette.replace(/-maquette$/, '')} · ${e.note_maquette ?? '?'}/100 · ${STYLE_F[e.lumiere]}${e.proche.length ? ' · ' + e.proche.join(', ') : ''}`)}</text>
-      <text x="8" y="38" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#3a3c42">${esc(e.pourquoi.slice(0, 190))}</text></svg>`) });
-    for (const [j, v] of e.vues.entries()) {
+      <text x="8" y="38" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#3a3c42">${esc(e.pourquoi.slice(0, CAR))}</text>
+      ${e.moment ? `<text x="8" y="60" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8a3b12">${esc(`Le moment : « ${e.moment.nom} » · ${libFamille(e.moment.famille)}${e.moment.famille_2 ? ' et ' + libFamille(e.moment.famille_2) : ''} · ${libForme(e.moment.forme)}`)}</text>
+      ${ph.map((l, k) => `<text x="8" y="${78 + k * 17}" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1d20">${esc(l)}</text>`).join('')}` : ''}</svg>`) });
+    for (const [j, v] of e.cases.entries()) {
       const x = E + j * (CL + E);
-      couchesF.push({ left: x, top: y + TETE, input: await sharp(path.join(RACINE, v.capture)).resize(CL, CH, { fit: 'cover', position: 'top' }).jpeg({ quality: 80 }).toBuffer() });
-      couchesF.push({ left: x, top: y + TETE + CH, input: Buffer.from(`<svg width="${CL}" height="${LEGF}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/>
-        <text x="6" y="16" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5a5c63">${esc(`${v.page === 'accueil' ? 'accueil' : 'page ' + v.page} · ${v.role} · ${v.note_section}/5`.slice(0, 52))}</text></svg>`) });
+      couchesF.push({ left: x, top: y + tete, input: await sharp(path.join(RACINE, v.capture)).resize(CL, CH, { fit: 'cover', position: 'top' }).jpeg({ quality: 80 }).toBuffer() });
+      couchesF.push({ left: x, top: y + tete + CH, input: Buffer.from(`<svg width="${CL}" height="${LEGF}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="${v.moment ? '#f3e3c2' : '#ffffff'}"/>
+        <text x="6" y="16" font-family="Helvetica, Arial, sans-serif" font-size="12" ${v.moment ? 'font-weight="700" fill="#5b3d06"' : 'fill="#5a5c63"'}>${esc((v.moment ? v.legende : `${v.page === 'accueil' ? 'accueil' : 'page ' + v.page} · ${v.role} · ${v.note_section}/5`).slice(0, 46))}</text></svg>`) });
     }
+    y += tete + CH + LEGF + E;
   }
   const fichierF = path.resolve(sortie);
   fs.mkdirSync(path.dirname(fichierF), { recursive: true });
@@ -205,9 +243,10 @@ if (favoris) {
   console.log(`favorites : ${fichierF} (${sortieF.length} sur ${fc.length} favorites dans la bibliothèque)`);
   for (const e of sortieF) {
     console.log(`${e.rang}. ${e.maquette}  · ${e.note_maquette ?? '?'}/100 · ${STYLE_F[e.lumiere]}${e.proche.length ? ' · ' + e.proche.join(', ') : ''}\n   ${e.pourquoi}\n   ${e.en_ligne || ''}`);
+    if (e.moment) console.log(`   Le moment : « ${e.moment.nom} » · ${libFamille(e.moment.famille)} · ${libForme(e.moment.forme)}\n     ${e.moment.voit} ${e.moment.comprend} ${e.moment.ensuite}\n     images ${e.moment.images.join(', ') || '—'}${e.moment.video ? ' · vidéo ' + e.moment.video : ''}`);
     for (const v of e.vues) console.log(`     ${v.page === 'accueil' ? 'accueil' : 'page ' + v.page} · ${v.role} : ${v.capture}`);
   }
-  console.log('Le niveau visé sur tout le site, pas un modèle : ni leur idée, ni leur mise en page.');
+  console.log('Le niveau visé sur tout le site, pas un modèle : ni leur idée, ni leur mise en page, ni la forme de leur moment.');
   process.exit(0);
 }
 

@@ -4,6 +4,8 @@
 //                                                        (maquette.moment) ; sans dépôt : toutes les maquettes. Lancé par ajouter.mjs.
 //   node outils/moments.mjs --vers-notes                 sens inverse : écrit dans les notes manuelles et les fiches le moment principal des
 //                                                        maquettes entrées d'abord au catalogue (favorites, maquettes d'avant le champ)
+//   node outils/moments.mjs --images [<dépôt> …]         deux images de chaque moment en cours de route, tirées de la vidéo de sa section
+//                                                        (moments/<dépôt>/<section>-1.jpg et -2.jpg) ; --refaire pour les recommencer
 //   node outils/moments.mjs <dépôt> --wouhaou 2          écrit la note de l'utilisateur (1, 2 ou 3 ; « aucune » pour l'effacer) dans les
 //                                                        notes manuelles, la fiche maquette et le catalogue. <dépôt> : « tanine »,
 //                                                        « tanine-maquette » ou l'adresse en ligne.
@@ -23,6 +25,7 @@
 // ({ "note": 2, "par": "Claude" }) : elle ne compte nulle part, et s'efface quand l'utilisateur donne la sienne.
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { RACINE, TAXO, lireJson, lireFavoris, nomDepot, libFamille, libForme } from './commun.mjs';
 
 const FICHIER = path.join(RACINE, 'moments.json');
@@ -106,6 +109,33 @@ if (args[0] === '--synchroniser') {
   }
   ecrire();
   console.log(`${n} moment(s) principal(aux) reporté(s) dans les notes manuelles et les fiches maquettes.`);
+} else if (args[0] === '--images') {
+  // Deux images de chaque moment en cours de route (30 % et 62 % de la vidéo de sa section), pour la planche des favorites et la
+  // recherche : une capture fixe montre l'état de départ d'une scène, pas ce que le visiteur y fait. Sans vidéo : la capture de la
+  // section. Écrit moments/<dépôt>/<section>-1.jpg et -2.jpg (720 px de large) et le champ images du catalogue. ffmpeg requis
+  // (comme pour l'inventaire). --refaire : même si les images existent.
+  const refaire = args.includes('--refaire'), depots = args.slice(1).filter((a) => !a.startsWith('--')).map(nomDepot);
+  const ff = (a) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...a]);
+  let faites = 0, gardees = 0, sans = 0;
+  for (const e of moments) {
+    if (depots.length && !depots.includes(e.depot)) continue;
+    if (!refaire && e.images?.length && e.images.every((im) => fs.existsSync(path.join(RACINE, im)))) { gardees++; continue; }
+    const s = lireJson(path.join(RACINE, 'sections', e.section + '.json'), null);
+    const video = s?.medias?.video && fs.existsSync(path.join(RACINE, s.medias.video)) ? path.join(RACINE, s.medias.video) : null;
+    const capture = s?.medias?.capture && fs.existsSync(path.join(RACINE, s.medias.capture)) ? path.join(RACINE, s.medias.capture) : null;
+    const base = `moments/${e.section}`; fs.mkdirSync(path.dirname(path.join(RACINE, base)), { recursive: true });
+    try {
+      if (video) {
+        const duree = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', video], { encoding: 'utf8' })) || 4;
+        e.images = [0.3, 0.62].map((t, i) => { const out = `${base}-${i + 1}.jpg`; ff(['-ss', String(Math.round(duree * t * 100) / 100), '-i', video, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '5', path.join(RACINE, out)]); return out; });
+      } else if (capture) {
+        const out = `${base}-1.jpg`; ff(['-i', capture, '-frames:v', '1', '-vf', 'scale=720:-2,crop=720:min(ih\\,450):0:0', '-q:v', '5', path.join(RACINE, out)]); e.images = [out];
+      } else { sans++; console.log(`  ${e.section} : ni vidéo ni capture, pas d'image`); continue; }
+      faites++;
+    } catch (err) { console.log(`  ${e.section} : image impossible (${String(err.message).split('\n')[0]}) ; ffmpeg est-il installé ?`); }
+  }
+  ecrire();
+  console.log(`Images des moments : ${faites} moment(s) fait(s), ${gardees} déjà là${sans ? `, ${sans} sans média` : ''}.`);
 } else if (args.includes('--wouhaou')) {
   const brut = args[args.indexOf('--wouhaou') + 1], nom = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--wouhaou');
   const note = /^(aucune|null|0)$/i.test(brut || '') ? null : Number(brut);

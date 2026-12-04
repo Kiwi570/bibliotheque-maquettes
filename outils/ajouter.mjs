@@ -9,6 +9,7 @@
 //    Il faut avant la fiche d'audit (note sur 100, verdict) : node outils/fiche-audit.mjs <fiche.json>.
 // Le projet doit être un clone Git de son dépôt GitHub, à côté de la bibliothèque (~/Downloads/<dépôt>) :
 // l'inventaire lit son dernier commit. Un dossier dézippé ne suffit pas.
+// Le moment de l'accueil (notes manuelles, maquette.moment) est reporté au catalogue moments.json avec ses deux images (outils/moments.mjs).
 // À chaque passage : grille wouahou (forme du voile, marques data-grille) et journal du projet (_audit/journal.json)
 // relevés par outils/grille.mjs ; à la fin, rappel des leçons à proposer (lecons/<projet>.md).
 // Le site de consultation lit index.json directement : il est à jour dès que l'index l'est.
@@ -73,6 +74,7 @@ lancer('node', [outil('relier-modules.mjs')]);
 const touches = execFileSync('git', ['status', '--porcelain', 'notes-manuelles'], { cwd: RACINE, encoding: 'utf8' }).split('\n').map(l => l.slice(3).match(/notes-manuelles\/(.+)\.json$/)?.[1]).filter(d => d && d !== depot);
 for (const d of touches) lancer('node', [outil('fiches.mjs'), d]);
 lancer('node', [outil('moments.mjs'), '--synchroniser', depot, ...touches]);
+try { lancer('node', [outil('moments.mjs'), '--images', depot]); } catch { console.warn('  images du moment non faites (ffmpeg absent ?) : node outils/moments.mjs --images ' + depot + ' plus tard'); }
 lancer('node', [outil('indexer.mjs')]);
 lancer('node', [outil('palmares.mjs')]);
 try { lancer('node', [outil('valider.mjs')]); } catch { console.error('\nValidation en erreur : corriger les lignes ERREUR ci-dessus, puis relancer avec --sans-inventaire.'); process.exit(1); }
