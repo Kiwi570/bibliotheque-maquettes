@@ -1,0 +1,54 @@
+{
+ "id": "leloma-maquette/regie",
+ "maquette": "leloma-maquette",
+ "page": "index",
+ "titre": "Trois plateaux à l'antenne",
+ "role": "outil-interactif",
+ "description": "Le moment : scène collante de 4,3 écrans. Écran programme (PGM) avec cadre rouge, trois sources en vignettes (boutons CAM), levier du mélangeur, fiche du studio à l'antenne (plan coté SVG tracé au défilement, mesures, prix, devis prérempli). Fondu LOMA135 vers LOMA58, volet vers le studio photo ; fiches et bandeaux titres changent par classe, sans fondu de texte.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "trace-svg",
+  "masque"
+ ],
+ "interactions": [
+  "schema-interactif",
+  "comparateur"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:136-263",
+  "css": "assets/css/site.css:112-200,360,372-373,500",
+  "js": "assets/js/site.js:45-78,179-192,352 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/boucles.js:5,54-77 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/leloma-maquette/regie-p1440.jpg",
+  "capture_m390": "medias/leloma-maquette/regie-m390.jpg",
+  "video": "medias/leloma-maquette/regie-p720.mp4"
+ },
+ "pieges": [
+  "sans JavaScript : fiches empilées (grid-area seulement en JS) et écran programme en aspect-ratio, sinon tout se superpose",
+  "photo faible en grand dans le PGM : photo débruitée (médiane, redimensionnement) pour passer l'analyse",
+  "texte des plans SVG à 12 px au moins (computed font-size)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3870,
+  "hauteur_m390": 3376,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "masque",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}
