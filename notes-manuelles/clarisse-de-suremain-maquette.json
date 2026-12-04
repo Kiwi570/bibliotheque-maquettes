@@ -26,9 +26,10 @@
    "mono": ""
   },
   "points_forts": [
-   "le moment « À la pipette » : au défilement, la pipette plonge dans chaque fût, se remplit de la couleur du vin et verse au verre ; la fiche de chacune des six cuvées s'affiche avec un bouton de demande prérempli",
+   "le moment « À la pipette » : au défilement, la pipette plonge dans chaque fût, se remplit de la couleur du vin et verse au verre, sur une cave voûtée en fond ; une goutte tombe et la surface ondule ; la liste des six vins se touche et la scène file jusqu'au vin choisi ; fiche de chaque cuvée avec un bouton de demande prérempli",
    "logo du client vectorisé (signature) et chêne à la corde détouré pour fond sombre : intro où le chêne pousse puis glisse sur la photo, voile en vague, tampon « Distributeurs bienvenus »",
    "une petite animation tirée du métier dans chaque section : poussière dorée et photo qui respire, clavier de piano qui devient des rangs de vigne, trait de la Côte du nord au sud, « additifs chimiques » rayés, épingles des huit pays, étagère des bouteilles, 2,5 ha qui compte, corde des passeurs",
+   "v2 plus ludique : bouteilles de l'étagère qui se soulèvent et mènent à leur fiche, petite carte de la liste qui suit le pays choisi (épingle rouge), formulaire en trois étapes avec barre de progression et récapitulatif",
    "Où trouver : treize adresses réelles dans huit pays, carte aux arcs depuis Sampigny, filtres par pays gardés dans l'adresse",
    "loi Évin : message sanitaire fixe et mention sur les mineurs dans chaque pied de page"
   ],
@@ -56,9 +57,10 @@
   "interactions": [
    "filtres",
    "formulaire-par-étapes",
-   "carte-interactive"
+   "carte-interactive",
+   "galerie-cliquable"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 après une revue complète demandée par l'utilisateur : cave voûtée derrière la pipette, goutte et surface qui ondule, index cliquable ; étagère de bouteilles cliquable ; petite carte qui suit le pays filtré ; formulaire en trois étapes ; photos des coteaux et des rangs visibles sur téléphone ; rangs en pointillés sous le 2,5 ha.",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
@@ -146,14 +148,14 @@
   "pipette": {
    "titre": "Six wines, drawn one by one",
    "role": "produits",
-   "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau.",
+   "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau. v2 : cave voûtée (Grok) en fondu derrière les fûts, goutte qui tombe et surface du vin qui ondule, index des six vins en boutons qui font filer la scène jusqu'au vin choisi.",
    "animations": [
     "progression-fixée",
     "section-fixée",
     "masque"
    ],
    "interactions": [
-    "aucune"
+    "schema-interactif"
    ],
    "telephone": "adapté",
    "note_qualite": 5,
@@ -161,7 +163,8 @@
    "module": null,
    "pieges": [
     "rangée de fûts qui débordait du viewBox sur la colonne des fiches : masque en dégradé horizontal et overflow hidden sur le SVG",
-    "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé"
+    "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé",
+    "mention « Illustration générée » du fond de cave : le masque en dégradé se pose sur l'image seule (pas sur la figure), sinon la mention disparaît avec lui"
    ],
    "particularites": [
     "une étape par unité de timeline (glisse, plonge, remplit, passe, verse, arrêt), fiche choisie par floor(u - 0,45) pour ne changer qu'une fois le vin tiré",
@@ -189,7 +192,7 @@
   "maranges": {
    "titre": "The Maranges, at the southern tip",
    "role": "manifeste",
-   "description": "Les Maranges en plein cadre (image Grok des coteaux), texte sur dégradé sombre, et un cartouche « La Côte de Beaune, du nord au sud » : un trait sinueux qui se dessine avec les villages des vins en or et le domaine qui bat à la pointe sud.",
+   "description": "Les Maranges en plein cadre (image Grok des coteaux), texte sur dégradé sombre, et un cartouche « La Côte de Beaune, du nord au sud » : un trait sinueux qui se dessine avec les villages des vins en or et le domaine qui bat à la pointe sud. Sur téléphone (v2), la photo des coteaux occupe le haut de la section et le texte passe dessous.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement",
@@ -202,7 +205,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "sur téléphone, le dégradé de lisibilité masquait presque toute la photo : image limitée au haut de la section, dégradé en unités svh ; la mention IA remonte en haut pour ne pas chevaucher le texte"
+   ]
   },
   "bio": {
    "titre": "Organic, biodynamic, and nothing added",
@@ -292,7 +297,7 @@
   "domaine-debut": {
    "titre": "Two and a half hectares",
    "role": "ouverture",
-   "description": "Le domaine : rangs d'automne en plein cadre (Grok), un très grand « 2,5 ha » en or qui compte de 0 à 2,5 pendant que des rangs se tracent dessous, titre « Deux hectares et demi », bouton de visite et « Premières parcelles en 2019 ».",
+   "description": "Le domaine : rangs d'automne en plein cadre (Grok), un très grand « 2,5 ha » en or qui compte de 0 à 2,5 pendant que des rangs de vigne en pointillés se dessinent dessous, titre « Deux hectares et demi », bouton de visite et « Premières parcelles en 2019 ». Sur téléphone, la photo reste visible en haut.",
    "animations": [
     "compteur",
     "trace-svg",
@@ -398,19 +403,22 @@
   "fr-ou-trouver-liste": {
    "titre": "Cavistes et importateurs",
    "role": "carte",
-   "description": "Cavistes et importateurs : filtres par pays (nombre d'adresses), cartes sur fond lin avec pays et continent, lien vers le site du caviste ou « Pas de site indiqué ».",
+   "description": "Cavistes et importateurs : titre et petite carte du monde (thème clair) qui suit le pays choisi (épingle rouge, nom affiché, autres pays estompés), filtres par pays, cartes sur fond lin avec pays et continent, lien vers le site du caviste ou « Pas de site indiqué ».",
    "animations": [
     "apparition-au-défilement",
     "filtre-anime"
    ],
    "interactions": [
-    "filtres"
+    "filtres",
+    "carte-interactive"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "noms cachés de la petite carte (visibility hidden) qui élargissaient la page à 320 px : display none sauf le pays actif, noms des pays à droite placés à gauche de l'épingle"
+   ]
   },
   "fr-ou-trouver-distributeurs": {
    "titre": "Votre pays n'est pas dans la liste ?",
@@ -433,24 +441,26 @@
   "fr-vins-debut": {
    "titre": "Trois blancs, trois rouges",
    "role": "ouverture",
-   "description": "Trois blancs, trois rouges : six silhouettes de bouteilles bourguignonnes dessinées (couleur du vin, étiquette blanche) qui tombent l'une après l'autre sur une étagère en chêne, avec leur millésime.",
+   "description": "Trois blancs, trois rouges : six silhouettes de bouteilles bourguignonnes dessinées (couleur du vin, étiquette blanche) qui tombent l'une après l'autre sur une étagère en chêne, avec leur millésime. v2 : chaque bouteille est un bouton qui se soulève au survol avec son nom et mène à sa fiche, qui s'éclaire.",
    "animations": [
     "ouverture-orchestrée",
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "galerie-cliquable"
    ],
    "telephone": "adapté",
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "infobulles des bouteilles au bord qui élargissaient la page à 320 px : alignées sur les bords, étagère en overflow-x: clip ; boutons de 44 px de large au moins"
+   ]
   },
   "fr-vins-catalogue": {
    "titre": "Pernand-Vergelesses",
    "role": "produits",
-   "description": "Les six fiches sur fond lin, filtrables Blancs ou Rouges (filtre gardé dans l'adresse) : photo quand elle existe, sinon bouteille dessinée, cépage, millésime, origine, prix sur demande, Demander ce vin (formulaire prérempli) et Trouver un caviste. Sur téléphone, fiche en deux colonnes.",
+   "description": "Les six fiches sur fond lin, filtrables Blancs ou Rouges (filtre gardé dans l'adresse) : photo quand elle existe, sinon bouteille au trait doré sur fond de cave qui s'incline au survol, cépage, origine, prix sur demande, Demander ce vin (formulaire prérempli) et Trouver un caviste. Sur téléphone, fiche en deux colonnes.",
    "animations": [
     "apparition-au-défilement",
     "filtre-anime"
@@ -503,7 +513,7 @@
   "fr-visites-formulaire": {
    "titre": "Votre demande",
    "role": "contact",
-   "description": "Formulaire simulé (objet, vin, nom, e-mail, pays, société, dates, message) prérempli par ?sujet= et ?vin=, mention RGPD ; carte sombre avec l'adresse, Instagram et le trait de la Côte où Sampigny-lès-Maranges bat.",
+   "description": "Formulaire simulé en trois étapes (votre demande, vous, votre message) avec barre de progression, vérification à chaque étape, récapitulatif avant l'envoi, prérempli par ?sujet= et ?vin= ; sans JavaScript, les trois blocs à la suite. Carte sombre avec l'adresse, Instagram et le trait de la Côte où Sampigny-lès-Maranges bat.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -512,11 +522,12 @@
     "formulaire-par-étapes"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "select d'un nom de vin long qui élargissait la page à 320 px : width 100 % et min-width 0 sur les champs"
+    "select d'un nom de vin long qui élargissait la page à 320 px : width 100 % et min-width 0 sur les champs",
+    "envoi par la touche Entrée depuis une étape : écouteur submit en phase de capture qui ramène à la première étape incomplète avant la simulation du socle"
    ]
   },
   "visites-debut": {

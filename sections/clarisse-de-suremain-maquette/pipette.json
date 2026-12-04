@@ -8,14 +8,14 @@
  ],
  "titre": "Six wines, drawn one by one",
  "role": "produits",
- "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau.",
+ "description": "Le moment de l'accueil : section haute (environ 5,5 écrans) avec cadre collant. À gauche le titre et l'index des six cuvées, au centre la cave dessinée au trait doré (six fûts sur un chantier, pipette en verre, verre de dégustation), à droite la fiche de la cuvée. Au défilement, la rangée glisse jusqu'au fût suivant, la pipette plonge dans la bonde, se remplit de la couleur du vin, passe au-dessus du verre et verse ; la fiche change quand le vin est tiré. Sur téléphone : index en six tirets, pipette sur toute la hauteur, fiche en bandeau. v2 : cave voûtée (Grok) en fondu derrière les fûts, goutte qui tombe et surface du vin qui ondule, index des six vins en boutons qui font filer la scène jusqu'au vin choisi.",
  "animations": [
   "progression-fixée",
   "section-fixée",
   "masque"
  ],
  "interactions": [
-  "aucune"
+  "schema-interactif"
  ],
  "dependances": [
   "gsap",
@@ -27,9 +27,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:133-253",
-  "css": "assets/css/site.css:29,95-179,536",
-  "js": "assets/js/site.js:45-99 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "html": "index.html:133-260",
+  "css": "assets/css/site.css:29,95-188,546-549",
+  "js": "assets/js/site.js:45-112 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/clarisse-de-suremain-maquette/pipette-p1440.jpg",
@@ -38,7 +38,8 @@
  },
  "pieges": [
   "rangée de fûts qui débordait du viewBox sur la colonne des fiches : masque en dégradé horizontal et overflow hidden sur le SVG",
-  "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé"
+  "pipette au repos plus longue que le haut du viewBox sur téléphone : groupe réduit (scale .86) dans l'attribut transform animé",
+  "mention « Illustration générée » du fond de cave : le masque en dégradé se pose sur l'image seule (pas sur la figure), sinon la mention disparaît avec lui"
  ],
  "particularites": [
   "une étape par unité de timeline (glisse, plonge, remplit, passe, verse, arrêt), fiche choisie par floor(u - 0,45) pour ne changer qu'une fois le vin tiré",

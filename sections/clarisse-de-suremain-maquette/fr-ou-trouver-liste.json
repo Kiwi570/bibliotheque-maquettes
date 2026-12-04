@@ -8,36 +8,42 @@
  ],
  "titre": "Cavistes et importateurs",
  "role": "carte",
- "description": "Cavistes et importateurs : filtres par pays (nombre d'adresses), cartes sur fond lin avec pays et continent, lien vers le site du caviste ou « Pas de site indiqué ».",
+ "description": "Cavistes et importateurs : titre et petite carte du monde (thème clair) qui suit le pays choisi (épingle rouge, nom affiché, autres pays estompés), filtres par pays, cartes sur fond lin avec pays et continent, lien vers le site du caviste ou « Pas de site indiqué ».",
  "animations": [
   "apparition-au-défilement",
   "filtre-anime"
  ],
  "interactions": [
-  "filtres"
+  "filtres",
+  "carte-interactive"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
+ "note_qualite": 4,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "fr/ou-trouver.html:131-190",
-  "css": "assets/css/site.css:31-39,88,135,243,341-344,445-454",
-  "js": "assets/js/site.js:149-174,196-205,231-232 ; assets/js/socle/effets.js:8 ; assets/js/socle/onde.js:192-204 ; assets/js/socle/boucles.js:17-30 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:2 ; assets/js/socle/entete.js:60-82"
+  "html": "fr/ou-trouver.html:131-197",
+  "css": "assets/css/site.css:31-39,88,142,252,272-276,350-353,455-464,577-586,606,612-615",
+  "js": "assets/js/site.js:162-192,195-204,225-234,310-311 ; assets/js/socle/effets.js:8 ; assets/js/socle/onde.js:192-204 ; assets/js/socle/boucles.js:17-30 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:2 ; assets/js/socle/entete.js:60-82"
  },
  "medias": {
-  "capture": "medias/clarisse-de-suremain-maquette/fr-ou-trouver-liste-p1440.jpg"
+  "capture": "medias/clarisse-de-suremain-maquette/fr-ou-trouver-liste-p1440.jpg",
+  "capture_m390": "medias/clarisse-de-suremain-maquette/fr-ou-trouver-liste-m390.jpg",
+  "video": "medias/clarisse-de-suremain-maquette/fr-ou-trouver-liste-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "noms cachés de la petite carte (visibility hidden) qui élargissaient la page à 320 px : display none sauf le pays actif, noms des pays à droite placés à gauche de l'épingle"
+ ],
  "mesures": {
-  "hauteur_p1440": 922,
-  "hauteur_m390": 2379,
+  "hauteur_p1440": 1045,
+  "hauteur_m390": 2597,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
  "familles": [],
  "impact": "vivant"

@@ -4,7 +4,7 @@
  "page": "fr/visites",
  "titre": "Votre demande",
  "role": "contact",
- "description": "Formulaire simulé (objet, vin, nom, e-mail, pays, société, dates, message) prérempli par ?sujet= et ?vin=, mention RGPD ; carte sombre avec l'adresse, Instagram et le trait de la Côte où Sampigny-lès-Maranges bat.",
+ "description": "Formulaire simulé en trois étapes (votre demande, vous, votre message) avec barre de progression, vérification à chaque étape, récapitulatif avant l'envoi, prérempli par ?sujet= et ?vin= ; sans JavaScript, les trois blocs à la suite. Carte sombre avec l'adresse, Instagram et le trait de la Côte où Sampigny-lès-Maranges bat.",
  "animations": [
   "trace-svg",
   "apparition-au-défilement"
@@ -17,24 +17,27 @@
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
+ "note_qualite": 4,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "fr/visites.html:129-167",
-  "css": "assets/css/socle.css:39-42,297-302 ; assets/css/site.css:36-39,203-213,219-220,478-504",
-  "js": "assets/js/site.js:3,102-110,113-128,132-146,208-213,216-220,223-227,269 ; assets/js/socle/effets.js:27,40,151-158,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+  "html": "fr/visites.html:129-179",
+  "css": "assets/css/socle.css:39-42,297-302 ; assets/css/site.css:36-39,212-222,228-229,488-514,591-608",
+  "js": "assets/js/site.js:3,115-123,126-141,145-159,163-192,237-242,245-249,253-299,302-306,350 ; assets/js/socle/effets.js:27,40,151-158,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
  },
  "medias": {
-  "capture": "medias/clarisse-de-suremain-maquette/fr-visites-formulaire-p1440.jpg"
+  "capture": "medias/clarisse-de-suremain-maquette/fr-visites-formulaire-p1440.jpg",
+  "capture_m390": "medias/clarisse-de-suremain-maquette/fr-visites-formulaire-m390.jpg",
+  "video": "medias/clarisse-de-suremain-maquette/fr-visites-formulaire-p720.mp4"
  },
  "pieges": [
-  "select d'un nom de vin long qui élargissait la page à 320 px : width 100 % et min-width 0 sur les champs"
+  "select d'un nom de vin long qui élargissait la page à 320 px : width 100 % et min-width 0 sur les champs",
+  "envoi par la touche Entrée depuis une étape : écouteur submit en phase de capture qui ramène à la première étape incomplète avant la simulation du socle"
  ],
  "mesures": {
-  "hauteur_p1440": 1275,
-  "hauteur_m390": 2049,
+  "hauteur_p1440": 871,
+  "hauteur_m390": 1394,
   "epinglee": false,
   "scrolltriggers": 1
  },

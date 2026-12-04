@@ -8,13 +8,13 @@
  ],
  "titre": "Trois blancs, trois rouges",
  "role": "ouverture",
- "description": "Trois blancs, trois rouges : six silhouettes de bouteilles bourguignonnes dessinées (couleur du vin, étiquette blanche) qui tombent l'une après l'autre sur une étagère en chêne, avec leur millésime.",
+ "description": "Trois blancs, trois rouges : six silhouettes de bouteilles bourguignonnes dessinées (couleur du vin, étiquette blanche) qui tombent l'une après l'autre sur une étagère en chêne, avec leur millésime. v2 : chaque bouteille est un bouton qui se soulève au survol avec son nom et mène à sa fiche, qui s'éclaire.",
  "animations": [
   "ouverture-orchestrée",
   "apparition-au-défilement"
  ],
  "interactions": [
-  "aucune"
+  "galerie-cliquable"
  ],
  "dependances": [
   "aucune"
@@ -26,14 +26,16 @@
  "modules": [],
  "code": {
   "html": "fr/vins.html:113-150",
-  "css": "assets/css/socle.css:39-42,240-245,250,259,264,277-283 ; assets/css/site.css:314-323,329-332,336,516,531-533",
-  "js": "assets/js/site.js:177-181,264,267,281-288 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
+  "css": "assets/css/socle.css:39-42,240-245,250,259,264,277-283 ; assets/css/site.css:323-332,338-341,345,526,541-543,552-557,610-611,616-620",
+  "js": "assets/js/site.js:195-204,207-211,345,348,362-369 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
  },
  "medias": {
   "capture": "medias/clarisse-de-suremain-maquette/fr-vins-debut-p1440.jpg",
   "capture_m390": "medias/clarisse-de-suremain-maquette/fr-vins-debut-m390.jpg"
  },
- "pieges": [],
+ "pieges": [
+  "infobulles des bouteilles au bord qui élargissaient la page à 320 px : alignées sur les bords, étagère en overflow-x: clip ; boutons de 44 px de large au moins"
+ ],
  "mesures": {
   "hauteur_p1440": 900,
   "hauteur_m390": 844,
