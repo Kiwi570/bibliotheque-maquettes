@@ -1,0 +1,55 @@
+{
+ "id": "chateaudelaforest-maquette/histoire",
+ "maquette": "chateaudelaforest-maquette",
+ "page": "index",
+ "titre": "Les pierres demeurent",
+ "role": "manifeste",
+ "description": "LE MOMENT : scène collante de 4 écrans. Un château-fort en 88 pierres SVG ; au défilement, un drapeau se lève (1325), le fort s'écroule avec un nuage de poussière (XVIIe), les pierres bâtissent deux tours, la douve se trace, les toits se posent et les fenêtres s'allument. Cinq dates empilées dans une même cellule. Géométrie étroite et plus haute pour le téléphone.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "trace-svg",
+  "morphing"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:153-178",
+  "css": "assets/css/site.css:100-145,468-469,517-518",
+  "js": "assets/js/site.js:17-64,239-264 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/chateaudelaforest-maquette/histoire-p1440.jpg",
+  "capture_m390": "medias/chateaudelaforest-maquette/histoire-m390.jpg",
+  "video": "medias/chateaudelaforest-maquette/histoire-p720.mp4"
+ },
+ "pieges": [
+  "positions écrites dans la page (data-positions) : sans JavaScript, le fort reste lisible",
+  "version étroite séparée : sinon le dessin n'occupe qu'un quart de l'écran du téléphone"
+ ],
+ "particularites": [
+  "mêmes pierres, trois positions (fort, ruines, tours) calculées côté gabarit et lues par le script"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3780,
+  "hauteur_m390": 2785,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine",
+  "morphing"
+ ],
+ "impact": "spectaculaire"
+}

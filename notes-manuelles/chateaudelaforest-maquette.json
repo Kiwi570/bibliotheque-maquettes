@@ -1,0 +1,767 @@
+{
+ "maquette": {
+  "client": "château de réception et d'hébergement du Beaujolais Vert",
+  "activite": [
+   "hébergement",
+   "tourisme"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "luxueux",
+   "minéral",
+   "végétal"
+  ],
+  "palette": {
+   "fond": "--pierre",
+   "texte": "--encre",
+   "accent": "--gamay",
+   "secondaire": "--cedre"
+  },
+  "polices": {
+   "titres": "Gloock",
+   "texte": "Hanken Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "moment de l'accueil : au défilement, le château-fort s'écroule (poussière) et ses pierres bâtissent deux tours et leur douve, au fil de cinq dates ; version dessinée exprès pour le téléphone",
+   "deux portes « Recevoir / Dormir » dont les battants cèdre s'ouvrent sur les photos",
+   "saisons à choisir : 150 ou 75 invités, salle de 150 points qui se remplit sur la page Mariages",
+   "carte d'accès dessinée : collines, routes qui se tracent depuis Lyon, Roanne, Saint-Étienne et le lac, blason qui se pose",
+   "carte cadeau qui se compose et se scelle dans une enveloppe (module de la bibliothèque)",
+   "frise des siècles avec documents anciens agrandis dans une visionneuse"
+  ],
+  "reserves": [
+   "Safari non vérifié dans la session",
+   "photos de Maison Jappeloup et de l'ancien pressoir à confirmer par le client"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "parallaxe",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "galerie-horizontale",
+   "compteur",
+   "masque"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "schema-interactif",
+   "galerie-cliquable",
+   "calculateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (recomposition) : le visiteur fait défiler et les pierres de l'ancien château-fort s'écroulent puis bâtissent deux tours et leur douve au fil de cinq dates ; il comprend dix siècles du domaine en un geste ; il peut ensuite réserver une nuit en tour (dès 175 €) ou demander une date. Note wouhaou de l'utilisateur : pas encore donnée.",
+   "fil": "le blason doré du château, de l'intro au voile en rideau et sur les cartes"
+  },
+  "metier": "château de réception et chambres d'hôtes avec jacuzzi"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile en rideau (deux battants cèdre qui se ferment et s'ouvrent), blason et nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "ouverture",
+   "description": "Fond cèdre, blason doré, nom en Gloock, trait et ligne « Beaujolais Vert · depuis le Xe siècle » ; le blason glisse jusqu'au blason de la page et le panneau s'ouvre en cercle (2,6 s).",
+   "animations": [
+    "ouverture-orchestrée",
+    "chargement-orchestré"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Logo (blason et script du client recomposés en largeur), liens, bouton Demander une date.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran cèdre, liens en Gloock qui arrivent l'un après l'autre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le Château de Laforest",
+   "role": "ouverture",
+   "description": "Vue du château par drone en plein cadre, brume qui passe en boucle, blason, titre géant, deux actions (recevoir, dormir) et l'information clé.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "texte clair sur photo : voile dégradé en pseudo-élément, plus fort sur téléphone"
+   ]
+  },
+  "portes": {
+   "titre": "Recevoir / Dormir",
+   "role": "services",
+   "description": "Écran partagé en deux photos ; des battants cèdre s'ouvrent comme deux portes à l'entrée, une carte cèdre résume chaque offre.",
+   "animations": [
+    "masque",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "déclencher l'ouverture tôt (top 96 %) sinon un écran cèdre vide apparaît"
+   ]
+  },
+  "histoire": {
+   "titre": "Les pierres demeurent",
+   "role": "manifeste",
+   "description": "LE MOMENT : scène collante de 4 écrans. Un château-fort en 88 pierres SVG ; au défilement, un drapeau se lève (1325), le fort s'écroule avec un nuage de poussière (XVIIe), les pierres bâtissent deux tours, la douve se trace, les toits se posent et les fenêtres s'allument. Cinq dates empilées dans une même cellule. Géométrie étroite et plus haute pour le téléphone.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg",
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "positions écrites dans la page (data-positions) : sans JavaScript, le fort reste lisible",
+    "version étroite séparée : sinon le dessin n'occupe qu'un quart de l'écran du téléphone"
+   ],
+   "particularites": [
+    "mêmes pierres, trois positions (fort, ruines, tours) calculées côté gabarit et lues par le script"
+   ]
+  },
+  "tours": {
+   "titre": "Deux tours, une nuit à part",
+   "role": "offre",
+   "description": "Texte, liste et prix à gauche ; deux photos de tours décalées avec parallaxe ; un panier en SVG descend au bout de sa corde au défilement.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "recevoir": {
+   "titre": "Recevoir sous les voûtes",
+   "role": "outil-interactif",
+   "description": "Choix de la saison (150 ou 75 invités, compteur), trois espaces en photos décalées, cote de 12 m qui se trace à côté de la grande entrée.",
+   "animations": [
+    "compteur",
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "grand chiffre : interligne 1,2 sinon chevauchement avec la ligne suivante"
+   ]
+  },
+  "maisons": {
+   "titre": "Trois maisons",
+   "role": "produits",
+   "description": "Trois cartes photo avec capacité, prix et une rangée de carrés rouges (un par couchage) qui se remplit, avec légende.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "sélecteurs des carrés limités à leur conteneur, sinon la légende devient un carré"
+   ]
+  },
+  "preuves": {
+   "titre": "Ils nous recommandent",
+   "role": "preuves",
+   "description": "Badges du client dans des sceaux ronds qui tombent en tournant, sur bande cèdre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "état de départ agrandi : overflow clip sur la section sinon la page déborde à 320 px"
+   ]
+  },
+  "acces": {
+   "titre": "Au cœur du Beaujolais Vert",
+   "role": "carte",
+   "description": "Carte dessinée : collines, cèdres, rivière, routes qui se tracent depuis quatre villes avec leur durée, blason qui se pose sur le château.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "étiquettes SVG : nom et durée à 32 unités d'écart, sinon chevauchement à 1366 px"
+   ]
+  },
+  "appel": {
+   "titre": "Votre date au château",
+   "role": "appel",
+   "description": "Photo du feu d'artifice en plein cadre, titre géant, deux actions, étincelles qui éclatent à l'entrée.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "lien tel sans classe sous des boutons : 22 px de marge (zone tactile élargie par le socle)"
+   ]
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo clair, coordonnées, sommaire, réseaux, mentions à compléter, crédit photo.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Égaré dans le parc ?",
+   "role": "page-404",
+   "description": "Photo d'une tour sous les arbres, 404 en Gloock doré, retour à l'accueil.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "écrans bas : masquer le grand 404 et la phrase"
+   ]
+  },
+  "carte-cadeau-debut": {
+   "titre": "Offrir une nuit au château",
+   "role": "calculateur",
+   "description": "Module carte-cadeau-qui-se-compose aux couleurs du château (175 à 300 €, quantité, mot, enveloppe et cachet de cire), carte qui flotte au défilement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "carte-cadeau-qui-se-compose",
+   "pieges": [
+    "règle du module plus précise que la pastille du projet : préfixer (.ccq__tete p.info-pastille)",
+    "laisser la marge au-dessus de la scène pour le rabat ouvert"
+   ]
+  },
+  "carte-cadeau-offre": {
+   "titre": "Ce que la carte offre",
+   "role": "offre",
+   "description": "Photo du jacuzzi en terrasse et liste de ce que comprend la nuit offerte.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carte-cadeau-mode-emploi": {
+   "titre": "Comment l'utiliser",
+   "role": "étapes",
+   "description": "Trois étapes reliées par un fil doré qui se trace au défilement.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Une date, une question",
+   "role": "contact",
+   "description": "Le numéro en très grand (Gloock, gamay), l'e-mail, une photo de la façade.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "liens tel et mail avec une classe et 44 px de haut, sinon ils se recouvrent"
+   ]
+  },
+  "contact-demande": {
+   "titre": "Votre demande",
+   "role": "contact",
+   "description": "Demande en trois étapes préremplie par ?sujet=, pastilles d'étape, récapitulatif, envoi simulé.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Venir au château",
+   "role": "carte",
+   "description": "Durées depuis quatre villes et la même carte dessinée que l'accueil, onde sur le point.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-debut": {
+   "titre": "Dormir en pleine verdure",
+   "role": "ouverture",
+   "description": "Tour à l'aube en plein cadre, vapeur du jacuzzi animée en boucle.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-tours": {
+   "titre": "Deux tours en triplex",
+   "role": "méthode",
+   "description": "Coupe SVG d'une tour dont les quatre niveaux s'allument au défilement avec la liste ; bulles dans le jacuzzi de la terrasse.",
+   "animations": [
+    "progression-fixée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-bien-etre": {
+   "titre": "Jacuzzi et sauna",
+   "role": "services",
+   "description": "Photo du jacuzzi de nuit, texte, illustration générée du sauna.",
+   "animations": [
+    "révélation-image",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-matin": {
+   "titre": "Le matin, le soir",
+   "role": "offre",
+   "description": "Panier du matin et planche du soir en deux colonnes décalées (illustrations générées).",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-maisons": {
+   "titre": "Trois maisons de charme",
+   "role": "produits",
+   "description": "Une rangée par maison : grande photo, vignette posée dessus, liste des chambres, prix.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-fourni": {
+   "titre": "Ce qui vous attend",
+   "role": "services",
+   "description": "Grille typographique de six éléments fournis, sur cèdre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hebergements-fin-courte": {
+   "titre": "Fin courte",
+   "role": "appel",
+   "description": "Une phrase et deux liens (offrir, poser une question).",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-debut": {
+   "titre": "Il était une fois",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau panoramique du domaine qui s'ouvre sur les côtés au défilement.",
+   "animations": [
+    "masque",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "règle de grille d'ordinateur dans une media query, sinon elle écrase la colonne unique du téléphone"
+   ]
+  },
+  "le-chateau-histoire": {
+   "titre": "Son histoire",
+   "role": "agenda",
+   "description": "Frise verticale de dix dates : fil doré qui se trace, dates qui s'allument, documents anciens en vignettes qui s'agrandissent ; grande citation.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "visionneuse : passer la plus grande variante existante (data-grande), jamais une largeur supposée"
+   ]
+  },
+  "le-chateau-tours": {
+   "titre": "Les tours, la douve",
+   "role": "manifeste",
+   "description": "Texte sur cèdre, photo de la fontaine et de la tour, bouche à feu en zoom.",
+   "animations": [
+    "révélation-image",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-emplacement": {
+   "titre": "L'emplacement",
+   "role": "carte",
+   "description": "Plan dessiné du domaine : 40 hectares, cèdres, parc clos, château, Trambouze qui se trace.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-fin-courte": {
+   "titre": "Fin courte",
+   "role": "appel",
+   "description": "Une phrase et deux liens (recevoir, dormir).",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-visionneuse": {
+   "ignorer": "fenêtre de la visionneuse, pas une section"
+  },
+  "mariages-reception-debut": {
+   "titre": "Mariages et réceptions",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre et action à gauche, photo de l'allée de la fontaine à droite, dont le haut s'arrondit en arche au défilement.",
+   "animations": [
+    "masque",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reception-saisons": {
+   "titre": "Deux saisons, deux formats",
+   "role": "outil-interactif",
+   "description": "150 points (un par invité) qui apparaissent ; en basse saison, 75 s'éteignent et le compteur descend.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reception-espaces": {
+   "titre": "L'ancien bâtiment viticole",
+   "role": "services",
+   "description": "Trois rangées alternées photo et texte, chiffres romains dorés.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "or sur pierre à 2,9:1 : une teinte plus foncée pour les grands chiffres"
+   ]
+  },
+  "mariages-reception-parc": {
+   "titre": "Dehors, sous les cèdres",
+   "role": "galerie",
+   "description": "Photo de la cérémonie laïque en plein cadre et carte pierre posée dessus.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reception-prevu": {
+   "titre": "Ce qui est prévu",
+   "role": "services",
+   "description": "Six cartes avec pictogrammes dorés qui se dessinent à l'entrée, lien vers les maisons.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reception-details": {
+   "titre": "Des jours de fête",
+   "role": "galerie",
+   "description": "Rangée de photos de mariage qui glisse au défilement (sans épinglage), crédit du photographe.",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mariages-reception-fin-courte": {
+   "titre": "Fin courte",
+   "role": "appel",
+   "description": "Rappel des capacités par saison et action.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
