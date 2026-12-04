@@ -30,6 +30,7 @@
    "La régie (moment de l'accueil, scène épinglée) : le défilement pousse le levier du mélangeur, LOMA135 puis LOMA58 (fondu) puis le studio photo (volet) passent à l'antenne, chacun avec son plan coté qui se dessine, ses mesures et ses prix réels ; boutons CAM 1-2-3 au doigt",
    "Le point rouge du logo LE L●MA devient le voyant REC : décompte d'antenne en intro, viseur de caméra avec collimateur et time-code, voile en iris",
    "Tarifs et fiches techniques des studios, publiés en images sur le site actuel, passés en vrai texte",
+   "Studios : comparatif des trois plateaux (taille et barres de surface à la même échelle, hauteur, tarifs, kit) avec devis prérempli ; Espaces : la salle de réunion vue de dessus où 30 chaises se placent autour de la table",
    "Une petite animation du métier par section : tête de lecture du conducteur, levier des tarifs, piste de montage, ON AIR, prompteur, clap, table traçante, pellicule, projecteurs, 30 chaises, incrustation sur fond vert, frise des écrans, tirage des rôles, badge plateau, mire de la 404",
    "Devis en trois étapes prérempli selon le bouton d'origine, avec récapitulatif"
   ],
@@ -40,24 +41,26 @@
    "Safari non vérifié ici"
   ],
   "animations": [
-   "ouverture-orchestrée",
-   "section-fixée",
-   "progression-fixée",
-   "trace-svg",
-   "révélation-texte",
    "apparition-au-défilement",
-   "parallaxe",
-   "masque",
+   "bouton-magnétique",
    "canvas-2d",
-   "transition-de-page",
-   "bouton-magnétique"
+   "curseur-personnalisé",
+   "masque",
+   "ouverture-orchestrée",
+   "parallaxe",
+   "progression-fixée",
+   "révélation-texte",
+   "section-fixée",
+   "trace-svg",
+   "transition-de-page"
   ],
   "interactions": [
    "formulaire-par-étapes",
    "schema-interactif",
-   "comparateur"
+   "comparateur",
+   "galerie-cliquable"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 (4 décembre 2026, audit qualitatif) : plans centrés et usages dans la régie, conducteur qui tient dans l'écran, vignettes sur la piste de montage, comparatif des studios avec barres de surface, salle de réunion vue de dessus (30 chaises autour de la table), choix directs vers le devis en fin de page, curseur collimateur, cartes qui s'inclinent, pied de page compact sur téléphone.",
   "accueil": "debut",
   "plan": "ecran-partage",
   "grille": {
@@ -692,6 +695,26 @@
    "reutilisable": false,
    "module": null,
    "pieges": []
+  },
+  "studios-comparer": {
+   "titre": "Les trois studios en un coup d'œil",
+   "role": "tarifs",
+   "description": "Tableau comparatif des trois studios sur papier : taille avec barres de surface à la même échelle qui se remplissent à l'arrivée, hauteur, tarifs semaine et week-end, kit d'éclairage, bouton Devis prérempli par studio ; fiches empilées sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "comparateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "en-têtes de colonnes en mono à 13 px au moins",
+    "sur téléphone, chaque ligne devient une fiche à deux colonnes avec les libellés en data-l"
+   ]
   }
  }
 }
