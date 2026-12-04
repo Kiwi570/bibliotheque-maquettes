@@ -1,5 +1,22 @@
 {
- "maquette": { "moment": {"nom":"La régie : trois plateaux à l'antenne","section":"regie","famille":"geste","forme":"defilement","voit":"Le visiteur pousse le levier de la régie en défilant : le programme passe d'un studio à l'autre, en fondu puis en volet.","comprend":"Il comprend les trois studios, leurs mesures et leurs prix (LOMA135 : 110 m² de plateau, 5 m, 850 € HT la journée ; LOMA58 : 6 × 9,7 m, 425 € HT ; studio photo : 60 € HT l'heure).","ensuite":"Il peut ensuite demander un devis pour ce studio, déjà choisi dans le formulaire.","mecanique":"scène collante de 4,3 écrans, écran programme et levier du mélangeur, fondu puis volet d'un studio à l'autre, plan coté SVG qui se trace, devis prérempli","pour":["média","culture","spectacle","formation","services-b2b"]},
+ "maquette": {
+  "moment": {
+   "nom": "La régie : trois plateaux à l'antenne",
+   "section": "regie",
+   "famille": "geste",
+   "forme": "defilement",
+   "voit": "Le visiteur pousse le levier de la régie en défilant : le programme passe d'un studio à l'autre, en fondu puis en volet.",
+   "comprend": "Il comprend les trois studios, leurs mesures et leurs prix (LOMA135 : 110 m² de plateau, 5 m, 850 € HT la journée ; LOMA58 : 6 × 9,7 m, 425 € HT ; studio photo : 60 € HT l'heure).",
+   "ensuite": "Il peut ensuite demander un devis pour ce studio, déjà choisi dans le formulaire.",
+   "mecanique": "scène collante de 4,3 écrans, écran programme et levier du mélangeur, fondu puis volet d'un studio à l'autre, plan coté SVG qui se trace, devis prérempli",
+   "pour": [
+    "média",
+    "culture",
+    "spectacle",
+    "formation",
+    "services-b2b"
+   ]
+  },
   "client": "tiers-lieu audiovisuel à Massy : studios de tournage, studio photo, coworking, bureaux, productions et ateliers d'éducation à l'image",
   "activite": [
    "média",
@@ -60,7 +77,7 @@
    "comparateur",
    "galerie-cliquable"
   ],
-  "change_depuis_audit": "v2 (4 décembre 2026, audit qualitatif) : plans centrés et usages dans la régie, conducteur qui tient dans l'écran, vignettes sur la piste de montage, comparatif des studios avec barres de surface, salle de réunion vue de dessus (30 chaises autour de la table), choix directs vers le devis en fin de page, curseur collimateur, cartes qui s'inclinent, pied de page compact sur téléphone.",
+  "change_depuis_audit": "v3 (4 décembre 2026, demande de l'utilisateur sur la régie) : passages joués en temps réel au lieu d'un fondu lié au défilement, aperçu PVW avec jauge, programme qui avance doucement, fiche refaite (plan en grand sur grille d'un mètre, chiffres qui défilent, actions sur une ligne), scène raccourcie à 3,4 écrans. v2 (4 décembre 2026, audit qualitatif) : plans centrés et usages dans la régie, conducteur qui tient dans l'écran, vignettes sur la piste de montage, comparatif des studios avec barres de surface, salle de réunion vue de dessus (30 chaises autour de la table), choix directs vers le devis en fin de page, curseur collimateur, cartes qui s'inclinent, pied de page compact sur téléphone.",
   "accueil": "debut",
   "plan": "ecran-partage",
   "grille": {
@@ -131,25 +148,30 @@
   "regie": {
    "titre": "Trois plateaux à l'antenne",
    "role": "outil-interactif",
-   "description": "Le moment : scène collante de 4,3 écrans. Écran programme (PGM) avec cadre rouge, trois sources en vignettes (boutons CAM), levier du mélangeur, fiche du studio à l'antenne (plan coté SVG tracé au défilement, mesures, prix, devis prérempli). Fondu LOMA135 vers LOMA58, volet vers le studio photo ; fiches et bandeaux titres changent par classe, sans fondu de texte.",
+   "description": "Le moment : scène collante de 3,4 écrans. Écran programme (PGM) cadré de rouge ; la source suivante est en aperçu (PVW vert) et sa jauge se remplit au défilement ; au seuil, la régie coupe en temps réel (fondu vers LOMA58, volet avec liseré rouge vers le studio photo) et la T-bar suit avec son étiquette Fondu/Volet. Le programme avance doucement pendant le défilement ; l'ancien titre sort, le nouveau monte une fois l'image passée. Fiche du studio : en-tête caméra, plan coté en grand sur grille d'un mètre (coupe avec silhouette pour le studio photo), trois chiffres qui défilent jusqu'à leur valeur, devis prérempli.",
    "animations": [
-    "section-fixée",
+    "compteur",
+    "masque",
+    "parallaxe",
     "progression-fixée",
-    "trace-svg",
-    "masque"
+    "section-fixée",
+    "trace-svg"
    ],
    "interactions": [
     "schema-interactif",
     "comparateur"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": true,
    "module": null,
    "pieges": [
     "sans JavaScript : fiches empilées (grid-area seulement en JS) et écran programme en aspect-ratio, sinon tout se superpose",
     "photo faible en grand dans le PGM : photo débruitée (médiane, redimensionnement) pour passer l'analyse",
-    "texte des plans SVG à 12 px au moins (computed font-size)"
+    "texte des plans SVG à 12 px au moins (computed font-size)",
+    "passages joués en temps au franchissement d'un seuil, jamais liés au défilement : une image à moitié fondue à l'arrêt paraît ratée",
+    "pas de fondu d'opacité sur le texte de la fiche ni de transition de couleur sur l'étiquette Fondu/Volet : l'audit mesure le contraste pendant l'animation",
+    "textes du plan en unités du SVG (18) pour rester à 13 px une fois le plan réduit ; légendes du plan masquées sous 760 px de haut"
    ]
   },
   "programme": {

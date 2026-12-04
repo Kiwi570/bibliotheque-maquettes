@@ -4,12 +4,14 @@
  "page": "index",
  "titre": "Trois plateaux à l'antenne",
  "role": "outil-interactif",
- "description": "Le moment : scène collante de 4,3 écrans. Écran programme (PGM) avec cadre rouge, trois sources en vignettes (boutons CAM), levier du mélangeur, fiche du studio à l'antenne (plan coté SVG tracé au défilement, mesures, prix, devis prérempli). Fondu LOMA135 vers LOMA58, volet vers le studio photo ; fiches et bandeaux titres changent par classe, sans fondu de texte.",
+ "description": "Le moment : scène collante de 3,4 écrans. Écran programme (PGM) cadré de rouge ; la source suivante est en aperçu (PVW vert) et sa jauge se remplit au défilement ; au seuil, la régie coupe en temps réel (fondu vers LOMA58, volet avec liseré rouge vers le studio photo) et la T-bar suit avec son étiquette Fondu/Volet. Le programme avance doucement pendant le défilement ; l'ancien titre sort, le nouveau monte une fois l'image passée. Fiche du studio : en-tête caméra, plan coté en grand sur grille d'un mètre (coupe avec silhouette pour le studio photo), trois chiffres qui défilent jusqu'à leur valeur, devis prérempli.",
  "animations": [
-  "section-fixée",
+  "compteur",
+  "masque",
+  "parallaxe",
   "progression-fixée",
-  "trace-svg",
-  "masque"
+  "section-fixée",
+  "trace-svg"
  ],
  "interactions": [
   "schema-interactif",
@@ -20,14 +22,14 @@
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
+ "note_qualite": 5,
  "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:136-266",
-  "css": "assets/css/site.css:112-200,360,372-373,500,529-534",
-  "js": "assets/js/site.js:45-78,180-193,356 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/boucles.js:5,54-77 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "html": "index.html:136-304",
+  "css": "assets/css/socle.css:39-42 ; assets/css/site.css:114-141,146-263,423,435-436,563,665",
+  "js": "assets/js/site.js:46-133,235-248,411 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/boucles.js:5,54-77 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/leloma-maquette/regie-p1440.jpg",
@@ -37,13 +39,16 @@
  "pieges": [
   "sans JavaScript : fiches empilées (grid-area seulement en JS) et écran programme en aspect-ratio, sinon tout se superpose",
   "photo faible en grand dans le PGM : photo débruitée (médiane, redimensionnement) pour passer l'analyse",
-  "texte des plans SVG à 12 px au moins (computed font-size)"
+  "texte des plans SVG à 12 px au moins (computed font-size)",
+  "passages joués en temps au franchissement d'un seuil, jamais liés au défilement : une image à moitié fondue à l'arrêt paraît ratée",
+  "pas de fondu d'opacité sur le texte de la fiche ni de transition de couleur sur l'étiquette Fondu/Volet : l'audit mesure le contraste pendant l'animation",
+  "textes du plan en unités du SVG (18) pour rester à 13 px une fois le plan réduit ; légendes du plan masquées sous 760 px de haut"
  ],
  "mesures": {
-  "hauteur_p1440": 3870,
-  "hauteur_m390": 3376,
+  "hauteur_p1440": 3060,
+  "hauteur_m390": 2701,
   "epinglee": false,
-  "scrolltriggers": 1
+  "scrolltriggers": 2
  },
  "familles": [
   "scene-epinglee",

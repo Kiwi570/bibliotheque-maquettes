@@ -1,8 +1,8 @@
 {
  "depot": "leloma-maquette",
- "commit": "ed303cf",
- "date_commit": "2026-12-04T15:44:58+01:00",
- "genere": "2026-12-04T14:53:35.175Z",
+ "commit": "4fdd61e",
+ "date_commit": "2026-12-04T16:41:14+01:00",
+ "genere": "2026-12-04T15:44:17.715Z",
  "pages": {
   "404": {
    "fichier": "404.html",
@@ -378,7 +378,7 @@
    "code": {
     "html": "index.html:63-71",
     "css": "assets/css/socle.css:224-227 ; assets/css/site.css:54-61",
-    "js": "assets/js/site.js:370-374,377 ; assets/js/socle/ouverture.js:22-30,160-237"
+    "js": "assets/js/site.js:425-429,432 ; assets/js/socle/ouverture.js:22-30,160-237"
    },
    "titre": "",
    "hauteur": 0,
@@ -559,8 +559,8 @@
    "dans_main": true,
    "code": {
     "html": "index.html:110-135",
-    "css": "assets/css/socle.css:240-245,250,259,264,277-283,291-294 ; assets/css/site.css:69-108,406,436,591",
-    "js": "assets/js/site.js:16-28,209-215,384 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/socle.css:240-245,250,259,264,277-283,291-294 ; assets/css/site.css:69-108,469,499,648",
+    "js": "assets/js/site.js:16-28,264-270,439 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Le terrain de jeuaudiovisuelde Massy",
    "hauteur": 900,
@@ -644,35 +644,40 @@
    "sig": "section#regie.regie",
    "dans_main": true,
    "code": {
-    "html": "index.html:136-266",
-    "css": "assets/css/site.css:112-200,360,372-373,500,529-534",
-    "js": "assets/js/site.js:45-78,180-193,356 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/boucles.js:5,54-77 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+    "html": "index.html:136-304",
+    "css": "assets/css/socle.css:39-42 ; assets/css/site.css:114-141,146-263,423,435-436,563,665",
+    "js": "assets/js/site.js:46-133,235-248,411 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/boucles.js:5,54-77 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
    },
    "titre": "Trois plateaux à l'antenne",
-   "hauteur": 3870,
-   "hauteur_m390": 3376,
+   "hauteur": 3060,
+   "hauteur_m390": 2701,
    "masque_m390": false,
    "position": "relative",
    "cache": false,
    "scrolltriggers": [
     {
      "pin": false,
-     "scrub": 0.6,
+     "scrub": null,
+     "debut": 405,
+     "fin": 3960,
+     "anime": false,
+     "toggle": false
+    },
+    {
+     "pin": false,
+     "scrub": null,
      "debut": 900,
-     "fin": 3870,
-     "anime": true,
+     "fin": 3060,
+     "anime": false,
      "toggle": false
     }
    ],
-   "tweens": 7,
+   "tweens": 3,
    "proprietes": [
-    "strokeDashoffset",
-    "y",
-    "opacity",
-    "clipPath"
+    "scale"
    ],
    "boucles_css": 1,
-   "animations_css": 10,
+   "animations_css": 11,
    "canvas": [],
    "decoupe": 0,
    "sticky": 1,
@@ -695,6 +700,7 @@
     "regie-barre",
     "regie-surtitre",
     "regie-rec",
+    "regie-consigne",
     "regie-tc",
     "regie-grille",
     "regie-pgm",
@@ -703,23 +709,22 @@
     "regie-image--0",
     "regie-image--1",
     "regie-image--2",
+    "regie-volet-bord",
     "regie-trame",
     "regie-chyron",
     "regie-chyron-nom",
     "regie-chyron-ligne",
     "regie-fiches",
     "regie-fiche",
+    "regie-fiche-tete",
     "regie-cam",
     "tally",
-    "regie-accroche",
+    "regie-compte",
+    "regie-plan-cadre",
     "plan",
+    "plan--loma135",
     "regie-plan",
-    "plan-mur",
-    "plan-fin",
-    "plan-pointille",
-    "plan-vert",
-    "plan-cote",
-    "plan-legende"
+    "plan-grille-trait"
    ],
    "data": [
     "data-moment",
@@ -731,9 +736,12 @@
     "data-effet",
     "data-i",
     "data-trait",
+    "data-compte",
     "data-prix",
     "data-libelle",
-    "data-aller"
+    "data-aller",
+    "data-fondu",
+    "data-volet"
    ],
    "medias": {
     "capture": "medias/leloma-maquette/regie-p1440.jpg",
@@ -750,9 +758,9 @@
    "sig": "section#programme.conducteur",
    "dans_main": true,
    "code": {
-    "html": "index.html:267-358",
-    "css": "assets/css/site.css:204-228,540-541",
-    "js": "assets/js/site.js:81-103,357"
+    "html": "index.html:305-396",
+    "css": "assets/css/site.css:267-291,597-598",
+    "js": "assets/js/site.js:136-158,412"
    },
    "titre": "Création, production et apprentissage, sous le même toit",
    "hauteur": 1315,
@@ -764,8 +772,8 @@
     {
      "pin": false,
      "scrub": 0.4,
-     "debut": 4370,
-     "fin": 5450,
+     "debut": 3560,
+     "fin": 4640,
      "anime": false,
      "toggle": false
     }
@@ -823,9 +831,9 @@
    "sig": "section#espaces.espaces",
    "dans_main": true,
    "code": {
-    "html": "index.html:359-406",
-    "css": "assets/css/site.css:26,39,232-247,416",
-    "js": "assets/js/site.js:106-124"
+    "html": "index.html:397-444",
+    "css": "assets/css/site.css:26,39,295-310,479",
+    "js": "assets/js/site.js:161-179"
    },
    "titre": "Un bureau au milieu des plateaux",
    "hauteur": 998,
@@ -894,9 +902,9 @@
    "sig": "section#productions.productions",
    "dans_main": true,
    "code": {
-    "html": "index.html:407-448",
-    "css": "assets/css/socle.css:245 ; assets/css/site.css:250-273,544-548",
-    "js": "assets/js/site.js:127-153,359 ; assets/js/socle/effets.js:14,151-158,236-267"
+    "html": "index.html:445-486",
+    "css": "assets/css/socle.css:245 ; assets/css/site.css:313-336,601-605",
+    "js": "assets/js/site.js:182-208,414 ; assets/js/socle/effets.js:14,151-158,236-267"
    },
    "titre": "On tourne aussi pour vous",
    "hauteur": 1091,
@@ -908,8 +916,8 @@
     {
      "pin": false,
      "scrub": 0.3,
-     "debut": 6453,
-     "fin": 7544,
+     "debut": 5643,
+     "fin": 6734,
      "anime": false,
      "toggle": false
     }
@@ -972,8 +980,8 @@
    "sig": "section#education.education",
    "dans_main": true,
    "code": {
-    "html": "index.html:449-488",
-    "css": "assets/css/site.css:277-286",
+    "html": "index.html:487-526",
+    "css": "assets/css/site.css:340-349",
     "js": null
    },
    "titre": "Apprendre à lire les images",
@@ -1033,9 +1041,9 @@
    "sig": "section#acces.acces",
    "dans_main": true,
    "code": {
-    "html": "index.html:489-512",
-    "css": "assets/css/site.css:289-299",
-    "js": "assets/js/site.js:164-178,361"
+    "html": "index.html:527-550",
+    "css": "assets/css/site.css:352-362",
+    "js": "assets/js/site.js:219-233,416"
    },
    "titre": "9 rue René Cassin, Massy",
    "hauteur": 982,
@@ -1047,16 +1055,16 @@
     {
      "pin": false,
      "scrub": true,
-     "debut": 8689,
-     "fin": 10291,
+     "debut": 7879,
+     "fin": 9481,
      "anime": true,
      "toggle": false
     },
     {
      "pin": false,
      "scrub": 0.3,
-     "debut": 9193,
-     "fin": 9700,
+     "debut": 8383,
+     "fin": 8890,
      "anime": false,
      "toggle": false
     }
@@ -1115,9 +1123,9 @@
    "sig": "section#action.fin-clap",
    "dans_main": true,
    "code": {
-    "html": "index.html:513-536",
-    "css": "assets/css/site.css:34,302-314",
-    "js": "assets/js/site.js:196-205,362"
+    "html": "index.html:551-574",
+    "css": "assets/css/site.css:34,365-377",
+    "js": "assets/js/site.js:251-260,417"
    },
    "titre": "Silence plateau. Action !",
    "hauteur": 770,
@@ -1129,8 +1137,8 @@
     {
      "pin": false,
      "scrub": null,
-     "debut": 9990,
-     "fin": 10965,
+     "debut": 9180,
+     "fin": 10155,
      "anime": false,
      "toggle": false
     }
@@ -1192,8 +1200,8 @@
    "sig": "footer#pied.pied",
    "dans_main": false,
    "code": {
-    "html": "index.html:538-569",
-    "css": "assets/css/socle.css:321-326 ; assets/css/site.css:317-322,595-599",
+    "html": "index.html:576-607",
+    "css": "assets/css/socle.css:321-326 ; assets/css/site.css:380-385,652-656",
     "js": "assets/js/socle/mesures.js:42-78 ; assets/js/socle/transitions.js:16-23"
    },
    "titre": "",
@@ -2307,9 +2315,9 @@
    "sig": "section#debut.ouverture-studios",
    "dans_main": true,
    "code": {
-    "html": "studios.html:110-164",
-    "css": "assets/css/socle.css:240-245,250,259,264,277-283 ; assets/css/site.css:70-77,94,105-106,326,345-353,392-399,406,436,525,536-537",
-    "js": "assets/js/site.js:181-193,209-215,384 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
+    "html": "studios.html:110-166",
+    "css": "assets/css/socle.css:240-245,250,259,264,277-283 ; assets/css/site.css:70-77,94,105-106,389,408-416,455-462,469,499,588,593-594",
+    "js": "assets/js/site.js:236-248,264-270,439 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Trois plateaux, une adresse",
    "hauteur": 900,
@@ -2386,9 +2394,9 @@
    "sig": "section#comparer.comparatif",
    "dans_main": true,
    "code": {
-    "html": "studios.html:165-201",
-    "css": "assets/css/socle.css:39-42 ; assets/css/site.css:551-572",
-    "js": "assets/js/site.js:233"
+    "html": "studios.html:167-203",
+    "css": "assets/css/socle.css:39-42 ; assets/css/site.css:608-629",
+    "js": "assets/js/site.js:288"
    },
    "titre": "Les trois studios en un coup d'œil",
    "hauteur": 855,
@@ -2446,7 +2454,7 @@
    "sig": "section#loma135.fiche-studio",
    "dans_main": true,
    "code": {
-    "html": "studios.html:202-246",
+    "html": "studios.html:204-248",
     "css": null,
     "js": null
    },
@@ -2512,8 +2520,8 @@
    "sig": "section#loma58.fiche-studio",
    "dans_main": true,
    "code": {
-    "html": "studios.html:247-284",
-    "css": "assets/css/site.css:356,393",
+    "html": "studios.html:249-286",
+    "css": "assets/css/site.css:419,456",
     "js": null
    },
    "titre": "LOMA58",
@@ -2580,7 +2588,7 @@
    "sig": "section#studio-photo.fiche-studio",
    "dans_main": true,
    "code": {
-    "html": "studios.html:285-322",
+    "html": "studios.html:287-326",
     "css": null,
     "js": null
    },
@@ -2646,9 +2654,9 @@
    "sig": "section#tournages.pellicule-section",
    "dans_main": true,
    "code": {
-    "html": "studios.html:323-366",
-    "css": "assets/css/site.css:375-380",
-    "js": "assets/js/site.js:226-231,363 ; assets/js/socle/effets.js:14,236-267"
+    "html": "studios.html:327-370",
+    "css": "assets/css/site.css:438-443",
+    "js": "assets/js/site.js:281-286,418 ; assets/js/socle/effets.js:14,236-267"
    },
    "titre": "Ce qui s'y tourne",
    "hauteur": 846,
@@ -2714,8 +2722,8 @@
    "sig": "section#kit.kit",
    "dans_main": true,
    "code": {
-    "html": "studios.html:367-385",
-    "css": "assets/css/socle.css:291-294 ; assets/css/site.css:381-392",
+    "html": "studios.html:371-389",
+    "css": "assets/css/socle.css:291-294 ; assets/css/site.css:444-455",
     "js": null
    },
    "titre": "Kit d'éclairage",
@@ -2790,8 +2798,8 @@
    "sig": "section#inclus.inclus",
    "dans_main": true,
    "code": {
-    "html": "studios.html:386-392",
-    "css": "assets/css/site.css:337-342",
+    "html": "studios.html:390-396",
+    "css": "assets/css/site.css:400-405",
     "js": null
    },
    "titre": "Inclus dans tous les studios",
@@ -2843,8 +2851,8 @@
    "sig": "section#reserver.bande-fin",
    "dans_main": true,
    "code": {
-    "html": "studios.html:393-404",
-    "css": "assets/css/site.css:35-37,186,198,228,332-336,342,583-588",
+    "html": "studios.html:397-408",
+    "css": "assets/css/site.css:35-37,245,260,291,395-399,405,640-645",
     "js": null
    },
    "titre": "Une date en tête ?",
