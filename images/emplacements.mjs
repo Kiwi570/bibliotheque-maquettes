@@ -76,6 +76,14 @@ for (const m of fs.readdirSync(path.join(RACINE, 'modules'))) {
   }
 }
 
+/* Garde-fou (4 décembre 2026). Le 20 novembre, la commande a tourné sans les dépôts des maquettes à côté de la bibliothèque : aucune
+   image mesurée, et le fichier réécrit avec les seuls modules. Les rôles ouverture et 404 avaient disparu, le rôle portrait ne
+   donnait plus que 480 px et la galerie demandait 1 600 px à des images Grok de 784 px, classées « faibles » pour cela. */
+if (mesurees < 200 && !process.argv.includes('--forcer')) {
+  console.error(`${mesurees} image(s) mesurée(s) dans ${lues} sections : trop peu pour recalculer les formats. Les dépôts des maquettes doivent être clonés à côté de la bibliothèque (${DL}/<dépôt>). emplacements.json est laissé tel quel (--forcer pour l'écrire quand même).`);
+  process.exit(1);
+}
+
 // 3. Le plus fréquent par rôle.
 const tri = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
 const ZONE_TEXTE = new Set(['ouverture', 'section-fond', '404']);
@@ -95,6 +103,7 @@ for (const role of ['ouverture', 'section-fond', 'carte-service', 'galerie', 'po
     grok: a >= b ? '1168×784' : '784×1168',
   };
 }
-sortie.logo = { _source: 'jamais recadré ni réduit en dessous de sa taille ; largeurs utiles pour un logo en image', ratio: null, largeurs: [240, 480], recadrer: false };
+sortie.logo = { _source: 'le logo de la marque : jamais recadré ni réduit en dessous de sa taille ; largeurs utiles pour un logo en image ; le seul posé sur les images de partage', ratio: null, largeurs: [240, 480], recadrer: false };
+sortie['logo-client'] = { _source: 'logo d un client, d un partenaire ou d un label montré dans la page (portfolio, références) : jamais recadré, jamais sur une image de partage', ratio: null, largeurs: [160, 320], recadrer: false };
 ecrireJson(path.join(DONNEES, 'emplacements.json'), sortie);
 for (const [k, v] of Object.entries(sortie)) if (k !== '_source') console.log(`${k.padEnd(14)} ${String(v.ratio).padEnd(6)} ${v.largeurs.join(', ').padEnd(22)} ${v._source}`);

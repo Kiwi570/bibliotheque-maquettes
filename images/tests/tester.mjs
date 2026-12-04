@@ -103,11 +103,13 @@ async function testerProduire(recu) {
     const dos = path.join(projet, 'assets', 'images', path.dirname(e.nom)), b = path.basename(e.nom);
     // Largeurs que le socle trouvera (fichiers <nom>-<w>.webp) = largeurs annoncées dans images.json.
     const surDisque = suffixe => fs.readdirSync(dos).map(x => x.match(new RegExp(`^${b}${suffixe}-(\\d+)\\.webp$`))).filter(Boolean).map(m => +m[1]).sort((x, y) => x - y);
-    if (e.role === 'logo') { verif(f.fichiers.every(x => fs.existsSync(path.join(dos, x))), `${e.nom} : logo copié sans recadrage (${f.fichiers.join(', ')})`); continue; }
+    if (/^logo/.test(e.role)) { verif(f.fichiers.every(x => fs.existsSync(path.join(dos, x))), `${e.nom} : logo copié sans recadrage (${f.fichiers.join(', ')})`); continue; }
     const ws = surDisque(''), wm = surDisque('-mobile');
     verif(JSON.stringify(ws) === JSON.stringify(f.largeurs), `${e.nom} : srcset ${ws.join('/')} = largeurs ${f.largeurs.join('/')}`);
     const attendues = e.largeurs || EMPL[e.role].largeurs;
-    verif(f.largeurs.every(w => attendues.includes(w)) && (f.largeurs.length === attendues.length || f.faible), `${e.nom} : toutes les variantes (${attendues.join('/')})${f.faible ? `, faible : ${f.raisons_faible.join(' ; ')}` : ''}`);
+    // Une largeur manquante est soit une image faible (moins de 1 100 px gardés), soit un avertissement « sans … px » (source assez large, mais pas pour les très grands écrans).
+    const signalee = f.faible || (f.avertissements || []).some(x => /^sans \d/.test(x));
+    verif(f.largeurs.every(w => attendues.includes(w)) && (f.largeurs.length === attendues.length || signalee), `${e.nom} : toutes les variantes (${attendues.join('/')})${f.faible ? `, faible : ${f.raisons_faible.join(' ; ')}` : signalee ? ', largeurs manquantes signalées' : ''}`);
     if (e.mobile || EMPL[e.role].mobile && e.mobile !== false) verif(wm.length > 0 && JSON.stringify(wm) === JSON.stringify(f.mobile?.largeurs || []), `${e.nom} : version téléphone ${wm.join('/')}`);
     let ok = true, pire = 0;
     for (const w of f.largeurs) {

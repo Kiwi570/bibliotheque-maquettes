@@ -57,9 +57,9 @@ const fichierDe = nom => {
 };
 // Image de la page. imagePartage n'est suivie que si elle vient de donnees/images.json : sinon c'est un visuel provisoire
 // (les pages du socle pointent vers ses images d'exemple), remplacé par une image du client quand il y en a une.
-const dejaPrises = new Set(Object.values(images).filter(e => e.role !== 'logo' && pages.some(p => p.imagePartage && p.imagePartage.replace(/-\d+\.webp$/, '').replace(/\.\w+$/, '') === e.nom)).map(e => e.nom));
+const dejaPrises = new Set(Object.values(images).filter(e => !/^logo/.test(e.role || '') && pages.some(p => p.imagePartage && p.imagePartage.replace(/-\d+\.webp$/, '').replace(/\.\w+$/, '') === e.nom)).map(e => e.nom));
 function imagePour(p) {
-  const liste = Object.values(images).filter(e => e.role !== 'logo');
+  const liste = Object.values(images).filter(e => !/^logo/.test(e.role || ''));   // ni le logo de la marque, ni ceux des clients (rôle logo-client)
   if (p.imagePartage) {
     const nom = p.imagePartage.replace(/-\d+\.webp$/, '').replace(/\.\w+$/, '');
     if (images[nom]) { dejaPrises.add(nom); return { fichier: fichierDe(nom), e: images[nom] }; }

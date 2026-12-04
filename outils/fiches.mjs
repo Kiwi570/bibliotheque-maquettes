@@ -10,7 +10,15 @@
 //                 "points_forts": [...], "reserves": [...], "animations": [...], "interactions": [...],
 //                 "change_depuis_audit": "texte ou null", "accueil": "<id du bloc d'ouverture>",
 //                 "plan": "recit-lineaire" (taxonomie : plan ; comment se lit la page d'accueil),
-//                 "grille": {"objet": "objet que le visiteur manipule, en quelques mots", "fil": "fil conducteur, en quelques mots"} },
+//                 "grille": {"objet": "objet que le visiteur manipule, en quelques mots", "fil": "fil conducteur, en quelques mots"},
+//                 "moment": {"nom": "La carte du temps", "section": "<id du bloc qui porte data-moment>", "famille": "trajet" (taxonomie : famille_moment),
+//                            "famille_2": "temps-qui-passe" (facultatif), "forme": "defilement" (taxonomie : forme_moment : qui fait avancer le moment),
+//                            "voit": "Le visiteur …", "comprend": "Il comprend …", "ensuite": "Il peut ensuite …" (la phrase à trois temps des directions),
+//                            "mecanique": "comment c'est fait, en une ligne", "pour": ["activités où l'idée se transpose"]},
+//                 "titres": "unis" (facultatif, taxonomie : titres ; sans lui, la mesure d'outils/identite.mjs sur l'accueil),
+//                 "wouhaou": 2 (la note de l'utilisateur, de 1 à 3, jamais celle de Claude ; à défaut, celle du journal du projet) },
+//   La fiche maquette garde le résumé du moment (nom, section, famille, forme) et la note ; outils/moments.mjs reporte le moment entier
+//   dans le catalogue moments.json (lancé par ajouter.mjs).
 //   (la forme du voile, l'intro vers l'objet et les marques data-grille sont relevées par outils/grille.mjs ;
 //    le journal du projet, _audit/journal.json, est copié dans journaux/ par le même outil)
 //   "sections": { "<id inventaire>": { "titre", "role", "description", "animations", "interactions", "telephone",
@@ -49,6 +57,8 @@ for (const depot of process.argv.slice(2)) {
   const nm = notes.maquette;
   const grilleAuto = lireJson(path.join(RACINE, 'inventaire', `${depot}-grille.json`), null);
   const journal = lireJson(path.join(RACINE, 'journaux', `${depot}.json`), null);
+  const wouhaouJournal = [...(journal?.versions || [])].reverse().map((v) => v.wouhaou).find((x) => [1, 2, 3].includes(x)) ?? null;
+  const wouhaou = [1, 2, 3].includes(nm.wouhaou) ? nm.wouhaou : wouhaouJournal;
   const couleur = v => !v ? null : v.startsWith('--') ? (idt.variables_couleur?.[v] ?? null) : v;
 
   // Dépendances réellement chargées (toutes pages confondues).
@@ -105,6 +115,8 @@ for (const depot of process.argv.slice(2)) {
     palette: Object.fromEntries(Object.entries(nm.palette).map(([k, v]) => [k, couleur(v)])),
     metier: null, luminosite: null, ton: [], univers: [], besoins: [], // remplis juste après (deduire.mjs)
     polices: nm.polices,
+    // Traitement des titres de l'accueil (taxonomie : titres) : noté à la main, sinon mesuré par outils/identite.mjs.
+    ...(nm.titres || idt.titres?.traitement ? { titres: nm.titres || idt.titres.traitement } : {}),
     pages: resumerPages(Object.keys(inv.pages).sort((a, b) => (a === 'index' ? -1 : b === 'index' ? 1 : a === '404' ? 1 : b === '404' ? -1 : a.localeCompare(b)))),
     commit: inv.commit, date_commit: inv.date_commit.slice(0, 10),
     ...(nm.change_depuis_audit ? { change_depuis_audit: nm.change_depuis_audit } : {}),
@@ -120,6 +132,10 @@ for (const depot of process.argv.slice(2)) {
       intro_vers_objet: grilleAuto ? grilleAuto.intro_vers_objet : null,
       marques: grilleAuto ? Object.entries(grilleAuto.marques).filter(([, l]) => l.length).map(([k]) => k) : [],
     } } : {}),
+    // Le moment de l'accueil (skill v11.2) en résumé, et la note wouhaou de l'utilisateur (notes manuelles, sinon journal du projet).
+    ...(nm.moment?.famille ? { moment: { nom: nm.moment.nom || null, section: String(nm.moment.section || '').includes('/') ? nm.moment.section : `${depot}/${nm.moment.section}`,
+      famille: nm.moment.famille, ...(nm.moment.famille_2 ? { famille_2: nm.moment.famille_2 } : {}), forme: nm.moment.forme || null } } : {}),
+    ...(nm.moment?.famille || wouhaou != null ? { wouhaou } : {}),
     ...(journal ? { journal: { fichier: `journaux/${depot}.json`, versions: resumeJournal(journal).map(({ etapes, ...v }) => v) } } : {}),
     sections: ids,
     captures: { 'accueil-ordinateur': accueil?.medias.capture, 'accueil-telephone': accueil?.medias.capture_m390 },

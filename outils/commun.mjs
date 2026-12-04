@@ -33,6 +33,31 @@ export function lireFavoris() {
   const o = JSON.parse(fs.readFileSync(f, 'utf8'));
   return Array.isArray(o.favoris) ? o.favoris : [];
 }
+/* Catalogue des moments (moments.json à la racine) : pour chaque maquette qui en a un, le moment de son accueil (famille, forme,
+   phrase à trois temps, mécanique, note wouhaou de l'utilisateur). Une maquette peut en avoir plusieurs : « principal » désigne
+   le sien. Familles et formes : taxonomie.json (famille_moment, forme_moment, libelles). */
+export function lireMoments() {
+  const f = path.join(RACINE, 'moments.json');
+  if (!fs.existsSync(f)) return [];
+  const o = JSON.parse(fs.readFileSync(f, 'utf8'));
+  return Array.isArray(o.moments) ? o.moments : [];
+}
+export const libFamille = (x) => (x ? TAXO.libelles?.famille_moment?.[x] || x : 'non notée');
+export const libForme = (x) => (x ? TAXO.libelles?.forme_moment?.[x] || x : 'non notée');
+export const libTitres = (x) => (x ? TAXO.libelles?.titres?.[x] || x : 'non mesuré');
+/* Famille du fond dominant d'une maquette, d'après sa couleur (palette.fond de la fiche) : sombre, crème ou beige, blanc ou gris
+   clair, clair teinté (bleuté, vert), ou fond de couleur. Les maquettes de novembre 2026 étaient à 76 % en crème ou beige. */
+export const FONDS = { sombre: 'fond sombre', 'creme-beige': 'fond crème ou beige', 'blanc-gris': 'fond blanc ou gris clair', 'clair-teinte': 'fond clair teinté (bleuté, vert)', couleur: 'fond de couleur' };
+export function classeFond(hex) {
+  const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || ''); if (!m) return null;
+  const [r, g, b] = m.slice(1).map((x) => parseInt(x, 16) / 255), max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
+  const sat = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  let t = d === 0 ? 0 : max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4; t = (t * 60 + 360) % 360;
+  if (l < 0.35) return 'sombre';
+  if (l < 0.75) return sat > 0.25 ? 'couleur' : 'blanc-gris';
+  if (sat < 0.08) return 'blanc-gris';
+  return t >= 15 && t <= 70 ? 'creme-beige' : 'clair-teinte';
+}
 export const lireJson = (f, defaut) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { if (defaut !== undefined) return defaut; throw new Error('JSON illisible : ' + f); } };
 export const ecrireJson = (f, o, compact = false) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, compact ? 0 : 1) + '\n'); };
 
@@ -135,7 +160,8 @@ export function resumeJournal(j) {
 export const slug = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
 /* Dernières maquettes (par date du dernier commit) : plan, familles de l'accueil (sections non calmes, points fixes à part),
-   modules repris ou tirés, voile, objet et fil. Utilisé par chercher.mjs --dernieres et intention.mjs (déjà vu). */
+   modules repris ou tirés, voile, objet, fil, et le moment de l'accueil (famille et forme). Utilisé par chercher.mjs --dernieres,
+   chercher.mjs --moments, diversite.mjs et intention.mjs (déjà vu). */
 export function dernieresMaquettes(n, sauf = []) {
   const fixes = new Set(TAXO.famille_points_fixes || []);
   const liste = (d) => (fs.existsSync(d) ? fs.readdirSync(d) : []);
@@ -145,6 +171,7 @@ export function dernieresMaquettes(n, sauf = []) {
     for (const o of String(mj?.origine || '').split(',').map((x) => x.trim().split('/')[0]).filter(Boolean)) (parOrigine[o] ||= []).push(nom);
   }
   const maquettes = liste(path.join(RACINE, 'maquettes')).filter((x) => x.endsWith('.json')).map((x) => lireJson(path.join(RACINE, 'maquettes', x)));
+  const catalogue = lireMoments();
   /* Ordre réel : l'heure du dernier commit (inventaire), pas seulement le jour de la fiche (audit externe : deux maquettes du
      même jour étaient départagées au hasard). */
   const heure = (m) => lireJson(path.join(RACINE, 'inventaire', `${m.depot}.json`), {})?.date_commit || m.date_commit || '';
@@ -160,7 +187,9 @@ export function dernieresMaquettes(n, sauf = []) {
     const familles = TAXO.famille.filter((x) => fam.has(x));
     return { depot: m.depot, date: m.date_commit, client: m.client, activite: m.activite, plan: m.plan || null,
       familles_accueil: familles.filter((x) => !fixes.has(x)), points_fixes: familles.filter((x) => fixes.has(x)),
-      modules: [...mods].sort(), voile: m.grille?.voile ?? null, objet: m.grille?.objet ?? null, fil: m.grille?.fil ?? null, url: m.url };
+      modules: [...mods].sort(), voile: m.grille?.voile ?? null, objet: m.grille?.objet ?? null, fil: m.grille?.fil ?? null, url: m.url,
+      luminosite: m.luminosite || null, fond: m.palette?.fond || null, fond_famille: classeFond(m.palette?.fond), titres: m.titres || null, police_titres: m.polices?.titres || null, wouhaou: m.wouhaou ?? null,
+      moment: ((x) => (x ? { nom: x.nom || null, famille: x.famille || null, famille_2: x.famille_2 || null, forme: x.forme || null } : null))(m.moment || catalogue.find((e) => e.depot === m.depot && e.principal)) };
   });
 }
 

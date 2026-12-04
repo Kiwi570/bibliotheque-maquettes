@@ -1,4 +1,5 @@
-// Contrôle de la bibliothèque : valeurs de taxonomie, poids des fiches et des médias, chemins existants, sections et modules reliés.
+// Contrôle de la bibliothèque : valeurs de taxonomie, poids des fiches et des médias, chemins existants, sections et modules reliés,
+// catalogue des moments (moments.json) accordé aux fiches.
 // node outils/valider.mjs   (code de sortie 1 s'il y a une erreur)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,7 +17,9 @@ const fiche = f => { const s = fs.statSync(f).size; if (s > 10 * 1024) err.push(
 
 const modules = new Set(liste(path.join(RACINE, 'modules')).filter(m => fs.existsSync(path.join(RACINE, 'modules', m, 'module.json'))));
 const depots = new Set(liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)));
-let nSec = 0, nAPart = 0;
+let nSec = 0, nAPart = 0; const avecMoment = new Map();
+// Le moment est attendu pour une maquette faite avec la skill v11.2 ou une suivante (version écrite au journal du projet).
+const skillAvecMoment = (m) => { const v = m.journal ? lireJson(path.join(RACINE, m.journal.fichier), {})?.versions?.at(-1)?.skill : null; const n = /(\d+)\.(\d+)/.exec(v || ''); return !!n && (+n[1] > 11 || (+n[1] === 11 && +n[2] >= 2)); };
 for (const f of liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.json'))) {
   const m = fiche(path.join(RACINE, 'maquettes', f)); const ou = 'maquettes/' + f;
   verifie(ou, 'activite', m.activite, 'activite', 1); verifie(ou, 'concept', m.concept, 'concept', 1); verifie(ou, 'ambiance', m.ambiance, 'ambiance', 1);
@@ -37,6 +40,17 @@ for (const f of liste(path.join(RACINE, 'maquettes')).filter(f => f.endsWith('.j
     if (m.grille.voile && !m.grille.objet) avert.push(`${ou} : grille.objet non noté (notes-manuelles, maquette.grille.objet)`);
   }
   if (m.journal && !fs.existsSync(path.join(RACINE, m.journal.fichier))) err.push(`${ou} : journal ${m.journal.fichier} manquant`);
+  // Moment de l'accueil (résumé) et note wouhaou de l'utilisateur. Depuis la skill v11.2, chaque accueil a un moment.
+  if (m.moment != null) {
+    if (!TAXO.famille_moment.includes(m.moment.famille)) err.push(`${ou} : moment.famille « ${m.moment.famille} » hors taxonomie (${TAXO.famille_moment.join(', ')})`);
+    if (m.moment.famille_2 != null && !TAXO.famille_moment.includes(m.moment.famille_2)) err.push(`${ou} : moment.famille_2 « ${m.moment.famille_2} » hors taxonomie`);
+    if (!TAXO.forme_moment.includes(m.moment.forme)) err.push(`${ou} : moment.forme « ${m.moment.forme} » hors taxonomie (${TAXO.forme_moment.join(', ')} : qui fait avancer le moment)`);
+    if (!m.sections.includes(m.moment.section)) err.push(`${ou} : moment.section « ${m.moment.section} » n'est pas une section de la maquette`);
+    if (!m.moment.nom) avert.push(`${ou} : moment sans nom`);
+    avecMoment.set(m.depot, m);
+  } else if (skillAvecMoment(m)) avert.push(`${ou} : moment de l'accueil non noté (notes-manuelles, maquette.moment ; format en tête de outils/moments.mjs)`);
+  if (m.titres != null && !TAXO.titres.includes(m.titres)) err.push(`${ou} : titres « ${m.titres} » hors taxonomie (${TAXO.titres.join(', ')})`);
+  if (m.wouhaou != null && ![1, 2, 3].includes(m.wouhaou)) err.push(`${ou} : wouhaou « ${m.wouhaou} » (1, 2 ou 3 : la note de l'utilisateur, ou null)`);
   for (const id of m.sections) {
     const fs_ = path.join(RACINE, 'sections', id + '.json');
     if (!fs.existsSync(fs_)) { err.push(`${ou} : section manquante ${id}`); continue; }
@@ -74,6 +88,48 @@ if (fs.existsSync(path.join(RACINE, 'favoris.json'))) {
     }
   }
 }
+// Catalogue des moments (moments.json) : lu par chercher.mjs --moments, vitrine.mjs --favoris et diversite.mjs.
+if (fs.existsSync(path.join(RACINE, 'moments.json'))) {
+  const mo = lireJson(path.join(RACINE, 'moments.json'), null);
+  if (!mo || !Array.isArray(mo.moments)) err.push('moments.json : illisible ou sans liste « moments »');
+  else {
+    const principaux = new Map(), vus = new Set();
+    for (const [i, e] of mo.moments.entries()) {
+      const ou = `moments.json[${i}] (${e?.section || '?'})`;
+      if (!e || typeof e.depot !== 'string' || typeof e.section !== 'string') { err.push(`${ou} : depot ou section manquant`); continue; }
+      if (vus.has(e.section)) err.push(`${ou} : section en double`); vus.add(e.section);
+      if (!depots.has(e.depot)) avert.push(`${ou} : ${e.depot} pas dans la bibliothèque`);
+      else if (!e.section.startsWith(e.depot + '/') || !fs.existsSync(path.join(RACINE, 'sections', e.section + '.json'))) err.push(`${ou} : section introuvable`);
+      if (!TAXO.famille_moment.includes(e.famille)) err.push(`${ou} : famille « ${e.famille} » hors taxonomie (${TAXO.famille_moment.join(', ')})`);
+      if (e.famille_2 != null && !TAXO.famille_moment.includes(e.famille_2)) err.push(`${ou} : famille_2 « ${e.famille_2} » hors taxonomie`);
+      if (!TAXO.forme_moment.includes(e.forme)) err.push(`${ou} : forme « ${e.forme} » hors taxonomie (${TAXO.forme_moment.join(', ')})`);
+      verifie(ou, 'pour', e.pour ?? null, 'activite');
+      if (!e.nom) err.push(`${ou} : nom manquant`);
+      // La phrase à trois temps des directions : « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… ».
+      for (const [k, debut] of [['voit', 'Le visiteur '], ['comprend', 'Il comprend '], ['ensuite', 'Il peut ensuite ']]) {
+        if (typeof e[k] !== 'string' || e[k].trim().length < 15) err.push(`${ou} : ${k} manquant (phrase à trois temps)`);
+        else if (!e[k].startsWith(debut)) avert.push(`${ou} : ${k} devrait commencer par « ${debut.trim()} »`);
+      }
+      if (typeof e.mecanique !== 'string' || !e.mecanique.trim()) avert.push(`${ou} : mécanique non décrite`);
+      if (e.wouhaou != null && ![1, 2, 3].includes(e.wouhaou)) err.push(`${ou} : wouhaou « ${e.wouhaou} » (1, 2 ou 3, ou null)`);
+      if (e.wouhaou_provisoire != null && (![1, 2, 3].includes(e.wouhaou_provisoire.note) || typeof e.wouhaou_provisoire.par !== 'string')) err.push(`${ou} : wouhaou_provisoire attend { "note": 1 à 3, "par": "qui l'a donnée" }`);
+      if (e.wouhaou != null && e.wouhaou_provisoire != null) err.push(`${ou} : une note de l'utilisateur et une note provisoire en même temps (retirer wouhaou_provisoire)`);
+      if (e.images !== undefined) { if (!Array.isArray(e.images)) err.push(`${ou} : images doit être une liste`); else for (const im of e.images) poids(im, 300 * 1024, ou); }
+      if (e.principal) { if (principaux.has(e.depot)) err.push(`${ou} : deux moments principaux pour ${e.depot}`); principaux.set(e.depot, e); }
+    }
+    for (const d of new Set(mo.moments.map((e) => e?.depot).filter(Boolean))) if (!principaux.has(d)) err.push(`moments.json : ${d} n'a pas de moment principal`);
+    // La fiche maquette et le catalogue disent la même chose (node outils/moments.mjs --synchroniser, ou --vers-notes).
+    for (const [d, e] of principaux) {
+      const m = avecMoment.get(d);
+      // Avertissement et non erreur : une fiche réécrite par les outils d'une skill d'avant la v11.2.3 perd son champ moment.
+      if (!m) { if (depots.has(d)) avert.push(`moments.json : ${d} a un moment principal au catalogue mais pas dans sa fiche (node outils/moments.mjs --vers-notes le remet)`); continue; }
+      for (const k of ['section', 'famille', 'forme']) if (m.moment[k] !== e[k]) err.push(`moments.json : ${d}, ${k} « ${e[k]} » au catalogue et « ${m.moment[k]} » dans la fiche`);
+      if ((m.moment.famille_2 ?? null) !== (e.famille_2 ?? null)) err.push(`moments.json : ${d}, famille_2 différente entre le catalogue et la fiche`);
+      if ((m.wouhaou ?? null) !== (e.wouhaou ?? null)) err.push(`moments.json : ${d}, wouhaou ${e.wouhaou ?? 'vide'} au catalogue et ${m.wouhaou ?? 'vide'} dans la fiche (node outils/moments.mjs ${d} --wouhaou <note>)`);
+    }
+    for (const [d] of avecMoment) if (!principaux.has(d)) err.push(`maquettes/${d}.json : moment absent du catalogue moments.json (node outils/moments.mjs --synchroniser ${d})`);
+  }
+} else if (avecMoment.size) err.push('moments.json manquant alors que des fiches ont un moment');
 for (const m of modules) {
   const mj = fiche(path.join(RACINE, 'modules', m, 'module.json')); const ou = 'modules/' + m;
   if (mj.nom !== m) err.push(`${ou} : nom ≠ dossier`);

@@ -132,6 +132,7 @@ function zonesCalmes(lum, w, h, sujet) {
 }
 
 // Qualité, mesurée à la taille d'affichage en grand (1280 px) pour la netteté, en taille réelle pour bruit et blocs.
+const COTE_MIN = 1100;
 async function qualite(fichier, meta, logo = false) {
   const affichage = await sharp(fichier, { failOn: 'none' }).rotate().flatten({ background: '#fff' }).resize({ width: 1280, height: 1280, fit: 'inside', withoutEnlargement: true }).greyscale().raw().toBuffer({ resolveWithObject: true });
   const { data: g, info } = affichage, w = info.width, h = info.height;
@@ -164,7 +165,11 @@ async function qualite(fichier, meta, logo = false) {
   }
   const blocs = meta.format === 'jpeg' && ndedans && dedans > 0 ? (bord / nbord) / (dedans / ndedans) : 1;
   const raisons = [];
-  if (meta.width < 1280 && !logo) raisons.push(`${meta.width} px de large`);
+  /* Trop petite : le plus grand côté sous 1 100 px (4 décembre 2026). L'ancien seuil, 1 280 px de large, classait « faibles » toutes
+     les images de Grok, qui livre 1 168 × 784 (784 × 1 168 en portrait) : 19 des 24 échecs « photo faible affichée en grand » de six
+     projets portaient sur des images notées 4 ou 5, et la parade était un agrandissement de pure forme à 1 320 px. Une image trop
+     étroite pour sa place reste repérée par produire.mjs, qui connaît le recadrage et les largeurs demandées. */
+  if (Math.max(meta.width, meta.height) < COTE_MIN && !logo) raisons.push(`${meta.width} px de large`);
   if (nettete < 6 && !logo) raisons.push('floue');
   if (blocs > 1.45) raisons.push('compression visible');
   if (bruit > 6) raisons.push('bruit');

@@ -2,7 +2,9 @@
 // node images/verifier-grok.mjs recu/grok/ plan-images.json [--consignes grok-consignes.json]
 //
 // - Chaque fichier attendu (entrées du plan dont la source ou la source_mobile est dans le dossier Grok) est là, avec le bon nom
-//   (extension libre), un ratio compatible avec le format demandé à Grok (à 5 % près) et une largeur suffisante.
+//   (extension libre), une largeur suffisante et un ratio qui convient : celui du format demandé à Grok (à 5 % près), ou un ratio
+//   qui couvre le format final de l'emplacement (au moins les trois quarts de l'image gardés après recadrage). Six images de
+//   1 792 × 1 008, exactement au 16:9 du plan, étaient déclarées « à régénérer » parce qu'elles n'étaient pas au 1 168 × 784 de Grok.
 // - Détecte le texte, les lettres et les filigranes (lecture de texte de Vision, coins compris), les bordures ou cadres,
 //   et les visages nets (une silhouette lointaine ou floue passe).
 // - Quand la consigne annonce des mains : compte les mains et les bouts de doigts reconnus (pose de la main de Vision).
@@ -32,7 +34,9 @@ const attendus = plan.flatMap(e => [[e.source, false], [e.source_mobile, true]].
   const grok = c?.grok || (mobile ? '784×1168' : EMPL[e.role]?.grok || '1168×784');
   const [gw, gh] = grok.split('×').map(Number);
   const besoin = Math.max(...(mobile ? [1080] : e.largeurs || EMPL[e.role]?.largeurs || [1280]));
-  return { entree: e, mobile, base: sansExt(src), consigne: c?.consigne || null, fichierDemande: c?.fichier || path.basename(src), grok, ratio: gw / gh,
+  const finalTexte = mobile ? (typeof e.mobile === 'string' ? e.mobile : EMPL[e.role]?.mobile || '9:16') : (e.ratio || EMPL[e.role]?.ratio || null);
+  const mf = String(finalTexte || '').match(/(\d+(?:\.\d+)?)\s*[:/x×]\s*(\d+(?:\.\d+)?)/);
+  return { entree: e, mobile, base: sansExt(src), consigne: c?.consigne || null, fichierDemande: c?.fichier || path.basename(src), grok, ratio: gw / gh, ratioFinal: mf ? mf[1] / mf[2] : null, finalTexte,
     largeurMin: Math.min(Math.max(gw, gh), Math.ceil(besoin / 1.5)) * 0.95, mainsAnnoncees: /\bhands?\b|\bmains?\b|\bfingers?\b/i.test(`${c?.consigne || ''} ${e.alt || ''}`) };
 }));
 const presents = fs.existsSync(DOSSIER) ? fs.readdirSync(DOSSIER).filter(f => EXT_IMAGES.test(f) && !/^planche(-\d+)?\.jpg$/.test(f)) : [];
@@ -69,8 +73,11 @@ for (const a of attendus) {
   const m = await sharp(chemin).metadata();
   const W = m.width, H = m.height;
   Object.assign(r, { largeur: W, hauteur: H });
-  if (Math.abs((W / H) / a.ratio - 1) > 0.05) r.problemes.push(`ratio ${arrondi(W / H, 2)} au lieu de ${a.grok}`);
-  if (Math.max(W, H) < a.largeurMin && Math.abs((W / H) / a.ratio - 1) <= 0.05) r.problemes.push(`trop petite (${W}×${H})`);
+  // Ratio : celui demandé à Grok, ou un ratio qui couvre le format final (part de l'image gardée une fois recadrée au format du plan).
+  const R = W / H, garde = a.ratioFinal ? Math.min(R / a.ratioFinal, a.ratioFinal / R) : 0;
+  const ratioOk = Math.abs(R / a.ratio - 1) <= 0.05 || garde >= 0.75;
+  if (!ratioOk) r.problemes.push(`ratio ${arrondi(R, 2)} au lieu de ${a.grok}${a.finalTexte ? ` (ou du ${a.finalTexte} de l'emplacement)` : ''}`);
+  if (Math.max(W, H) < a.largeurMin && ratioOk) r.problemes.push(`trop petite (${W}×${H})`);
   const v = vis?.get(path.resolve(chemin));
   const textes = (v?.texte || []).filter(t => t.confiance >= 0.75 && (t.texte.match(/\p{L}/gu) || []).length >= 3 && /[aeiouyàâéèêîôû]/i.test(t.texte) && t.h >= 1.2);
   const coins = textes.filter(t => (t.x < 22 || t.x + t.l > 78) && (t.y < 15 || t.y + t.h > 85) && t.l < 35);
