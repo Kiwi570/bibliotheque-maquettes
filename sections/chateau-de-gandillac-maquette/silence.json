@@ -1,0 +1,51 @@
+{
+ "id": "chateau-de-gandillac-maquette/silence",
+ "maquette": "chateau-de-gandillac-maquette",
+ "page": "index",
+ "titre": "Le silence se fait (moment)",
+ "role": "outil-interactif",
+ "description": "Scène collante de 175svh : la photo de la prairie s'agite en WebGL selon la vitesse du défilement (bruit de déplacement, traînée verticale) et se pose à l'arrêt ; l'ensō du logo se referme en 3 s de calme et compte les secondes ; carte des faits réels de la retraite.",
+ "animations": [
+  "webgl-shader",
+  "reactif-vitesse",
+  "section-fixée"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:190-222",
+  "css": "assets/css/site.css:38,137-187",
+  "js": "assets/js/site.js:4,130 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/silence.js:1,4,110-174"
+ },
+ "medias": {
+  "capture": "medias/chateau-de-gandillac-maquette/silence-p1440.jpg",
+  "capture_m390": "medias/chateau-de-gandillac-maquette/silence-m390.jpg",
+  "video": "medias/chateau-de-gandillac-maquette/silence-p720.mp4"
+ },
+ "pieges": [
+  "calme compté seulement quand la scène occupe plus de 55 % de la hauteur d'écran (intersectionRect), sinon trop lent sur téléphone",
+  "pas de data-souris : le compteur change volontairement après l'arrêt de la souris",
+  "densité 0,55 et 5 lectures de texture pour rester sous 10 % d'images lentes au processeur ralenti",
+  "repli sans WebGL : même photo floutée en fondu selon l'agitation"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1575,
+  "hauteur_m390": 1201,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "vitesse",
+  "webgl"
+ ],
+ "impact": "spectaculaire"
+}

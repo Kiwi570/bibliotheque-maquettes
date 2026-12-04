@@ -1,0 +1,771 @@
+{
+ "maquette": {
+  "client": "château des XVe au XVIIIe siècle en Périgord (Saint-Martial-Viveyrol) : retraites silencieuses de méditation guidées par Johanna, location pour stages et séminaires, chambres d'hôtes et gîte de groupe de 15 personnes",
+  "activite": [
+   "hébergement",
+   "bien-être",
+   "tourisme"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "végétal"
+  ],
+  "palette": {
+   "fond": "--chaux",
+   "texte": "--nuit",
+   "accent": "--olive",
+   "secondaire": "--pierre"
+  },
+  "polices": {
+   "titres": "EB Garamond",
+   "texte": "Hanken Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "moment « Le silence se fait » : la grande photo de la prairie s'agite en WebGL avec la vitesse du défilement et se pose, nette, dès que le visiteur s'arrête ; l'ensō du logo se referme en trois secondes de calme et compte les secondes",
+   "intro tirée du logo : l'ensō se trace au pinceau (masque conique), le nom monte, le cercle glisse jusqu'au sceau de l'ouverture ; voile en vague olive avec l'ensō",
+   "photos du client en très grand (façade au couchant, façade de nuit, salons, parc au fil des saisons), six illustrations Grok seulement pour les scènes de groupe",
+   "une petite animation tirée du contenu dans chaque section : carrés des chambres à l'échelle de leur surface, arc de 270° du parc, frise des siècles, tour aux étages perdus en pointillés, salle de 45 m² qui grandit jusqu'à 89 m², cercle de respiration 4 s / 6 s, échéancier de la privatisation",
+   "chaque page intérieure a son ouverture : grand titre puis bandeau, écran scindé, chiffres géants, prix géant sur une photo en arche, coordonnées et carte dessinée"
+  ],
+  "reserves": [
+   "note wouhaou de l'utilisateur pas encore donnée (maquette validée sans avoir été vue en ligne)",
+   "Safari non testé",
+   "accueil un peu long sur ordinateur (10,5 écrans)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "webgl-shader",
+   "reactif-vitesse",
+   "trace-svg",
+   "parallaxe",
+   "compteur",
+   "révélation-texte",
+   "canvas-2d",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "réservation-simulee",
+   "schema-interactif"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "Moment (la matière vivante, réactive à la vitesse) : le visiteur fait défiler, la photo de la prairie s'agite ; dès qu'il s'arrête elle se pose, nette, et l'ensō du logo se referme : « Le silence s'est fait ». Il comprend ce qu'est une retraite silencieuse ici (Johanna formée à l'IMA, salle de 45 m² pour une douzaine de personnes, coussins et tapis fournis, 14 ha). Il peut ensuite écrire à Johanna ou voir l'agenda. Note wouhaou de l'utilisateur : pas encore donnée (pas encore vue).",
+   "fil": "aucun fil : l'ensō du logo, de l'intro au voile en vague"
+  },
+  "metier": "château de retraites et chambres d'hôtes"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile en vague",
+   "role": "transition-de-page",
+   "description": "Voile olive nuit au bord ondulé, ensō du logo et nom de la page d'arrivée au centre.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro de l'ensō",
+   "role": "transition-de-page",
+   "description": "Panneau olive nuit : l'ensō du logo se trace par un masque conique, le nom monte, puis le cercle glisse jusqu'au sceau de l'ouverture et le panneau s'ouvre en cercle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "chargement-orchestré"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "variable --p animée par GSAP : valeur de repli dans chaque var()"
+   ]
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête chaux opaque, ensō et nom du château dans la police du logo (Oswald), liens sur une rangée, bouton Réserver.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran olive nuit du socle.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Une maison pour se poser",
+   "role": "ouverture",
+   "description": "Photo plein cadre du château au couchant qui respire lentement (zoom en boucle), aigrettes de pissenlit en canvas, titre romain et italique, sceau ensō où finit l'intro.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "lignes du titre : clip-path débordant au lieu d'overflow hidden, retiré après l'arrivée (audit : texte coupé)",
+    "lieu sur une pastille sombre pour le contraste sur photo"
+   ]
+  },
+  "venir": {
+   "titre": "Quatre façons de venir",
+   "role": "offre",
+   "description": "Quatre cartes photo (retraite, stage, chambre d'hôtes, château entier) avec un chiffre qui compte (45 m², 2 formules, 115 €, 15 personnes) ; rangée qui défile au doigt sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "silence": {
+   "titre": "Le silence se fait (moment)",
+   "role": "outil-interactif",
+   "description": "Scène collante de 175svh : la photo de la prairie s'agite en WebGL selon la vitesse du défilement (bruit de déplacement, traînée verticale) et se pose à l'arrêt ; l'ensō du logo se referme en 3 s de calme et compte les secondes ; carte des faits réels de la retraite.",
+   "animations": [
+    "webgl-shader",
+    "reactif-vitesse",
+    "section-fixée"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "calme compté seulement quand la scène occupe plus de 55 % de la hauteur d'écran (intersectionRect), sinon trop lent sur téléphone",
+    "pas de data-souris : le compteur change volontairement après l'arrêt de la souris",
+    "densité 0,55 et 5 lectures de texture pour rester sous 10 % d'images lentes au processeur ralenti",
+    "repli sans WebGL : même photo floutée en fondu selon l'agitation"
+   ]
+  },
+  "maison": {
+   "titre": "La maison",
+   "role": "galerie",
+   "description": "Frise des siècles tirée au défilement (XVe, XVIIe, Révolution, aujourd'hui) et mosaïque de six photos des pièces en parallaxe avec légendes.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chambres": {
+   "titre": "Les chambres d'hôtes",
+   "role": "produits",
+   "description": "Rangée de cinq chambres ; un carré à l'échelle de la surface de chaque chambre se dessine (racine des m²).",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "parc": {
+   "titre": "Le parc",
+   "role": "chiffres",
+   "description": "Arc de 270° qui se trace autour des chiffres (14 ha, 8 ha de bois, 270°) et bande de photos qui glisse au défilement.",
+   "animations": [
+    "trace-svg",
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes": {
+   "titre": "Vos hôtes",
+   "role": "équipe",
+   "description": "Johanna et Vincent, portraits qui se croisent au défilement.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "acces": {
+   "titre": "Venir à Gandillac",
+   "role": "agenda",
+   "description": "Prochaine date avec compte à rebours et carte dessinée des trajets (gare TGV 40 min, aéroport 1 h) qui se tracent depuis le château.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Venez vous poser",
+   "role": "appel",
+   "description": "Façade de nuit aux fenêtres allumées, étoiles qui scintillent, trois actions.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo clair, coordonnées, sommaire, réseaux ; mentions légales en texte « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce chemin ne mène nulle part",
+   "role": "page-404",
+   "description": "Chemin fauché dans la prairie en plein cadre, un trait de chemin qui se trace puis se perd.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Écrire, appeler, venir",
+   "role": "contact",
+   "description": "Coordonnées en grand et carte dessinée en relief où le château émet des ondes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé à côté d'une photo des prés, objet prérempli par l'adresse.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-debut": {
+   "titre": "Cinq siècles de pierre",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau panoramique du château qui glisse et se resserre au défilement.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-histoire": {
+   "titre": "Deux tours, deux histoires",
+   "role": "manifeste",
+   "description": "Dessin du château en SVG : la tour du XVe et la tour amputée à la Révolution, dont les étages perdus apparaissent en pointillés puis s'effacent.",
+   "animations": [
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-pieces": {
+   "titre": "La maison, pièce par pièce",
+   "role": "galerie",
+   "description": "Liste des pièces à gauche, photo collante à droite qui change avec la pièce lue (ScrollTrigger par pièce) ; photos dans la liste sur téléphone.",
+   "animations": [
+    "section-fixée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-parc": {
+   "titre": "Le parc au fil des saisons",
+   "role": "galerie",
+   "description": "Quatre photos du parc (printemps, été, automne, un soir) en quinconce et en parallaxe.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-aile-est": {
+   "titre": "L'aile Est",
+   "role": "manifeste",
+   "description": "Photo de l'aile Est en fond, plan simplifié du rez-de-chaussée dont les murs se tracent (salle de 89 m², cuisine, tisanerie, entrée, sanitaires), plans de l'architecte en vignettes.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-chateau-fin": {
+   "titre": "Venir voir la maison",
+   "role": "appel",
+   "description": "Bande courte : photo révélée par un rideau et deux actions.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-debut": {
+   "titre": "Votre stage au vert",
+   "role": "ouverture",
+   "description": "Chiffres géants 45 m² aujourd'hui et 89 m² demain, rectangle de la salle qui grandit en boucle, bandeau photo.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-projets": {
+   "titre": "Ce qu'on y organise",
+   "role": "services",
+   "description": "Trois exemples du site (semaine de yoga, cercle de femmes, séminaire) en illustrations générées.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-formules": {
+   "titre": "Deux formules",
+   "role": "offre",
+   "description": "Deux cartes (louer les espaces, louer le château entier), marque qui glisse sous la formule survolée, choix qui préremplit la demande.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "comparateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-lieux": {
+   "titre": "Les lieux",
+   "role": "galerie",
+   "description": "Quatre lieux en photos qui se resserrent.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-acces": {
+   "titre": "Venir avec un groupe",
+   "role": "chiffres",
+   "description": "Bande olive nuit : 40 min de la gare TGV, 1 h de l'aéroport, transferts.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "organiser-un-stage-demande": {
+   "titre": "Demander vos dates",
+   "role": "contact",
+   "description": "Formulaire en quatre étapes avec barre de progression et repères, toutes les étapes visibles sans JavaScript.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "fieldset : min-width 0, sinon une longue option de select élargit la page à 320 px"
+   ]
+  },
+  "retraites-debut": {
+   "titre": "S'asseoir, se taire, revenir à soi",
+   "role": "ouverture",
+   "description": "Écran scindé : la salle de méditation (coussins bleus, gong) à gauche, titre et action à droite sur pierre.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-principe": {
+   "titre": "Une retraite à Gandillac",
+   "role": "méthode",
+   "description": "Trois principes numérotés et un cercle de respiration (4 s d'inspiration, 6 s d'expiration) avec bouton d'arrêt.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-ensemble": {
+   "titre": "Le silence, ensemble",
+   "role": "decor",
+   "description": "Illustration générée plein cadre d'un groupe qui médite de dos, en parallaxe.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-espace": {
+   "titre": "L'espace",
+   "role": "chiffres",
+   "description": "Faits de la salle (45 m², 12 personnes, coussins fournis, future salle de 89 m²) et trois photos.",
+   "animations": [
+    "révélation-image",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-johanna": {
+   "titre": "Johanna",
+   "role": "équipe",
+   "description": "Portrait, parcours, et un trait qui se tire d'Osaka à Gandillac.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-agenda": {
+   "titre": "Agenda",
+   "role": "agenda",
+   "description": "Carte des retraites de Johanna (dates à venir, être prévenu) et carte de l'événement extérieur avec compte à rebours.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-questions": {
+   "titre": "Questions pratiques",
+   "role": "faq",
+   "description": "Cinq questions aux réponses tirées du site.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "retraites-prevenu": {
+   "titre": "Être prévenu",
+   "role": "contact",
+   "description": "Formulaire simulé sur fond olive nuit.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sejourner-debut": {
+   "titre": "Une nuit, une semaine, le château entier",
+   "role": "ouverture",
+   "description": "Photo de chambre en arche et prix d'appel géant dans un cartouche olive.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sejourner-chambres": {
+   "titre": "Les chambres d'hôtes",
+   "role": "produits",
+   "description": "Cinq fiches de chambres et barres des surfaces qui grandissent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sejourner-services": {
+   "titre": "Pendant votre séjour",
+   "role": "services",
+   "description": "Services, suppléments et période d'ouverture, photo du panier de fruits.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sejourner-privatiser": {
+   "titre": "Le château rien que pour vous",
+   "role": "tarifs",
+   "description": "Table aux chandelles en fond, chiffres, échéancier tracé au défilement (acompte 30 %, solde un mois avant, arrivée), caution.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sejourner-reserver": {
+   "titre": "Réserver",
+   "role": "contact",
+   "description": "Carte vers la réservation en ligne (Amenitiz) et demande de disponibilités pour le château entier.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
