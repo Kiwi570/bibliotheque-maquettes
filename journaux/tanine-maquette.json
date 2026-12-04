@@ -187,6 +187,61 @@
    },
    "effetsRetires": [],
    "notes": "Transition CSS de stroke-dashoffset (pathLength=1) restée figée à 1px dans Chromium : traits animés par GSAP."
+  },
+  {
+   "version": 3,
+   "skill": "v11.2",
+   "perimetre": [
+    "accueil",
+    "particuliers",
+    "professionnels",
+    "carte-cadeau",
+    "contact",
+    "404"
+   ],
+   "demande": "audit complet de l'expérience (ludique, beau, fluide, haut niveau), organisation, visuels, animations et design, puis version optimale",
+   "etapes": [
+    {
+     "etape": "revue d'expérience page par page (ordinateur et téléphone, planches de captures)",
+     "budget": 15,
+     "debut": "2026-12-04T15:30:00+01:00",
+     "fin": "2026-12-04T15:38:00+01:00"
+    },
+    {
+     "etape": "ajustements v3 (ardoise, prix d'appel, aperçu carte cadeau, vive voix, appel pro, pictos, trinquer, téléphone)",
+     "budget": 25,
+     "debut": "2026-12-04T15:38:00+01:00",
+     "fin": "2026-12-04T15:45:00+01:00"
+    },
+    {
+     "etape": "audit complet",
+     "budget": 30,
+     "debut": "2026-12-04T15:45:00+01:00",
+     "fin": "2026-12-04T16:06:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-04T16:12:00+01:00",
+     "fin": "2026-12-04T16:20:00+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 0,
+   "modules": [
+    "formulaire-par-etapes"
+   ],
+   "wouhaou": null,
+   "audit": {
+    "niveau": "complet",
+    "echecsPremierPassage": 0,
+    "passes": 1,
+    "minutesDePasses": 21,
+    "relances": 0,
+    "corrections": []
+   },
+   "effetsRetires": [],
+   "notes": "Dans une timeline GSAP scrubée, un fromTo avec stagger ne pose l'état de départ que sur le premier élément : les formules 2 et 3 de l'ardoise étaient visibles avant leur tour. Corrigé par un set à 0 et un fromTo par élément (immediateRender false)."
   }
  ]
 }

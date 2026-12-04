@@ -4,16 +4,18 @@
  "page": "professionnels",
  "titre": "Pour quelle occasion ?",
  "role": "services",
- "description": "Six occasions en trois colonnes à filet noir.",
+ "description": "Six occasions en trois colonnes à filet noir, chacune avec un pictogramme qui se dessine au trait et se remplit de rose : deux verres, bouteille étoilée, Michel, coupe, pomme normande, cadeau (v3).",
  "animations": [
   "révélation-texte",
-  "apparition-au-défilement"
+  "apparition-au-défilement",
+  "trace-svg"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "aucune"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
  "note_qualite": 3,
@@ -22,19 +24,21 @@
  "modules": [],
  "code": {
   "html": "professionnels.html:125-130",
-  "css": "assets/css/site.css:457,519-524",
-  "js": null
+  "css": "assets/css/site.css:457,519-524,678-682,745",
+  "js": "assets/js/site.js:27-44"
  },
  "medias": {
   "capture": "medias/tanine-maquette/professionnels-occasions-p1440.jpg"
  },
  "pieges": [],
  "mesures": {
-  "hauteur_p1440": 675,
-  "hauteur_m390": 904,
+  "hauteur_p1440": 783,
+  "hauteur_m390": 1228,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
- "familles": [],
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
  "impact": "vivant"
 }

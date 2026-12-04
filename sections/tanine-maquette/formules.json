@@ -27,7 +27,7 @@
  "code": {
   "html": "index.html:147-232",
   "css": "assets/css/site.css:105-176,659-665",
-  "js": "assets/js/site.js:4-5,17-24,111-163,231 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "js": "assets/js/site.js:4-5,17-24,143-198,270 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/tanine-maquette/formules-p1440.jpg",
@@ -38,7 +38,8 @@
   "GSAP transformOrigin sur un groupe SVG décalait l'auvent de toute la hauteur de sa boîte : volet et auvent animés par variables CSS (transform-box: view-box, transform-origin en unités SVG)",
   "svg { max-width: 100% } du socle bridait la couche des collines plus large que l'écran : max-width: none",
   "titre de la scène en absolu : sans JavaScript, le repasser dans le flux au-dessus du camion",
-  "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne"
+  "ardoise : une colonne sur tablette portrait, trois sur téléphone à l'horizontale ; prix et unité qui passent à la ligne",
+  "fromTo avec stagger dans une timeline scrubée : l'état de départ n'était posé que sur la première formule, les deux autres apparaissaient trop tôt puis clignotaient ; un set au temps 0 et un fromTo par formule (immediateRender: false) en v3"
  ],
  "mesures": {
   "hauteur_p1440": 3780,
