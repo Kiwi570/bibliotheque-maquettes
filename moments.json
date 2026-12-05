@@ -2,6 +2,30 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "ocean7-maquette",
+   "section": "ocean7-maquette/residence",
+   "nom": "Appuyez sur 7",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur appuie sur les boutons d'étage d'une coupe dessinée de la résidence Victoria Surf (7, hall, piscine, −1) et la cabine glisse d'un niveau à l'autre, l'afficheur comptant les étages.",
+   "comprend": "Il comprend ce qui sépare le lit de la vague : studio de 27 m² et terrasse au 7e, arrivée autonome dès 15 h et code de 19 h à 8 h au hall, piscine de juin à septembre, sortie côté plage au niveau −1.",
+   "ensuite": "Il peut ensuite voir les disponibilités.",
+   "forme": "main",
+   "mecanique": "SVG statique en coupe, cabine déplacée par GSAP (y), repère animé par attributs, cartes d'arrêt empilées dans une cellule de grille (visibility), démonstration unique seulement si le visiteur s'attarde 1,8 s",
+   "pour": [
+    "hébergement",
+    "immobilier",
+    "tourisme",
+    "culture",
+    "commerce"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/ocean7-maquette/residence-1.jpg"
+   ]
+  },
+  {
    "depot": "lacavesablaise-maquette",
    "section": "lacavesablaise-maquette/kit",
    "nom": "Votre bouteille, la plage en plus",

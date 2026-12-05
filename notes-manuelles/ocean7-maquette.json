@@ -1,0 +1,754 @@
+{
+ "maquette": {
+  "client": "studio-appartement en location saisonnière face à la Grande Plage de Biarritz",
+  "activite": [
+   "hébergement",
+   "tourisme"
+  ],
+  "concept": [
+   "affiche",
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "océanique",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#F7F8F6",
+   "texte": "#0F2A3D",
+   "accent": "#F2B33D",
+   "secondaire": "#0F3550"
+  },
+  "polices": {
+   "titres": "Big Shoulders Display",
+   "texte": "Figtree",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment « Appuyez sur 7 » : coupe dessinée de la résidence et boutons d'étage, chaque arrêt porte une vraie information",
+   "Ouverture en affiche de plage : capitales serrées sur blanc, bande de tentes rayées qui respire sous deux vagues",
+   "Honnêteté utile : la vue côté ville et Rhune dite clairement, tarifs relevés dans une image du site",
+   "Pages intérieures à quatre ouvertures différentes (arche, plein cadre, grand chiffre, fond perdu)"
+  ],
+  "reserves": [
+   "Avis résumés en une phrase faute de textes intégraux",
+   "Accueil un peu long sur téléphone (12,8 écrans)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "compteur",
+   "parallaxe",
+   "trace-svg"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "filtres",
+   "réservation-simulee",
+   "calculateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "objet-unique",
+  "grille": {
+   "objet": "le panneau d'ascenseur aux quatre boutons d'étage",
+   "fil": "le 7 de l'étage : afficheur de l'intro, repère, moment, serrure de l'appel final"
+  },
+  "moment": {
+   "nom": "Appuyez sur 7",
+   "section": "residence",
+   "famille": "trajet",
+   "forme": "main",
+   "voit": "Le visiteur appuie sur les boutons d'étage d'une coupe dessinée de la résidence Victoria Surf (7, hall, piscine, −1) et la cabine glisse d'un niveau à l'autre, l'afficheur comptant les étages.",
+   "comprend": "Il comprend ce qui sépare le lit de la vague : studio de 27 m² et terrasse au 7e, arrivée autonome dès 15 h et code de 19 h à 8 h au hall, piscine de juin à septembre, sortie côté plage au niveau −1.",
+   "ensuite": "Il peut ensuite voir les disponibilités.",
+   "mecanique": "SVG statique en coupe, cabine déplacée par GSAP (y), repère animé par attributs, cartes d'arrêt empilées dans une cellule de grille (visibility), démonstration unique seulement si le visiteur s'attarde 1,8 s",
+   "pour": [
+    "hébergement",
+    "immobilier",
+    "tourisme",
+    "culture",
+    "commerce"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "location saisonnière",
+  "titres": "capitales"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément commun du socle (en-tête, intro, menu, pied)"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément commun du socle (en-tête, intro, menu, pied)"
+  },
+  "header": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément commun du socle (en-tête, intro, menu, pied)"
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément commun du socle (en-tête, intro, menu, pied)"
+  },
+  "debut": {
+   "titre": "Piscine et plage aux pieds",
+   "role": "ouverture",
+   "description": "Affiche de plage : titre en capitales serrées à gauche, texte et bouton à droite, bande de tentes rayées pleine largeur à bord ondulé, qui respire sous deux vagues en boucle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Masques des lignes en overflow hidden à interligne .84 : accents coupés à l'audit ; masque seulement pendant l'arrivée"
+   ]
+  },
+  "reperes": {
+   "titre": "Quatre repères",
+   "role": "chiffres",
+   "description": "Bande bleue de quatre repères (27 m², 7e étage, 3 + 1 bébé, 15 h), l'étage compté comme un afficheur d'ascenseur.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "residence": {
+   "titre": "Appuyez sur 7",
+   "role": "outil-interactif",
+   "description": "Le moment : coupe dessinée de la résidence, panneau d'ascenseur à quatre boutons, carte de l'arrêt avec photo réelle et faits.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Démonstration automatique en course avec l'audit (élément recouvert) : la lancer seulement si le visiteur s'attarde",
+    "Une seule boucle par élément pour le socle : deux boucles sur le même SVG, la première ne tourne jamais"
+   ]
+  },
+  "studio": {
+   "titre": "27 m², tout est là",
+   "role": "services",
+   "description": "Grande photo en parallaxe, liste d'équipements qui se coche, trois vignettes.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vue": {
+   "titre": "La ville en face, la mer en bas",
+   "role": "manifeste",
+   "description": "Photo en arche de la terrasse, texte honnête sur la vue, arc de 180° où le soleil se lève au défilement.",
+   "animations": [
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs": {
+   "titre": "Dès 90 € la nuit",
+   "role": "tarifs",
+   "description": "Tarifs des cinq saisons en tentes rayées qui sortent du sable.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Prix posés sur chaque tente : colonne en flex, barre en flex-basis proportionnelle"
+   ]
+  },
+  "avis": {
+   "titre": "28 avis",
+   "role": "témoignages",
+   "description": "Titre collant et six cartes d'avis résumés, notes tamponnées.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Avis résumés sans guillemets faute de textes intégraux"
+   ]
+  },
+  "a-pied": {
+   "titre": "Tout Biarritz à pied",
+   "role": "carte",
+   "description": "Liste des distances réelles avec barres jaunes qui s'allongent, photo du phare.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes": {
+   "titre": "Christian et Luda",
+   "role": "équipe",
+   "description": "Photo des hôtes, « Bienvenue » qui défile en six langues dans une boîte fixe.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mots superposés sans JavaScript : les remettre en ligne"
+   ]
+  },
+  "fin": {
+   "titre": "Votre code vous attend au 7e",
+   "role": "appel",
+   "description": "Grand appel final sur bleu, serrure digitale dont le code se tape tout seul.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "élément commun du socle (en-tête, intro, menu, pied)"
+  },
+  "404-debut": {
+   "titre": "Cette page a pris le large",
+   "role": "page-404",
+   "description": "Tente de plage rayée dessinée en code, qui oscille.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appartement-debut": {
+   "titre": "27 m², tout est là",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre et mètre ruban à gauche, terrasse dans une arche à droite.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appartement-pieces": {
+   "titre": "Pièce par pièce",
+   "role": "services",
+   "description": "Quatre pièces alternées, photo révélée et liste en cascade, numéros sur pastille jaune.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Numéro en grande police au-dessus d'un titre à interligne serré : marge sous le numéro"
+   ]
+  },
+  "appartement-galerie": {
+   "titre": "Galerie",
+   "role": "galerie",
+   "description": "Mosaïque de six photos sur fond sable.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appartement-residence": {
+   "titre": "La résidence",
+   "role": "galerie",
+   "description": "Piscine en grand, hall et façade en parallaxe.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appartement-services": {
+   "titre": "Services et transfert",
+   "role": "tarifs",
+   "description": "Six services chiffrés et réglette de 24 h des prix du transfert, avec curseur.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Libellé dans une bande étroite : à masquer sur téléphone"
+   ]
+  },
+  "appartement-fin": {
+   "titre": "Dès 90 € la nuit",
+   "role": "appel",
+   "description": "Bande jaune courte, rappel du prix.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-debut": {
+   "titre": "Ici, tout se fait à pied",
+   "role": "ouverture",
+   "description": "Plein cadre au couchant, carte de texte bleue en bas à gauche.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-venir": {
+   "titre": "Train, avion, voiture",
+   "role": "contact",
+   "description": "Quatre cartes d'accès et trajets en train dont le train roule jusqu'à Biarritz.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-a-pied": {
+   "titre": "De 0 à 1,5 km",
+   "role": "carte",
+   "description": "Ondes autour de la résidence : lieux numérotés posés sur des cercles à leur distance réelle, anneaux qui s'étendent.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "SVG décoratif à petits chiffres : data-audit-ignorer, la liste porte l'information"
+   ]
+  },
+  "biarritz-acces-stationner": {
+   "titre": "Stationner",
+   "role": "contact",
+   "description": "Cinq parkings en cartes P1 à P5.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-se-deplacer": {
+   "titre": "Se déplacer",
+   "role": "services",
+   "description": "Quatre colonnes filetées sur fond sable.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-visites": {
+   "titre": "À voir autour",
+   "role": "galerie",
+   "description": "Cinq photos verticales de sorties avec distance.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biarritz-acces-fin": {
+   "titre": "Le 7e étage vous attend",
+   "role": "appel",
+   "description": "Carte bleue courte en fin de page : la promesse de l'arrivée autonome dès 15 h et le bouton pour réserver ses dates.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes-avis-debut": {
+   "titre": "28 avis, et deux hôtes",
+   "role": "ouverture",
+   "description": "Ouverture par le chiffre : 28 en très grand qui compte, polaroïd des hôtes incliné.",
+   "animations": [
+    "ouverture-orchestrée",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Grand chiffre à interligne .8 : il chevauche le surtitre ; padding-top et interligne .92"
+   ]
+  },
+  "hotes-avis-hotes": {
+   "titre": "Qui sommes-nous ?",
+   "role": "équipe",
+   "description": "Texte des hôtes sur bleu, bienvenue en six langues qui s'allument une à une.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes-avis-avis": {
+   "titre": "Ce qu'ils retiennent",
+   "role": "témoignages",
+   "description": "18 avis résumés filtrables par plateforme, filtre gardé dans l'adresse.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Seuil d'apparition sur une très longue liste : 0,25 jamais atteint sur téléphone"
+   ]
+  },
+  "hotes-avis-themes": {
+   "titre": "Ce qui revient",
+   "role": "preuves",
+   "description": "Quatre mots en étiquettes et la réserve sur la vue.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes-avis-fin": {
+   "titre": "À votre tour",
+   "role": "appel",
+   "description": "Carte à contour avec les deux numéros.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver-debut": {
+   "titre": "Votre code vous attend",
+   "role": "ouverture",
+   "description": "Fond perdu : couchant à gauche, texte à droite, lien vers la réservation réelle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Crédit incrusté dans la photo : recadrer la source avant produire.mjs"
+   ]
+  },
+  "reserver-tarifs": {
+   "titre": "Cinq saisons, deux tarifs",
+   "role": "tarifs",
+   "description": "Tableau des saisons en lignes blanches qui glissent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver-demande": {
+   "titre": "Vos dates, vos options",
+   "role": "contact",
+   "description": "Demande de séjour simulée et récapitulatif collant des options chiffrées (animaux, literie, transfert selon l'heure, bagagerie).",
+   "animations": [
+    "compteur"
+   ],
+   "interactions": [
+    "réservation-simulee",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Cases à cocher : zone de 44 px, case dessinée sur le libellé"
+   ]
+  },
+  "reserver-annulation": {
+   "titre": "Si vos plans changent",
+   "role": "faq",
+   "description": "Frise des délais d'annulation en trois couleurs et trois cartes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver-faq": {
+   "titre": "Avant de venir",
+   "role": "faq",
+   "description": "Huit questions pratiques sur bleu.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver-contact": {
+   "titre": "Une question ?",
+   "role": "contact",
+   "description": "Quatre cartes de contact : les deux téléphones avec leurs langues, l'e-mail sélectionnable et l'adresse de la résidence.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
