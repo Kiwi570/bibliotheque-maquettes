@@ -29,11 +29,11 @@
    "Moment « Appuyez sur 7 » : coupe dessinée de la résidence et boutons d'étage, chaque arrêt porte une vraie information",
    "Ouverture en affiche de plage : capitales serrées sur blanc, bande de tentes rayées qui respire sous deux vagues",
    "Honnêteté utile : la vue côté ville et Rhune dite clairement, tarifs relevés dans une image du site",
-   "Pages intérieures à quatre ouvertures différentes (arche, plein cadre, grand chiffre, fond perdu)"
+   "Pages intérieures à quatre ouvertures différentes (arche, plein cadre, grand chiffre, fond perdu)",
+   "Visionneuse de la galerie et rangées à glisser sur téléphone"
   ],
   "reserves": [
-   "Avis résumés en une phrase faute de textes intégraux",
-   "Accueil un peu long sur téléphone (12,8 écrans)"
+   "Avis résumés en une phrase faute de textes intégraux"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -48,9 +48,10 @@
    "schema-interactif",
    "filtres",
    "réservation-simulee",
-   "calculateur"
+   "calculateur",
+   "galerie-cliquable"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : menu du téléphone lisible, logo plus grand, afficheur d'intro, badge tournant sur l'ouverture, appel des boutons du moment et « ding », visionneuse de la galerie, rangées à glisser sur téléphone, 28 avis avec repli.",
   "accueil": "debut",
   "plan": "objet-unique",
   "grille": {
@@ -142,7 +143,7 @@
   "debut": {
    "titre": "Piscine et plage aux pieds",
    "role": "ouverture",
-   "description": "Affiche de plage : titre en capitales serrées à gauche, texte et bouton à droite, bande de tentes rayées pleine largeur à bord ondulé, qui respire sous deux vagues en boucle.",
+   "description": "Affiche de plage : titre en capitales serrées à gauche, badge rond qui tourne et texte à droite, bande de tentes rayées pleine largeur qui respire sous deux vagues.",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte"
@@ -250,7 +251,7 @@
   "avis": {
    "titre": "28 avis",
    "role": "témoignages",
-   "description": "Titre collant et six cartes d'avis résumés, notes tamponnées.",
+   "description": "Titre collant et six cartes d'avis résumés, notes tamponnées ; sur téléphone, rangée à faire glisser.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -384,15 +385,15 @@
   "appartement-galerie": {
    "titre": "Galerie",
    "role": "galerie",
-   "description": "Mosaïque de six photos sur fond sable.",
+   "description": "Mosaïque de six photos sur fond sable ; chaque photo s'ouvre dans une visionneuse (flèches, clavier, glissement au doigt).",
    "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "galerie-cliquable"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -601,7 +602,7 @@
   "hotes-avis-avis": {
    "titre": "Ce qu'ils retiennent",
    "role": "témoignages",
-   "description": "18 avis résumés filtrables par plateforme, filtre gardé dans l'adresse.",
+   "description": "Les 28 avis résumés, filtrables par plateforme (filtre gardé dans l'adresse) ; sur téléphone, six avis puis un bouton pour afficher les autres.",
    "animations": [
     "apparition-au-défilement"
    ],
