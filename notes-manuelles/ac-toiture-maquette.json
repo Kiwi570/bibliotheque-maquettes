@@ -1,5 +1,23 @@
 {
- "maquette": { "wouhaou": 2, "moment": {"nom":"La tempête","section":"tempete","famille":"temps-qui-passe","forme":"defilement","voit":"Le visiteur fait souffler la tempête en défilant : l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage).","comprend":"Il comprend où un toit lâche en premier, à quelle vitesse, et ce que couvre en général l'assurance (vents de plus de 100 km/h).","ensuite":"Il peut ensuite appeler l'urgence : bâche sous 48 h.","mecanique":"scène collante de 4,6 écrans, maison SVG dont l'état suit la progression (vent par paliers, tuiles, gouttière), anémomètre à aiguille, panneau de cinq étapes","pour":["bâtiment","artisanat","immobilier","finance","auto-moto"]},
+ "maquette": {
+  "wouhaou": 2,
+  "moment": {
+   "nom": "La tempête",
+   "section": "tempete",
+   "famille": "temps-qui-passe",
+   "forme": "defilement",
+   "voit": "Le visiteur fait souffler la tempête en défilant : l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage).",
+   "comprend": "Il comprend où un toit lâche en premier, à quelle vitesse, et ce que couvre en général l'assurance (vents de plus de 100 km/h).",
+   "ensuite": "Il peut ensuite appeler l'urgence : bâche sous 48 h.",
+   "mecanique": "scène collante de 4,6 écrans, maison SVG dont l'état suit la progression (vent par paliers, tuiles, gouttière), anémomètre à aiguille, panneau de cinq étapes",
+   "pour": [
+    "bâtiment",
+    "artisanat",
+    "immobilier",
+    "finance",
+    "auto-moto"
+   ]
+  },
   "client": "couvreur aux Clayes-sous-Bois (78), couvreurs de père en fils",
   "activite": [
    "bâtiment",
@@ -29,7 +47,8 @@
    "moment : la tempête que le visiteur fait souffler en défilant, maison dessinée en SVG, anémomètre jusqu'à 120 km/h, mousse qui se soulève, gouttière qui se décroche, rive et faîtage qui s'envolent, bâche, éclaircie et tuiles qui reviennent",
    "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au disque « 48 h » de l'ouverture, voile rouge en iris",
    "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord",
-   "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes"
+   "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes",
+   "v2 : page Nos agences (commune → agence la plus proche sur la carte, fiches à côté de la carte collée) et six pages d'agence générées par un gabarit, devis adressé à chaque agence"
   ],
   "reserves": [
    "aucune vraie photo du client (site sans images) : 18 illustrations Grok",
@@ -633,6 +652,118 @@
    "reutilisable": false,
    "module": null,
    "pieges": []
+  },
+  "nos-agences-debut": {
+   "titre": "Nos agences : commune → agence la plus proche",
+   "role": "carte",
+   "description": "Outil d'abord : recherche de commune ou de code postal (1 043 communes des 78, 92, 91, 94, 77, accents, « st » et articles ignorés, liste accessible au clavier) ; un point tombe sur la carte d'Île-de-France cadrée sur les agences, un trait se trace vers l'agence la plus proche, résultat avec distance à vol d'oiseau, ligne directe et devis prérempli. Six fiches agences à côté de la carte collée ; la fiche au centre de l'écran allume son épingle en forme de toit du logo.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "recherche",
+    "schema-interactif"
+   ],
+   "note_qualite": 5,
+   "pieges": [
+    "noms de communes sans article dans france-geojson : croiser par code INSEE avec @etalab/decoupage-administratif (npm) pour les noms officiels et les codes postaux",
+    "« Agence de Les Clayes » : prévoir deVille et aVille dans les données (des, aux)",
+    "sur téléphone et écran bas, l'action principale et l'information clé passent avant la recherche"
+   ],
+   "particularites": [
+    "épingles en forme du toit du logo, contre-échelle --z déclarée avec @property"
+   ],
+   "telephone": "adapté"
+  },
+  "nos-agences-urgence": {
+   "role": "appel",
+   "description": "Bande nuit : une urgence, quel que soit le département ; bâche sous 24 à 48 h, numéro principal.",
+   "note_qualite": 3,
+   "interactions": [
+    "aucune"
+   ],
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
+  },
+  "nos-agences-fin": {
+   "role": "appel",
+   "description": "Bande rouge courte : vous hésitez entre deux agences, la demande va à l'équipe la plus proche.",
+   "note_qualite": 3,
+   "interactions": [
+    "aucune"
+   ],
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
+  },
+  "agence-clamart-debut": {
+   "titre": "Page d'agence : la carte zoome sur l'agence",
+   "role": "ouverture",
+   "description": "Gabarit commun aux six pages d'agence : ligne directe en très grand, devis, itinéraire et adresse ; la carte d'Île-de-France zoome (×2,4) sur l'agence à l'arrivée, les épingles gardent leur taille.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "note_qualite": 4,
+   "pieges": [
+    "page générée par un gabarit : écrire export const page = {…} en clair dans chaque fichier, sinon partage.mjs (qui lit le texte du fichier) ne la voit pas"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté"
+  },
+  "agence-clamart-offres": {
+   "role": "offre",
+   "description": "Les deux chantiers prioritaires du client, réfection et nettoyage, en deux grandes cartes photo avec boutons qui choisissent le projet dans le devis.",
+   "note_qualite": 4,
+   "interactions": [
+    "aucune"
+   ],
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
+  },
+  "agence-clamart-devis": {
+   "role": "contact",
+   "description": "Devis adressé à l'agence (champ agence caché), projet en pastilles, commune, surface, coordonnées ; ligne directe collée à côté.",
+   "interactions": [
+    "aucune"
+   ],
+   "note_qualite": 4,
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
+  },
+  "agence-clamart-communes": {
+   "role": "carte",
+   "description": "Les 18 communes dont l'agence est la plus proche, avec leur distance à vol d'oiseau (calculée depuis les centres des communes).",
+   "note_qualite": 3,
+   "interactions": [
+    "aucune"
+   ],
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
+  },
+  "agence-clamart-suite": {
+   "role": "services",
+   "description": "Deux cartes : autres métiers (liens vers les sections de Services) et autres agences avec leur distance.",
+   "note_qualite": 3,
+   "interactions": [
+    "aucune"
+   ],
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "telephone": "adapté"
   }
  }
 }

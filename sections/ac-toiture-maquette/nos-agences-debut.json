@@ -1,0 +1,51 @@
+{
+ "id": "ac-toiture-maquette/nos-agences-debut",
+ "maquette": "ac-toiture-maquette",
+ "page": "nos-agences",
+ "titre": "Nos agences : commune → agence la plus proche",
+ "role": "carte",
+ "description": "Outil d'abord : recherche de commune ou de code postal (1 043 communes des 78, 92, 91, 94, 77, accents, « st » et articles ignorés, liste accessible au clavier) ; un point tombe sur la carte d'Île-de-France cadrée sur les agences, un trait se trace vers l'agence la plus proche, résultat avec distance à vol d'oiseau, ligne directe et devis prérempli. Six fiches agences à côté de la carte collée ; la fiche au centre de l'écran allume son épingle en forme de toit du logo.",
+ "animations": [
+  "trace-svg",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "recherche",
+  "schema-interactif"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "nos-agences.html:108-207",
+  "css": "assets/css/site.css:29-30,77,81,293,424,434,607,611-614,621,626-641,645-683,702-706,745-749,753,757-762,766-768,773-776",
+  "js": "assets/js/site.js:266,307-346,405,412,417 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/ac-toiture-maquette/nos-agences-debut-p1440.jpg",
+  "capture_m390": "medias/ac-toiture-maquette/nos-agences-debut-m390.jpg"
+ },
+ "pieges": [
+  "noms de communes sans article dans france-geojson : croiser par code INSEE avec @etalab/decoupage-administratif (npm) pour les noms officiels et les codes postaux",
+  "« Agence de Les Clayes » : prévoir deVille et aVille dans les données (des, aux)",
+  "sur téléphone et écran bas, l'action principale et l'information clé passent avant la recherche"
+ ],
+ "particularites": [
+  "épingles en forme du toit du logo, contre-échelle --z déclarée avec @property"
+ ],
+ "mesures": {
+  "hauteur_p1440": 2466,
+  "hauteur_m390": 2843,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}
