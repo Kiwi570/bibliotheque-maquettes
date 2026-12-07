@@ -1,0 +1,59 @@
+{
+ "id": "provence-villa-aix-maquette/piscine",
+ "maquette": "provence-villa-aix-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "Touchez l'eau.",
+ "role": "outil-interactif",
+ "description": "Le moment : eau WebGL plein écran qui fait des ronds au doigt, puis se resserre au défilement en bassin coté et clôturé ; cartes d'étape et vraie photo de la piscine à la fin.",
+ "animations": [
+  "section-fixée",
+  "webgl-shader",
+  "masque",
+  "trace-svg"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:181-224",
+  "css": "assets/css/site.css:136-199",
+  "js": "assets/js/site.js:12-109 ; assets/js/piscine.js:3-4 ; assets/js/socle/effets.js:17,151-158,269-283"
+ },
+ "medias": {
+  "capture": "medias/provence-villa-aix-maquette/piscine-p1440.jpg",
+  "capture_m390": "medias/provence-villa-aix-maquette/piscine-m390.jpg",
+  "video": "medias/provence-villa-aix-maquette/piscine-p720.mp4"
+ },
+ "pieges": [
+  "SVG élargi par des marges négatives plafonné par max-width: 100% du socle : max-width: none",
+  "viewBox de la clôture en pixels réels au redimensionnement pour que pathLength reste juste",
+  "WebGL alpha: true, sinon bande noire là où le scissor ne dessine pas",
+  "qualité de l'eau à 0,8 pour passer la fluidité à processeur ralenti"
+ ],
+ "mesures": {
+  "hauteur_p1440": 2970,
+  "hauteur_m390": 2532,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "webgl",
+  "masque",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}

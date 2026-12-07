@@ -2,6 +2,27 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "provence-villa-aix-maquette",
+   "section": "provence-villa-aix-maquette/piscine",
+   "nom": "La piscine qu'on touche",
+   "principal": true,
+   "famille": "matiere-vivante",
+   "voit": "Le visiteur pose le doigt sur l'eau qui remplit l'écran : elle fait des ronds ; en défilant, elle se resserre en un bassin dessiné, coté et clôturé.",
+   "comprend": "Il comprend la piscine réelle : 7 × 4 m, 1,15 m de fond, clôturée, et la terrasse de 25 m² sous pergola pour l'ombre.",
+   "ensuite": "Il peut ensuite voir la vraie photo de la piscine et les semaines.",
+   "forme": "defilement-et-main",
+   "mecanique": "eau WebGL plein écran (carrelage réfracté, caustiques, ronds au pointeur et au doigt, rendu limité par scissor), clip-path qui la resserre en bassin 7:4 (4:7 sur téléphone), cotes en spans scaleX/scaleY, jauge, clôture SVG tracée en pixels réels, cartes empilées dans une cellule de grille",
+   "pour": [
+    "hébergement",
+    "tourisme",
+    "sport",
+    "bien-être",
+    "immobilier"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "naturomana-maquette",
    "section": "naturomana-maquette/motifs",
    "nom": "Le lotus qui s'ouvre",
