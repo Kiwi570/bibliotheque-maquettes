@@ -1,0 +1,675 @@
+{
+ "maquette": {
+  "client": "Naturomana, Peggy Vinay : naturopathe et thérapeute de l'alimentation (troubles digestifs, nutrition, psychonutrition), cours de cuisine anti-inflammatoire, jeûnes et séjours Vitalité, au Village de santé de Chatuzange-le-Goubet et en visio",
+  "activite": [
+   "santé",
+   "bien-être"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "clair",
+   "chaleureux",
+   "doux"
+  ],
+  "palette": {
+   "fond": "#F3C55A",
+   "texte": "#2C1230",
+   "accent": "#A1155D",
+   "secondaire": "#FBF3E2"
+  },
+  "polices": {
+   "titres": "Fraunces",
+   "texte": "Figtree",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « Le lotus qui s'ouvre » : fond lait d'or (un vrai fond de couleur, jamais vu dans la bibliothèque), crème pour les sections utiles, prune pour les séjours, l'appel final et le pied ; magenta du logo pour les boutons ; Fraunces avec une ligne droite et une ligne en italique",
+   "le moment : le lotus du logo, dessiné en SVG, éclot au défilement ; six pétales (ventre, émotions, poids, stress, jeûne, cuisine) qui sont aussi de vrais boutons ; chaque fiche donne la séance qui répond, sa durée et son prix réels, et ouvre la réservation avec la séance préremplie",
+   "intro : le lotus s'ouvre pétale par pétale sur fond prune puis glisse jusqu'au portrait, posé dans un pétale ; voile en rideau",
+   "petites animations tirées du métier : fiche de bilan qui s'écrit, fil microbiote et cerveau, cartes recettes qui tombent sur la table, vapeur douce, profil de la marche du jour 2, devise en quatre temps, cercle de cohérence cardiaque à 6 respirations par minute, tube digestif qui s'allume zone par zone, huit séances du groupe, onde partie du cabinet",
+   "contenu réel et prudent : tarifs de la page de réservation, séjours passés barrés, réservation sur les vrais lundis et mercredis à venir, mention « en complément du suivi médical »"
+  ],
+  "reserves": [
+   "photos de la cliente rares (un portrait, une randonnée, des cartes recettes) : 16 illustrations générées",
+   "plusieurs sections volontairement typographiques (tarifs, formules, étapes)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "progression-fixée",
+   "transition-de-page",
+   "révélation-texte",
+   "trace-svg",
+   "parallaxe",
+   "apparition-au-défilement",
+   "révélation-image"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "réservation-simulee",
+   "formulaire-par-étapes",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "le lotus du logo, six pétales à toucher",
+   "fil": "le lotus : intro, portrait, moment, voile"
+  },
+  "moment": {
+   "nom": "Le lotus qui s'ouvre",
+   "section": "motifs",
+   "famille": "outil-utile",
+   "forme": "defilement-et-main",
+   "voit": "Le visiteur fait éclore en défilant le lotus du logo, pétale par pétale, et peut toucher le pétale qui lui ressemble (ventre, émotions, poids, stress, jeûne, cuisine).",
+   "comprend": "Il comprend quelle séance répond à son cas, avec sa durée et son prix réels (consultation de naturopathie 1 h, 70 € ; thérapie de l'alimentation 1 h, 60 € ; appel aptitude au jeûne 15 min, gratuit).",
+   "ensuite": "Il peut ensuite réserver cette séance, déjà choisie dans le formulaire de rendez-vous.",
+   "mecanique": "cadre collant (330 svh), lotus SVG dont chaque pétale s'ouvre par variables CSS (--s, --rot) selon la progression, six boutons HTML posés sur les pétales, fiches empilées dans une seule cellule de grille",
+   "pour": [
+    "santé",
+    "bien-être",
+    "conseil",
+    "formation",
+    "juridique",
+    "services-b2b"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "naturopathe",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition (gabarit commun)"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Panneau de l'intro, prune : le lotus s'ouvre pétale par pétale, le mot « naturomana » apparaît, puis le lotus glisse jusqu'au portrait et le panneau s'ouvre en cercle depuis lui",
+   "animations": [
+    "ouverture-orchestrée",
+    "chargement-orchestré"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "l'objet de l'intro est un SVG dont seuls les pétales s'animent (variables CSS) : l'objet lui-même ne bouge pas avant versObjet"
+   ]
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête lait d'or : lotus et mot du logo détourés, quatre liens, bouton magenta",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "la règle du socle .entete-logo img (36 px) écrasait le mot du logo : viser .entete-logo .entete-mot"
+   ]
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran prune, liens en Fraunces",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "l'accent du menu repasse en lait d'or, sinon le magenta sur prune tombe à 2,25:1"
+   ]
+  },
+  "debut": {
+   "titre": "Le ventre, l'assiette, et tout ce qui se joue entre les deux.",
+   "role": "ouverture",
+   "description": "Titre en deux lignes (droite puis italique), bouton et jours ; portrait de Peggy dans un pétale, sur un lotus qui tourne et respire lentement",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "faire tourner le SVG entier agrandit sa boîte (√2) et l'audit le voit recouvrir le titre : tourner les groupes intérieurs (transform-box: view-box)"
+   ]
+  },
+  "motifs": {
+   "titre": "Par où voulez-vous commencer ?",
+   "role": "outil-interactif",
+   "description": "Le moment : le lotus éclot au défilement, six pétales-boutons, une fiche par motif avec la séance, la durée, le prix et un bouton qui préremplit la réservation",
+   "animations": [
+    "section-fixée",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "sur 320×568 la fiche passait sous la barre fixe : data-masque-barre sur la scène et lotus réduit sous 700 px de haut",
+    "fiches empilées dans une seule cellule, inactives en visibility hidden : pas de saut de hauteur pendant le défilement"
+   ]
+  },
+  "bilan": {
+   "titre": "Une heure pour tout regarder.",
+   "role": "étapes",
+   "description": "Le déroulé du bilan d'une heure en cinq étapes, à côté d'une fiche « Bilan · PHV » qui se pose et s'écrit ligne à ligne",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chemins": {
+   "titre": "Ce qui se passe dans le ventre se joue aussi dans la tête.",
+   "role": "services",
+   "description": "Deux grandes cartes (troubles digestifs, alimentation) reliées par un fil qui se trace, « microbiote et cerveau »",
+   "animations": [
+    "parallaxe",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cuisine": {
+   "titre": "Gourmande d'abord, anti-inflammatoire ensuite.",
+   "role": "galerie",
+   "description": "Cuisine anti-inflammatoire : quatre modes de cuisson avec vapeur animée, neuf cartes recettes de la cliente qui tombent sur la table et s'ouvrent en grand dans une visionneuse",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "cartes qui tombent en tournant : overflow-x clip sur la grille, sinon la page s'élargit à 320 px pendant la chute",
+    "au clavier, poser la carte tout de suite (focusin), sinon le focus arrive sur un élément caché"
+   ]
+  },
+  "sejours": {
+   "titre": "Jeûner, marcher, respirer dehors.",
+   "role": "agenda",
+   "description": "Séjours Vitalité et jeûnes sur fond prune et vallée générée : texte en carte, photo réelle de randonnée, profil de la marche du jour 2 qui se trace (7 km, 400 m)",
+   "animations": [
+    "trace-svg",
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "peggy": {
+   "titre": "Peggy Vinay",
+   "role": "équipe",
+   "description": "Peggy, ses formations, et sa méthode en quatre verbes qui arrivent l'un après l'autre",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "On commence par un premier rendez-vous ?",
+   "role": "appel",
+   "description": "Grand appel final prune avec un cercle qui respire à 6 respirations par minute (cohérence cardiaque, tirée du blog de la cliente)",
+   "animations": [
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "le mot Inspirez / Expirez vit dans une boîte de largeur fixe : aucun saut de mise en page"
+   ]
+  },
+  "pied": {
+   "titre": "Sommaire",
+   "role": "pied-de-page",
+   "description": "Pied prune : mot du logo en crème, coordonnées, sommaire, lettre d'information simulée, mentions « à compléter »",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette page est en monodiète.",
+   "role": "page-404",
+   "description": "« Cette page est en monodiète. » sur une assiette vide générée",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-debut": {
+   "titre": "Changer son rapport à l'assiette.",
+   "role": "ouverture",
+   "description": "Très grand titre puis bandeau 21:9 pleine largeur (lait d'or au curcuma)",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-travail": {
+   "titre": "Ce qu'on travaille",
+   "role": "services",
+   "description": "Quatre cartes numérotées : pulsions, alimentation émotionnelle, poids et image de soi, TCA",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-methode": {
+   "titre": "Une méthode qui passe par le corps.",
+   "role": "méthode",
+   "description": "La méthode (TCC, psychonutrition, EFT…) en pastilles, à côté des cannelés de la cliente en arche",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-formules": {
+   "titre": "Seule, à votre rythme",
+   "role": "tarifs",
+   "description": "Deux formules avec durée et prix",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-groupe": {
+   "titre": "Perte de poids et estime de soi",
+   "role": "offre",
+   "description": "Programme de groupe : huit jetons (six soirées, une journée, une séance individuelle) qui s'allument un par un",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "alimentation-fin": {
+   "titre": "Une première séance pour commencer ?",
+   "role": "appel",
+   "description": "Appel court en carte crème centrée",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cuisine-et-sejours-debut": {
+   "titre": "Cuisiner, jeûner, marcher.",
+   "role": "ouverture",
+   "description": "Grands chiffres (6 à 12 h, 5 jours, 15 min) à côté d'un panier vapeur en disque",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "grands chiffres en nowrap qui se chevauchaient en 768 px : laisser passer à la ligne"
+   ]
+  },
+  "cuisine-et-sejours-cours": {
+   "titre": "Le cours de cuisine créative et gourmande.",
+   "role": "offre",
+   "description": "Le cours de cuisine : trois assiettes (entrée, plat, dessert) qui glissent sur la table, dernière session passée",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cuisine-et-sejours-recettes": {
+   "titre": "Le carnet de recettes",
+   "role": "galerie",
+   "description": "Carnet de neuf cartes recettes avec visionneuse",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cuisine-et-sejours-sejours": {
+   "titre": "Les séjours Vitalité, cinq jours dehors.",
+   "role": "agenda",
+   "description": "Séjours Vitalité : journée type du jour 2 sur un fil qui se trace, photo réelle et gîte généré",
+   "animations": [
+    "trace-svg",
+    "révélation-image",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cuisine-et-sejours-jeune": {
+   "titre": "Jeûne et conscience de soi",
+   "role": "agenda",
+   "description": "Jeûne et conscience de soi, séjours passés barrés, carte collante de l'appel jeûne gratuit",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-debut": {
+   "titre": "Prendre rendez-vous.",
+   "role": "ouverture",
+   "description": "Titre, téléphone en action principale, tasse et carnet en carte inclinée",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-reserver": {
+   "titre": "Votre rendez-vous en 4 étapes",
+   "role": "contact",
+   "description": "Réservation simulée en quatre étapes (séance, lieu, jour, coordonnées), jours réels à venir, récapitulatif collant, préremplie depuis le lotus",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes",
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "sans horaires fournis, l'étape 3 propose une préférence (matin, après-midi) et non des créneaux inventés"
+   ]
+  },
+  "rendez-vous-tarifs": {
+   "titre": "Les tarifs",
+   "role": "tarifs",
+   "description": "Tarifs des séances et formules en cartes avec prix en pastille",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous-acces": {
+   "titre": "Venir au cabinet",
+   "role": "carte",
+   "description": "Plan schématique dessiné (Isère, Romans, Valence) avec trois ondes qui partent du cabinet, et bon à savoir",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "troubles-digestifs-debut": {
+   "titre": "Ce qui coince dans le ventre.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre à gauche, bocaux lactofermentés en arche à droite",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "troubles-digestifs-inconforts": {
+   "titre": "Du haut jusqu'en bas",
+   "role": "outil-interactif",
+   "description": "Tube digestif simplifié qui s'allume zone par zone au défilement, liste des inconforts synchronisée",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "troubles-digestifs-microbiote": {
+   "titre": "Le microbiote, un organe à part entière",
+   "role": "manifeste",
+   "description": "Le microbiote : texte et kéfir en disque",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "troubles-digestifs-avancer": {
+   "titre": "Comment on avance, pas à pas.",
+   "role": "étapes",
+   "description": "Trois étapes (bilan, bilan écrit, suivis) reliées par un fil tracé",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "troubles-digestifs-fin": {
+   "titre": "Un ventre qui coince depuis longtemps ?",
+   "role": "appel",
+   "description": "Bande courte lait d'or avec le prix du bilan",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

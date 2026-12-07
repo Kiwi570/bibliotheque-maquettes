@@ -1,0 +1,49 @@
+{
+ "id": "naturomana-maquette/motifs",
+ "maquette": "naturomana-maquette",
+ "page": "index",
+ "titre": "Par où voulez-vous commencer ?",
+ "role": "outil-interactif",
+ "description": "Le moment : le lotus éclot au défilement, six pétales-boutons, une fiche par motif avec la séance, la durée, le prix et un bouton qui préremplit la réservation",
+ "animations": [
+  "section-fixée",
+  "progression-fixée"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:144-224",
+  "css": "assets/css/socle.css:282 ; assets/css/site.css:100-160,576,597-601,607-608",
+  "js": "assets/js/site.js:11-58,150-194 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/naturomana-maquette/motifs-p1440.jpg",
+  "capture_m390": "medias/naturomana-maquette/motifs-m390.jpg",
+  "video": "medias/naturomana-maquette/motifs-p720.mp4"
+ },
+ "pieges": [
+  "sur 320×568 la fiche passait sous la barre fixe : data-masque-barre sur la scène et lotus réduit sous 700 px de haut",
+  "fiches empilées dans une seule cellule, inactives en visibility hidden : pas de saut de hauteur pendant le défilement"
+ ],
+ "mesures": {
+  "hauteur_p1440": 2970,
+  "hauteur_m390": 2532,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "particules"
+ ],
+ "impact": "spectaculaire"
+}

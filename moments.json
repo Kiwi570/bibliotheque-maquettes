@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "naturomana-maquette",
+   "section": "naturomana-maquette/motifs",
+   "nom": "Le lotus qui s'ouvre",
+   "principal": true,
+   "famille": "outil-utile",
+   "voit": "Le visiteur fait éclore en défilant le lotus du logo, pétale par pétale, et peut toucher le pétale qui lui ressemble (ventre, émotions, poids, stress, jeûne, cuisine).",
+   "comprend": "Il comprend quelle séance répond à son cas, avec sa durée et son prix réels (consultation de naturopathie 1 h, 70 € ; thérapie de l'alimentation 1 h, 60 € ; appel aptitude au jeûne 15 min, gratuit).",
+   "ensuite": "Il peut ensuite réserver cette séance, déjà choisie dans le formulaire de rendez-vous.",
+   "forme": "defilement-et-main",
+   "mecanique": "cadre collant (330 svh), lotus SVG dont chaque pétale s'ouvre par variables CSS (--s, --rot) selon la progression, six boutons HTML posés sur les pétales, fiches empilées dans une seule cellule de grille",
+   "pour": [
+    "santé",
+    "bien-être",
+    "conseil",
+    "formation",
+    "juridique",
+    "services-b2b"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/naturomana-maquette/motifs-1.jpg",
+    "moments/naturomana-maquette/motifs-2.jpg"
+   ]
+  },
+  {
    "depot": "ocean7-maquette",
    "section": "ocean7-maquette/residence",
    "nom": "Appuyez sur 7",

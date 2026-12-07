@@ -1,0 +1,46 @@
+{
+ "id": "naturomana-maquette/cuisine",
+ "maquette": "naturomana-maquette",
+ "page": "index",
+ "titre": "Gourmande d'abord, anti-inflammatoire ensuite.",
+ "role": "galerie",
+ "description": "Cuisine anti-inflammatoire : quatre modes de cuisson avec vapeur animée, neuf cartes recettes de la cliente qui tombent sur la table et s'ouvrent en grand dans une visionneuse",
+ "animations": [
+  "apparition-au-défilement",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "galerie-cliquable"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:273-331",
+  "css": "assets/css/site.css:207-241,328-330,568-569,605-606",
+  "js": "assets/js/site.js:104-132,224,229-232,236,258-259 ; assets/js/socle/ouverture.js:35-44,160-237 ; assets/js/socle/etat.js:8 ; assets/js/socle/effets.js:177-183 ; assets/js/socle/compteurs.js:6-36"
+ },
+ "medias": {
+  "capture": "medias/naturomana-maquette/cuisine-p1440.jpg",
+  "capture_m390": "medias/naturomana-maquette/cuisine-m390.jpg",
+  "video": "medias/naturomana-maquette/cuisine-p720.mp4"
+ },
+ "pieges": [
+  "cartes qui tombent en tournant : overflow-x clip sur la grille, sinon la page s'élargit à 320 px pendant la chute",
+  "au clavier, poser la carte tout de suite (focusin), sinon le focus arrive sur un élément caché"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1403,
+  "hauteur_m390": 1405,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [],
+ "impact": "vivant"
+}
