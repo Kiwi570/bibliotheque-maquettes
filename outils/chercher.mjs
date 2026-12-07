@@ -24,17 +24,21 @@
 // node outils/chercher.mjs --moments --activite <activité> [--metier "…"] [--depot <client>-maquette] [--max 5] [--json] :
 //           des moments du catalogue (moments.json) pour un client : d'abord ceux de son métier ou d'une activité proche (deux sur
 //           cinq), puis des moments d'AUTRES métiers (trois sur cinq) : une bonne idée vient souvent d'ailleurs (la coupe du canyon
-//           irait à un déménageur). En tête : la famille et la forme du moment des trois dernières maquettes, à ne pas refaire.
+//           irait à un déménageur). En tête : la famille du moment des trois dernières maquettes, à ne pas refaire, et le nombre
+//           de scènes au défilement parmi les dix dernières.
 //           La forme dit qui fait avancer le moment : le défilement, la main, les deux, ou personne (taxonomie : forme_moment).
 //           Dix des onze premiers moments de la skill v11.2 étaient des scènes qui avancent au défilement : les idées changeaient,
-//           la forme se répétait. Un moment d'ailleurs dont la famille ou la forme est celle des trois dernières passe derrière.
+//           la forme se répétait. La règle « pas la forme des trois dernières » (v11.2.3) n'a rien changé : avec trois formes, il
+//           n'en restait qu'une, « défilement et main », encore une scène collante. Depuis la v11.2.4 (7 décembre 2026), les
+//           formes se comptent en trois groupes (commun.mjs, groupeForme), deux des cinq moments montrés au moins ne sont pas des
+//           scènes au défilement, et un moment qui joue tout seul ne passe plus derrière (trois favorites en ont un).
 // Classement : la qualité (note) d'abord, puis la proximité avec le client : même métier +6, même activité +5, activité voisine +2,5,
 // chaque besoin commun +2,5, chaque trait d'ambiance commun +1. Un module part de 12 (autant qu'une section notée 5, réutilisable et reliée à un module : c'est du code testé) et gagne la même proximité (convient_a, ambiances) :
 // il ne passe devant une bonne section du métier que s'il convient lui aussi au client. Pour un module, l'activité compte selon sa spécificité : citée en
 // premier parmi six activités au plus, elle vaut +5 ; citée plus loin ou parmi beaucoup d'autres, moins (un module générique ne passe plus devant un module du métier).
 import fs from 'node:fs';
 import path from 'node:path';
-import { motsMetier, metierCommun, RACINE, TAXO, lireJson, dernieresMaquettes, lireMoments, lireFavoris, libFamille, libForme } from './commun.mjs';
+import { motsMetier, metierCommun, RACINE, TAXO, lireJson, dernieresMaquettes, lireMoments, lireFavoris, libFamille, libForme, groupeForme, libGroupeForme, GROUPES_FORME } from './commun.mjs';
 import { deduireModule, besoins as besoinsDe } from './deduire.mjs';
 
 const args = process.argv.slice(2);
@@ -78,7 +82,7 @@ if (dernieres) {
   const vues = new Set(l.flatMap((m) => m.familles_accueil)), plans = new Set(l.map((m) => m.plan).filter(Boolean));
   const fixes = new Set(TAXO.famille_points_fixes || []);
   const libres = TAXO.famille.filter((x) => !fixes.has(x) && !vues.has(x)), plansLibres = TAXO.plan.filter((x) => !plans.has(x));
-  if (json) await finir(JSON.stringify({ maquettes: l, familles_libres: libres, plans_libres: plansLibres, familles_moment_libres: (TAXO.famille_moment || []).filter((x) => !l.some((m) => m.moment?.famille === x || m.moment?.famille_2 === x)), formes_moment_libres: (TAXO.forme_moment || []).filter((x) => !l.some((m) => m.moment?.forme === x)) }, null, 1));
+  if (json) await finir(JSON.stringify({ maquettes: l, familles_libres: libres, plans_libres: plansLibres, familles_moment_libres: (TAXO.famille_moment || []).filter((x) => !l.some((m) => m.moment?.famille === x || m.moment?.famille_2 === x)), formes_moment: Object.fromEntries(Object.keys(GROUPES_FORME).map((g) => [g, l.filter((m) => groupeForme(m.moment?.forme) === g).length])) }, null, 1));
   const lignes = [`Les ${l.length} dernières maquettes : ne rien leur reprendre de visible (plan, familles de l'accueil, objet, voile, fil, apparence des modules).\n`];
   for (const m of l) lignes.push(`${m.date}  ${m.depot}  · ${m.activite.join(', ')}
         plan ${m.plan || 'non noté'} · voile ${m.voile || 'non relevé'}
@@ -86,9 +90,9 @@ if (dernieres) {
         modules : ${m.modules.join(', ') || 'aucun relié'}
         moment : ${m.moment ? `${m.moment.nom || 'sans nom'} · famille ${libFamille(m.moment.famille)}${m.moment.famille_2 ? ' et ' + libFamille(m.moment.famille_2) : ''} · forme : ${libForme(m.moment.forme)}` : 'non noté'}
         objet ${m.objet || 'non noté'} · fil ${m.fil || 'non noté'}\n`);
-  const famM = new Set(l.flatMap((m) => [m.moment?.famille, m.moment?.famille_2]).filter(Boolean)), formeM = new Set(l.map((m) => m.moment?.forme).filter(Boolean));
+  const famM = new Set(l.flatMap((m) => [m.moment?.famille, m.moment?.famille_2]).filter(Boolean));
   lignes.push(`Familles libres (absentes de ces accueils) : ${libres.join(', ') || 'aucune'}`, `Plans libres : ${plansLibres.join(', ')}`,
-    `Moment : familles libres : ${(TAXO.famille_moment || []).filter((x) => !famM.has(x)).map(libFamille).join(', ') || 'aucune'} · formes libres : ${(TAXO.forme_moment || []).filter((x) => !formeM.has(x)).map(libForme).join(', ') || 'aucune'}`);
+    `Moment : familles libres : ${(TAXO.famille_moment || []).filter((x) => !famM.has(x)).map(libFamille).join(', ') || 'aucune'} · formes : ${Object.keys(GROUPES_FORME).map((g) => `${libGroupeForme(g)} ${l.filter((m) => groupeForme(m.moment?.forme) === g).length}`).join(' · ')}`);
   await finir(lignes.join('\n'));
 }
 
@@ -98,10 +102,13 @@ if (modeMoments) {
   if (!catalogue.length) { console.error('Catalogue des moments introuvable ou vide (moments.json à la racine de la bibliothèque) : git -C bibliotheque-maquettes pull, puis relancer.'); process.exit(1); }
   const depotClient = depotEnCours && !depotEnCours.endsWith('-maquette') ? depotEnCours + '-maquette' : depotEnCours;
   const favoris = new Set(lireFavoris().map((x) => x.depot));
-  // Les trois dernières maquettes (sans celle du projet en cours) : famille et forme de leur moment, à ne pas refaire.
+  // Les trois dernières maquettes (sans celle du projet en cours) : la famille de leur moment, à ne pas refaire.
   const recentes = dernieresMaquettes(3, depotClient ? [depotClient] : []);
   const evFamille = new Set(recentes.flatMap((m) => [m.moment?.famille, m.moment?.famille_2]).filter(Boolean));
-  const evForme = new Set(recentes.map((m) => m.moment?.forme).filter(Boolean));
+  // La forme se compte sur les dix dernières, en trois groupes : combien sont des scènes qui avancent au défilement ?
+  const dix = dernieresMaquettes(10, depotClient ? [depotClient] : []).filter((m) => m.moment?.forme);
+  const scenes = dix.filter((m) => groupeForme(m.moment.forme) === 'defilement').length;
+  const horsDefilement = (c) => groupeForme(c.e.forme) !== 'defilement';
   const cands = [];
   for (const e of catalogue) {
     const m = maquettes[e.depot];
@@ -112,10 +119,10 @@ if (modeMoments) {
     // attendu ») ou sa liste de favorites. Une note provisoire de Claude ne compte pas.
     const q = (e.wouhaou === 3 ? 3 : e.wouhaou === 2 ? 2 : e.wouhaou === 1 ? -1 : 0) + (favoris.has(e.depot) ? 2.5 : e.reference ? 2 : 0) + (e.principal ? 0.5 : 0);
     const transposable = f.activite.length > 0 && (e.pour || []).some((a) => f.activite.includes(a));
-    const dejaVu = [...(evFamille.has(e.famille) || evFamille.has(e.famille_2) ? ['famille des trois dernières'] : []), ...(evForme.has(e.forme) ? ['forme des trois dernières'] : [])];
+    const dejaVu = [...(evFamille.has(e.famille) || evFamille.has(e.famille_2) ? ['famille des trois dernières'] : [])];
     cands.push({ e, m, s, p, q, pourquoi, transposable, dejaVu, proche: pourquoi.includes('même métier') || pourquoi.includes('même activité') });
   }
-  // Choix un par un : jamais deux moments de la même maquette ; une famille ou une forme déjà choisie passe derrière.
+  // Choix un par un : jamais deux moments de la même maquette ; une famille ou un groupe de forme déjà choisi passe derrière.
   const choisis = [];
   const prendre = (liste, n, score) => {
     const pris = [];
@@ -123,7 +130,7 @@ if (modeMoments) {
       let meilleur = null, mx = -Infinity;
       for (const c of liste) {
         if (choisis.some((x) => x.e.depot === c.e.depot)) continue;
-        const g = score(c) - 2 * choisis.filter((x) => x.e.famille === c.e.famille).length - 0.75 * choisis.filter((x) => x.e.forme === c.e.forme).length;
+        const g = score(c) - 2 * choisis.filter((x) => x.e.famille === c.e.famille).length - 0.75 * choisis.filter((x) => groupeForme(x.e.forme) === groupeForme(c.e.forme)).length;
         if (g > mx || (g === mx && meilleur && c.e.section.localeCompare(meilleur.e.section) < 0)) { mx = g; meilleur = c; }
       }
       if (!meilleur) break;
@@ -135,17 +142,22 @@ if (modeMoments) {
   // 1. Proches du client : même métier, même activité ou activité voisine. Montrés même si leur famille revient (c'est dit).
   const proches = prendre(cands.filter((c) => c.p >= 2.5), nProches, (c) => c.p + c.q - 1.5 * c.dejaVu.length);
   // 2. D'autres métiers : ce qui se transpose à l'activité du client d'abord, puis ce qui plaît ; le déjà-vu passe derrière.
-  // Un moment qui joue tout seul passe derrière aussi : la skill demande que le visiteur le fasse avancer.
-  const ailleurs = prendre(cands.filter((c) => !c.proche), max - proches.length, (c) => c.q + (c.transposable ? 3 : 0) - (evFamille.has(c.e.famille) ? 3 : evFamille.has(c.e.famille_2) ? 1.5 : 0) - (evForme.has(c.e.forme) ? 2.5 : 0) - (c.e.forme === 'seul' ? 1.5 : 0));
+  // Deux des moments montrés au moins ne sont pas des scènes au défilement (ils répondent à la main, sur place, ou jouent tout
+  // seuls) : on les prend d'abord, puis le reste.
+  const noteAilleurs = (c) => c.q + (c.transposable ? 3 : 0) - (evFamille.has(c.e.famille) ? 3 : evFamille.has(c.e.famille_2) ? 1.5 : 0);
+  const nAilleurs = max - proches.length, manque = Math.max(0, Math.min(2, max) - proches.filter(horsDefilement).length);
+  const autresFormes = prendre(cands.filter((c) => !c.proche && horsDefilement(c)), Math.min(manque, nAilleurs), noteAilleurs);
+  const ailleurs = [...autresFormes, ...prendre(cands.filter((c) => !c.proche), nAilleurs - autresFormes.length, noteAilleurs)];
   const fiche = (c, groupe) => ({ groupe, maquette: c.e.depot, metier: c.m.metier, activite: c.m.activite, nom: c.e.nom, principal: !!c.e.principal,
     famille: c.e.famille, famille_2: c.e.famille_2 || null, forme: c.e.forme, voit: c.e.voit, comprend: c.e.comprend, ensuite: c.e.ensuite, mecanique: c.e.mecanique,
     favorite: favoris.has(c.e.depot), reference: !!c.e.reference, wouhaou: c.e.wouhaou ?? null,
-    pourquoi: [...(groupe === 'proche' ? c.pourquoi : c.transposable ? [`se transpose (${(c.e.pour || []).filter((a) => f.activite.includes(a)).join(', ')})`] : []), ...c.dejaVu],
+    pourquoi: [...(groupe === 'proche' ? c.pourquoi : c.transposable ? [`se transpose (${(c.e.pour || []).filter((a) => f.activite.includes(a)).join(', ')})`] : []), ...c.dejaVu, ...(horsDefilement(c) ? ["n'est pas une scène au défilement"] : [])], forme_groupe: groupeForme(c.e.forme),
     fiche: `sections/${c.e.section}.json`, capture: c.s?.medias?.capture || null, video: c.s?.medias?.video || null, images: c.e.images || [], module: c.s?.module || null,
     en_ligne: c.m.url || null });
-  const sortie = { explication: "Moments déjà faits, pour trouver l'idée du moment de l'accueil : des proches du métier, puis d'autres métiers. Une idée se transpose, elle ne se recopie pas (ni le dessin, ni la mise en page). Ne reprendre ni la famille ni la forme du moment des trois dernières maquettes.",
-    a_eviter: { maquettes: recentes.map((m) => ({ depot: m.depot, date: m.date, moment: m.moment })), familles: [...evFamille], formes: [...evForme] },
-    familles_libres: (TAXO.famille_moment || []).filter((x) => !evFamille.has(x)), formes_libres: (TAXO.forme_moment || []).filter((x) => !evForme.has(x) && x !== 'seul'),
+  const sortie = { explication: "Moments déjà faits, pour trouver l'idée du moment de l'accueil : des proches du métier, puis d'autres métiers. Une idée se transpose, elle ne se recopie pas (ni le dessin, ni la mise en page). Ne pas reprendre la famille du moment des trois dernières maquettes. Au moins une des directions propose un moment qui n'est pas une scène au défilement : il répond à la main, sur place, ou il joue tout seul ; l'utilisateur choisit.",
+    a_eviter: { maquettes: recentes.map((m) => ({ depot: m.depot, date: m.date, moment: m.moment })), familles: [...evFamille] },
+    familles_libres: (TAXO.famille_moment || []).filter((x) => !evFamille.has(x)),
+    forme: { scenes_au_defilement: scenes, sur: dix.length, groupes: Object.fromEntries(Object.keys(GROUPES_FORME).map((g) => [g, dix.filter((m) => groupeForme(m.moment.forme) === g).length])) },
     catalogue: { moments: catalogue.length, maquettes: new Set(catalogue.map((e) => e.depot)).size },
     moments: [...proches.map((c) => fiche(c, 'proche')), ...ailleurs.map((c) => fiche(c, 'autre métier'))] };
   if (json) await finir(JSON.stringify(sortie, null, 1));
@@ -153,8 +165,9 @@ if (modeMoments) {
     'À ne pas refaire, le moment des trois dernières maquettes :'];
   for (const m of recentes) L.push(`  ${m.date}  ${m.depot.replace(/-maquette$/, '')}  · ${m.moment ? `${libFamille(m.moment.famille)}${m.moment.famille_2 ? ' et ' + libFamille(m.moment.famille_2) : ''} · ${libForme(m.moment.forme)} · « ${m.moment.nom || 'sans nom'} »` : 'moment non noté'}`);
   L.push(`  Familles à éviter : ${[...evFamille].map(libFamille).join(', ') || 'aucune notée'} · libres : ${sortie.familles_libres.map(libFamille).join(', ') || 'aucune'}`,
-    `  Formes à éviter : ${[...evForme].map(libForme).join(', ') || 'aucune notée'} · libres : ${sortie.formes_libres.map(libForme).join(', ') || 'aucune'}`,
-    '  Un moment peut répondre à la main (objet à tourner, gratter, allumer, composer) : il doit alors marcher au doigt sur téléphone.\n');
+    `  Forme : ${scenes} des ${dix.length} dernières maquettes qui ont un moment sont des scènes qui avancent au défilement (avec ou sans la main).`,
+    "  Au moins une des directions propose un moment qui n'est pas une scène au défilement : il répond à la main, sur place (objet à",
+    "  tourner, gratter, allumer, composer ; il marche au doigt sur téléphone), ou il joue tout seul. L'utilisateur choisit.\n");
   const ecrire = (titre, groupe) => {
     const l = sortie.moments.filter((x) => x.groupe === groupe); if (!l.length) return;
     L.push(titre);

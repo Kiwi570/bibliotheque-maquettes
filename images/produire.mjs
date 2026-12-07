@@ -11,6 +11,13 @@
 //   4 : belle, tient en grand ; 3 : correcte, en moyen ou en petit ; 2 : faible (floue, sombre, encombrée, décor parasite,
 //   datée), en vignette seulement ; 1 : à écarter. Recopiée dans donnees/images.json ; l'audit refuse une image notée 2 ou
 //   moins (ou faible) affichée en grand, et signale une 3 en très grand. Les ouvertures et fonds de section : 4 ou 5.
+//   "photo_du_lieu": true (7 décembre 2026, skill v11.2.4) : la vraie photo de ce que le visiteur vient réserver ou visiter (la
+//   piscine d'une location, la salle d'un restaurant, la chambre d'un gîte). Elle peut aller en ouverture avec la note 3 : sur
+//   Provence Villa Aix, la règle « 4 ou 5 » avait mis en ouverture un muret et deux fauteuils (notés 4) et la piscine, notée 3,
+//   en vignette. Notée 2 ou moins, ou techniquement faible (floue, petite), elle reste refusée en grand : demander une meilleure
+//   photo au client. Jamais sur une image générée. L'audit de la skill lit le même champ : les deux règles sont d'accord.
+//   "lieu_reel": "Aix-en-Provence" : l'emplacement illustre un lieu réel nommé (ville, site, monument, quartier). Jamais une image
+//   générée : une vraie photo du client, sinon une carte ou un croquis dessiné (source en .svg). Refusé ici si la source est Grok.
 // - Formats par rôle : images/emplacements.json ; ratio et largeurs du plan l'emportent. role "logo" : jamais recadré.
 // - Sujet et cadrage : analyse.json du dossier de la source (analyser.mjs est lancé seul s'il manque ou date d'avant l'image).
 //   Recadrage qui garde le sujet entier (tête entière pour un portrait), jamais au centre par défaut ;
@@ -37,6 +44,12 @@ const EMPL = lireJson(path.join(DONNEES, 'emplacements.json'), {});
 const fFiche = path.join(RACINE, 'donnees', 'images.json');
 const ancienne = lireJson(fFiche, {});
 const LARGEURS_MOBILE = [640, 1080];
+/* Visuels provisoires dessinés par provisoires.mjs : recu/grok/provisoires.json garde leur empreinte. */
+const registresProvisoires = {};
+const estProvisoire = (source) => {
+  const d = path.dirname(source), reg = (registresProvisoires[d] ||= lireJson(path.join(d, 'provisoires.json'), {})), attendu = reg[path.basename(source)];
+  return !!attendu && fs.existsSync(source) && crypto.createHash('sha1').update(fs.readFileSync(source)).digest('hex') === attendu;
+};
 const AGRANDISSEMENT_MAX = 1.5;
 /* Largeur gardée après recadrage en dessous de laquelle une image à qui il manque des largeurs est « faible » (même seuil que
    l'analyse et que l'audit de la skill). Au-dessus, les grandes largeurs manquent sans que l'image soit faible : une image Grok
@@ -138,15 +151,17 @@ for (const e of plan) {
   const svg = /\.svg$/i.test(source);
   const st = fs.statSync(source);
   const stM = e.source_mobile && fs.existsSync(path.resolve(path.dirname(fPlan), e.source_mobile)) ? fs.statSync(path.resolve(path.dirname(fPlan), e.source_mobile)) : null;
-  const reglages = JSON.stringify({ e: { ...e, beaute: undefined }, em, v: 4 }); // la note de beauté ne refait pas l'image
+  const reglages = JSON.stringify({ e: { ...e, beaute: undefined, photo_du_lieu: undefined, lieu_reel: undefined }, em, v: 4 }); // la note de beauté et les marques de lieu ne refont pas l'image
+  const marques = { ...(e.photo_du_lieu ? { photo_du_lieu: true } : {}), ...(e.lieu_reel ? { lieu_reel: String(e.lieu_reel) } : {}) };
   const empreinte = crypto.createHash('sha1').update(`v6|${source}|${st.size}|${st.mtimeMs}|${stM?.size}|${stM?.mtimeMs}|${reglages}`).digest('hex').slice(0, 16);
   const avant = ancienne[e.nom];
   if (!opts.forcer && avant?.empreinte === empreinte && avant.fichiers.every(f => fs.existsSync(path.join(RACINE, 'assets', 'images', f)))) {
-    fiche[e.nom] = { ...avant, beaute: e.beaute ?? null }; inchangees++; console.log(`= ${e.nom} inchangée`); continue;
+    const { photo_du_lieu: _p, lieu_reel: _l, ...sansMarques } = avant;
+    fiche[e.nom] = { ...sansMarques, beaute: e.beaute ?? null, ...marques }; inchangees++; console.log(`= ${e.nom} inchangée`); continue;
   }
   try {
     const grok = e.nom.startsWith('grok/') || e.nom.includes('/grok/');
-    const base = { nom: e.nom, source: e.source, role, alt: e.alt ?? '', grok, mention: grok ? 'Illustration générée' : null, beaute: e.beaute ?? null, empreinte };
+    const base = { nom: e.nom, source: e.source, role, alt: e.alt ?? '', grok, mention: grok ? 'Illustration générée' : null, beaute: e.beaute ?? null, ...marques, empreinte };
     if (svg) {
       const sortie = path.join(RACINE, 'assets', 'images', `${e.nom}.svg`);
       fs.mkdirSync(path.dirname(sortie), { recursive: true });
@@ -192,7 +207,11 @@ for (const e of plan) {
     // de 1 100 px après recadrage. La raison « px de large » d'une ancienne analyse (seuil de 1 280 px) est réévaluée ici.
     const raisonsAnalyse = (a?.qualite?.raisons || []).filter(r => !(/px de large$/.test(String(r)) && Math.max(W, H) >= LARGEUR_GARDEE_MIN));
     const tropEtroite = !logo && retirees.length > 0 && rect.width < LARGEUR_GARDEE_MIN;
-    const faible = tropEtroite || raisonsAnalyse.length > 0;
+    // Un visuel provisoire (images/provisoires.mjs) n'est pas jugé : l'analyse trouve « flou » un simple dégradé. Il est marqué
+    // provisoire dans la fiche ; l'audit de la skill le signale à l'audit rapide et le refuse à l'audit standard.
+    const provisoire = estProvisoire(source);
+    if (provisoire) raisonsAnalyse.length = 0;
+    const faible = !provisoire && (tropEtroite || raisonsAnalyse.length > 0);
     // À regarder sans être rédhibitoire : largeur téléphone manquante, agrandissement, recadrage fort d'une image à texte.
     const avertissements = [];
     if (retirees.length && !tropEtroite && !logo) avertissements.push(`sans ${retirees.join(', ')} px (source de ${rect.width} px de large après recadrage) : agrandie par le navigateur sur les très grands écrans`);
@@ -209,7 +228,7 @@ for (const e of plan) {
       `sizes: '${SIZES[role] || '100vw'}'`, role === 'ouverture' ? 'priorite: true' : '', r && !['ouverture', 'section-fond'].includes(role) ? `ratio: '${String(r).replace(':', ' / ')}'` : ''].filter(Boolean).join(', ');
     fiche[e.nom] = { ...base, ratio: r, largeurs: faites.map(f => f.largeur), mobile: mobile ? { ratio: mobile.ratio, largeurs: mobile.faites.map(f => f.largeur), cadrage: cadrageMobile } : null,
       cadrage, sujet: sujet && !logo ? sujetDans(rect, sujet, W, H) : null, zones_calmes: a?.zones_calmes?.map(z => ({ cote: z.cote, score: z.score, ton: z.ton })) || null,
-      zone_texte: zone, recadrage: logo ? null : { ...rect, source: [W, H] }, faible,
+      zone_texte: zone, recadrage: logo ? null : { ...rect, source: [W, H] }, faible, ...(provisoire ? { provisoire: true } : {}),
       raisons_faible: [...(tropEtroite ? [`largeurs retirées (source trop petite) : ${retirees.join(', ')}`] : []), ...raisonsAnalyse],
       avertissements,
       fichiers, poids: Object.fromEntries([...faites, ...(mobile?.faites || [])].map(f => [f.fichier, f.poids])), media: `c.media({ ${appel} })` };
@@ -225,15 +244,24 @@ for (const e of plan) {
 ecrireJson(fFiche, fiche);
 /* Beauté : chaque image du plan (hors logo et dessin) est notée ; les grands emplacements n'acceptent que 4 ou 5. */
 const GRANDS = new Set(['ouverture', 'section-fond', '404']);
-const nonNotees = [], tropFaibles = [];
+const nonNotees = [], tropFaibles = [], duLieu = [], lieuxGeneres = [];
 for (const e of plan) {
-  const f = fiche[e.nom]; if (!f || /^logo/.test(f.role) || /\.svg$/i.test(e.source || '')) continue;
+  const f = fiche[e.nom]; if (!f) continue;
+  /* Lieux (v11.2.4) : une image générée ne montre jamais un lieu réel nommé, ni le lieu que le client loue ou fait visiter. */
+  if (f.grok && (e.lieu_reel || e.photo_du_lieu)) lieuxGeneres.push(`${e.nom} (${e.lieu_reel ? `lieu réel : ${e.lieu_reel}` : 'photo du lieu'})`);
+  if (/^logo/.test(f.role) || /\.svg$/i.test(e.source || '')) continue;
   const b = Number(e.beaute);
   if (!(b >= 1 && b <= 5)) nonNotees.push(e.nom);
+  else if (GRANDS.has(f.role) && e.photo_du_lieu && !f.grok && b === 3 && !f.faible) duLieu.push(`${e.nom} (${f.role}, 3/5)`);
+  else if (GRANDS.has(f.role) && e.photo_du_lieu && !f.grok && (b <= 2 || f.faible)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5${f.faible ? ', faible' : ''} : photo du lieu trop faible pour un grand emplacement ; demander une meilleure photo au client, la garder en moyen en attendant, jamais d'image générée du lieu)`);
   else if (GRANDS.has(f.role) && (b <= 3 || f.faible)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5${f.faible ? ', faible' : ''})`);
   else if (b <= 2 && !['vignette', 'produit'].includes(f.role)) tropFaibles.push(`${e.nom} (${f.role}, ${b}/5 : en vignette seulement, ou à remplacer)`);
 }
+const provisoires = Object.values(fiche).filter((f) => f.provisoire).map((f) => f.nom);
+if (provisoires.length) console.log(`A REGARDER : ${provisoires.length} visuel(s) provisoire(s) à la place d'une image attendue (jamais livrés : l'audit standard les refuse) : ${provisoires.join(', ')}`);
 if (nonNotees.length) console.log(`A REGARDER : ${nonNotees.length} image(s) sans note de beauté (« beaute » de 1 à 5 dans le plan) : ${nonNotees.join(', ')}`);
-if (tropFaibles.length) console.log(`A REGARDER : image(s) trop faibles pour leur emplacement (une ouverture ou un fond veut 4 ou 5 : meilleure photo du client ou image Grok) :\n   ${tropFaibles.join('\n   ')}`);
+if (tropFaibles.length) console.log(`A REGARDER : image(s) trop faibles pour leur emplacement (une ouverture ou un fond veut 4 ou 5 : meilleure photo du client ou image Grok ; la vraie photo du lieu, marquée "photo_du_lieu", est acceptée à 3) :\n   ${tropFaibles.join('\n   ')}`);
+if (duLieu.length) console.log(`Photo du lieu acceptée en grand avec la note 3 (c'est ce que le visiteur vient voir ; l'audit l'accepte aussi) : ${duLieu.join(', ')}`);
+if (lieuxGeneres.length) { console.error(`REFUSÉ : image générée pour un lieu réel ou pour le lieu du client (vraie photo du client, sinon carte ou croquis dessiné en .svg, et la demande de photos dans le README) :\n   ${lieuxGeneres.join('\n   ')}`); erreurs += lieuxGeneres.length; }
 console.log(`\n${refaites} produites, ${inchangees} inchangées, ${erreurs} en échec. Fiche : ${path.relative(process.cwd(), fFiche)}`);
 if (erreurs) process.exit(1);

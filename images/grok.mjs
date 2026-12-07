@@ -6,7 +6,16 @@
 // - Gabarit : images/gabarits-grok/<activite>.json, rôle choisi par le champ gabarit de l'entrée, sinon d'après son rôle
 //   (ouverture, section-fond, 404, portrait → portrait-generique, autres → scene-metier). Le champ scene (anglais) remplit {sujet} ;
 //   si le gabarit n'a pas de {sujet}, la scène remplace la sienne ; consigne_scene (anglais) remplace toujours la scène du gabarit. Jamais de produit, plat ou œuvre du client dans une scène.
-// - direction.json : { "nom", "ambiance", "palette", "lumiere", "matieres", "saison", "lieu", "sujet" (sujet par défaut) }.
+// - direction.json : { "nom", "ambiance", "palette", "lumiere", "matieres", "saison", "lieu", "sujet" (sujet par défaut),
+//   "lieux_reels": ["Aix-en-Provence", "Marseille", "Cassis"] (les lieux réels nommés sur le site, tirés du relevé),
+//   "lieu_du_client": ["pool", "piscine", "terrace", "terrasse", "bedroom", "chambre"] (ce que le client loue, vend ou fait
+//   visiter, et son équipement, en anglais comme dans les scènes et en français comme dans les emplacements ; [] si le client
+//   ne vend pas un lieu) }.
+// - Lieux (7 décembre 2026, skill v11.2.4) : une image générée ne montre jamais un lieu réel nommé, ni le lieu que le client loue
+//   ou fait visiter, ni son équipement. Sur Provence Villa Aix, les cartes « Aix-en-Provence », « Marseille » et « Les calanques »
+//   portaient des images générées, et l'ouverture des tarifs un bord de piscine généré. Le document n'est pas écrit si une image
+//   à générer porte "lieu_reel" ou "photo_du_lieu" dans le plan, si son emplacement nomme un des "lieux_reels" de la direction, ou si sa scène montre un des mots de "lieu_du_client".
+//   À la place : une vraie photo du client, sinon une carte ou un croquis dessiné en code, et la demande de photos dans le README.
 // - Assemblage : consigne du rôle + format (emplacements.json : ratio, et 1168×784 ou 784×1168 à demander à Grok) + zone de texte
 //   + style de l'activité + interdits de l'activité + pièges repérés dans la scène (mains, écrans, mécanismes…) + interdits communs.
 // - Écrit le .docx (mode d'emploi, récapitulatif, une fiche par image, groupées par page) et grok-consignes.json à côté du plan,
@@ -86,6 +95,31 @@ function consigne(e, cible, mobile) {
   return { gabarit: gab, ratio, grok, consigne: texte.replace(/\s+/g, ' '), pieges };
 }
 
+/* Lieux réels : rien n'est demandé à Grok pour eux. */
+const lieuxReels = (Array.isArray(direction.lieux_reels) ? direction.lieux_reels : []).map(String).filter((x) => x.trim().length > 2);
+const nomme = (texte, lieu) => new RegExp(`(^|[^a-z0-9])${sansAccent(lieu).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[\s'’-]+/g, "[\\s'’-]+")}([^a-z0-9]|$)`).test(sansAccent(String(texte || '')));
+const lieuDuClient = (Array.isArray(direction.lieu_du_client) ? direction.lieu_du_client : []).map(String).filter((x) => x.trim().length > 2);
+const refus = [];
+for (const e of plan) {
+  if (!dansGrok(e.source) && !dansGrok(e.source_mobile)) continue;
+  if (e.lieu_reel) refus.push(`${e.nom} : "lieu_reel" (${e.lieu_reel}) sur une image à générer`);
+  else if (e.photo_du_lieu) refus.push(`${e.nom} : "photo_du_lieu" sur une image à générer (c'est une vraie photo du client, ou rien)`);
+  else {
+    const l = lieuxReels.find((x) => nomme(e.emplacement, x) || nomme(e.alt, x));
+    // Ce que l'image montre, pas ce qu'elle exclut (« no pool, no terrace »).
+    const montre = `${e.scene || ''}, ${e.consigne_scene || ''}`.replace(/\b(no|without|nothing|never|not)\b[^,.;]*/gi, '');
+    const c = l ? null : lieuDuClient.find((x) => nomme(montre, x) || nomme(e.alt, x));
+    if (l) refus.push(`${e.nom} : son emplacement nomme un lieu réel (« ${l} » dans « ${e.emplacement || e.alt} »)`);
+    else if (c) refus.push(`${e.nom} : l'image montrerait le lieu du client ou son équipement (« ${c} »)`);
+  }
+}
+if (refus.length) {
+  console.error(`REFUSÉ : ${refus.length} image(s) générée(s) pour un lieu réel nommé ou pour le lieu du client.\n   ${refus.join('\n   ')}\nÀ la place : une vraie photo du client, sinon une carte ou un croquis dessiné en code (source en .svg dans le plan), et la demande de photos dans le README. Une image d'ambiance sans nom de lieu (matière, lumière, objet) reste possible ailleurs.`);
+  process.exit(1);
+}
+if ((!Array.isArray(direction.lieux_reels) || !Array.isArray(direction.lieu_du_client)) && plan.some((e) => dansGrok(e.source)))
+  console.log('A REGARDER : direction.json sans "lieux_reels" ou sans "lieu_du_client" : y lister les lieux réels nommés sur le site (villes, sites, monuments) et, si le client loue, vend ou fait visiter un lieu, ce lieu et son équipement ; une liste vide ([]) s\'il n\'y en a pas. Sans ces listes, le contrôle des lieux ne tourne pas.');
+
 const images = [];
 for (const e of plan) {
   for (const [src, mobile] of [[e.source, false], [e.source_mobile, true]]) {
@@ -108,7 +142,7 @@ const blocs = [
   { t: 'titre', texte: `${client} — images à créer avec Grok` },
   { t: 'sous-titre', texte: `Maquette v1${direction.nom ? ` · direction « ${direction.nom} »` : ''} · ${images.length} images · ${date}` },
   { t: 'h1', texte: 'Mode d\'emploi' },
-  { t: 'puce', texte: 'Copiez la consigne entière (le bloc beige) dans Grok et choisissez le format indiqué : Grok rend du **1168×784** (paysage) ou du **784×1168** (portrait) ; le recadrage au format final est fait ensuite.' },
+  { t: 'puce', texte: 'Copiez la consigne entière (le bloc beige) dans Grok et choisissez le format indiqué : selon sa version, Grok rend du **1792×1008** ou du **1728×1152** (paysage), du **1008×1792** ou du **1152×1728** (portrait), ou du **1168×784** et du **784×1168** ; tous conviennent, le recadrage au format final est fait ensuite.' },
   { t: 'puce', texte: 'Lancez une nouvelle génération pour chaque image (ne repartez pas d\'un résultat précédent), faites deux ou trois versions et gardez la meilleure : aucun visage reconnaissable, aucun texte, aucun logo.' },
   { t: 'puce', texte: 'Regardez en taille réelle les mains, les outils et les mécanismes avant de garder une image.' },
   { t: 'puce', texte: 'Nommez chaque image exactement comme indiqué (l\'extension .jpg, .png ou .webp n\'a pas d\'importance).' },

@@ -45,6 +45,15 @@ export function lireMoments() {
 export const libFamille = (x) => (x ? TAXO.libelles?.famille_moment?.[x] || x : 'non notée');
 export const libForme = (x) => (x ? TAXO.libelles?.forme_moment?.[x] || x : 'non notée');
 export const libTitres = (x) => (x ? TAXO.libelles?.titres?.[x] || x : 'non mesuré');
+/* Ce qui fait avancer le moment, en trois groupes (7 décembre 2026, skill v11.2.4). La règle « ne pas reprendre la forme des trois
+   dernières » ne pouvait pas être suivie : avec trois formes, les trois dernières maquettes les couvraient toutes, ou n'en laissaient
+   qu'une. Le 7 décembre il ne restait que « défilement et main » : Naturomana et Provence Villa Aix l'ont prise pour leurs cinq
+   directions, et ont refait une scène collante de trois écrans, avec un élément à toucher en plus. Une scène qui avance au
+   défilement reste donc une scène au défilement, que l'on puisse aussi la toucher ou non. Les deux autres groupes : le moment qui
+   répond à la main, sur place, et celui qui joue tout seul (trois moments des favorites, dont le ciel en direct de MétéoFR). */
+export const groupeForme = (f) => (f === 'defilement' || f === 'defilement-et-main' ? 'defilement' : f === 'main' ? 'main' : f === 'seul' ? 'seul' : null);
+export const GROUPES_FORME = { defilement: 'scène qui avance au défilement (avec ou sans la main)', main: 'répond à la main, sur place', seul: 'joue tout seul' };
+export const libGroupeForme = (g) => (g ? GROUPES_FORME[g] || g : 'non notée');
 /* Famille du fond dominant d'une maquette, d'après sa couleur (palette.fond de la fiche) : sombre, crème ou beige, blanc ou gris
    clair, clair teinté (bleuté, vert), ou fond de couleur. Les maquettes de novembre 2026 étaient à 76 % en crème ou beige. */
 export const FONDS = { sombre: 'fond sombre', 'creme-beige': 'fond crème ou beige', 'blanc-gris': 'fond blanc ou gris clair', 'clair-teinte': 'fond clair teinté (bleuté, vert)', couleur: 'fond de couleur' };
@@ -159,6 +168,9 @@ export function resumeJournal(j) {
 }
 export const slug = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
+/* Polices d'une fiche : { titres, texte } ; une ancienne fiche les donne en liste (titres, texte, autre). */
+export const policesDe = (m) => (Array.isArray(m?.polices) ? { titres: m.polices[0] || null, texte: m.polices[1] || null } : { titres: m?.polices?.titres || null, texte: m?.polices?.texte || null });
+
 /* Dernières maquettes (par date du dernier commit) : plan, familles de l'accueil (sections non calmes, points fixes à part),
    modules repris ou tirés, voile, objet, fil, et le moment de l'accueil (famille et forme). Utilisé par chercher.mjs --dernieres,
    chercher.mjs --moments, diversite.mjs et intention.mjs (déjà vu). */
@@ -188,7 +200,7 @@ export function dernieresMaquettes(n, sauf = []) {
     return { depot: m.depot, date: m.date_commit, client: m.client, activite: m.activite, plan: m.plan || null,
       familles_accueil: familles.filter((x) => !fixes.has(x)), points_fixes: familles.filter((x) => fixes.has(x)),
       modules: [...mods].sort(), voile: m.grille?.voile ?? null, objet: m.grille?.objet ?? null, fil: m.grille?.fil ?? null, url: m.url,
-      luminosite: m.luminosite || null, fond: m.palette?.fond || null, fond_famille: classeFond(m.palette?.fond), titres: m.titres || null, police_titres: m.polices?.titres || null, wouhaou: m.wouhaou ?? null,
+      luminosite: m.luminosite || null, fond: m.palette?.fond || null, fond_famille: classeFond(m.palette?.fond), titres: m.titres || null, police_titres: policesDe(m).titres, police_texte: policesDe(m).texte, ton: m.ton || [], wouhaou: m.wouhaou ?? null,
       moment: ((x) => (x ? { nom: x.nom || null, famille: x.famille || null, famille_2: x.famille_2 || null, forme: x.forme || null } : null))(m.moment || catalogue.find((e) => e.depot === m.depot && e.principal)) };
   });
 }

@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createServer } from 'node:http';
+import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 import { args, lireJson } from './commun.mjs';
 
@@ -27,13 +28,24 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 
 // Pages : déclarations des gabarits, sinon les clés de textes.
 const dosPages = path.join(RACINE, 'source', 'pages');
-let pages = fs.existsSync(dosPages) ? fs.readdirSync(dosPages).filter(f => f.endsWith('.mjs')).map(f => {
+// Une page produite par un gabarit (« export const page = p.page ») n'a pas sa déclaration en clair dans son fichier : le fichier
+// est alors chargé pour lire sa déclaration (ac-toiture, 5 décembre 2026 : six pages d'agence sans image de partage au premier audit).
+const declarations = [];
+for (const f of fs.existsSync(dosPages) ? fs.readdirSync(dosPages).filter(f => f.endsWith('.mjs')).sort() : []) {
   const m = fs.readFileSync(path.join(dosPages, f), 'utf8').match(/export const page\s*=\s*\{([^}]*)\}/);
-  if (!m) return null;
-  const champ = k => m[1].match(new RegExp(`\\b${k}\\s*:\\s*(['"])(.*?)\\1`))?.[2];
-  const ls = m[1].match(/langues\s*:\s*\[([^\]]*)\]/)?.[1].match(/['"]([a-z-]+)['"]/g)?.map(x => x.slice(1, -1));
-  return { cle: champ('cle'), imagePartage: champ('imagePartage'), partage: !/partage\s*:\s*false/.test(m[1]), langues: ls };
-}).filter(p => p?.cle && p.partage) : Object.keys(textes[langues[0]].pages || {}).map(cle => ({ cle, partage: true }));
+  if (m) {
+    const champ = k => m[1].match(new RegExp(`\\b${k}\\s*:\\s*(['"])(.*?)\\1`))?.[2];
+    const ls = m[1].match(/langues\s*:\s*\[([^\]]*)\]/)?.[1].match(/['"]([a-z-]+)['"]/g)?.map(x => x.slice(1, -1));
+    declarations.push({ cle: champ('cle'), imagePartage: champ('imagePartage'), partage: !/partage\s*:\s*false/.test(m[1]), langues: ls });
+    continue;
+  }
+  try {
+    const mod = await import(pathToFileURL(path.join(dosPages, f)).href);
+    for (const p of [mod.page, ...(Array.isArray(mod.pages) ? mod.pages : [])].filter(x => x && typeof x === 'object'))
+      declarations.push({ cle: p.cle, imagePartage: p.imagePartage, partage: p.partage !== false, langues: Array.isArray(p.langues) ? p.langues : undefined });
+  } catch (e) { console.log(`A REGARDER : source/pages/${f} : déclaration de la page illisible (${String(e.message).split('\n')[0].slice(0, 120)}) : écrire en clair export const page = { cle, fichier, imagePartage }`); }
+}
+let pages = fs.existsSync(dosPages) ? declarations.filter(p => p?.cle && p.partage) : Object.keys(textes[langues[0]].pages || {}).map(cle => ({ cle, partage: true }));
 if (typeof opts.pages === 'string') pages = pages.filter(p => opts.pages.split(',').includes(p.cle));
 
 // Logo lisible sur le fond : variante claire sur fond sombre, sombre sur fond clair, sinon le logo principal.

@@ -115,8 +115,10 @@ for (const depot of process.argv.slice(2)) {
     palette: Object.fromEntries(Object.entries(nm.palette).map(([k, v]) => [k, couleur(v)])),
     metier: null, luminosite: null, ton: [], univers: [], besoins: [], // remplis juste après (deduire.mjs)
     polices: nm.polices,
-    // Traitement des titres de l'accueil (taxonomie : titres) : noté à la main, sinon mesuré par outils/identite.mjs.
-    ...(nm.titres || idt.titres?.traitement ? { titres: nm.titres || idt.titres.traitement } : {}),
+    // Traitement des titres de l'accueil (taxonomie : titres) : noté à la main, sinon mesuré par outils/identite.mjs. Une note à
+    // la main ne fait pas descendre une mesure « mot-marque-partout » (Naturomana, 7 décembre 2026 : six titres sur huit mêlaient
+    // romain et italique, la mesure le disait, la note à la main disait « parfois » et l'emportait).
+    ...(nm.titres || idt.titres?.traitement ? { titres: idt.titres?.traitement === 'mot-marque-partout' ? 'mot-marque-partout' : nm.titres || idt.titres.traitement } : {}),
     pages: resumerPages(Object.keys(inv.pages).sort((a, b) => (a === 'index' ? -1 : b === 'index' ? 1 : a === '404' ? 1 : b === '404' ? -1 : a.localeCompare(b)))),
     commit: inv.commit, date_commit: inv.date_commit.slice(0, 10),
     ...(nm.change_depuis_audit ? { change_depuis_audit: nm.change_depuis_audit } : {}),
