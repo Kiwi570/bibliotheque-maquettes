@@ -38,6 +38,7 @@
   "texte": "Hanken Grotesk",
   "mono": null
  },
+ "titres": "unis",
  "pages": [
   "index",
   "agence-clamart",
@@ -49,26 +50,29 @@
   "conseils",
   "contact",
   "entretien-urgence",
+  "nettoyage-toiture-clamart",
   "nos-agences",
   "services",
   "404"
  ],
- "commit": "9596961",
- "date_commit": "2026-12-05",
- "note": 86,
+ "commit": "b9f6ed6",
+ "date_commit": "2026-12-08",
+ "note": 88,
  "verdict": "Prête à envoyer",
  "points_forts": [
   "direction « Coup de vent » tirée du logo : ciel de traîne, nuit d'orage pour les bandes fortes, rouge du toit et soleil du logo pour agir et repérer",
   "moment : la tempête que le visiteur fait souffler en défilant, maison dessinée en SVG, anémomètre jusqu'à 120 km/h, mousse qui se soulève, gouttière qui se décroche, rive et faîtage qui s'envolent, bâche, éclaircie et tuiles qui reviennent",
-  "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au disque « 48 h » de l'ouverture, voile rouge en iris",
-  "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord",
-  "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes",
-  "v2 : page Nos agences (commune → agence la plus proche sur la carte, fiches à côté de la carte collée) et six pages d'agence générées par un gabarit, devis adressé à chaque agence"
+  "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au soleil « 6 agences » de l'ouverture (halo, seize rayons qui tournent), voile rouge en iris",
+  "ouverture ensoleillée (v6) : maison de pierre sous un ciel bleu, voile clair calé sur le texte, « veille » souligné d'un trait jaune qui se dessine, voiles de nuages qui filent",
+  "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord, toit à brosser",
+  "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes avec photos",
+  "six agences : page Nos agences (commune → agence la plus proche), six pages d'agence sur un gabarit, ligne directe de l'agence dans l'en-tête, la barre et le pied, sous-menu « Nos agences » au survol avec carte zoomée et épingles qui s'allument",
+  "page offre × ville « Nettoyage de toiture à Clamart » : le visiteur brosse un toit moussu au défilement ou au pointeur, et les quatre passes de la légende s'allument",
+  "carte des agences de l'accueil (v8) : épingles qui tombent avec une onde, épingle allumée au survol de la liste"
  ],
  "reserves": [
-  "aucune vraie photo du client (site sans images) : 18 illustrations Grok",
-  "ouverture immobile (0 % bouge seul), sobre",
-  "trois sections de l'accueil purement typographiques (prix, méthode, questions)"
+  "aucune vraie photo du client (site sans images) : illustrations Grok, emplacements réservés pour ses chantiers et ses avis",
+  "deux sections de l'accueil restent typographiques (méthode, questions)"
  ],
  "animations": [
   "ouverture-orchestrée",
@@ -83,7 +87,8 @@
  "interactions": [
   "formulaire-par-étapes",
   "recherche",
-  "schema-interactif"
+  "schema-interactif",
+  "carte-interactive"
  ],
  "dependances": [
   "gsap",
@@ -93,8 +98,8 @@
  ],
  "grille": {
   "voile": "iris",
-  "objet": "Moment « la tempête » (le temps qui passe, la mesure) : le visiteur fait souffler la tempête en défilant ; l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage) ; il comprend où un toit lâche en premier et ce que couvre l'assurance (plus de 100 km/h) ; il peut appeler l'urgence (bâche sous 48 h). Note wouhaou de l'utilisateur : 2",
-  "fil": "le soleil du logo : intro, disque « 48 h », éclaircie de la tempête",
+  "objet": "Moment « la tempête » (le temps qui passe, la mesure) : le visiteur fait souffler la tempête en défilant ; l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage) ; il comprend où un toit lâche en premier et ce que couvre l'assurance (plus de 100 km/h) ; il peut appeler l'urgence (bâche sous 24 à 48 h). Note wouhaou de l'utilisateur : 1 (v8)",
+  "fil": "le soleil du logo : intro, soleil « 6 agences » de l'ouverture, éclaircie de la tempête",
   "intro_vers_objet": true,
   "marques": []
  },
@@ -104,7 +109,7 @@
   "famille": "temps-qui-passe",
   "forme": "defilement"
  },
- "wouhaou": 2,
+ "wouhaou": 1,
  "journal": {
   "fichier": "journaux/ac-toiture-maquette.json",
   "versions": [
@@ -121,6 +126,48 @@
     "budget": 0,
     "attente": 36,
     "allers_retours": null
+   },
+   {
+    "version": 3,
+    "travail": 74,
+    "budget": 0,
+    "attente": 64,
+    "allers_retours": null
+   },
+   {
+    "version": 4,
+    "travail": 91,
+    "budget": 0,
+    "attente": 1,
+    "allers_retours": null
+   },
+   {
+    "version": 5,
+    "travail": 38,
+    "budget": 0,
+    "attente": 4,
+    "allers_retours": null
+   },
+   {
+    "version": 6,
+    "travail": 25,
+    "budget": 0,
+    "attente": 5,
+    "allers_retours": null
+   },
+   {
+    "version": 7,
+    "travail": 41,
+    "budget": 0,
+    "attente": 0,
+    "allers_retours": null
+   },
+   {
+    "version": 8,
+    "travail": 127,
+    "budget": 0,
+    "attente": 0,
+    "allers_retours": null
    }
   ]
  },
@@ -130,17 +177,17 @@
   "ac-toiture-maquette/menu",
   "ac-toiture-maquette/debut",
   "ac-toiture-maquette/services",
+  "ac-toiture-maquette/zone",
   "ac-toiture-maquette/tempete",
   "ac-toiture-maquette/entretien",
-  "ac-toiture-maquette/prix",
   "ac-toiture-maquette/methode",
-  "ac-toiture-maquette/zone",
   "ac-toiture-maquette/questions",
   "ac-toiture-maquette/appel",
   "ac-toiture-maquette/pied",
   "ac-toiture-maquette/404-debut",
   "ac-toiture-maquette/agence-clamart-debut",
   "ac-toiture-maquette/agence-clamart-offres",
+  "ac-toiture-maquette/agence-clamart-preuves",
   "ac-toiture-maquette/agence-clamart-devis",
   "ac-toiture-maquette/agence-clamart-communes",
   "ac-toiture-maquette/agence-clamart-suite",
@@ -156,6 +203,13 @@
   "ac-toiture-maquette/entretien-urgence-pack",
   "ac-toiture-maquette/entretien-urgence-calendrier",
   "ac-toiture-maquette/entretien-urgence-fin",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-debut",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-pourquoi",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-pack",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-preuves",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-devis",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-communes",
+  "ac-toiture-maquette/nettoyage-toiture-clamart-fin",
   "ac-toiture-maquette/nos-agences-debut",
   "ac-toiture-maquette/nos-agences-urgence",
   "ac-toiture-maquette/nos-agences-fin",
@@ -165,6 +219,7 @@
   "ac-toiture-maquette/services-demoussage",
   "ac-toiture-maquette/services-etancheite-isolation",
   "ac-toiture-maquette/services-zinguerie",
+  "ac-toiture-maquette/services-prix",
   "ac-toiture-maquette/services-fin"
  ],
  "captures": {

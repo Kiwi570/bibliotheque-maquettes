@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "Dans les Yvelines et toute l'Île-de-France",
  "role": "carte",
- "description": "Carte de l'Île-de-France en SVG (contours des départements, 5 départements servis en blanc), siège et 5 points de rendez-vous numérotés, liste numérotée à côté.",
+ "description": "Sur fond blanc : carte de l'Île-de-France en SVG, six épingles numérotées (siège en jaune) qui tombent l'une après l'autre en lançant une onde ; à côté, les six agences en deux colonnes avec leur ligne directe ; survoler une agence (ou y arriver au clavier) grossit son épingle, d'où part une onde.",
  "animations": [
   "apparition-au-défilement"
  ],
@@ -20,20 +20,21 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:299-316",
-  "css": "assets/css/site.css:187-200,248,281,567",
-  "js": "assets/js/socle/voile.js:33"
+  "html": "index.html:234-251",
+  "css": "assets/css/site.css:187-200,248,281,567,782-785,794-796,915-916,1030-1043",
+  "js": "assets/js/site.js:581-595 ; assets/js/socle/voile.js:33"
  },
  "medias": {
   "capture": "medias/ac-toiture-maquette/zone-p1440.jpg",
   "capture_m390": "medias/ac-toiture-maquette/zone-m390.jpg"
  },
  "pieges": [
-  "étiquettes de villes trop proches sur la carte : remplacées par des numéros repris dans la liste"
+  "étiquettes de villes trop proches sur la carte : remplacées par des numéros repris dans la liste",
+  "une carte réutilisée en zoom à plusieurs endroits (pages d'agence, sous-menu) se vérifie dans chaque cadrage : les numéros de départements y étaient coupés"
  ],
  "mesures": {
-  "hauteur_p1440": 1028,
-  "hauteur_m390": 1146,
+  "hauteur_p1440": 710,
+  "hauteur_m390": 1043,
   "epinglee": false,
   "scrolltriggers": 0
  },

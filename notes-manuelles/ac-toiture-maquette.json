@@ -1,6 +1,6 @@
 {
  "maquette": {
-  "wouhaou": 2,
+  "wouhaou": 1,
   "moment": {
    "nom": "La tempête",
    "section": "tempete",
@@ -8,8 +8,8 @@
    "forme": "defilement",
    "voit": "Le visiteur fait souffler la tempête en défilant : l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage).",
    "comprend": "Il comprend où un toit lâche en premier, à quelle vitesse, et ce que couvre en général l'assurance (vents de plus de 100 km/h).",
-   "ensuite": "Il peut ensuite appeler l'urgence : bâche sous 48 h.",
-   "mecanique": "scène collante de 4,6 écrans, maison SVG dont l'état suit la progression (vent par paliers, tuiles, gouttière), anémomètre à aiguille, panneau de cinq étapes",
+   "ensuite": "Il peut ensuite appeler l'urgence (bâche sous 24 à 48 h) ou demander une vérification de son toit.",
+   "mecanique": "scène collante de 3,6 écrans (3,4 sur téléphone), maison SVG dont l'état suit la progression (vent par paliers, tuiles, gouttière), anémomètre à aiguille, panneau de cinq étapes",
    "pour": [
     "bâtiment",
     "artisanat",
@@ -45,15 +45,17 @@
   "points_forts": [
    "direction « Coup de vent » tirée du logo : ciel de traîne, nuit d'orage pour les bandes fortes, rouge du toit et soleil du logo pour agir et repérer",
    "moment : la tempête que le visiteur fait souffler en défilant, maison dessinée en SVG, anémomètre jusqu'à 120 km/h, mousse qui se soulève, gouttière qui se décroche, rive et faîtage qui s'envolent, bâche, éclaircie et tuiles qui reviennent",
-   "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au disque « 48 h » de l'ouverture, voile rouge en iris",
-   "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord",
-   "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes",
-   "v2 : page Nos agences (commune → agence la plus proche sur la carte, fiches à côté de la carte collée) et six pages d'agence générées par un gabarit, devis adressé à chaque agence"
+   "intro : le toit rouge du logo se trace, le soleil se lève et glisse jusqu'au soleil « 6 agences » de l'ouverture (halo, seize rayons qui tournent), voile rouge en iris",
+   "ouverture ensoleillée (v6) : maison de pierre sous un ciel bleu, voile clair calé sur le texte, « veille » souligné d'un trait jaune qui se dessine, voiles de nuages qui filent",
+   "six ouvertures différentes dans un même système : plein cadre, titre puis bande, numéro d'urgence en très grand avec averse, recherche posée sur une bande photo, formulaire d'abord, toit à brosser",
+   "contenus utiles tirés des articles du client : frise de rénovation sur 14 jours, comparatif ardoise ou tuile, tableau des gouttières au mètre, six réflexes en cas de fuite, glossaire filtrable, diagnostic en trois étapes avec photos",
+   "six agences : page Nos agences (commune → agence la plus proche), six pages d'agence sur un gabarit, ligne directe de l'agence dans l'en-tête, la barre et le pied, sous-menu « Nos agences » au survol avec carte zoomée et épingles qui s'allument",
+   "page offre × ville « Nettoyage de toiture à Clamart » : le visiteur brosse un toit moussu au défilement ou au pointeur, et les quatre passes de la légende s'allument",
+   "carte des agences de l'accueil (v8) : épingles qui tombent avec une onde, épingle allumée au survol de la liste"
   ],
   "reserves": [
-   "aucune vraie photo du client (site sans images) : 18 illustrations Grok",
-   "ouverture immobile (0 % bouge seul), sobre",
-   "trois sections de l'accueil purement typographiques (prix, méthode, questions)"
+   "aucune vraie photo du client (site sans images) : illustrations Grok, emplacements réservés pour ses chantiers et ses avis",
+   "deux sections de l'accueil restent typographiques (méthode, questions)"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -68,14 +70,15 @@
   "interactions": [
    "formulaire-par-étapes",
    "recherche",
-   "schema-interactif"
+   "schema-interactif",
+   "carte-interactive"
   ],
   "change_depuis_audit": null,
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
-   "objet": "Moment « la tempête » (le temps qui passe, la mesure) : le visiteur fait souffler la tempête en défilant ; l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage) ; il comprend où un toit lâche en premier et ce que couvre l'assurance (plus de 100 km/h) ; il peut appeler l'urgence (bâche sous 48 h). Note wouhaou de l'utilisateur : 2",
-   "fil": "le soleil du logo : intro, disque « 48 h », éclaircie de la tempête"
+   "objet": "Moment « la tempête » (le temps qui passe, la mesure) : le visiteur fait souffler la tempête en défilant ; l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point (mousse dès 70–80 km/h, gouttière, rive, faîtage) ; il comprend où un toit lâche en premier et ce que couvre l'assurance (plus de 100 km/h) ; il peut appeler l'urgence (bâche sous 24 à 48 h). Note wouhaou de l'utilisateur : 1 (v8)",
+   "fil": "le soleil du logo : intro, soleil « 6 agences » de l'ouverture, éclaircie de la tempête"
   },
   "metier": "couvreur"
  },
@@ -150,11 +153,11 @@
   "debut": {
    "titre": "Votre toit tient bon, on y veille.",
    "role": "ouverture",
-   "description": "Photo plein cadre d'une maison en meulière sous un ciel qui s'éclaircit, dégradé nuit à gauche, titre en Archivo Expanded, deux boutons, et un disque jaune (le soleil du logo) « 48 h, bâche posée en urgence », objet d'ouverture en iris.",
+   "description": "Photo plein cadre d'une maison de pierre au toit de tuiles sous un ciel bleu (image Grok), voile couleur ciel calé sur le texte, titre bleu nuit dont « veille » est souligné d'un trait jaune qui se dessine, deux boutons (diagnostic, trouver mon agence), trois repères ; le soleil « 6 agences » (halo, seize rayons qui tournent) est l'objet d'ouverture en iris ; voiles de nuages qui filent.",
    "animations": [
     "ouverture-orchestrée",
-    "parallaxe",
-    "révélation-texte"
+    "révélation-texte",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -163,12 +166,15 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "svg { max-width: 100% } du socle rétrécissait les rayons, plus grands que le disque : max-width: none et max-height: none",
+    "voile en pourcentage de l'écran : le sous-titre en sortait à 1920 px ; caler le dégradé sur le conteneur du texte"
+   ]
   },
   "services": {
    "titre": "Six métiers, un seul interlocuteur",
    "role": "services",
-   "description": "Six cartes photo blanches (rénovation, démoussage, étanchéité, isolation, zinguerie, gouttières), lien vers chaque section de la page Services ; rail à faire glisser sur téléphone.",
+   "description": "Six cartes photo blanches (réfection, nettoyage et démoussage, étanchéité, isolation, zinguerie, gouttières), lien vers chaque section de la page Services ; sur téléphone, rangée à faire glisser avec l'indication « Faites glisser » et une piste qui suit la position.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -224,26 +230,10 @@
    "module": null,
    "pieges": []
   },
-  "prix": {
-   "titre": "Des prix repères, avant même le devis",
-   "role": "tarifs",
-   "description": "Bande nuit : quatre prix repères en grands chiffres (diagnostic gratuit, réparation 150 à 600 €, bâchage 200 à 500 €, réfection ≈ 150 €/m²) et la note sur le devis.",
-   "animations": [
-    "apparition-au-défilement"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 4,
-   "reutilisable": false,
-   "module": null,
-   "pieges": []
-  },
   "methode": {
    "titre": "Comment se passe un chantier",
    "role": "étapes",
-   "description": "Faîtage rouge qui se trace au-dessus de cinq cartes numérotées (appel, diagnostic, devis par poste, travaux, réception), puis engagements en pastilles.",
+   "description": "Sur fond blanc entre deux sections ciel : faîtage rouge qui se trace au-dessus de cinq cartes ciel numérotées (appel, diagnostic, devis par poste, travaux, réception), puis engagements en pastilles ; sur téléphone, rangée à faire glisser avec indication et piste.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -260,7 +250,7 @@
   "zone": {
    "titre": "Dans les Yvelines et toute l'Île-de-France",
    "role": "carte",
-   "description": "Carte de l'Île-de-France en SVG (contours des départements, 5 départements servis en blanc), siège et 5 points de rendez-vous numérotés, liste numérotée à côté.",
+   "description": "Sur fond blanc : carte de l'Île-de-France en SVG, six épingles numérotées (siège en jaune) qui tombent l'une après l'autre en lançant une onde ; à côté, les six agences en deux colonnes avec leur ligne directe ; survoler une agence (ou y arriver au clavier) grossit son épingle, d'où part une onde.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -272,13 +262,14 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "étiquettes de villes trop proches sur la carte : remplacées par des numéros repris dans la liste"
+    "étiquettes de villes trop proches sur la carte : remplacées par des numéros repris dans la liste",
+    "une carte réutilisée en zoom à plusieurs endroits (pages d'agence, sous-menu) se vérifie dans chaque cadrage : les numéros de départements y étaient coupés"
    ]
   },
   "questions": {
    "titre": "Les questions qu'on nous pose",
    "role": "faq",
-   "description": "Six questions dépliables sur cartes blanches.",
+   "description": "Six questions dépliables sur cartes blanches ; sous le titre, une carte « Une autre question ? » avec l'appel de l'agence principale et le formulaire (placée après la liste sur téléphone).",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -764,6 +755,162 @@
     "apparition-au-défilement"
    ],
    "telephone": "adapté"
+  },
+  "services-prix": {
+   "titre": "Des prix repères, avant même le devis",
+   "role": "tarifs",
+   "description": "Sur fond blanc, avant la bande rouge et le pied sombre : quatre prix repères en grands chiffres sur cartes ciel (diagnostic gratuit, réparation 150 à 600 €, bâchage 200 à 500 €, réfection ≈ 150 €/m²) et la note sur le devis. Venue de l'accueil en v3.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "montant en nowrap dans une case : taille en unités de conteneur (min(…, 12.5cqi)), sinon « 150 à 600 € » déborde à 1440 px"
+   ]
+  },
+  "agence-clamart-preuves": {
+   "titre": "Chantiers et avis de l'agence",
+   "role": "preuves",
+   "description": "Gabarit des six agences : emplacements réservés en pointillés (trois chantiers avant et après, des avis), annoncés comme tels ; aucune note ni aucun avis inventés.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "étiquette « Emplacement réservé » sur fond semi-transparent : l'audit mesure le contraste contre le blanc, mettre un fond opaque"
+   ]
+  },
+  "nettoyage-toiture-clamart-debut": {
+   "titre": "Nettoyage de toiture à Clamart",
+   "role": "ouverture",
+   "description": "Page offre × ville en plein cadre : toit SVG moussu (11 rangs de tuiles) que le visiteur nettoie en défilant ou au pointeur, après une courte démonstration qui s'arrête au premier geste ; carte avec titre, ligne directe de l'agence et devis ; légende des quatre passes (brossage, basse pression, anti-mousse, hydrofuge) qui s'allument une à une.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "particularites": [
+    "toit SVG nettoyé au défilement et au pointeur : taches rangées par bandes en serpentin, seuils qui allument les passes de la légende, éclats de lumière sur les tuiles propres"
+   ],
+   "pieges": [
+    "pas de transition de couleur sur les numéros de la légende : l'audit mesurait le contraste en pleine transition",
+    "même composition que les pages d'agence au départ : recomposée en plein cadre pour avoir sa propre ouverture"
+   ]
+  },
+  "nettoyage-toiture-clamart-pourquoi": {
+   "titre": "Pourquoi nettoyer son toit",
+   "role": "manifeste",
+   "description": "Grand chiffre (30 % de durée de vie en moins sans entretien), raisons du nettoyage sans haute pression, fréquence conseillée et seuil où une réfection vaut mieux.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nettoyage-toiture-clamart-pack": {
+   "titre": "Le pack entretien 2026",
+   "role": "offre",
+   "description": "Image et six inclusions du pack entretien, encadré « Bon à savoir » (durée, saison, surface), bouton de devis prérempli.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nettoyage-toiture-clamart-preuves": {
+   "titre": "Chantiers et avis de l'agence",
+   "role": "preuves",
+   "description": "Mêmes emplacements réservés que les pages d'agence, en attendant les vrais chantiers de nettoyage et les avis.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nettoyage-toiture-clamart-devis": {
+   "titre": "Devis de nettoyage",
+   "role": "contact",
+   "description": "Formulaire du gabarit d'agence, projet « Nettoyage et démoussage » présélectionné, surface du toit et jusqu'à cinq photos.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nettoyage-toiture-clamart-communes": {
+   "titre": "Nettoyage de toiture autour de Clamart",
+   "role": "carte",
+   "description": "Les communes dont l'agence est la plus proche, avec leur distance à vol d'oiseau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "nettoyage-toiture-clamart-fin": {
+   "titre": "L'agence de Clamart, pour tout le toit",
+   "role": "appel",
+   "description": "Bande rouge courte : les autres métiers de l'agence, lien vers sa page et sa ligne directe.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
   }
  }
 }
