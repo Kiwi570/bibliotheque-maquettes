@@ -2,6 +2,30 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "artisan-sandero-brosse-maquette",
+   "section": "artisan-sandero-brosse-maquette/nettoyage",
+   "nom": "Coup de brosse",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur frotte du doigt (ou à la souris) un toit de tuiles couvert de mousse : les tuiles redeviennent nettes sous la brosse, puis l'hydrofuge est posé et la pluie perle et file vers la gouttière.",
+   "comprend": "Il comprend comment l'équipe nettoie : à la brosse adaptée, jamais au nettoyeur haute pression qui abîme les tuiles, avec un hydrofuge Dalep, à faire vérifier au moins une fois par an.",
+   "ensuite": "Il peut ensuite demander son démoussage : le devis s'ouvre avec la prestation et le besoin déjà remplis.",
+   "forme": "main",
+   "mecanique": "canvas 2D : toit dessiné en code, calque de mousse effacé en destination-out sous une brosse qui suit le pointeur (pan-y au doigt), grille de cases pour la jauge ; à 80 %, fondu, reflet d'hydrofuge puis perles qui glissent dans les canaux jusqu'à la gouttière ; passage de démonstration si le visiteur s'attarde",
+   "pour": [
+    "bâtiment",
+    "auto-moto",
+    "immobilier",
+    "artisanat"
+   ],
+   "wouhaou": 1,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/artisan-sandero-brosse-maquette/nettoyage-1.jpg",
+    "moments/artisan-sandero-brosse-maquette/nettoyage-2.jpg"
+   ]
+  },
+  {
    "depot": "provence-villa-aix-maquette",
    "section": "provence-villa-aix-maquette/piscine",
    "nom": "La piscine qu'on touche",

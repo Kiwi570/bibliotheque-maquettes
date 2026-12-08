@@ -1,0 +1,701 @@
+{
+ "maquette": {
+  "client": "Artisan Sandero, couvreurs de père en fils à Taverny (Val-d'Oise) depuis 2006 : couverture, zinguerie, peinture, ravalement, charpente",
+  "activite": [
+   "bâtiment",
+   "artisanat"
+  ],
+  "concept": [
+   "atelier"
+  ],
+  "ambiance": [
+   "clair",
+   "artisanal",
+   "minéral"
+  ],
+  "palette": {
+   "fond": "#f5f4f0",
+   "texte": "#1b232a",
+   "accent": "#c81e1b",
+   "secondaire": "#e4e7e6"
+  },
+  "polices": {
+   "titres": "Besley",
+   "texte": "Public Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Ouverture scindée sur une vraie vue de drone d'un chantier du client, titre uni en Besley, statut d'ouverture calculé à l'heure du lieu",
+   "Moment à la main tiré du texte du client (brosse, jamais de haute pression, hydrofuge) avec jauge, puis pluie qui perle",
+   "Façade dessinée qui suit les cinq étapes du ravalement au défilement",
+   "Devis en trois étapes avec une échelle qui s'allonge selon le nombre d'étages (le vrai formulaire du client demande les étages pour l'échelle)",
+   "Palette et composants tenus sur les six pages, chaque page avec son ouverture propre"
+  ],
+  "reserves": [
+   "Moment noté 1 par l'utilisateur (propre, attendu) : la mécanique « frotter pour révéler » existe déjà (cire à gratter de Cirenza)",
+   "Photos du client faibles pour Façades et Zinguerie : illustrations générées en grand",
+   "Menu du téléphone illisible en v1 (liens sombres sur ardoise), corrigé en v2",
+   "Une maquette plus ancienne du même client existe (artisan-sandero-maquette, « Sous les tuiles », novembre 2026)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "canvas-2d",
+   "trace-svg",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "jeu",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "index",
+  "grille": {
+   "objet": "photo de drone de la réfection (data-iris-centre)",
+   "fil": ""
+  },
+  "moment": {
+   "nom": "Coup de brosse",
+   "section": "nettoyage",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur frotte du doigt (ou à la souris) un toit de tuiles couvert de mousse : les tuiles redeviennent nettes sous la brosse, puis l'hydrofuge est posé et la pluie perle et file vers la gouttière.",
+   "comprend": "Il comprend comment l'équipe nettoie : à la brosse adaptée, jamais au nettoyeur haute pression qui abîme les tuiles, avec un hydrofuge Dalep, à faire vérifier au moins une fois par an.",
+   "ensuite": "Il peut ensuite demander son démoussage : le devis s'ouvre avec la prestation et le besoin déjà remplis.",
+   "mecanique": "canvas 2D : toit dessiné en code, calque de mousse effacé en destination-out sous une brosse qui suit le pointeur (pan-y au doigt), grille de cases pour la jauge ; à 80 %, fondu, reflet d'hydrofuge puis perles qui glissent dans les canaux jusqu'à la gouttière ; passage de démonstration si le visiteur s'attarde",
+   "pour": [
+    "bâtiment",
+    "auto-moto",
+    "immobilier",
+    "artisanat"
+   ]
+  },
+  "wouhaou": 1
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile ardoise « glisse » entre les pages, logo clair et nom de la page d'arrivée, rangée de tuiles en terre cuite en bas.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro de 2,3 s : une rangée de tuiles se pose, le logo redessiné et le nom apparaissent, puis le logo glisse jusqu'à l'objet d'ouverture de la page.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête blanc pierre opaque : symbole du logo redessiné en SVG, nom avec « Sandero » en rouge, quatre liens et bouton Devis gratuit.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Entre 900 et 1100 px, les quatre liens longs coupaient « Contact » : le nom de la marque se retire, le logo reste."
+   ]
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran ardoise sur téléphone, liens en Besley clairs, page en cours en rouge clair, rangée de tuiles en bas.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le menu hérite de la couleur du texte de la page : sur un fond de menu sombre, régler color et font-weight de [data-menu] (v1 livrée avec des liens invisibles)."
+   ]
+  },
+  "debut": {
+   "titre": "Votre toit, entre de bonnes mains depuis 2006.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre uni en trois lignes, bouton de devis, téléphone, statut d'ouverture à l'heure de Taverny, trois garanties en logos ; à droite, la vraie vue de drone d'une réfection qui respire, avec une ombre de nuage qui passe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, retirer le paragraphe et le téléphone (déjà dans la barre du bas) pour que la photo tienne au-dessus de la barre."
+   ]
+  },
+  "nettoyage": {
+   "titre": "Un coup de brosse, jamais de jet.",
+   "role": "outil-interactif",
+   "description": "Le moment : toit de tuiles dessiné en canvas, couvert de mousse et de lichens, à frotter au doigt ou à la souris ; jauge « Toit propre », trois repères (brosse, hydrofuge Dalep, une fois par an), puis hydrofuge et pluie qui perle jusqu'à la gouttière.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Au doigt, touch-action: pan-y : le frottement se fait de gauche à droite, le défilement vertical reste libre.",
+    "La barre de commandes va sous le toit, pas dessus : posée sur le bas, elle cachait la gouttière où tombe la pluie."
+   ]
+  },
+  "metiers": {
+   "titre": "Du faîtage à la façade.",
+   "role": "services",
+   "description": "Index des cinq métiers en grandes lignes numérotées (Besley, flèche ronde) ; la photo du métier actif glisse dans une colonne collante, et reste collée en haut sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Ne pas garder une colonne de photos masquée en display:none sur téléphone : images non chargées et textes de mention empilés ; la rendre collante en haut."
+   ]
+  },
+  "preuves": {
+   "titre": "Une famille, des harnais et une garantie de dix ans.",
+   "role": "preuves",
+   "description": "Bande ardoise : photo de charpente en parallaxe et photo de l'équipe en veste au logo, quatre labels réels qui se posent comme des tampons.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode": {
+   "titre": "Six étapes, du premier appel au suivi.",
+   "role": "méthode",
+   "description": "Six étapes du client sous un solin en zinc qui se trace au défilement ; chaque étape s'allume et son icône se dessine quand le solin l'atteint.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "« Il est avec son fils, très accueillant. »",
+   "role": "témoignages",
+   "description": "Neuf avis réels repris du site actuel, étoiles qui s'allument une à une ; rangée qui défile au doigt sur téléphone.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zone": {
+   "titre": "Taverny et les communes voisines.",
+   "role": "carte",
+   "description": "Plan schématique dessiné d'après les coordonnées réelles des mairies, onde qui part de Taverny, communes qui apparaissent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Une tuile qui bouge, une gouttière qui déborde ?",
+   "role": "appel",
+   "description": "Grand appel final : photo réelle d'une toiture refaite en parallaxe, carte ardoise opaque avec titre, devis et téléphone.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Atelier",
+   "role": "pied-de-page",
+   "description": "Pied ardoise : logo clair, adresse, horaires avec statut, sommaire, mentions légales en texte « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette tuile a glissé du toit.",
+   "role": "page-404",
+   "description": "Tuile générée seule dans l'herbe, qui glisse et se pose ; boîte pierre avec retour à l'accueil.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Décrivez-nous votre toit.",
+   "role": "contact",
+   "description": "Devis en trois étapes (travaux, maison, coordonnées) dans une carte blanche, récapitulatif collé à côté avec une maison dessinée et une échelle qui s'allonge selon le nombre d'étages.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Les boutons radio requis ne sont pas contrôlés par le socle (leur valeur n'est jamais vide) : valider les groupes à la main à chaque étape.",
+    "Un dl de récapitulatif vide (dt seul) échoue à axe : afficher un paragraphe à la place."
+   ]
+  },
+  "contact-coordonnees": {
+   "titre": "Nous joindre",
+   "role": "contact",
+   "description": "Coordonnées, horaires, adresse et zone, avec la photo d'un couvreur en veste au logo.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-debut": {
+   "titre": "Tuile, ardoise, zinc ou béton : on pose, on répare, on entretient.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : grand titre, photo verticale en arche du couvreur sur les liteaux, rangée de tuiles qui se pose en bas.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-durees": {
+   "titre": "Quatre couvertures, quatre durées de vie.",
+   "role": "chiffres",
+   "description": "Durées de vie des quatre couvertures (chiffres du client) en barres qui poussent, plage hachurée pour la tuile béton (30 à 50 ans).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-pose": {
+   "titre": "La pose, de la gouttière au faîtage.",
+   "role": "services",
+   "description": "Pose : texte, vignette de chantier en rideau, grande photo réelle de toiture refaite en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-renovation": {
+   "titre": "La rénovation, sans tout refaire.",
+   "role": "services",
+   "description": "Rénovation sur fond zinc : photo réelle au zoom, vignette de pose de faîtage.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-entretien": {
+   "titre": "Le nettoyage, à la brosse et sans jet.",
+   "role": "services",
+   "description": "Trois cartes : nettoyage, isolation (illustration générée), fenêtres de toit.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-questions": {
+   "titre": "Questions sur votre toit",
+   "role": "faq",
+   "description": "Trois questions en details, signe plus qui tourne.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "couverture-appel": {
+   "titre": "Un toit à refaire ou à réparer ?",
+   "role": "appel",
+   "description": "Bande ardoise courte : titre, devis couverture, téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "facades-debut": {
+   "titre": "Une maison qui reprend des couleurs.",
+   "role": "ouverture",
+   "description": "Grand titre sur toute la largeur puis bandeau panoramique d'une façade enduite (illustration générée) en parallaxe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "facades-ravalement": {
+   "titre": "Cinq étapes, une façade neuve.",
+   "role": "étapes",
+   "description": "Façade dessinée collante qui suit les cinq étapes au défilement : loupe sur la fissure, taches qui partent, fissures rebouchées, enduit, peinture bande par bande et volets repeints ; nom de l'étape sous le dessin.",
+   "animations": [
+    "section-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "facades-finitions": {
+   "titre": "Quatre finitions au choix.",
+   "role": "galerie",
+   "description": "Quatre finitions d'enduit rendues en relief par des filtres SVG (feTurbulence et éclairage), révélées par un rouleau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "facades-peinture": {
+   "titre": "La peinture, du sol au toit.",
+   "role": "services",
+   "description": "Façades, boiseries, toiture entre deux illustrations générées décalées en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "facades-marques": {
+   "titre": "Des peintures de marques reconnues.",
+   "role": "preuves",
+   "description": "Logos réels Maestria, Tollens, Sikkens et Dulux Valentine en texte.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "facades-questions": {
+   "titre": "Questions sur votre façade",
+   "role": "faq",
+   "description": "Trois questions, dont l'obligation de ravalement reformulée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "facades-appel": {
+   "titre": "Le printemps est la bonne saison pour une façade.",
+   "role": "appel",
+   "description": "Carte blanche : anneau des saisons (printemps, automne) qui se trace, appel au devis façade.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-debut": {
+   "titre": "Ce qui guide l'eau, et ce qui porte le toit.",
+   "role": "ouverture",
+   "description": "Plein cadre ardoise : texte sur panneau opaque, macro de gouttière générée à droite, deux gouttes qui courent dans une gouttière dessinée.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-gouttieres": {
+   "titre": "Quatre matériaux, une seule règle : que l'eau parte.",
+   "role": "services",
+   "description": "Quatre matériaux de gouttière en cartes avec leur profil dessiné, photo réelle de soudure.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-cheneaux": {
+   "titre": "Chéneaux, noues, solins et rives.",
+   "role": "services",
+   "description": "Chéneaux, noues, solins, rives et cheminée, deux vignettes réelles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-signes": {
+   "titre": "Quatre signes qu'il faut changer la zinguerie.",
+   "role": "étapes",
+   "description": "Quatre signes de remplacement qui se cochent un à un.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-charpente": {
+   "titre": "Une charpente solide pour des décennies.",
+   "role": "services",
+   "description": "Bande ardoise : charpente dessinée dont les chevrons abîmés sont remplacés au défilement, deux photos décalées.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-questions": {
+   "titre": "Questions sur la zinguerie et la charpente",
+   "role": "faq",
+   "description": "Trois questions sur la zinguerie et la charpente.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zinguerie-appel": {
+   "titre": "Une gouttière qui déborde, une poutre qui inquiète ?",
+   "role": "appel",
+   "description": "Bande zinc courte : titre, devis, téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
