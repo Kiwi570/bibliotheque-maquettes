@@ -31,11 +31,11 @@
    "Palette platine, graphite et bordeaux tenue sur les six pages, à l'opposé du noir et or habituel des chauffeurs",
    "Vraies photos du client (chauffeur au parapluie, tablette à son nom, Maybach escortée) et flotte en photos de studio sur fond clair",
    "Sélecteur « Combien êtes-vous ? » qui allume les véhicules sans rien masquer, cartes de France et des routes tracées en code",
+   "Promesse rendue concrète : « Demandé à 19 h 54, réponse avant 21 h 54 », calculé en direct à l'heure de Paris",
    "Audit complet sans échec sur 13 tailles, en français et en anglais"
   ],
   "reserves": [
-   "Pas de WebGL : l'ouverture bouge par un reflet qui glisse sur la photo",
-   "Section des engagements sans visuel (typographique)",
+   "Pas de WebGL : l'ouverture vit par un reflet qui suit le pointeur",
    "Safari non vérifié"
   ],
   "animations": [
@@ -55,7 +55,7 @@
    "formulaire-par-étapes",
    "carte-interactive"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : lumière qui suit le pointeur sur la photo de l'Une, bloc « Demandé maintenant, répondu avant » en heure de Paris, trophée 2026, mois qui roule dans l'horloge, cartes lisibles sur téléphone, flotte en deux colonnes sur téléphone, ouverture Événements en bandeau sur téléphone, bandeau de grandes références",
   "accueil": "debut",
   "plan": "magazine",
   "grille": {
@@ -150,11 +150,12 @@
   "debut": {
    "titre": "Chauffeur privé et conciergerie, à Paris.",
    "role": "ouverture",
-   "description": "Une de magazine : titre en trois lignes à gauche, photo verticale de la portière tenue par un chauffeur aux gants blancs à droite ; un reflet froid glisse sur la photo en boucle ; information 24/7 et devis en 2 h, distinction en pied de colonne.",
+   "description": "Une de magazine : titre en trois lignes à gauche, photo verticale de la portière tenue par un chauffeur aux gants blancs à droite ; à la souris, un reflet froid suit le pointeur sur la photo et la photo glisse un peu dans son cadre, sinon le reflet repasse seul ; pastille 24/7 qui respire.",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte",
-    "révélation-image"
+    "révélation-image",
+    "survol-image"
    ],
    "interactions": [
     "aucune"
@@ -188,7 +189,7 @@
   "rendez-vous": {
    "titre": "Un grand rendez-vous presque chaque mois.",
    "role": "outil-interactif",
-   "description": "Le moment : bande graphite plein écran, cadran d'horloge de bord, aiguille bordeaux à tourner ; chaque mois liste ses grands rendez-vous et une référence passée ; bouton « Réserver un chauffeur : … » vers le devis prérempli ; heure de Paris en direct.",
+   "description": "Le moment : bande graphite plein écran, cadran d'horloge de bord, aiguille bordeaux à tourner ; chaque mois liste ses grands rendez-vous et une référence passée ; bouton « Réserver un chauffeur : … » vers le devis prérempli ; heure de Paris en direct. Le nom du mois roule à chaque changement, les points du mois courant battent, l'anneau s'allume quand on tient l'aiguille.",
    "animations": [
     "canvas-2d",
     "révélation-texte"
@@ -229,7 +230,7 @@
   "engagements": {
    "titre": "Ce que nous promettons.",
    "role": "chiffres",
-   "description": "Quatre chiffres en grand (24/7, 2 h, 10 ans, 14 modèles) qui comptent, puis trois engagements en colonnes sur fond perle.",
+   "description": "Quatre chiffres en grand (24/7, 2 h, 10 ans, 14 modèles) qui comptent, puis un bandeau graphite « Demandé maintenant, répondu avant » : heure de Paris en direct et heure limite deux heures après, avec une ligne qui se remplit au défilement ; trois engagements dessous.",
    "animations": [
     "compteur",
     "apparition-au-défilement"
@@ -262,13 +263,14 @@
    "module": null,
    "pieges": [
     "data-repere sur le groupe point + étiquette : son centre tombait sur le fond de carte (élément recouvert) ; le poser sur le cercle seul",
-    "Courchevel, Megève et Val d'Isère sont trop proches : étiquettes de part et d'autre"
+    "Courchevel, Megève et Val d'Isère sont trop proches : étiquettes de part et d'autre",
+    "Sur téléphone, des étiquettes SVG de 15 unités tombent à 8 px : les agrandir en CSS sous 760 px et regrouper les villes trop proches (Alpes, Côte d'Azur) en une étiquette, placée loin des points"
    ]
   },
   "distinctions": {
    "titre": "Récompensés en 2025 et en 2026.",
    "role": "preuves",
-   "description": "Quatre distinctions en lignes : année en bordeaux, nom en Gilda, organisme à droite, filets qui se tracent l'un après l'autre.",
+   "description": "Quatre distinctions en lignes (année bordeaux, nom en Gilda, organisme), filets qui se tracent, et la vraie photo du trophée European Travel Awards 2026 en parallaxe à côté.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -487,7 +489,7 @@
   "en-evenements-debut": {
    "titre": "The major events, without ever waiting for a car.",
    "role": "ouverture",
-   "description": "Plein cadre de nuit, tapis bordeaux et portière ouverte (image générée), titre en bas.",
+   "description": "Plein cadre de nuit, tapis bordeaux et portière ouverte (image générée), titre en bas ; sur téléphone, l'image passe en bandeau recadré en 4:3 sur l'escarpin, le texte dessous sur graphite.",
    "animations": [
     "révélation-texte",
     "révélation-image"
@@ -501,7 +503,8 @@
    "module": null,
    "pieges": [
     "Sur téléphone, texte ancré en bas : la police qui arrive change la hauteur du titre et tout le bloc remonte (CLS 0,055) ; ancrer le texte en haut sur téléphone",
-    "Sur 2560×1440, l'information clé dans les 10 % du bas n'apparaissait pas (déclencheur d'apparition) : marge du bas en 12vh"
+    "Sur 2560×1440, l'information clé dans les 10 % du bas n'apparaissait pas (déclencheur d'apparition) : marge du bas en 12vh",
+    "Une image plein cadre recadrée en 9:16 pour le téléphone ne montrait que du flou sous le texte : bandeau en 4:3 (champ mobile du plan) et texte sous l'image"
    ]
   },
   "en-evenements-coordination": {
@@ -590,7 +593,7 @@
   "en-flotte-choisir": {
    "titre": "How many are you?",
    "role": "outil-interactif",
-   "description": "« Combien êtes-vous ? » : curseur de 1 à 59, compteur qui pulse, filtres par type ; les véhicules qui conviennent s'encadrent de bordeaux, les autres passent en gris, rien ne disparaît.",
+   "description": "« Combien êtes-vous ? » : curseur de 1 à 59, compteur qui pulse, filtres par type ; les véhicules qui conviennent s'encadrent de bordeaux, les autres passent en gris, rien ne disparaît. Sur téléphone, deux colonnes compactes (sinon 14 cartes font six écrans).",
    "animations": [
     "compteur"
    ],
