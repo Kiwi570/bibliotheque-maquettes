@@ -1,0 +1,688 @@
+{
+ "maquette": {
+  "metier": "hypnothérapeute EMDR",
+  "client": "hypnothérapeute certifiée EMDR-RITMO, cabinet rue de la Mare à Paris 20e et visio : stress, sommeil, phobies, tabac, deuil, trac",
+  "activite": [
+   "santé",
+   "bien-être"
+  ],
+  "concept": [
+   "autre"
+  ],
+  "ambiance": [
+   "sombre",
+   "doux",
+   "nocturne"
+  ],
+  "palette": {
+   "fond": "#0f1a1d",
+   "texte": "#eef1ee",
+   "accent": "#ffad8a",
+   "secondaire": "#172629"
+  },
+  "polices": {
+   "titres": "Noto Serif Display",
+   "texte": "Albert Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Le moment « Suivez la lumière » : une stimulation bilatérale d'EMDR-RITMO essayée des yeux, à l'oreille (son stéréo) ou en tapotant, et un nœud qui se dénoue",
+   "Le point de lumière relie tout : intro, voile en rideau, arche de l'ouverture, frise de la séance, appels",
+   "Une ouverture différente par page : scindée, grand titre et disque, plein cadre à l'encre, numéro géant",
+   "Photo de stock « visio » remplacée par un ordinateur dessiné"
+  ],
+  "reserves": [
+   "Avis en extraits seulement",
+   "Tarif EMDR à confirmer",
+   "Logotype provisoire en lettres"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "chargement-orchestré",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "rature",
+   "compteur",
+   "canvas-2d",
+   "bouton-magnétique",
+   "filtre-anime",
+   "curseur-personnalisé"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "ambiance-sonore",
+   "filtres",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "titres": "unis",
+  "grille": {
+   "objet": "le point de lumière qui va et vient",
+   "fil": "la lumière : intro, arche, moment, frise, appel final"
+  },
+  "moment": {
+   "nom": "Suivez la lumière",
+   "section": "lumiere",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur suit des yeux un point de lumière qui va et vient d'un bord à l'autre de l'écran, l'écoute passer d'une oreille à l'autre, ou le fait aller lui-même en touchant à gauche puis à droite : à chaque aller-retour, un nœud de traits se desserre en une ligne calme.",
+   "comprend": "Il comprend ce qu'est une stimulation bilatérale en EMDR-RITMO (visuelle, sonore ou par tapotements) et qu'on ne revit pas l'événement : on en allège la charge.",
+   "ensuite": "Il peut ensuite lire le déroulé d'une séance (environ 1 h, 100 €) et réserver.",
+   "mecanique": "point en transform piloté par une boucle du socle, nœud SVG recalculé (Catmull-Rom) dont la tension baisse d'un neuvième par aller-retour, deux grands boutons gauche et droite, son panoramique WebAudio après un geste",
+   "pour": [
+    "santé",
+    "bien-être",
+    "sport",
+    "formation"
+   ]
+  },
+  "wouhaou": null
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile",
+   "role": "transition-de-page",
+   "description": "Voile en rideau nuit d'ardoise : deux pans qui se ferment et s'ouvrent depuis le centre, le geste bilatéral.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Le point pêche s'allume dans la nuit, fait un aller-retour gauche-droite sous le nom, puis glisse se poser au sommet de l'arche et la page s'ouvre.",
+   "animations": [
+    "ouverture-orchestrée",
+    "chargement-orchestré"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête nuit, logotype en lettres avec le point, quatre liens, bouton Réserver pêche.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran nuit, liens en Noto Serif Display Light.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Ouverture",
+   "role": "ouverture",
+   "description": "Titre géant uni à gauche, Laurie dans une arche à droite, halo qui respire, la photo qui s'avance à peine et le point qui va et vient au sommet de l'arche.",
+   "animations": [
+    "révélation-texte",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "lumiere": {
+   "titre": "Suivez la lumière (le moment)",
+   "role": "outil-interactif",
+   "description": "Plein écran : le point va et vient, trois stimulations (yeux, oreille, tapotements), deux grands boutons gauche et droite, le nœud se dénoue en ligne calme.",
+   "animations": [
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif",
+    "ambiance-sonore"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "La démonstration ne part qu'après 1,8 s à l'écran et s'arrête au premier toucher",
+    "Le trait large du nœud devient trop épais quand il prend la couleur claire : lui garder une couleur douce"
+   ]
+  },
+  "domaines": {
+   "titre": "Ce qui vous amène",
+   "role": "services",
+   "description": "Quatre familles en cartes photo Grok, puis les seize thèmes en pastilles qui s'allument l'une après l'autre, liées aux filtres de la page Accompagnements.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "idees": {
+   "titre": "Idées reçues",
+   "role": "manifeste",
+   "description": "Quatre idées reçues en grand, rayées d'un trait pêche, la réalité à côté.",
+   "animations": [
+    "rature",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seance": {
+   "titre": "Une séance",
+   "role": "étapes",
+   "description": "Bande claire : frise d'une heure en cinq temps, le point la parcourt au défilement ; 3 à 5 séances, 2 semaines, 100 € en grand.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "laurie": {
+   "titre": "Laurie",
+   "role": "équipe",
+   "description": "Portrait en arche avec parallaxe, formations, note 4,9 qui compte et étoiles qui se remplissent, extraits d'avis, label ARCHE.",
+   "animations": [
+    "parallaxe",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "venir": {
+   "titre": "Cabinet ou visio",
+   "role": "carte",
+   "description": "Bande claire : plan schématique des lignes 11 et 2 qui se tracent, ordinateur dessiné où la lumière va et vient, paiement.",
+   "animations": [
+    "trace-svg",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Grand appel",
+   "role": "appel",
+   "description": "La lumière revient de la gauche se poser au-dessus du titre, boutons Réserver et téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Coordonnées, sommaire, horaires, mise en garde, mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Page introuvable",
+   "role": "page-404",
+   "description": "« Cette page s'est égarée. », le point, l'horizon penché en image moyenne.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-debut": {
+   "titre": "Ouverture plein cadre",
+   "role": "ouverture",
+   "description": "Encre pêche dans l'eau sombre en plein cadre (Grok), texte à gauche sur un voile, parallaxe.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-themes": {
+   "titre": "Seize sujets",
+   "role": "services",
+   "description": "Filtres par famille gardés dans l'adresse, seize cartes en fondu, compteur annoncé aux lecteurs d'écran.",
+   "animations": [
+    "filtre-anime",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-autre": {
+   "titre": "Pas dans la liste",
+   "role": "appel",
+   "description": "Bande nuit : la première séance sert à définir l'objectif, bouton vers le formulaire prérempli.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-atelier": {
+   "titre": "Atelier stress",
+   "role": "agenda",
+   "description": "Atelier en visio 1 h 25 €, dernière date passée rayée, onde qui respire dans la carte.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Numéro géant",
+   "role": "ouverture",
+   "description": "Le numéro en très grand s'écrit chiffre après chiffre, bouton de réservation en ligne.",
+   "animations": [
+    "révélation-texte",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-reserver": {
+   "titre": "Réserver",
+   "role": "contact",
+   "description": "Trois façons (en ligne, téléphone, e-mail) et formulaire simulé prérempli par ?sujet=.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Accès",
+   "role": "carte",
+   "description": "Pastilles des lignes 11 et 2, plan schématique qui se trace, deux photos du cabinet décalées.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-visio": {
+   "titre": "Visio",
+   "role": "offre",
+   "description": "Ordinateur dessiné, la lumière va et vient sur l'écran.",
+   "animations": [
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "emdr-debut": {
+   "titre": "Ouverture grand titre",
+   "role": "ouverture",
+   "description": "Titre géant, Laurie dans un disque, puis une bande où la lumière va et vient sur toute la largeur.",
+   "animations": [
+    "révélation-texte",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "emdr-stimulations": {
+   "titre": "Trois stimulations",
+   "role": "méthode",
+   "description": "Trois cartes animées par la même alternance : un point qui va et vient, des ondes gauche-droite, deux tapotements.",
+   "animations": [
+    "canvas-2d",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "emdr-pas": {
+   "titre": "Ce que ce n'est pas",
+   "role": "manifeste",
+   "description": "Revivre, effacer : rayés d'un trait pêche, la réalité à côté.",
+   "animations": [
+    "rature"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "emdr-pourquoi": {
+   "titre": "Pour quoi",
+   "role": "services",
+   "description": "Bande claire : situations et signes en pastilles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "emdr-reconnu": {
+   "titre": "Méthode reconnue",
+   "role": "preuves",
+   "description": "Photo du cabinet en parallaxe, HAS et OMS, carte de fin où la lumière revient.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-debut": {
+   "titre": "Ouverture scindée",
+   "role": "ouverture",
+   "description": "Titre et photo du cabinet en grand cadre arrondi, filet pêche, zoom à l'entrée.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-quoi": {
+   "titre": "Qu'est-ce que l'hypnose",
+   "role": "manifeste",
+   "description": "Définition et trois garanties de contrôle en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-deroule": {
+   "titre": "Le déroulé",
+   "role": "étapes",
+   "description": "Bande claire : cinq étapes sur un fil que le point descend au défilement, titre collant à gauche.",
+   "animations": [
+    "progression-fixée",
+    "section-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-rythme": {
+   "titre": "Le rythme",
+   "role": "chiffres",
+   "description": "Dix semaines qui s'allument une à une, les séances brillent une semaine sur deux (illustration).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-recherche": {
+   "titre": "La recherche",
+   "role": "preuves",
+   "description": "« 52 » en très grand qui compte : l'expertise Inserm 2015 citée selon ses vraies conclusions.",
+   "animations": [
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-tarifs": {
+   "titre": "Tarif",
+   "role": "tarifs",
+   "description": "Bande claire : 100 € en très grand, paiement, mutuelles, annulation.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-visio": {
+   "titre": "Visio",
+   "role": "offre",
+   "description": "Ordinateur dessiné et pour qui la visio.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-charte": {
+   "titre": "Charte",
+   "role": "faq",
+   "description": "Sept engagements de la charte éthique en tiroirs qui s'ouvrent, alignés sur le SDMH, avec le consentement éclairé.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hypnose-fin": {
+   "titre": "Fin de page",
+   "role": "appel",
+   "description": "Carte nuit : la lumière revient, Réserver et lien EMDR.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

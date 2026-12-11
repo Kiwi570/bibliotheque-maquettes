@@ -2,6 +2,29 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "hypnose-paris-20-maquette",
+   "section": "hypnose-paris-20-maquette/lumiere",
+   "nom": "Suivez la lumière",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur suit des yeux un point de lumière qui va et vient d'un bord à l'autre de l'écran, l'écoute passer d'une oreille à l'autre, ou le fait aller lui-même en touchant à gauche puis à droite : à chaque aller-retour, un nœud de traits se desserre en une ligne calme.",
+   "comprend": "Il comprend ce qu'est une stimulation bilatérale en EMDR-RITMO (visuelle, sonore ou par tapotements) et qu'on ne revit pas l'événement : on en allège la charge.",
+   "ensuite": "Il peut ensuite lire le déroulé d'une séance (environ 1 h, 100 €) et réserver.",
+   "forme": "main",
+   "mecanique": "point en transform piloté par une boucle du socle, nœud SVG recalculé (Catmull-Rom) dont la tension baisse d'un neuvième par aller-retour, deux grands boutons gauche et droite, son panoramique WebAudio après un geste",
+   "pour": [
+    "santé",
+    "bien-être",
+    "sport",
+    "formation"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/hypnose-paris-20-maquette/lumiere-1.jpg"
+   ]
+  },
+  {
    "depot": "311films-maquette",
    "section": "311films-maquette/prises",
    "nom": "La claquette",
