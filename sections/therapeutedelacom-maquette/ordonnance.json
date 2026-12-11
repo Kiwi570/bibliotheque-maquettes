@@ -1,0 +1,49 @@
+{
+ "id": "therapeutedelacom-maquette/ordonnance",
+ "maquette": "therapeutedelacom-maquette",
+ "page": "index",
+ "titre": "Qu'est-ce qui coince dans ta com' ?",
+ "role": "outil-interactif",
+ "description": "Le moment : huit pastilles à cocher qui tombent en rebondissant, et une ordonnance de papier qui se pose en tournant au défilement ; elle note les symptômes à la main, entoure la formule choisie, barre les autres, liste les terrains et se tamponne ; le bouton préremplit le contact.",
+ "animations": [
+  "apparition-au-défilement",
+  "trace-svg"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:128-186",
+  "css": "assets/css/socle.css:45-48 ; assets/css/site.css:99-159",
+  "js": "assets/js/site.js:25-113,181-228,233"
+ },
+ "medias": {
+  "capture": "medias/therapeutedelacom-maquette/ordonnance-p1440.jpg",
+  "capture_m390": "medias/therapeutedelacom-maquette/ordonnance-m390.jpg",
+  "video": "medias/therapeutedelacom-maquette/ordonnance-p720.mp4"
+ },
+ "pieges": [
+  "pathLength sur le tracé qui entoure, sans vector-effect : sinon les trois entourages restent à moitié visibles.",
+  "Rotation de l'ordonnance réduite sous 900 px : texte coupé par la section à 768 px.",
+  "Sur téléphone, une barre de résultat collante au-dessus de la barre du bas donne la prescription pendant qu'on coche."
+ ],
+ "mesures": {
+  "hauteur_p1440": 945,
+  "hauteur_m390": 1666,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}
