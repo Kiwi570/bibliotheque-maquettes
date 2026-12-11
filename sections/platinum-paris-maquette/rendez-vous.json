@@ -1,0 +1,51 @@
+{
+ "id": "platinum-paris-maquette/rendez-vous",
+ "maquette": "platinum-paris-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "Un grand rendez-vous presque chaque mois.",
+ "role": "outil-interactif",
+ "description": "Le moment : bande graphite plein écran, cadran d'horloge de bord, aiguille bordeaux à tourner ; chaque mois liste ses grands rendez-vous et une référence passée ; bouton « Réserver un chauffeur : … » vers le devis prérempli ; heure de Paris en direct.",
+ "animations": [
+  "canvas-2d",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:191-278",
+  "css": "assets/css/site.css:34-36,118-181",
+  "js": "assets/js/site.js:23-144,312 ; assets/js/socle/curseur.js:5-34"
+ },
+ "medias": {
+  "capture": "medias/platinum-paris-maquette/rendez-vous-p1440.jpg",
+  "capture_m390": "medias/platinum-paris-maquette/rendez-vous-m390.jpg",
+  "video": "medias/platinum-paris-maquette/rendez-vous-p720.mp4"
+ },
+ "pieges": [
+  "La poignée de l'aiguille posée au bout de l'aiguille couvrait l'étiquette du mois (élément recouvert) : la poignée va à mi-aiguille (22 % du cadran)",
+  "Sur téléphone, toucher le cadran bloquerait le défilement : seul la poignée capte le doigt (touch-action none), le reste du cadran garde pan-y",
+  "Mettre aria-live sur le panneau du mois mais le couper pendant le glissement"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 990,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [],
+ "impact": "vivant"
+}

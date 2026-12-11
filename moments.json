@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "platinum-paris-maquette",
+   "section": "platinum-paris-maquette/rendez-vous",
+   "nom": "L'horloge de bord",
+   "principal": true,
+   "famille": "temps-qui-passe",
+   "voit": "Le visiteur fait tourner l'aiguille de l'horloge de bord d'une berline : chaque heure est un mois, et s'allument les grands rendez-vous que Platinum Paris dessert ce mois-là (Paris Fashion Week, Roland-Garros, Salon du Bourget, Prix de l'Arc de Triomphe).",
+   "comprend": "Il comprend qu'il y en a presque chaque mois et que l'équipe y est rodée (JO Paris 2024, G7 Biarritz 2019, NBA Paris Game), une référence passée par mois.",
+   "ensuite": "Il peut ensuite réserver son chauffeur pour ce rendez-vous : le bouton ouvre le devis avec l'événement déjà rempli.",
+   "forme": "main",
+   "mecanique": "Cadran SVG, aiguille tournée au pointeur (souris partout, doigt par une poignée slider), mois en boutons autour du cadran, tour de démonstration puis balancement jusqu'au premier geste, aiguille des secondes et heure de Paris en direct",
+   "pour": [
+    "tourisme",
+    "spectacle",
+    "culture",
+    "restauration",
+    "sport",
+    "services-b2b"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/platinum-paris-maquette/rendez-vous-1.jpg",
+    "moments/platinum-paris-maquette/rendez-vous-2.jpg"
+   ]
+  },
+  {
    "depot": "hypnose-paris-20-maquette",
    "section": "hypnose-paris-20-maquette/lumiere",
    "nom": "Suivez la lumière",

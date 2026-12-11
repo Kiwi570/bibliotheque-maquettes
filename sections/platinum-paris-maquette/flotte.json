@@ -1,0 +1,52 @@
+{
+ "id": "platinum-paris-maquette/flotte",
+ "maquette": "platinum-paris-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "De la moto au car de 59 places.",
+ "role": "produits",
+ "description": "Rangée de cinq véhicules en photos de studio qui glisse au défilement, places dessinées en points qui s'allument un à un.",
+ "animations": [
+  "galerie-horizontale",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:279-333",
+  "css": "assets/css/site.css:37-39,184-195,204-212,383-386",
+  "js": "assets/js/site.js:146-166,204-234 ; assets/js/socle/effets.js:14,236-267"
+ },
+ "medias": {
+  "capture": "medias/platinum-paris-maquette/flotte-p1440.jpg",
+  "capture_m390": "medias/platinum-paris-maquette/flotte-m390.jpg",
+  "video": "medias/platinum-paris-maquette/flotte-p720.mp4"
+ },
+ "pieges": [
+  "Une rangée qui déborde de sa section est un « texte coupé » pour l'audit : la poser dans une piste data-galerie, role region et tabindex 0 (défilement au clavier sur téléphone)",
+  "Un span avec aria-label doit porter role=img"
+ ],
+ "mesures": {
+  "hauteur_p1440": 725,
+  "hauteur_m390": 708,
+  "epinglee": false,
+  "scrolltriggers": 6
+ },
+ "familles": [
+  "defilement-horizontal"
+ ],
+ "impact": "vivant"
+}
