@@ -1,0 +1,649 @@
+{
+ "maquette": {
+  "client": "marque de papeterie illustrée et illustratrice",
+  "activite": [
+   "commerce",
+   "artisanat",
+   "culture"
+  ],
+  "concept": [
+   "atelier",
+   "catalogue"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "artisanal"
+  ],
+  "palette": {
+   "fond": "#F8F6F1",
+   "texte": "#1E2447",
+   "accent": "#C23A26",
+   "secondaire": "#DCEAE5"
+  },
+  "polices": {
+   "titres": "Sorts Mill Goudy",
+   "texte": "Nunito Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment WebGL : une lampe fait briller le vernis en relief des vrais dessins de la cliente, le papier reste mat",
+   "Vrais dessins et vraie photo de la chatte Miroukou mis en grand, ambiances Grok sans aucun produit",
+   "Boutique de 59 articles réels, filtres dans l'adresse, panier partagé entre onglets avec envol",
+   "Une petite animation propre au métier dans chaque section (badges qui roulent, tampon de la poste, timbre, frise)"
+  ],
+  "reserves": [
+   "Photos produits de 800 à 1 000 px : en cartes seulement",
+   "La couverture prend une teinte dorée sous la lampe"
+  ],
+  "animations": [
+   "webgl-shader",
+   "ouverture-orchestrée",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "parallaxe",
+   "compteur",
+   "trace-svg",
+   "transition-de-page",
+   "filtre-anime"
+  ],
+  "interactions": [
+   "panier-simule",
+   "filtres",
+   "carte-interactive",
+   "saisie-personnalisee"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "objet-unique",
+  "grille": {
+   "objet": "le grand carnet sous la lampe",
+   "fil": "le papier et la lumière"
+  },
+  "moment": {
+   "nom": "Le vernis prend la lumière",
+   "section": "debut",
+   "famille": "matiere-vivante",
+   "famille_2": "geste",
+   "forme": "main",
+   "voit": "Le visiteur promène la lumière d'une lampe (souris ou doigt) sur la couverture du grand carnet Renard : seuls les éléments vernis du dessin s'allument et brillent, le papier reste mat.",
+   "comprend": "Il comprend la finition des carnets Miroukou : vernis sélectif 3D et fin pelliculage, encres écologiques, papier recyclé, imprimé en France.",
+   "ensuite": "Il peut ensuite choisir son carnet (grand 14,00 €, petit 9,50 €) et passer d'un dessin à l'autre : Renard, Chouette, Seiches, Poissons.",
+   "mecanique": "shader WebGL sans bibliothèque : carte de relief tirée du dessin (masque + luminance), diffus et spéculaire Blinn-Phong, lampe qui suit le pointeur et se promène seule jusqu'au premier geste ; repli CSS masqué",
+   "pour": [
+    "artisanat",
+    "commerce",
+    "culture",
+    "restauration"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "papeterie illustrée",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "conteneur technique du voile"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Panneau de nuit avec le chat du logo vectorisé ; le chat glisse jusqu'au carnet et le panneau s'ouvre en cercle depuis lui.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête papier, logo vectorisé, liens et bouton Panier avec compteur.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran bleu nuit, liens en Goudy.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Des carnets qui prennent la lumière",
+   "role": "outil-interactif",
+   "description": "Le moment : le grand carnet sous la lampe, texte à gauche, quatre carnets au choix, prix et finition.",
+   "animations": [
+    "webgl-shader",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "La mention Illustration générée d'une image de fond sous un voile sombre doit sortir du contexte d'empilement de la figure",
+    "Le texte d'un bouton à pastille de couleur claire va dans son propre span, sinon l'audit mesure la pastille comme fond"
+   ]
+  },
+  "collections": {
+   "titre": "Plus de 60 articles, cinq familles d'animaux",
+   "role": "produits",
+   "description": "Cinq cartes de collection avec un dessin, la phrase, le nombre d'articles et le premier prix.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "noel": {
+   "titre": "Les coffrets de Noël",
+   "role": "offre",
+   "description": "Les trois coffrets de Noël en fiches produits qui s'ouvrent en éventail.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fabrique": {
+   "titre": "Dessiné à la main, imprimé en France",
+   "role": "preuves",
+   "description": "Gros plan du vernis avec un éclat qui passe, quatre preuves numérotées et les labels.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "histoire": {
+   "titre": "Miroukou, la chatte de l'atelier",
+   "role": "équipe",
+   "description": "Vraie photo de la chatte Miroukou en grand, moustaches SVG qui frémissent, histoire du nom et portrait de l'illustratrice.",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "trombinoscope": {
+   "titre": "Votre chien ou votre chat, en badge",
+   "role": "produits",
+   "description": "Sept badges de races qui roulent jusqu'à leur place, avec leur prix.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "points-de-vente": {
+   "titre": "Où trouver Miroukou",
+   "role": "carte",
+   "description": "Carte France-Belgique (world-atlas) avec huit points de vente et des ondes, liste des adresses.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pros": {
+   "titre": "Un dessin, un cadeau, une vitrine",
+   "role": "services",
+   "description": "Trois portes vers le sur-mesure, les cadeaux d'entreprise et les revendeurs.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "lettre": {
+   "titre": "Un carnet, une carte, un petit mot",
+   "role": "appel",
+   "description": "Avis réels qui se posent en tournant, inscription simulée à la lettre (10 %).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Contact",
+   "role": "pied-de-page",
+   "description": "Pied de page bleu nuit, logo clair, contact, sommaire, mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "panier": {
+   "titre": "Votre panier",
+   "role": "outil-interactif",
+   "description": "Panier en tiroir partagé entre onglets, jauge du marque-page offert dès 15 €, commande simulée.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Un bouton Panier en lien vers une autre page trompe le film de transition de l'audit : vrai bouton"
+   ]
+  },
+  "404-debut": {
+   "titre": "Cette page a été froissée",
+   "role": "page-404",
+   "description": "Boule de papier froissé (Grok) et carte papier : Cette page a été froissée.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-debut": {
+   "titre": "Séverine, Miroukou et l'atelier",
+   "role": "ouverture",
+   "description": "Photo carrée de la chatte à droite fondue dans la nuit, carte papier avec titre et action à gauche ; la photo respire.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une photo carrée en ouverture 16:9 plein cadre est trop zoomée : la poser en carré sur un fond de sa couleur"
+   ]
+  },
+  "atelier-parcours": {
+   "titre": "De l'imprimerie à l'illustration",
+   "role": "étapes",
+   "description": "Frise du parcours (Liège, 2017, 2019, novembre 2020) dont le rail se remplit au défilement.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-miroukou": {
+   "titre": "Miroukou, bavarde et comédienne",
+   "role": "manifeste",
+   "description": "Le chat du logo en grand sur un disque, qui se balance au défilement, et l'histoire du nom.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-fabrication": {
+   "titre": "Quatre étapes, toutes près de chez vous",
+   "role": "méthode",
+   "description": "Quatre étapes posées comme des feuilles sur une table d'atelier (Grok), gros plan du vernis.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-bilan": {
+   "titre": "Au bilan des quatre ans",
+   "role": "chiffres",
+   "description": "Plus de 60 articles, 7 collections, 12 revendeurs (bilan des quatre ans), labels.",
+   "animations": [
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-points-de-vente": {
+   "titre": "Huit adresses pour voir les carnets en vrai",
+   "role": "carte",
+   "description": "Adresses groupées par ville, carte avec ondes, lien vers la boutique.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-debut": {
+   "titre": "Cinq collections, plus de 60 articles",
+   "role": "ouverture",
+   "description": "Titre et trois grands carnets en éventail qui s'écartent au défilement.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-articles": {
+   "titre": "Cinq collections, plus de 60 articles",
+   "role": "produits",
+   "description": "59 fiches réelles, filtres par collection (boutons) et par article (liste), gardés dans l'adresse, rubriques vides grisées.",
+   "animations": [
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Des cartes en rotateX avec perspective débordent de la page avant leur animation : overflow clip sur la section"
+   ]
+  },
+  "boutique-livraison": {
+   "titre": "Livraison et paiement",
+   "role": "faq",
+   "description": "Tampon de la poste qui se pose, délais, transporteurs et paiement réels des CGV.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-bande": {
+   "titre": "Une question sur un article ?",
+   "role": "appel",
+   "description": "Bande courte : une question sur un article.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Écrire à Séverine",
+   "role": "ouverture",
+   "description": "Titre, e-mail et téléphone, enveloppes (Grok) avec un timbre au chat.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé avec sujet prérempli par l'adresse, autres moyens de contact.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-debut": {
+   "titre": "Un dessin rien que pour vous",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau Nina et Velours (commande réelle) qui glisse dans son cadre.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-dessin": {
+   "titre": "Des animaux, des personnages, des logos",
+   "role": "services",
+   "description": "Ce qu'elle dessine, en étiquettes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-references": {
+   "titre": "Ils lui ont confié un dessin",
+   "role": "portfolio",
+   "description": "Quatre références réelles avec année.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-comment": {
+   "titre": "Trois échanges, un dessin",
+   "role": "étapes",
+   "description": "Trois étapes avec un trait de crayon qui se tire sous chaque titre, carnet de croquis (Grok).",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-cadeaux": {
+   "titre": "Des cadeaux fabriqués en France",
+   "role": "tarifs",
+   "description": "Trois offres d'entreprise à 10, 17 et 30 € qui se déplient en 3D.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-revendeurs": {
+   "titre": "Miroukou dans votre boutique",
+   "role": "offre",
+   "description": "Conditions revendeurs réelles et photo du stand.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-bande": {
+   "titre": "Parlons-en ensemble",
+   "role": "appel",
+   "description": "Carte bleu nuit : parlons-en ensemble.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
