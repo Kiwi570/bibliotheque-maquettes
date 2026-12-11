@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "La claquette (moment)",
  "role": "outil-interactif",
- "description": "Le visiteur fait claquer le clap : coupe au film suivant, le cadre prend le format du film, l’ardoise s’écrit (marque, format, prise 01/10).",
+ "description": "Le visiteur fait claquer le clap : coupe au film suivant dans un moniteur de tournage (coins du cadre, REC et timecode qui repart à chaque prise, format affiché), le cadre prend le format du film, l’ardoise s’écrit (marque, format, prise 01/10). Sur téléphone, le film prend toute la largeur, collé au clap.",
  "animations": [
   "masque",
   "survol-image"
@@ -23,9 +23,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:131-229",
-  "css": "assets/css/site.css:85-122,205-219,228,232-234,240-242,249-255,464-465,515-517",
-  "js": "assets/js/site.js:29-99,170-254,283-324,367"
+  "html": "index.html:133-236",
+  "css": "assets/css/site.css:85-122,205-219,228,232-234,240-242,249-255,464-465,515-517,585-606,680-682,687-688",
+  "js": "assets/js/site.js:29-108,194-281,310-351,394"
  },
  "medias": {
   "capture": "medias/311films-maquette/prises-p1440.jpg",
@@ -34,7 +34,8 @@
  },
  "pieges": [
   "Les vidéos verticales Wix en 480p font 270×480 : demander le 1080p pour celles du moment.",
-  "Le cadre se dimensionne en container query (100cqw, 100cqh × ratio) : sans JavaScript il redevient une grille."
+  "Le cadre se dimensionne en container query (100cqw, 100cqh × ratio) : sans JavaScript il redevient une grille.",
+  "Un film 16:9 flottant dans du noir sur téléphone paraît perdu : un habillage de moniteur (coins, REC, timecode) et la pleine largeur le tiennent."
  ],
  "mesures": {
   "hauteur_p1440": 900,

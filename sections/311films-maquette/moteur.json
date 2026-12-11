@@ -4,16 +4,17 @@
  "page": "index",
  "titre": "Moteur ?",
  "role": "appel",
- "description": "Grand appel final « Moteur ? » sur un plateau de nuit qui ondule (WebGL).",
+ "description": "Grand appel final « Moteur ? » sur un plateau de nuit en parallaxe.",
  "animations": [
-  "webgl-shader",
+  "parallaxe",
   "révélation-texte"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "canvas"
+  "gsap",
+  "scrolltrigger"
  ],
  "telephone": "adapté",
  "note_qualite": 4,
@@ -21,9 +22,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:326-337",
+  "html": "index.html:344-355",
   "css": "assets/css/socle.css:298-301 ; assets/css/site.css:185-192,229,256-258,535-537",
-  "js": null
+  "js": "assets/js/socle/effets.js:11,22,188-212,315-342 ; assets/js/socle/onde.js:3,67-190"
  },
  "medias": {
   "capture": "medias/311films-maquette/moteur-p1440.jpg",
@@ -31,16 +32,15 @@
   "video": "medias/311films-maquette/moteur-p720.mp4"
  },
  "pieges": [
-  "Une photo du client notée faible en fond plein écran échoue à l’audit : image Grok à la place."
+  "Une photo du client notée faible en fond plein écran échoue à l’audit : image Grok à la place.",
+  "L’ondulation WebGL en fond plein écran faisait 13 % d’images lentes sur l’accueil : une parallaxe la remplace (3 %)."
  ],
  "mesures": {
   "hauteur_p1440": 828,
   "hauteur_m390": 776,
   "epinglee": false,
-  "scrolltriggers": 0
+  "scrolltriggers": 1
  },
- "familles": [
-  "webgl"
- ],
+ "familles": [],
  "impact": "vivant"
 }

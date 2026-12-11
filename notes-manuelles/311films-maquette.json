@@ -26,14 +26,15 @@
    "mono": ""
   },
   "points_forts": [
-   "La claquette : un clap qui coupe d'un film à l'autre et change le format du cadre",
+   "La claquette : un clap qui coupe d'un film à l'autre dans un moniteur de tournage (REC, timecode, format du film)",
    "Intro amorce 3·1·1 qui devient le logo puis s'ouvre à l'iris",
    "Vraies vidéos du client récupérées sur Wix",
-   "Une ouverture par page"
+   "Couloir d'affiches de métro qui défile au défilement",
+   "Une ouverture par page, un carton « Fin » commun"
   ],
   "reserves": [
    "Marques des films déduites des images",
-   "Cadre 16:9 petit sur téléphone en portrait"
+   "Deux sections typographiques sur l'accueil (marques, métiers)"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -42,8 +43,9 @@
    "révélation-texte",
    "apparition-au-défilement",
    "parallaxe",
+   "galerie-horizontale",
    "trace-svg",
-   "webgl-shader",
+   "curseur-personnalisé",
    "bouton-magnétique",
    "survol-image",
    "filtre-anime"
@@ -54,7 +56,7 @@
    "filtres",
    "formulaire-par-étapes"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 après une revue complète de l'expérience : claquette dans un moniteur de tournage (coins, REC, timecode, format), film en pleine largeur sur téléphone ; régie où toutes les marques restent allumées et une seule passe « À l'antenne » ; affiches agrandies en couloir de métro qui défile au défilement ; réalisations rangées en trois chapitres, compteur dans la visionneuse ; section « Marques d'avant 311 » retirée de la page Jean Klotz ; légende de l'ardoise sous le clap au contact ; curseur viseur, menu téléphone avec appel et coordonnées, carton « Fin · Une production 311 Films » ; ondulation WebGL de « Moteur ? » remplacée par une parallaxe (13 % puis 3 % d'images lentes).",
   "accueil": "debut",
   "plan": "galerie",
   "grille": {
@@ -136,7 +138,7 @@
   "menu": {
    "titre": "Menu",
    "role": "menu",
-   "description": "Menu plein écran sur fond noir, liens en Antonio.",
+   "description": "Menu plein écran sur fond noir, liens en Antonio ; sur téléphone, « Votre projet », appel direct, coordonnées et un claquoir.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -172,7 +174,7 @@
   "prises": {
    "titre": "La claquette (moment)",
    "role": "outil-interactif",
-   "description": "Le visiteur fait claquer le clap : coupe au film suivant, le cadre prend le format du film, l’ardoise s’écrit (marque, format, prise 01/10).",
+   "description": "Le visiteur fait claquer le clap : coupe au film suivant dans un moniteur de tournage (coins du cadre, REC et timecode qui repart à chaque prise, format affiché), le cadre prend le format du film, l’ardoise s’écrit (marque, format, prise 01/10). Sur téléphone, le film prend toute la largeur, collé au clap.",
    "animations": [
     "masque",
     "survol-image"
@@ -187,13 +189,14 @@
    "module": null,
    "pieges": [
     "Les vidéos verticales Wix en 480p font 270×480 : demander le 1080p pour celles du moment.",
-    "Le cadre se dimensionne en container query (100cqw, 100cqh × ratio) : sans JavaScript il redevient une grille."
+    "Le cadre se dimensionne en container query (100cqw, 100cqh × ratio) : sans JavaScript il redevient une grille.",
+    "Un film 16:9 flottant dans du noir sur téléphone paraît perdu : un habillage de moniteur (coins, REC, timecode) et la pleine largeur le tiennent."
    ]
   },
   "marques": {
    "titre": "Les marques en régie",
    "role": "preuves",
-   "description": "Les 19 marques du client en voyants de régie qui s’allument un à un, puis changent de temps en temps.",
+   "description": "Les 19 marques du client en voyants de régie qui s’allument un à un ; toutes restent allumées et une seule passe « À l’antenne » en rouge, à tour de rôle.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -204,7 +207,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "Des voyants qui s’éteignent au hasard font croire à des marques « désactivées » : tout allumer, n’en faire clignoter qu’une."
+   ]
   },
   "metiers": {
    "titre": "Trois métiers en pistes",
@@ -225,10 +230,11 @@
    ]
   },
   "affiches": {
-   "titre": "Le mur d’affiches",
+   "titre": "Le couloir d’affiches",
    "role": "galerie",
-   "description": "Six affiches du client qui se collent au mur une à une, reflet de colle qui passe.",
+   "description": "Huit affiches du client, en grand, sur un mur carrelé de couloir de métro qui glisse horizontalement au défilement (au doigt sur téléphone, au clavier par le focus).",
    "animations": [
+    "galerie-horizontale",
     "apparition-au-défilement",
     "survol-image"
    ],
@@ -236,10 +242,13 @@
     "galerie-cliquable"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "Des affiches en vignettes ne se lisent pas : leur donner la hauteur d’un écran.",
+    "Le mur qui glisse prend son propre calque (will-change) et des ombres légères, sinon l’accueil saccade."
+   ]
   },
   "jean": {
    "titre": "Jean Klotz en générique",
@@ -262,9 +271,9 @@
   "moteur": {
    "titre": "Moteur ?",
    "role": "appel",
-   "description": "Grand appel final « Moteur ? » sur un plateau de nuit qui ondule (WebGL).",
+   "description": "Grand appel final « Moteur ? » sur un plateau de nuit en parallaxe.",
    "animations": [
-    "webgl-shader",
+    "parallaxe",
     "révélation-texte"
    ],
    "interactions": [
@@ -275,13 +284,14 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "Une photo du client notée faible en fond plein écran échoue à l’audit : image Grok à la place."
+    "Une photo du client notée faible en fond plein écran échoue à l’audit : image Grok à la place.",
+    "L’ondulation WebGL en fond plein écran faisait 13 % d’images lentes sur l’accueil : une parallaxe la remplace (3 %)."
    ]
   },
   "pied": {
    "titre": "Pied de page",
    "role": "pied-de-page",
-   "description": "Logo, coordonnées, sommaire, Instagram, mentions à compléter.",
+   "description": "Logo, coordonnées, sommaire, Instagram, mentions à compléter, carton « Fin · Une production 311 Films ».",
    "animations": [
     "aucune"
    ],
@@ -413,22 +423,6 @@
    "module": null,
    "pieges": []
   },
-  "jean-klotz-marques": {
-   "titre": "Marques d’avant 311",
-   "role": "preuves",
-   "description": "Cinq marques en grande liste typographique.",
-   "animations": [
-    "apparition-au-défilement"
-   ],
-   "interactions": [
-    "aucune"
-   ],
-   "telephone": "adapté",
-   "note_qualite": 3,
-   "reutilisable": false,
-   "module": null,
-   "pieges": []
-  },
   "jean-klotz-appel": {
    "titre": "Carte de visite",
    "role": "appel",
@@ -466,7 +460,7 @@
   "realisations-liste": {
    "titre": "Les 49 réalisations",
    "role": "portfolio",
-   "description": "Filtres gardés dans l’adresse, cartes au format de chaque film, aperçu vidéo au survol.",
+   "description": "Trois chapitres (Télé & digital, Formats verticaux, Photo & print), filtres gardés dans l’adresse, cartes au format de chaque film, aperçu vidéo au survol.",
    "animations": [
     "filtre-anime",
     "survol-image"
@@ -503,7 +497,7 @@
   "realisations-visionneuse": {
    "titre": "Visionneuse",
    "role": "galerie",
-   "description": "Visionneuse plein écran : vidéo ou affiche, flèches, glissement, Échap, lien par film.",
+   "description": "Visionneuse plein écran : vidéo ou affiche, compteur « 25 sur 49 », flèches, glissement, Échap, lien par film.",
    "animations": [
     "aucune"
    ],

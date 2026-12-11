@@ -2,10 +2,11 @@
  "id": "311films-maquette/affiches",
  "maquette": "311films-maquette",
  "page": "index",
- "titre": "Le mur d’affiches",
+ "titre": "Le couloir d’affiches",
  "role": "galerie",
- "description": "Six affiches du client qui se collent au mur une à une, reflet de colle qui passe.",
+ "description": "Huit affiches du client, en grand, sur un mur carrelé de couloir de métro qui glisse horizontalement au défilement (au doigt sur téléphone, au clavier par le focus).",
  "animations": [
+  "galerie-horizontale",
   "apparition-au-défilement",
   "survol-image"
  ],
@@ -17,27 +18,32 @@
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
+ "note_qualite": 5,
  "reutilisable": false,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:269-302",
-  "css": "assets/css/site.css:157-167,198,220,224",
-  "js": "assets/js/site.js:128-142 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/compteurs.js:3"
+  "html": "index.html:277-320",
+  "css": "assets/css/site.css:157-167,198,220,224,624-632,684-685",
+  "js": "assets/js/site.js:139-166 ; assets/js/socle/effets.js:14,236-267 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/compteurs.js:3"
  },
  "medias": {
   "capture": "medias/311films-maquette/affiches-p1440.jpg",
   "capture_m390": "medias/311films-maquette/affiches-m390.jpg",
   "video": "medias/311films-maquette/affiches-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "Des affiches en vignettes ne se lisent pas : leur donner la hauteur d’un écran.",
+  "Le mur qui glisse prend son propre calque (will-change) et des ombres légères, sinon l’accueil saccade."
+ ],
  "mesures": {
-  "hauteur_p1440": 762,
-  "hauteur_m390": 1149,
+  "hauteur_p1440": 1031,
+  "hauteur_m390": 777,
   "epinglee": false,
-  "scrolltriggers": 1
+  "scrolltriggers": 2
  },
- "familles": [],
+ "familles": [
+  "defilement-horizontal"
+ ],
  "impact": "vivant"
 }
