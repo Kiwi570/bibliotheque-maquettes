@@ -1,0 +1,48 @@
+{
+ "id": "lacorrection-maquette/debut",
+ "maquette": "lacorrection-maquette",
+ "page": "index",
+ "titre": "Le texte reste le vôtre.",
+ "role": "ouverture",
+ "description": "Le moment : titre « Le texte reste le vôtre. » à gauche, page de roman à droite avec sa réglette rouge ; sous la page propre, le suivi des modifications ; marge qui compte et explique les corrections découvertes.",
+ "animations": [
+  "révélation-texte",
+  "masque"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:109-143",
+  "css": "assets/css/socle.css:45-48,283-288 ; assets/css/site.css:46,76-176,479",
+  "js": "assets/js/site.js:1,20-109,112-121,283-343,365,386-387,391,399-401 ; assets/js/socle/index.js:9,13-14,37-58 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,9,41,47-56,59-79,145-180 ; assets/js/socle/gouttiere.js:27 ; assets/js/socle/effets.js:24-25,29,40,171,176,358-402,406 ; assets/js/socle/onde.js:67-204 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/lacorrection-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/lacorrection-maquette/debut-m390.jpg",
+  "video": "medias/lacorrection-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "deux calques de texte doivent garder exactement les mêmes lignes : mot fautif et mot juste dans la même cellule, le fautif resserré en JavaScript",
+  "les repères des corrections se mesurent au chargement et au redimensionnement, jamais pendant le défilement",
+  "sur téléphone, la page doit apparaître dès le premier écran, sinon rien ne bouge seul"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 1549,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "masque"
+ ],
+ "impact": "vivant"
+}

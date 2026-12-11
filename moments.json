@@ -2,6 +2,27 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "lacorrection-maquette",
+   "section": "lacorrection-maquette/debut",
+   "nom": "Sous la page propre",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "voit": "Le visiteur fait glisser une réglette rouge sur une page de roman : sous la page propre apparaît le suivi des modifications, fautes barrées en rouge, corrections écrites au-dessus, commentaire jaune sur un prénom qui change.",
+   "comprend": "Il comprend ce qu'il recevra (deux fichiers : le suivi et la version vierge) et ce qu'une relecture humaine voit : participe avec « en », leur/leurs, eut/eût, tiret cadratin, espace insécable, cohérence d'un prénom ; la marge compte les corrections découvertes et donne leur règle.",
+   "ensuite": "Il peut ensuite choisir sa correction (dès 0,007 € par mot, ou 0,013 € avec le style) ou demander un devis sans envoyer son texte.",
+   "forme": "main",
+   "mecanique": "deux calques de texte aux mêmes lignes (mots fautif et juste dans la même cellule de grille, le fautif resserré à la largeur du juste), clip-path piloté par la réglette, repères mesurés au chargement ; démonstration seule jusqu'au premier geste",
+   "pour": [
+    "culture",
+    "formation",
+    "conseil",
+    "juridique",
+    "services-b2b"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "therapeutedelacom-maquette",
    "section": "therapeutedelacom-maquette/ordonnance",
    "nom": "L'ordonnance",

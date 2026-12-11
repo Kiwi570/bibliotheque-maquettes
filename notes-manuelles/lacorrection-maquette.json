@@ -1,0 +1,691 @@
+{
+ "maquette": {
+  "client": "La Correction, correcteur professionnel indépendant (Florian Lebel) : correction de manuscrits, de mémoires et de thèses, à distance, pour la France, la Belgique, la Suisse et le Québec",
+  "activite": [
+   "culture",
+   "formation"
+  ],
+  "concept": [
+   "cahier"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "doux"
+  ],
+  "palette": {
+   "fond": "#FBFAF7",
+   "texte": "#1C1B19",
+   "accent": "#C8102E",
+   "secondaire": "#F1EEE8"
+  },
+  "polices": {
+   "titres": "Literata",
+   "texte": "Public Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment dans l'ouverture : une réglette découvre le suivi des modifications sous une page de roman propre, la marge compte et explique chaque correction",
+   "Sommaire des prestations où le prix remplace le numéro de page, points de conduite qui se tracent",
+   "Six pages avec chacune son ouverture (moment, grand titre puis bandeau, scindée, quiz, formulaire), une seule palette",
+   "Devis en quatre étapes avec prix de départ calculé (tarif « à partir de », frais de dossier, Alma) et feuille qui se plie à l'envoi",
+   "Intro où la coquille du nom se corrige (le r manquant s'insère sous un signe d'insertion), voile en page qui se tourne"
+  ],
+  "reserves": [
+   "Moment typographique, sans matière ni WebGL",
+   "Peu de photos du client (banque d'images écartée) : dix illustrations générées",
+   "Photo du correcteur à fournir"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "rature",
+   "compteur",
+   "révélation-image",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "quiz",
+   "formulaire-par-étapes",
+   "calculateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "la page de roman et sa réglette (data-iris-centre)",
+   "fil": ""
+  },
+  "moment": {
+   "nom": "Sous la page propre",
+   "section": "debut",
+   "famille": "derriere-dessous",
+   "forme": "main",
+   "voit": "Le visiteur fait glisser une réglette rouge sur une page de roman : sous la page propre apparaît le suivi des modifications, fautes barrées en rouge, corrections écrites au-dessus, commentaire jaune sur un prénom qui change.",
+   "comprend": "Il comprend ce qu'il recevra (deux fichiers : le suivi et la version vierge) et ce qu'une relecture humaine voit : participe avec « en », leur/leurs, eut/eût, tiret cadratin, espace insécable, cohérence d'un prénom ; la marge compte les corrections découvertes et donne leur règle.",
+   "ensuite": "Il peut ensuite choisir sa correction (dès 0,007 € par mot, ou 0,013 € avec le style) ou demander un devis sans envoyer son texte.",
+   "mecanique": "deux calques de texte aux mêmes lignes (mots fautif et juste dans la même cellule de grille, le fautif resserré à la largeur du juste), clip-path piloté par la réglette, repères mesurés au chargement ; démonstration seule jusqu'au premier geste",
+   "pour": [
+    "culture",
+    "formation",
+    "conseil",
+    "juridique",
+    "services-b2b"
+   ]
+  },
+  "wouhaou": null
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition (data-voile), décrit avec la transition"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro de 2,4 s sur fond papier : « La Corection » s'affiche, un signe d'insertion rouge apparaît et le r manquant s'insère, un trait rouge se trace, puis le nom glisse jusqu'à la page de roman et le panneau s'ouvre en cercle sur elle.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête blanc papier : logo du client, quatre liens, un bouton rouge « Demander un devis ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran fond papier : liens en Literata, page en cours en rouge, bouton devis et adresse e-mail.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le texte reste le vôtre.",
+   "role": "ouverture",
+   "description": "Le moment : titre « Le texte reste le vôtre. » à gauche, page de roman à droite avec sa réglette rouge ; sous la page propre, le suivi des modifications ; marge qui compte et explique les corrections découvertes.",
+   "animations": [
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "deux calques de texte doivent garder exactement les mêmes lignes : mot fautif et mot juste dans la même cellule, le fautif resserré en JavaScript",
+    "les repères des corrections se mesurent au chargement et au redimensionnement, jamais pendant le défilement",
+    "sur téléphone, la page doit apparaître dès le premier écran, sinon rien ne bouge seul"
+   ]
+  },
+  "prestations": {
+   "titre": "Cinq prestations, un seul niveau d'exigence",
+   "role": "tarifs",
+   "description": "Sommaire des cinq prestations : numéro romain, nom, description, points de conduite qui se tracent, prix à la place du numéro de page ; titre collé à gauche.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "correcteur": {
+   "titre": "Relu par un correcteur, pas par un logiciel.",
+   "role": "équipe",
+   "description": "Photo générée du bureau (rideau) et titre « Relu par un correcteur, pas par un logiciel. » où « logiciel » est barré en rouge au défilement ; quatre engagements cochés.",
+   "animations": [
+    "rature",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode": {
+   "titre": "De la première ligne au fichier corrigé",
+   "role": "étapes",
+   "description": "Quatre étapes en colonnes, numéros entourés à la main au crayon rouge (tracé SVG) à l'entrée.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "devis-chiffres": {
+   "titre": "Le devis, sans engagement",
+   "role": "chiffres",
+   "description": "Bande papier : 0,007 €, 24 h (compteur), 2, 3 ou 4 fois, 0 page — une petite feuille s'envole de la dernière colonne.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "",
+   "role": "témoignages",
+   "description": "Citation réelle de Claire P. en grand italique, guillemets français qui se referment sur elle au défilement ; 4,9/5 et plus de 1 000 auteurs.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires": {
+   "titre": "La forme, sans toucher au fond.",
+   "role": "offre",
+   "description": "Bande pleine largeur, photo générée de mémoires reliés en parallaxe, carte blanche « La forme, sans toucher au fond. ».",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "test": {
+   "titre": "Et vous, vous l'auriez vue ?",
+   "role": "outil-interactif",
+   "description": "Une question du test à trou sur l'accueil : deux choix, réponse et règle affichées, lien vers le test.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "questions": {
+   "titre": "Questions fréquentes",
+   "role": "faq",
+   "description": "Quatre questions en accordéon, titre à gauche.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Votre manuscrit mérite une correction à la hauteur de votre travail d'écriture.",
+   "role": "appel",
+   "description": "Appel final sur la nuit du logo : titre de la citation du client, « travail d'écriture » souligné en rouge au défilement, photo générée d'un manuscrit noué d'un ruban rouge.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Logo, phrase, e-mail, sommaire, bon à savoir ; mentions légales en texte non cliquable « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Coquille !",
+   "role": "page-404",
+   "description": "« Coquille ! » en grand italique rouge, image générée d'une page blanche et d'un crayon à la gomme usée.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "devis-debut": {
+   "titre": "Demander un devis",
+   "role": "calculateur",
+   "description": "Formulaire en quatre étapes (type, volume et prestations, échéance et extrait, coordonnées) et récapitulatif collant qui calcule le prix de départ ; la feuille se plie en enveloppe à l'envoi.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "le prix est un prix de départ au tarif « à partir de » : le dire sous le chiffre"
+   ]
+  },
+  "devis-contact": {
+   "titre": "Écrire directement",
+   "role": "contact",
+   "description": "Photo générée d'une enveloppe (rideau), contact par écrit, réponse sous 24 h ouvrées.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "devis-ensuite": {
+   "titre": "Et ensuite ?",
+   "role": "étapes",
+   "description": "Ce qui se passe après la demande, en trois temps numérotés en italique rouge sur la bande papier : devis, validation et règlement, correction et livraison.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-debut": {
+   "titre": "La forme, sans toucher au fond",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre à gauche, photo générée d'un mémoire relié qui se pose en tournant légèrement.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-travaux": {
+   "titre": "Les travaux corrigés",
+   "role": "services",
+   "description": "Les travaux corrigés en étiquettes rondes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-perimetre": {
+   "titre": "Ce qui est fait, ce qui ne l'est pas",
+   "role": "offre",
+   "description": "Deux cartes : ce qui est repris, ce qui n'est jamais touché.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-normes": {
+   "titre": "Les normes de votre établissement",
+   "role": "méthode",
+   "description": "Une page de garde se compose élément par élément selon le modèle de l'établissement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-delais": {
+   "titre": "Une date de dépôt ? Dites-la dès la demande",
+   "role": "chiffres",
+   "description": "Délais et urgence, 4,9/5 et plus de 1 000 étudiants.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "memoires-theses-fin": {
+   "titre": "Votre mémoire, relu avant le jury",
+   "role": "appel",
+   "description": "Carte courte avec bouton de devis prérempli pour un mémoire.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-debut": {
+   "titre": "Cinq prestations, un seul niveau d'exigence",
+   "role": "ouverture",
+   "description": "Grand titre, puis bandeau photo qui s'ouvre comme une page (découpe) avec quatre prix en grand posés dessus.",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-correction": {
+   "titre": "Correction approfondie",
+   "role": "offre",
+   "description": "Fiche : image, prix, ce qui est repris, livrable.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-style": {
+   "titre": "Amélioration stylistique",
+   "role": "offre",
+   "description": "Fiche inversée, même composition.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-mise-en-page": {
+   "titre": "Mise en page",
+   "role": "offre",
+   "description": "Fiche de la mise en page : image générée d'une épreuve et d'une liseuse en parallaxe, prix de 45 € et 85 € avec l'EPUB, ce qui est traité et le livrable.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-services-editoriaux": {
+   "titre": "Résumé narratif",
+   "role": "offre",
+   "description": "Résumé narratif et compte rendu éditorial en deux cartes, visuels dessinés (feuillet, pile).",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-fichiers": {
+   "titre": "Deux fichiers, et vous gardez la main",
+   "role": "preuves",
+   "description": "Les deux fichiers Word dessinés (suivi et vierge) qui s'écartent au défilement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-conditions": {
+   "titre": "Frais, délais et paiement",
+   "role": "tarifs",
+   "description": "Frais, délais, paiement, Alma, confidentialité en grille.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-questions": {
+   "titre": "Vos questions",
+   "role": "faq",
+   "description": "Treize questions en accordéon.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "prestations-tarifs-fin": {
+   "titre": "Un tarif exact, sous 24 h ouvrables",
+   "role": "appel",
+   "description": "Fin de page en carte courte bordée de noir avec un filet rouge à gauche : tarif exact sous 24 h ouvrables, et bouton vers le devis.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "testez-votre-niveau-debut": {
+   "titre": "Testez votre niveau",
+   "role": "outil-interactif",
+   "description": "Le test est l'ouverture : une question à la fois, barre de progression, explication après chaque réponse, score et bilan.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "testez-votre-niveau-familles": {
+   "titre": "Cinq familles de pièges",
+   "role": "services",
+   "description": "Cinq familles de pièges avec un exemple chacune.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "testez-votre-niveau-fin": {
+   "titre": "Un doute sur tout un manuscrit ?",
+   "role": "appel",
+   "description": "Fin de page en carte courte bordée, avec un filet rouge : un test se fait en cinq minutes, un roman demande un correcteur, et bouton vers le devis.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
