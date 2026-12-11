@@ -4,7 +4,7 @@
  "page": "conseils",
  "titre": "Par sujet.",
  "role": "articles",
- "description": "Onze articles filtrables par sujet (filtre gardé dans l'adresse), vignette, date, rubrique, résumé et autrice.",
+ "description": "Onze articles filtrables par sujet (filtre gardé dans l'adresse) ; chaque article a sa tuile colorée par sujet et son pictogramme (clé, contrat, courbe, balance, deux maisons, pièces, point d'interrogation, registre, porte, stylo, alerte), date, résumé et autrice.",
  "animations": [
   "apparition-au-défilement"
  ],
@@ -20,20 +20,21 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "conseils.html:131-275",
-  "css": "assets/css/site.css:270,374,469-484",
-  "js": "assets/js/site.js:197-214 ; assets/js/socle/mesures.js:42-78"
+  "html": "conseils.html:131-231",
+  "css": "assets/css/site.css:270,374,471-486,522-536,540-541",
+  "js": "assets/js/site.js:202-219 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78"
  },
  "medias": {
   "capture": "medias/e-mmo-maquette/conseils-articles-p1440.jpg",
   "capture_m390": "medias/e-mmo-maquette/conseils-articles-m390.jpg"
  },
  "pieges": [
-  "Après un filtre, fondu seulement puis ScrollTrigger.refresh() (leçon bernardlebel)"
+  "Après un filtre, fondu seulement puis ScrollTrigger.refresh() (leçon bernardlebel)",
+  "Pictogrammes dans une cascade : le tracé se lance par la classe .vu de la liste (stroke-dashoffset en CSS), jamais par data-fx dans un enfant de cascade"
  ],
  "mesures": {
-  "hauteur_p1440": 2017,
-  "hauteur_m390": 5714,
+  "hauteur_p1440": 1752,
+  "hauteur_m390": 3192,
   "epinglee": false,
   "scrolltriggers": 0
  },

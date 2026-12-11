@@ -25,13 +25,13 @@
   },
   "points_forts": [
    "Moment tiré du métier : une façade bruxelloise au crépuscule qui reste à l'écran et s'allume fenêtre après fenêtre au défilement (sept paliers, compteur 3 / 7), un métier et son vrai prix par fenêtre, l'affiche orange « À vendre » avec le numéro de l'agence, la porte qui s'ouvre sur le contact ; chaque fenêtre se touche aussi",
-   "Identité sans aucune photo réelle du client : dessin en code (façade, plan, affiches, cachet) et neuf objets générés (clés, porte, stylo, journaux), jamais un faux bien",
+   "Identité entièrement dessinée, sans photo réelle du client : façade, plan clair du quartier, affiches, cachet et onze pictogrammes au trait (un par article, tuiles colorées par sujet) dans la famille de la maison du logo, plus neuf objets générés (clés, porte, stylo, journaux) ; jamais un faux bien ni une photo de banque d'images",
    "Grille tarifaire extraite d'une image et rendue lisible, avec un calcul de la commission de location (HTVA, TVA 21 %, TVAC)",
    "Palette du logo (marine et sable) tenue sur six pages, chacune avec son ouverture propre : porte en arche, bandeau du trousseau, 0 € géant, la Une, plan dessiné, tableau à clés"
   ],
   "reserves": [
    "Pas de WebGL : le niveau tient au moment et à la finition",
-   "Aucune photo réelle (agence, équipe, biens) ; vignettes du blog en photos de banque d'images",
+   "Aucune photo réelle de l'agence, de l'équipe ni des biens",
    "Articles du blog en résumés seulement"
   ],
   "animations": [
@@ -171,7 +171,7 @@
   "maison": {
    "titre": "Allumez la maison.",
    "role": "outil-interactif",
-   "description": "Le moment : scène collante d'environ cinq écrans ; la façade bruxelloise s'allume fenêtre après fenêtre au défilement, chaque palier affiche le métier, son prix et un lien ; la porte s'ouvre à la fin ; chaque fenêtre est aussi un bouton.",
+   "description": "Le moment : scène collante d'environ cinq écrans ; la façade bruxelloise s'allume fenêtre après fenêtre au défilement, la lumière monte en douceur avec un halo chaud, chaque palier affiche le métier, son prix et un lien ; la porte s'ouvre à la fin ; chaque fenêtre est aussi un bouton.",
    "animations": [
     "progression-fixée",
     "section-fixée",
@@ -193,7 +193,7 @@
   "etapes": {
    "titre": "De l'estimation à la remise des clés.",
    "role": "étapes",
-   "description": "Six étapes d'une vente en liste numérotée ; une clé dans un disque marine descend le trait et tourne au défilement.",
+   "description": "Six étapes d'une vente ; une clé dans un disque marine descend le trait et tourne au défilement, et l'étape où elle se trouve est mise en avant.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -259,7 +259,7 @@
   "conseils": {
    "titre": "Ce qui change, expliqué simplement.",
    "role": "articles",
-   "description": "Trois derniers articles du blog en cartes avec vignette, date et autrice, en cascade.",
+   "description": "Trois articles de trois sujets (acheter, règles, louer) en cartes à tuile colorée et pictogramme au trait qui se dessine à l'apparition et bouge au survol.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -267,7 +267,7 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
@@ -341,7 +341,7 @@
   "conseils-articles": {
    "titre": "Par sujet.",
    "role": "articles",
-   "description": "Onze articles filtrables par sujet (filtre gardé dans l'adresse), vignette, date, rubrique, résumé et autrice.",
+   "description": "Onze articles filtrables par sujet (filtre gardé dans l'adresse) ; chaque article a sa tuile colorée par sujet et son pictogramme (clé, contrat, courbe, balance, deux maisons, pièces, point d'interrogation, registre, porte, stylo, alerte), date, résumé et autrice.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -353,13 +353,14 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "Après un filtre, fondu seulement puis ScrollTrigger.refresh() (leçon bernardlebel)"
+    "Après un filtre, fondu seulement puis ScrollTrigger.refresh() (leçon bernardlebel)",
+    "Pictogrammes dans une cascade : le tracé se lance par la classe .vu de la liste (stroke-dashoffset en CSS), jamais par data-fx dans un enfant de cascade"
    ]
   },
   "conseils-question": {
    "titre": "Votre question n'est pas ici ?",
    "role": "appel",
-   "description": "Bande marine : poser sa question, contact et WhatsApp.",
+   "description": "Bande claire (et non marine, pour ne pas se fondre dans le pied) : poser sa question, contact et WhatsApp.",
    "animations": [
     "révélation-texte"
    ],
@@ -375,7 +376,7 @@
   "contact-debut": {
    "titre": "Poussezla porte.",
    "role": "ouverture",
-   "description": "« Poussez la porte. » et plan schématique dessiné du quartier, point qui pulse sur la Rue du Luxembourg.",
+   "description": "« Poussez la porte. » et plan clair du quartier dessiné en code (îlots pierre, rues blanches, place verte, rue principale sable), repère brique qui pulse sur la Rue du Luxembourg.",
    "animations": [
     "révélation-texte",
     "trace-svg"
@@ -413,7 +414,7 @@
   "contact-agrement": {
    "titre": "Une agence agréée.",
    "role": "preuves",
-   "description": "Bande marine avec la maison du logo tracée et le texte d'agrément IPI.",
+   "description": "Bande claire avec la maison du logo tracée en brique et le texte d'agrément IPI.",
    "animations": [
     "trace-svg",
     "révélation-texte"
@@ -547,7 +548,7 @@
   "services-louer": {
    "titre": "Trouver le bon locataire.",
    "role": "services",
-   "description": "Louer : types de biens, commission et bail en grands prix, clé qui tourne dans une serrure de laiton.",
+   "description": "Louer : photo des cartons en parallaxe, types de biens, puis la serrure de laiton dont la clé tourne à côté des prix empilés (un mois de loyer HTVA, bail 100 € HTVA).",
    "animations": [
     "parallaxe",
     "apparition-au-défilement"
@@ -564,7 +565,7 @@
   "services-gerer": {
    "titre": "Votre bien loué, suivi à votre place.",
    "role": "services",
-   "description": "Gestion et conciergerie : quatre missions numérotées en cartes marine.",
+   "description": "Gestion et conciergerie : quatre missions en cartes marine, chacune avec son pictogramme au trait (calendrier, rouleau, œil, flèches) qui se dessine, et son numéro.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -572,7 +573,7 @@
     "aucune"
    ],
    "telephone": "adapté",
-   "note_qualite": 3,
+   "note_qualite": 4,
    "reutilisable": false,
    "module": null,
    "pieges": []
