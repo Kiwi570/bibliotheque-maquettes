@@ -24,13 +24,13 @@
    "mono": ""
   },
   "points_forts": [
-   "Moment à la main tiré du métier : une façade bruxelloise au crépuscule dont on allume les fenêtres, un métier et son vrai prix par fenêtre, l'affiche orange « À vendre » avec le numéro de l'agence, la porte qui s'ouvre sur le contact",
+   "Moment tiré du métier : une façade bruxelloise au crépuscule qui reste à l'écran et s'allume fenêtre après fenêtre au défilement (sept paliers, compteur 3 / 7), un métier et son vrai prix par fenêtre, l'affiche orange « À vendre » avec le numéro de l'agence, la porte qui s'ouvre sur le contact ; chaque fenêtre se touche aussi",
    "Identité sans aucune photo réelle du client : dessin en code (façade, plan, affiches, cachet) et neuf objets générés (clés, porte, stylo, journaux), jamais un faux bien",
    "Grille tarifaire extraite d'une image et rendue lisible, avec un calcul de la commission de location (HTVA, TVA 21 %, TVAC)",
    "Palette du logo (marine et sable) tenue sur six pages, chacune avec son ouverture propre : porte en arche, bandeau du trousseau, 0 € géant, la Une, plan dessiné, tableau à clés"
   ],
   "reserves": [
-   "Pas de WebGL ni de scène au défilement : le niveau tient au moment et à la finition",
+   "Pas de WebGL : le niveau tient au moment et à la finition",
    "Aucune photo réelle (agence, équipe, biens) ; vignettes du blog en photos de banque d'images",
    "Articles du blog en résumés seulement"
   ],
@@ -60,11 +60,11 @@
    "nom": "La maison qui s'allume",
    "section": "maison",
    "famille": "geste",
-   "forme": "main",
-   "voit": "Le visiteur allume une à une les fenêtres d'une maison bruxelloise dessinée, au crépuscule ; la porte s'entrouvre.",
+   "forme": "defilement-et-main",
+   "voit": "Le visiteur fait défiler la page : la maison bruxelloise, au crépuscule, s'allume fenêtre après fenêtre (sept paliers), et il peut aussi toucher une fenêtre ; à la fin la porte s'entrouvre.",
    "comprend": "Il comprend les six métiers de l'agence et leur prix, un par fenêtre (estimation gratuite, location pour un mois de loyer HTVA, bail 100 € HTVA, vente au forfait), avec l'affiche orange « À vendre » qui porte le vrai numéro.",
    "ensuite": "Il peut ensuite demander son estimation, ou pousser la porte vers le contact.",
-   "mecanique": "façade SVG (viewBox 600×760) et boutons HTML posés en % par-dessus, aria-pressed, data-allumees qui accumule les fenêtres en CSS, fiches empilées dans une cellule de grille, démonstration qui part après 1,8 s et s'arrête au premier geste, étoiles et réverbère en boucle",
+   "mecanique": "section de 520svh et cadre sticky (data-scene, data-collant, data-entete-cache), façade SVG (viewBox 600×760) et boutons HTML posés en % par-dessus, ScrollTrigger lu en paliers (zone morte de 3 %), data-allumees qui accumule les fenêtres en CSS, fiches empilées dans une cellule de grille, barre de progression et compteur, étoiles et réverbère en boucle",
    "pour": [
     "immobilier",
     "hébergement",
@@ -171,10 +171,11 @@
   "maison": {
    "titre": "Allumez la maison.",
    "role": "outil-interactif",
-   "description": "Le moment : façade bruxelloise au crépuscule, sept ouvertures-boutons ; chaque fenêtre allumée affiche son métier, son prix et un lien ; la porte s'ouvre sur le contact.",
+   "description": "Le moment : scène collante d'environ cinq écrans ; la façade bruxelloise s'allume fenêtre après fenêtre au défilement, chaque palier affiche le métier, son prix et un lien ; la porte s'ouvre à la fin ; chaque fenêtre est aussi un bouton.",
    "animations": [
-    "apparition-au-défilement",
-    "canvas-2d"
+    "progression-fixée",
+    "section-fixée",
+    "apparition-au-défilement"
    ],
    "interactions": [
     "schema-interactif"
@@ -184,7 +185,8 @@
    "reutilisable": false,
    "module": null,
    "pieges": [
-    "Sur téléphone, prévoir la place de la fiche sous la façade (largeur de la façade calculée sur 100svh moins l'en-tête et 330 px) et masquer la barre fixe pendant la scène (data-masque-barre)",
+    "Sur une colonne (téléphone, tablette), la largeur de la façade se calcule sur 100svh moins la place de l'en-tête de la scène et de la fiche : 300 px, 330 px sous 700 px de haut, 480 px dès 940 px de haut quand le texte de la fiche s'affiche ; sinon le bas de la fiche est coupé (768×1024, 320×568)",
+    "Dégradé du ciel sur le cadre collant (::before du cadre), pas sur la section haute de 520svh",
     "SVG décoratif en data-audit-ignorer : les affiches ont un texte de 6 px, repris en clair dans la fiche"
    ]
   },
