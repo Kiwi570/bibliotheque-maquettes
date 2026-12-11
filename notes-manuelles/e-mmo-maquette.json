@@ -1,0 +1,613 @@
+{
+ "maquette": {
+  "client": "E-mmo, agence immobilière agréée IPI à Bruxelles : vente, location, estimation, gestion locative, conciergerie immobilière et conseils",
+  "activite": [
+   "immobilier"
+  ],
+  "concept": [
+   "vitrine"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "chaleureux"
+  ],
+  "palette": {
+   "fond": "--pierre",
+   "texte": "--marine",
+   "accent": "--brique",
+   "secondaire": "--sable"
+  },
+  "polices": {
+   "titres": "Gloock",
+   "texte": "Schibsted Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment à la main tiré du métier : une façade bruxelloise au crépuscule dont on allume les fenêtres, un métier et son vrai prix par fenêtre, l'affiche orange « À vendre » avec le numéro de l'agence, la porte qui s'ouvre sur le contact",
+   "Identité sans aucune photo réelle du client : dessin en code (façade, plan, affiches, cachet) et neuf objets générés (clés, porte, stylo, journaux), jamais un faux bien",
+   "Grille tarifaire extraite d'une image et rendue lisible, avec un calcul de la commission de location (HTVA, TVA 21 %, TVAC)",
+   "Palette du logo (marine et sable) tenue sur six pages, chacune avec son ouverture propre : porte en arche, bandeau du trousseau, 0 € géant, la Une, plan dessiné, tableau à clés"
+  ],
+  "reserves": [
+   "Pas de WebGL ni de scène au défilement : le niveau tient au moment et à la finition",
+   "Aucune photo réelle (agence, équipe, biens) ; vignettes du blog en photos de banque d'images",
+   "Articles du blog en résumés seulement"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "compteur",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "calculateur",
+   "filtres"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "la clé dans la porte (data-iris-centre) : la maison du logo se trace puis glisse vers elle et le panneau s'ouvre en cercle",
+   "fil": "la maison du logo : intro, voile en deux battants, façade du moment, appel final, agrément"
+  },
+  "moment": {
+   "nom": "La maison qui s'allume",
+   "section": "maison",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur allume une à une les fenêtres d'une maison bruxelloise dessinée, au crépuscule ; la porte s'entrouvre.",
+   "comprend": "Il comprend les six métiers de l'agence et leur prix, un par fenêtre (estimation gratuite, location pour un mois de loyer HTVA, bail 100 € HTVA, vente au forfait), avec l'affiche orange « À vendre » qui porte le vrai numéro.",
+   "ensuite": "Il peut ensuite demander son estimation, ou pousser la porte vers le contact.",
+   "mecanique": "façade SVG (viewBox 600×760) et boutons HTML posés en % par-dessus, aria-pressed, data-allumees qui accumule les fenêtres en CSS, fiches empilées dans une cellule de grille, démonstration qui part après 1,8 s et s'arrête au premier geste, étoiles et réverbère en boucle",
+   "pour": [
+    "immobilier",
+    "hébergement",
+    "bâtiment",
+    "artisanat",
+    "services-b2b",
+    "collectivité",
+    "association"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "agence immobilière",
+  "titres": "mot-marque-parfois",
+  "besoins": [
+   "devis",
+   "rendez-vous"
+  ]
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile marine en deux battants de porte (forme rideau du socle), la maison du logo en sable et le nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "decor",
+   "description": "Intro de 2,3 s : la maison du logo se trace en sable, le logo monte, le filet s'étire, puis la maison glisse jusqu'à la clé de l'ouverture.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête pierre claire, logo vectorisé (potrace), quatre liens et le bouton Estimer mon bien.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran marine, liens en Gloock, page en cours en sable, boutons Appeler et Estimer.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Votre bien,entre debonnes mains.",
+   "role": "ouverture",
+   "description": "Titre Gloock en trois lignes avec « bonnes mains » en brique, bouton estimation et information clé ; à droite la clé dans la porte verte en arche, qui respire, avec un reflet chaud qui bouge.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "La photo d'ouverture qui respire doit bouger assez (échelle 1,05 ± 0,04, reflet en dégradé sans mode de fusion) pour que l'aperçu mesure un premier écran vivant"
+   ]
+  },
+  "maison": {
+   "titre": "Allumez la maison.",
+   "role": "outil-interactif",
+   "description": "Le moment : façade bruxelloise au crépuscule, sept ouvertures-boutons ; chaque fenêtre allumée affiche son métier, son prix et un lien ; la porte s'ouvre sur le contact.",
+   "animations": [
+    "apparition-au-défilement",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, prévoir la place de la fiche sous la façade (largeur de la façade calculée sur 100svh moins l'en-tête et 330 px) et masquer la barre fixe pendant la scène (data-masque-barre)",
+    "SVG décoratif en data-audit-ignorer : les affiches ont un texte de 6 px, repris en clair dans la fiche"
+   ]
+  },
+  "etapes": {
+   "titre": "De l'estimation à la remise des clés.",
+   "role": "étapes",
+   "description": "Six étapes d'une vente en liste numérotée ; une clé dans un disque marine descend le trait et tourne au défilement.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bailleurs": {
+   "titre": "Louer sans s'en occuper.",
+   "role": "offre",
+   "description": "Propriétaires bailleurs : photo de caisse à outils en parallaxe, prix « 1 mois de loyer » en grand, quatre missions de conciergerie cochées une à une.",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "confiance": {
+   "titre": "Un agent immobilier, au sens de la loi.",
+   "role": "preuves",
+   "description": "Agrément IPI, RC AXA et code de déontologie en grands chiffres, cachet circulaire qui se pose.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "biens": {
+   "titre": "Nos biens sont sur Immoweb.",
+   "role": "appel",
+   "description": "Bande marine vers les annonces Immoweb et Instagram, deux affiches orange « À vendre » et « À louer » qui tombent et se collent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils": {
+   "titre": "Ce qui change, expliqué simplement.",
+   "role": "articles",
+   "description": "Trois derniers articles du blog en cartes avec vignette, date et autrice, en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-rapide": {
+   "titre": "Parlons de votre bien.",
+   "role": "appel",
+   "description": "Appel final : la maison du logo se dessine en brique, titre très grand, estimation, WhatsApp, téléphone et e-mail.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied marine : logo clair, coordonnées et réseaux, sommaire, mentions IPI et AXA, mentions légales à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce bien n'est plus sur le marché.",
+   "role": "page-404",
+   "description": "« Ce bien n'est plus sur le marché » sur un tableau à clés au crochet vide qui glisse lentement.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-debut": {
+   "titre": "Les conseilsde l'agence.",
+   "role": "ouverture",
+   "description": "Ouverture magazine : titre, nombre d'articles, la Une avec image de journaux et titre souligné en sable qui se trace.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "conseils-articles": {
+   "titre": "Par sujet.",
+   "role": "articles",
+   "description": "Onze articles filtrables par sujet (filtre gardé dans l'adresse), vignette, date, rubrique, résumé et autrice.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Après un filtre, fondu seulement puis ScrollTrigger.refresh() (leçon bernardlebel)"
+   ]
+  },
+  "conseils-question": {
+   "titre": "Votre question n'est pas ici ?",
+   "role": "appel",
+   "description": "Bande marine : poser sa question, contact et WhatsApp.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Poussezla porte.",
+   "role": "ouverture",
+   "description": "« Poussez la porte. » et plan schématique dessiné du quartier, point qui pulse sur la Rue du Luxembourg.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Libellés de rues dans le SVG : data-audit-ignorer (texte sous 12 px sur téléphone), l'adresse est en clair à côté"
+   ]
+  },
+  "contact-formulaire": {
+   "titre": "Votre demande.",
+   "role": "contact",
+   "description": "Formulaire simulé prérempli par ?sujet=, coordonnées en liste, mention RGPD.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Champs en width:100% et min-width:0 : sinon débordement à 780 px dans une grille à deux colonnes"
+   ]
+  },
+  "contact-agrement": {
+   "titre": "Une agence agréée.",
+   "role": "preuves",
+   "description": "Bande marine avec la maison du logo tracée et le texte d'agrément IPI.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "honoraires-debut": {
+   "titre": "L'estimationde votre bien.",
+   "role": "ouverture",
+   "description": "« 0 € » géant en brique, « L'estimation de votre bien », photo de stylo et tampon en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "honoraires-grille": {
+   "titre": "Ce que coûte chaque mission.",
+   "role": "tarifs",
+   "description": "La grille tarifaire réelle en ticket qui s'imprime par paliers, prix HTVA et TVAC.",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "honoraires-calcul": {
+   "titre": "Votre commission, calculée.",
+   "role": "calculateur",
+   "description": "Loyer mensuel (champ et curseur) : commission HTVA, TVA 21 %, total TVAC qui se comptent, barre de proportion ; départ à 1 321 €, loyer moyen cité dans un article de l'agence.",
+   "animations": [
+    "compteur"
+   ],
+   "interactions": [
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "honoraires-offert": {
+   "titre": "Le renseignement urbanistique, pour vous.",
+   "role": "offre",
+   "description": "Renseignement urbanistique offert : tampon « Offert » qui se pose.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "honoraires-fin": {
+   "titre": "Le forfait de vente pour votre bien ?",
+   "role": "appel",
+   "description": "Carte courte pour demander le forfait de vente.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-debut": {
+   "titre": "Six métiers,une seule porte.",
+   "role": "ouverture",
+   "description": "Grand titre puis onglets et bandeau du trousseau sur pierre bleue en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Bandeau à marges négatives en parallaxe : contain: paint sur la figure, sinon l'image agrandie élargit la page à 320 px"
+   ]
+  },
+  "services-vendre": {
+   "titre": "Vendre, sans rien laisser au hasard.",
+   "role": "services",
+   "description": "Vendre et estimer : liste des engagements, forfait, photo de clé tendue en rideau, encart estimation avec un mètre jaune qui se déplie.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-louer": {
+   "titre": "Trouver le bon locataire.",
+   "role": "services",
+   "description": "Louer : types de biens, commission et bail en grands prix, clé qui tourne dans une serrure de laiton.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-gerer": {
+   "titre": "Votre bien loué, suivi à votre place.",
+   "role": "services",
+   "description": "Gestion et conciergerie : quatre missions numérotées en cartes marine.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services-investir": {
+   "titre": "Commencer petit, voir loin.",
+   "role": "services",
+   "description": "Investir avec un petit budget : six pistes tirées d'un article de l'agence en tuiles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Tuiles en Gloock : minmax(210px) et overflow-wrap, sinon « Co-investissement » est coupé à 320 et 768 px"
+   ]
+  },
+  "services-fin": {
+   "titre": "Une question sur votre bien ?",
+   "role": "appel",
+   "description": "Bande de fin : téléphone et contact.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
