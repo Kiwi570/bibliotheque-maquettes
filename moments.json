@@ -2,6 +2,26 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "311films-maquette",
+   "section": "311films-maquette/prises",
+   "nom": "La claquette",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur fait claquer le clap (clic, doigt, glissement ou clavier) : à chaque claquement, coupe franche au film suivant de 311, qui se lance en plein écran, et le cadre prend le format du film (16:9, vertical 9:16, affiche) pendant que l'ardoise s'écrit (marque, format, prise).",
+   "comprend": "Il comprend l'étendue du travail : 17 marques en TV et digital, 6 en photo et print, des films pour tous les écrans.",
+   "ensuite": "Il peut ensuite ouvrir toutes les réalisations ou lancer sa propre prise (brief).",
+   "forme": "main",
+   "mecanique": "bouton clap (claquoir en variable CSS), prises empilées, cadre au ratio animé (--r, container query), vidéo créée à la première coupe, ardoise écrite lettre à lettre",
+   "pour": [
+    "média",
+    "spectacle",
+    "culture",
+    "numérique"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "e-mmo-maquette",
    "section": "e-mmo-maquette/maison",
    "nom": "La maison qui s'allume",

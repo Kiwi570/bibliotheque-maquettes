@@ -1,0 +1,606 @@
+{
+ "maquette": {
+  "client": "société de production audiovisuelle (pubs TV, films digitaux, formats verticaux, photo et print)",
+  "activite": [
+   "média",
+   "services-b2b"
+  ],
+  "concept": [
+   "scène",
+   "galerie"
+  ],
+  "ambiance": [
+   "sombre",
+   "nocturne",
+   "sobre"
+  ],
+  "palette": {
+   "fond": "#0F0E0D",
+   "texte": "#EFEAE0",
+   "accent": "#D7301F",
+   "secondaire": "#1B1915"
+  },
+  "polices": {
+   "titres": "Antonio",
+   "texte": "Schibsted Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "La claquette : un clap qui coupe d'un film à l'autre et change le format du cadre",
+   "Intro amorce 3·1·1 qui devient le logo puis s'ouvre à l'iris",
+   "Vraies vidéos du client récupérées sur Wix",
+   "Une ouverture par page"
+  ],
+  "reserves": [
+   "Marques des films déduites des images",
+   "Cadre 16:9 petit sur téléphone en portrait"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "chargement-orchestré",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "trace-svg",
+   "webgl-shader",
+   "bouton-magnétique",
+   "survol-image",
+   "filtre-anime"
+  ],
+  "interactions": [
+   "lecteur-vidéo",
+   "galerie-cliquable",
+   "filtres",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "galerie",
+  "grille": {
+   "objet": "le clap de cinéma (l'ardoise qui s'écrit)",
+   "fil": "le cinéma : amorce, cinémascope, iris, clap, générique"
+  },
+  "moment": {
+   "nom": "La claquette",
+   "section": "prises",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur fait claquer le clap (clic, doigt, glissement ou clavier) : à chaque claquement, coupe franche au film suivant de 311, qui se lance en plein écran, et le cadre prend le format du film (16:9, vertical 9:16, affiche) pendant que l'ardoise s'écrit (marque, format, prise).",
+   "comprend": "Il comprend l'étendue du travail : 17 marques en TV et digital, 6 en photo et print, des films pour tous les écrans.",
+   "ensuite": "Il peut ensuite ouvrir toutes les réalisations ou lancer sa propre prise (brief).",
+   "mecanique": "bouton clap (claquoir en variable CSS), prises empilées, cadre au ratio animé (--r, container query), vidéo créée à la première coupe, ardoise écrite lettre à lettre",
+   "pour": [
+    "média",
+    "spectacle",
+    "culture",
+    "numérique"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "production audiovisuelle",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile",
+   "role": "transition-de-page",
+   "description": "Voile noir à l’iris avec le logo et le nom de la page.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Amorce de film : cercle, aiguille qui balaie, chiffres 3 · 1 · 1, puis le logo glisse vers la page et le panneau s’ouvre à l’iris.",
+   "animations": [
+    "chargement-orchestré",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Le versObjet doit partir avant 1,05 s pour finir sous 2,5 s."
+   ]
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête noir, logo didone vectorisé, quatre liens et un bouton rouge.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran sur fond noir, liens en Antonio.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Ouverture",
+   "role": "ouverture",
+   "description": "Plein cadre en cinémascope sur un plan d’un film du client, bandes noires qui s’écartent, pastille REC et timecode, lumière chaude qui passe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le titre passe sur le visage : dégradé à gauche renforcé jusqu’à 74 % de la largeur pour le contraste mesuré sur la photo.",
+    "Boucle du premier écran : un simple zoom lent était mesuré 0 % ; une lumière qui traverse la photo donne 16 %."
+   ]
+  },
+  "prises": {
+   "titre": "La claquette (moment)",
+   "role": "outil-interactif",
+   "description": "Le visiteur fait claquer le clap : coupe au film suivant, le cadre prend le format du film, l’ardoise s’écrit (marque, format, prise 01/10).",
+   "animations": [
+    "masque",
+    "survol-image"
+   ],
+   "interactions": [
+    "lecteur-vidéo",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Les vidéos verticales Wix en 480p font 270×480 : demander le 1080p pour celles du moment.",
+    "Le cadre se dimensionne en container query (100cqw, 100cqh × ratio) : sans JavaScript il redevient une grille."
+   ]
+  },
+  "marques": {
+   "titre": "Les marques en régie",
+   "role": "preuves",
+   "description": "Les 19 marques du client en voyants de régie qui s’allument un à un, puis changent de temps en temps.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "metiers": {
+   "titre": "Trois métiers en pistes",
+   "role": "services",
+   "description": "Les trois métiers sur une table de montage : pistes V2, V1, A1, plans qui glissent dans leur piste, tête de lecture en boucle.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Jouer l’entrée une fois (pas de scrub) : sinon textes à mi-course à la mesure."
+   ]
+  },
+  "affiches": {
+   "titre": "Le mur d’affiches",
+   "role": "galerie",
+   "description": "Six affiches du client qui se collent au mur une à une, reflet de colle qui passe.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jean": {
+   "titre": "Jean Klotz en générique",
+   "role": "équipe",
+   "description": "Le parcours du producteur en générique qui monte au défilement, lauriers de Clermont-Ferrand qui se dessinent.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "moteur": {
+   "titre": "Moteur ?",
+   "role": "appel",
+   "description": "Grand appel final « Moteur ? » sur un plateau de nuit qui ondule (WebGL).",
+   "animations": [
+    "webgl-shader",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une photo du client notée faible en fond plein écran échoue à l’audit : image Grok à la place."
+   ]
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo, coordonnées, sommaire, Instagram, mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Coupez !",
+   "role": "page-404",
+   "description": "« Coupez ! Cette prise n’existe pas. » sur une chaise de réalisateur vide.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Ouverture contact",
+   "role": "ouverture",
+   "description": "Scindée inversée : clap vierge à gauche, titre à droite.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur téléphone à l’horizontale (844 px), forcer deux colonnes sinon le titre sort de l’écran."
+   ]
+  },
+  "contact-brief": {
+   "titre": "Le brief",
+   "role": "contact",
+   "description": "Brief en trois étapes (type, échéance, coordonnées) ; l’ardoise du récapitulatif s’écrit à chaque choix et claque à l’envoi simulé.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Cases à cocher masquées : l’audit voit le focus sur un élément caché ; garder la case visible dans la puce (:has(input:checked))."
+   ]
+  },
+  "contact-coordonnees": {
+   "titre": "En direct",
+   "role": "contact",
+   "description": "Coordonnées en très grand et repère qui émet des ondes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jean-klotz-debut": {
+   "titre": "Ouverture Jean Klotz",
+   "role": "ouverture",
+   "description": "Nom en très grand comme une affiche de film, table de montage à droite.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jean-klotz-parcours": {
+   "titre": "Le parcours",
+   "role": "étapes",
+   "description": "Sept étapes en images de pellicule qui glissent au défilement.",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Rangée défilante au doigt sur téléphone : tabindex et role region, sinon axe échoue."
+   ]
+  },
+  "jean-klotz-filmographie": {
+   "titre": "Filmographie",
+   "role": "portfolio",
+   "description": "Cinq œuvres en cartes, la première primée avec ses lauriers.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jean-klotz-marques": {
+   "titre": "Marques d’avant 311",
+   "role": "preuves",
+   "description": "Cinq marques en grande liste typographique.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jean-klotz-appel": {
+   "titre": "Carte de visite",
+   "role": "appel",
+   "description": "Carte de visite qui se pose : logo, nom, e-mail, téléphone.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-debut": {
+   "titre": "Ouverture réalisations",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau de pellicule fait d’images extraites des vidéos du client.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Grille de la section en minmax(0, 1fr) : la piste en max-content élargissait la colonne et poussait le texte."
+   ]
+  },
+  "realisations-liste": {
+   "titre": "Les 49 réalisations",
+   "role": "portfolio",
+   "description": "Filtres gardés dans l’adresse, cartes au format de chaque film, aperçu vidéo au survol.",
+   "animations": [
+    "filtre-anime",
+    "survol-image"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable",
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Cartes en fondu seulement : elles portent les ancres des liens profonds."
+   ]
+  },
+  "realisations-appel": {
+   "titre": "Bande d’appel",
+   "role": "appel",
+   "description": "Bande courte sur fond crème en fin de page : « Votre film manque à la liste ? », une phrase et le bouton vers le brief.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-visionneuse": {
+   "titre": "Visionneuse",
+   "role": "galerie",
+   "description": "Visionneuse plein écran : vidéo ou affiche, flèches, glissement, Échap, lien par film.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable",
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-debut": {
+   "titre": "Ouverture savoir-faire",
+   "role": "ouverture",
+   "description": "Scindée : titre à gauche, plateau de nuit dans un cadre de visée dont les coins se resserrent.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-creation": {
+   "titre": "Création",
+   "role": "services",
+   "description": "Feuille de service qui se coche ligne à ligne.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-production": {
+   "titre": "Production",
+   "role": "services",
+   "description": "Grande liste, tampon « Clé en main », bague de mise au point qui tourne au défilement.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une classe .fond-clair est écrasée par un fond posé plus loin sur la même section : poser background: var(--fond)."
+   ]
+  },
+  "savoir-faire-post-production": {
+   "titre": "Post-production",
+   "role": "services",
+   "description": "Étalonnage avant/après au passage de la tête de lecture, six pistes.",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Deux mentions « Illustration générée » superposées : les mettre dans deux coins."
+   ]
+  },
+  "savoir-faire-appel": {
+   "titre": "Action !",
+   "role": "appel",
+   "description": "Fin centrée sous un claquoir rayé qui se rabat.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
