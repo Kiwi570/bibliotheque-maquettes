@@ -1,0 +1,536 @@
+{
+ "maquette": {
+  "client": "jongleur, magicien et agent d'artistes québécois (spectacles, ateliers de cirque, agence)",
+  "activite": [
+   "spectacle",
+   "formation"
+  ],
+  "concept": [
+   "affiche",
+   "scène"
+  ],
+  "ambiance": [
+   "ludique",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#1E2BB8",
+   "texte": "#FFFFFF",
+   "accent": "#FFC93C",
+   "secondaire": "#FF5A3C"
+  },
+  "polices": {
+   "titres": "Anybody",
+   "texte": "Manrope",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment utile : six balles jonglées, une par public, qui ouvrent l'offre et préremplissent la soumission",
+   "Vraie photo détourée de Monsieur Ben, la main levée, qui porte l'ouverture",
+   "Un seul système sur six pages, une ouverture propre à chacune",
+   "Petites animations du métier dans chaque section (cartes de magicien, tournée, cotes, quille, chapeau)"
+  ],
+  "reserves": [
+   "Petit téléphone : étiquettes des balles un peu plus larges que les balles",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "flip",
+   "trace-svg",
+   "compteur",
+   "marquee",
+   "parallaxe",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "jeu",
+   "filtres",
+   "formulaire-par-étapes",
+   "schema-interactif"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "six balles jonglées, une par public",
+   "fil": "la balle : intro, moment, tournée, étapes de la soumission"
+  },
+  "moment": {
+   "nom": "Vous êtes ? La jonglerie qui trie",
+   "section": "debut",
+   "famille": "outil-utile",
+   "forme": "main",
+   "voit": "Le visiteur attrape une des six balles que jongle Monsieur Ben, une par public (école, CPE, camp de jour, ville ou festival, aînés, entreprise).",
+   "comprend": "Il comprend ce qu'on peut lui proposer, pour quel âge et combien de temps (CPE : Les 1001 tours de Monsieur Ben, 45 à 60 min, 8 ans et moins).",
+   "ensuite": "Il peut ensuite demander sa soumission, son public déjà choisi.",
+   "mecanique": "balles en boutons DOM, positions par image le long d'une arche (Bézier échantillonnée, parcourue à vitesse constante) au-dessus de la photo détourée ; ovale sur téléphone ; ralentit sous le pointeur ; balle attrapée qui vole vers le titre de l'offre",
+   "pour": [
+    "services-b2b",
+    "formation",
+    "sport",
+    "association",
+    "conseil"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "jongleur, magicien, agent d'artistes",
+  "titres": "capitales"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition, relevé par grille.mjs"
+  },
+  "ouverture-panneau": {
+   "ignorer": "panneau d'intro du socle"
+  },
+  "header": {
+   "ignorer": "en-tête du socle"
+  },
+  "menu": {
+   "ignorer": "menu du socle"
+  },
+  "debut": {
+   "titre": "Le cirque taillé pour votre public",
+   "role": "outil-interactif",
+   "description": "Le moment : grand titre en capitales Anybody à gauche, vraie photo détourée de Monsieur Ben à droite, six balles jonglées en arche, une par public ; une balle attrapée ouvre l'offre de ce public (spectacles, ateliers, artistes avec durées et âges) et préremplit la soumission ; puces au clavier.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "jeu",
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Six balles sur une parabole s'entassent au sommet : parcourir l'orbite à vitesse constante (table de longueurs), ovale sur téléphone",
+    "Texte posé sur une balle qui bouge : fond plein sur l'étiquette, sinon l'audit mesure le contraste sur la photo derrière",
+    "Sur téléphone, réserver la hauteur du plus long panneau laisse un grand vide : panneaux inactifs en display none sous 760 px"
+   ]
+  },
+  "metiers": {
+   "titre": "Spectacles, ateliers, artistes",
+   "role": "services",
+   "description": "Trois métiers (spectacles, ateliers, agence) en cartes photo qui se retournent comme des cartes de magicien à leur entrée.",
+   "animations": [
+    "flip",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Retournement au défilement (scrub) figé à mi-course : l'audit voit l'image recouvrir le titre ; jouer le retournement une fois, à l'entrée"
+   ]
+  },
+  "monsieur-ben": {
+   "titre": "Monsieur Ben, c'est Bernard",
+   "role": "équipe",
+   "description": "Portrait de Bernard en veston blanc, trois chiffres comptés, et une balle qui rebondit de pays en pays le long d'un arc pointillé au défilement.",
+   "animations": [
+    "compteur",
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pastilles qui changent de couleur avec un fondu : axe mesure le contraste à mi-chemin ; changer sans transition"
+   ]
+  },
+  "chez-vous": {
+   "titre": "Chez vous, en cinq minutes",
+   "role": "méthode",
+   "description": "Photo générée d'une salle polyvalente en parallaxe, carte blanche avec plan isométrique de la scène dont les cotes se tracent, chrono « 5 min » et fiche technique.",
+   "animations": [
+    "parallaxe",
+    "trace-svg",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mention « Illustration générée » sous la carte sur téléphone : descendre la carte sous la photo"
+   ]
+  },
+  "ils-l-ont-recu": {
+   "titre": "Ils l'ont reçu",
+   "role": "témoignages",
+   "description": "Quatre vraies citations en grille irrégulière (dont une en capitales géantes), quille qui tourne dans une pastille, ruban des 33 clients avec bouton pause.",
+   "animations": [
+    "apparition-au-défilement",
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence": {
+   "titre": "Quatre familles d'artistes",
+   "role": "services",
+   "description": "Mosaïque de quatre familles d'artistes en tuiles arrondies qui rebondissent comme des balles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soumission": {
+   "titre": "Prêt à créer des moments inoubliables ?",
+   "role": "appel",
+   "description": "Appel final bleu nuit : chapeau melon renversé d'où sort le bouton au défilement, grand titre en capitales.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Pied bleu nuit : texte d'activité, contact, sommaire, réseaux, mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Balle perdue.",
+   "role": "page-404",
+   "description": "« Balle perdue. » : quille seule sur une scène vide (générée).",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-debut": {
+   "titre": "4familles d'artistes",
+   "role": "ouverture",
+   "description": "« 4 » géant en jaune et mosaïque de vraies photos d'artistes en arches, qui glissent au défilement.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-filtres": {
+   "titre": "Filtrer par famille",
+   "role": "decor",
+   "description": "Barre collante de filtres par famille, gardés dans l'adresse.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-familles": {
+   "titre": "Quatre familles d'artistes",
+   "role": "portfolio",
+   "description": "Quatre familles : numéros en pastilles et vraies photos légendées.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "agence-comment": {
+   "titre": "Comment ça se passe",
+   "role": "étapes",
+   "description": "Trois étapes numérotées et appel de fin en bande intégrée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-debut": {
+   "titre": "Ateliers de cirque",
+   "role": "ouverture",
+   "description": "Grand titre en capitales puis bandeau généré du matériel d'atelier vu de haut, en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-formules": {
+   "titre": "Deux façons de jouer",
+   "role": "offre",
+   "description": "Atelier libre ou atelier guidé, en deux cartes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-publics": {
+   "titre": "Les ateliers, selon votre public",
+   "role": "offre",
+   "description": "Ateliers par public en onglets, photo et liste de chaque public.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-materiel": {
+   "titre": "Le matériel arrive avec nous",
+   "role": "decor",
+   "description": "Le matériel en pastilles de couleur qui tombent et rebondissent sur une étagère.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-culture-education": {
+   "titre": "Culture-Éducation",
+   "role": "appel",
+   "description": "Carte Culture-Éducation avec photo et appel de fin.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soumission-debut": {
+   "titre": "Votre soumission",
+   "role": "ouverture",
+   "description": "Grand titre et nature morte générée chapeau, lunettes, nœud papillon.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soumission-formulaire": {
+   "titre": "Votre demande",
+   "role": "contact",
+   "description": "Formulaire simulé en quatre étapes, une balle de couleur de plus à chaque étape, récapitulatif collant, prérempli par l'adresse.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-debut": {
+   "titre": "Dix spectacles",
+   "role": "ouverture",
+   "description": "Ouverture scindée : « Dix spectacles » en capitales, valise sur scène générée en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-filtres": {
+   "titre": "Filtrer par public",
+   "role": "decor",
+   "description": "Barre collante de filtres par public, gardés dans l'adresse.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-catalogue": {
+   "titre": "Dix spectacles, de 6 à 99 ans",
+   "role": "produits",
+   "description": "Dix affiches : vraies photos ou dessin plat (Noël, suite), public, résumé, fiche quand elle est connue, bouton prérempli.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Cartes ciblées par un lien profond dans une cascade, sous une barre collante : pas de cascade, scroll-margin de l'en-tête plus la barre"
+   ]
+  },
+  "spectacles-dosage": {
+   "titre": "Cirque ou magie : c'est vous qui dosez",
+   "role": "outil-interactif",
+   "description": "Jauge cirque/magie qui se remplit au défilement, deux boutons pour les deux versions.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-fiche-technique": {
+   "titre": "La fiche technique, en bref",
+   "role": "chiffres",
+   "description": "Quatre chiffres de la fiche technique en cartes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "spectacles-demander": {
+   "titre": "Un spectacle en tête ?",
+   "role": "appel",
+   "description": "Bande jaune courte : un spectacle en tête ?",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

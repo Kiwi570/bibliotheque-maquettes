@@ -2,6 +2,30 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "bernardlebel-maquette",
+   "section": "bernardlebel-maquette/debut",
+   "nom": "Vous êtes ? La jonglerie qui trie",
+   "principal": true,
+   "famille": "outil-utile",
+   "voit": "Le visiteur attrape une des six balles que jongle Monsieur Ben, une par public (école, CPE, camp de jour, ville ou festival, aînés, entreprise).",
+   "comprend": "Il comprend ce qu'on peut lui proposer, pour quel âge et combien de temps (CPE : Les 1001 tours de Monsieur Ben, 45 à 60 min, 8 ans et moins).",
+   "ensuite": "Il peut ensuite demander sa soumission, son public déjà choisi.",
+   "forme": "main",
+   "mecanique": "balles en boutons DOM, positions par image le long d'une arche (Bézier échantillonnée, parcourue à vitesse constante) au-dessus de la photo détourée ; ovale sur téléphone ; ralentit sous le pointeur ; balle attrapée qui vole vers le titre de l'offre",
+   "pour": [
+    "services-b2b",
+    "formation",
+    "sport",
+    "association",
+    "conseil"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/bernardlebel-maquette/debut-1.jpg"
+   ]
+  },
+  {
    "depot": "lacorrection-maquette",
    "section": "lacorrection-maquette/debut",
    "nom": "Sous la page propre",
