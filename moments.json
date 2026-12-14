@@ -2,6 +2,33 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "chalet-regina-maquette",
+   "section": "chalet-regina-maquette/route",
+   "nom": "De Genève à la neige",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur fait la route en défilant : sur une carte dessinée, un tracé rouge part de l'aéroport de Genève, prend l'A40 jusqu'à la sortie 18, Cluses, Taninges, puis la rue du Centre ; la carte plonge alors sur le village et un petit skieur fait les 80 derniers mètres jusqu'aux pistes.",
+   "comprend": "Il comprend que le chalet est au cœur des Gets, à 80 m des pistes, et comment venir : 60 km depuis Genève (navette sur demande), gare SNCF de Cluses, A40 sortie 18 ; le compteur passe de 60 km à 80 m.",
+   "ensuite": "Il peut ensuite réserver en direct avec 10 % de remise, ou ouvrir tous les accès.",
+   "forme": "defilement",
+   "mecanique": "section de 380svh et cadre sticky (data-scene, data-collant, data-entete-cache), carte SVG dont la caméra se règle par le viewBox (vue d'ensemble sur ordinateur, caméra qui suit le marqueur sur un écran en hauteur), tracé en stroke-dashoffset échantillonné une fois, plongée sur Les Gets puis village en SVG ouvert par un clip-path en cercle (deux géométries, large et étroite), sentier et skieur, compteur 60 km puis 80 m à 0, étapes empilées dans une cellule de grille",
+   "pour": [
+    "hébergement",
+    "restauration",
+    "tourisme",
+    "immobilier",
+    "sport",
+    "bâtiment",
+    "collectivité"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/chalet-regina-maquette/route-1.jpg",
+    "moments/chalet-regina-maquette/route-2.jpg"
+   ]
+  },
+  {
    "depot": "miroukou-maquette",
    "section": "miroukou-maquette/debut",
    "nom": "Le vernis prend la lumière",

@@ -1,0 +1,667 @@
+{
+ "maquette": {
+  "client": "Chalet-Hôtel Regina, chalet-hôtel 2 étoiles au centre des Gets (Haute-Savoie, Portes du Soleil), 28 chambres et appartements de 1 à 8 personnes, à 80 m des pistes",
+  "activite": [
+   "hébergement",
+   "tourisme"
+  ],
+  "concept": [
+   "carte"
+  ],
+  "ambiance": [
+   "clair",
+   "montagne",
+   "chaleureux"
+  ],
+  "palette": {
+   "fond": "--neige",
+   "texte": "--nuit",
+   "accent": "--rouge",
+   "secondaire": "--glacier"
+  },
+  "polices": {
+   "titres": "Radio Canada Big",
+   "texte": "Hanken Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment tiré de l'argument du client (au centre du village, à 80 m des pistes) : la route se trace de l'aéroport de Genève à la rue du Centre sur une carte dessinée, puis la carte plonge sur le village et le compteur passe de 60 km à 80 m que l'on fait à pied jusqu'aux pistes, avec le bouton Réserver à la fin",
+   "Ouverture sur la vraie photo du chalet de nuit sous la neige, choisie avec l'utilisateur, avec une neige fine en canvas et la photo qui respire",
+   "Une ouverture propre à chaque page : plein cadre, coupée en deux (enseigne sculptée), titre géant et éventail de trois photos, « −10 % » géant et clé, numéro de téléphone géant qui s'écrit chiffre à chiffre",
+   "Outils utiles : « Vous êtes combien ? » qui éteint les logements trop petits, grille des prix en barres, estimation du séjour (nuits, petits-déjeuners, taxe de séjour, parking) avec total toujours visible",
+   "Logo du client vectorisé (potrace, trois calques) : la ligne de montagnes du logo devient l'objet de l'intro qui glisse sur la photo"
+  ],
+  "reserves": [
+   "Pas de WebGL : le niveau tient au moment, aux photos et aux petites animations",
+   "Prix contradictoires sur le site du client (page Chambres et page Tarifs) : la maquette suit la page Tarifs, à confirmer",
+   "Photos des chambres sans nom fiable : l'attribution photo et type de chambre est probable, pas certaine"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "progression-fixée",
+   "section-fixée",
+   "trace-svg",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "compteur",
+   "canvas-2d",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "filtres",
+   "calculateur",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "la photo du chalet de nuit (data-iris-centre) : la ligne de montagnes du logo se dessine, glisse sur la photo et le panneau s'ouvre en cercle",
+   "fil": "aucun"
+  },
+  "moment": {
+   "nom": "De Genève à la neige",
+   "section": "route",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur fait la route en défilant : sur une carte dessinée, un tracé rouge part de l'aéroport de Genève, prend l'A40 jusqu'à la sortie 18, Cluses, Taninges, puis la rue du Centre ; la carte plonge alors sur le village et un petit skieur fait les 80 derniers mètres jusqu'aux pistes.",
+   "comprend": "Il comprend que le chalet est au cœur des Gets, à 80 m des pistes, et comment venir : 60 km depuis Genève (navette sur demande), gare SNCF de Cluses, A40 sortie 18 ; le compteur passe de 60 km à 80 m.",
+   "ensuite": "Il peut ensuite réserver en direct avec 10 % de remise, ou ouvrir tous les accès.",
+   "mecanique": "section de 380svh et cadre sticky (data-scene, data-collant, data-entete-cache), carte SVG dont la caméra se règle par le viewBox (vue d'ensemble sur ordinateur, caméra qui suit le marqueur sur un écran en hauteur), tracé en stroke-dashoffset échantillonné une fois, plongée sur Les Gets puis village en SVG ouvert par un clip-path en cercle (deux géométries, large et étroite), sentier et skieur, compteur 60 km puis 80 m à 0, étapes empilées dans une cellule de grille",
+   "pour": [
+    "hébergement",
+    "restauration",
+    "tourisme",
+    "immobilier",
+    "sport",
+    "bâtiment",
+    "collectivité"
+   ]
+  },
+  "wouhaou": null
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile bleu nuit à bord ondulé (forme vague du socle, comme une congère), la ligne de montagnes du logo en clair et le nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "decor",
+   "description": "Intro de 2,9 s : sur fond nuit, la ligne de montagnes du logo se dessine (clip-path), le nom et « Les Gets · alt. 1 172 m » arrivent, puis la ligne glisse jusqu'à la photo du chalet et le panneau s'ouvre en cercle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête neige opaque avec le logo du client vectorisé, cinq liens, la langue et « Réserver » en rouge vers le vrai moteur de réservation (nouvel onglet).",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran bleu nuit sur téléphone, liens en Radio Canada Big, bouton Appeler.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Au centre des Gets,à 80 m des pistes",
+   "role": "ouverture",
+   "description": "Photo plein cadre du chalet de nuit sous la neige, dégradé à gauche, neige fine en canvas et photo qui respire ; titre en deux lignes, Réserver en direct et pastille « −10 % en réservant sur ce site ». Sur téléphone : texte en haut sur fond nuit, photo dessous.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les masques des lignes du titre en overflow: hidden donnaient 20 « textes coupés » : clip-path seulement tant que l'ouverture n'est pas jouée",
+    "GSAP fromTo en yPercent sur un état CSS translateY(110 %) laissait la ligne à 100 px de sa place : poser y: 0 dans le from et le to"
+   ]
+  },
+  "route": {
+   "titre": "De Genève à la neige",
+   "role": "outil-interactif",
+   "description": "Le moment : carte dessinée de Genève aux Gets dont la route se trace au défilement, compteur 60 km puis 80 m, plongée sur le village en cercle, sentier et skieur jusqu'aux pistes, étapes à droite (en bas sur téléphone) et bouton Réserver à la fin.",
+   "animations": [
+    "progression-fixée",
+    "section-fixée",
+    "trace-svg",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Étapes qui changent au défilement : visibility et transform seulement, sans fondu d'opacité (axe mesurait le contraste à mi-chemin)",
+    "Étiquettes SVG agrandies en CSS sous 760 px pour rester au-dessus de 12 px affichés"
+   ]
+  },
+  "logements": {
+   "titre": "Une chambre pour deux, un T4 pour la bande",
+   "role": "produits",
+   "description": "Six cartes (photo, personnes, surface, fourchette de prix en chiffres qui tournent) et « Vous êtes combien ? » qui éteint les logements trop petits.",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Chiffres qui tournent : un seul chiffre affiché par case qui change de texte (largeur fixe en tabular-nums), jamais une colonne de dix chiffres dans un overflow: hidden (textes coupés)"
+   ]
+  },
+  "t4": {
+   "titre": "80 m² au premier étage, vue sur les pistes",
+   "role": "offre",
+   "description": "L'appartement T4 en grand sur fond nuit : deux photos superposées (parallaxe et rideau) et huit couchages qui s'allument un à un en or.",
+   "animations": [
+    "parallaxe",
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "services": {
+   "titre": "Au chalet",
+   "role": "services",
+   "description": "Au chalet : moufles (illustration générée) et coin cheminée, six services avec pictogrammes au trait qui se dessinent (casiers à skis, bagagerie, local à vélos, petit-déjeuner, parking, wifi).",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir": {
+   "titre": "Bon à savoir",
+   "role": "faq",
+   "description": "Bon à savoir : un escalier de quatre étages dont les marches se posent et qu'un petit personnage grimpe au défilement (pas d'ascenseur), puis la liste honnête des contraintes (horaires, paiement à la réservation, animaux).",
+   "animations": [
+    "apparition-au-défilement",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "decor": {
+   "titre": "Bois, balcons et coussins écossais",
+   "role": "galerie",
+   "description": "Bois, balcons et coussins écossais : rangée de photos qui glisse en travers pendant le passage de la section (sans épinglage), qui défile au doigt sur téléphone.",
+   "animations": [
+    "galerie-horizontale",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver": {
+   "titre": "Réservez en direct, −10 %",
+   "role": "appel",
+   "description": "Grand appel final sur une neige de nuit générée en parallaxe : clé de chambre qui se balance, « Réservez en direct, −10 % », boutons Réserver et Estimer mon séjour, téléphone et e-mail.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied bleu nuit avec le logo clair, adresse traduite, sommaire, réservation en ligne et mentions « à compléter » en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Hors piste",
+   "role": "page-404",
+   "description": "« Hors piste » sur des skis anciens plantés dans la poudreuse (illustration générée), traces de skis dessinées qui partent dans la neige.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chambres-debut": {
+   "titre": "De la chambre doubleau T4 de 80 m²",
+   "role": "ouverture",
+   "description": "Titre géant « De la chambre double au T4 de 80 m² » puis trois photos qui s'ouvrent en éventail (variable CSS animée), qui s'écartent encore au défilement.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chambres-logements": {
+   "titre": "Chambres",
+   "role": "produits",
+   "description": "Choix de 1 à 8 personnes puis six fiches alternées (photos, couchage dessiné en pictogrammes de lits qui tombent, personnes, surface, prix, Réserver ce logement).",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chambres-fond-nuit": {
+   "titre": "Dans chaque chambre",
+   "role": "manifeste",
+   "description": "Bande nuit : ce qu'il y a dans chaque chambre et trois réserves honnêtes (lits non garantis, pas d'ascenseur, prix selon la saison).",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "chambres-bande": {
+   "titre": "Votre logement est trouvé ?",
+   "role": "appel",
+   "description": "Bande courte avec « −10 % » rouge qui respire, Estimer mon séjour et Réserver.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Appelez,on vous répond",
+   "role": "ouverture",
+   "description": "Photo du chalet de nuit plein cadre, « Appelez, on vous répond » et le numéro en très grand qui s'écrit chiffre à chiffre, e-mail et adresse.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Numéro en nowrap : taille bornée par la largeur sur petit téléphone (10vw), sinon texte coupé à 320 px"
+   ]
+  },
+  "contact-acces": {
+   "titre": "Venir aux Gets",
+   "role": "étapes",
+   "description": "Venir aux Gets : en avion, en train, en voiture, pictogrammes au trait qui se dessinent, coordonnées GPS tapées lettre à lettre.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Une question avant de réserver ?",
+   "role": "contact",
+   "description": "Formulaire simulé (nom, e-mail, dates, nuits, personnes, logement, message) et horaires de la réception.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Trois champs sur une rangée : grille auto-fit minmax(190 px), sinon les libellés se chevauchent entre 1000 et 1024 px"
+   ]
+  },
+  "en-le-chalet-debut": {
+   "titre": "A Savoyard chaletin the centre of Les Gets",
+   "role": "ouverture",
+   "description": "Ouverture coupée en deux : titre à gauche, enseigne sculptée du chalet entre les fleurs à droite (zoom).",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-fond-nuit": {
+   "titre": "The chalet in four numbers",
+   "role": "chiffres",
+   "description": "Le chalet en quatre chiffres qui comptent : 2 étoiles, 28 chambres et appartements, 80 m des pistes, 4 étages sans ascenseur.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-services": {
+   "titre": "What is included, what is extra",
+   "role": "offre",
+   "description": "Compris (liste cochée en deux colonnes) et en supplément (étiquettes de bagagerie qui se balancent : petit-déjeuner, parking, taxe de séjour).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-petit-dejeuner": {
+   "titre": "Breakfast, from 7.45 to 10 am",
+   "role": "services",
+   "description": "Petit-déjeuner buffet de 7 h 45 à 10 h : photo générée et horloge dont les aiguilles vont de 7 h 45 à 10 h au défilement.",
+   "animations": [
+    "révélation-image",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-ete": {
+   "titre": "Summer too",
+   "role": "services",
+   "description": "L'été aussi : roue de vélo qui tourne au défilement, roue boueuse générée et façade d'été du client en vignette.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-pratique": {
+   "titre": "Opening hours",
+   "role": "faq",
+   "description": "Horaires en quatre cartes sur fond nuit, standard hors saison, à savoir avant de venir.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-le-chalet-bande": {
+   "titre": "Fancy staying here?",
+   "role": "appel",
+   "description": "Bande courte avec pictogramme de lit qui se trace, Voir les chambres et Réserver.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-debut": {
+   "titre": "The best rateis right here",
+   "role": "ouverture",
+   "description": "Fond nuit, « −10 % » géant qui compte de 0 à 10, clé ancienne sur couverture écossaise (illustration générée) à droite.",
+   "animations": [
+    "ouverture-orchestrée",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-grille": {
+   "titre": "Prices, room by room",
+   "role": "tarifs",
+   "description": "Huit lignes de tarifs avec la fourchette de chaque logement en barre sur une même échelle, qui se déploient.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-estimer": {
+   "titre": "Estimate my stay",
+   "role": "calculateur",
+   "description": "Estimation du séjour : logement, nuits, petits-déjeuners, personnes de 16 ans et plus, parking ; total en fourchette arrondie qui roule, toujours visible (carte collante, barre en bas sur téléphone).",
+   "animations": [
+    "compteur"
+   ],
+   "interactions": [
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-conditions": {
+   "titre": "Conditions",
+   "role": "faq",
+   "description": "Conditions numérotées et tampon « Non remboursable » qui se pose.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-extras": {
+   "titre": "Extras",
+   "role": "tarifs",
+   "description": "Ce qui s'ajoute : trois cartes nuit (petit-déjeuner, parking, taxe de séjour).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-tarifs-fin-carte": {
+   "titre": "Ready to book?",
+   "role": "appel",
+   "description": "Fin de page en carte centrée (et non en bande) avec la clé qui se balance, Réserver et le téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
