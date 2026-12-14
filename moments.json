@@ -2,6 +2,30 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "concept-plan-3d-maquette",
+   "section": "concept-plan-3d-maquette/dossier",
+   "nom": "Quel dossier pour agrandir ?",
+   "principal": true,
+   "famille": "outil-utile",
+   "voit": "Le visiteur tire la poignée de la maison dessinée pour l'agrandir, ou fait monter un étage : les m² créés comptent et le tampon passe de déclaration préalable à permis, puis à permis et architecte au-delà de 150 m² au total.",
+   "comprend": "Il comprend de quelle autorisation il a besoin, d'après les seuils officiels (20 m², 40 m² en zone urbaine d'un PLU, 150 m² au total) et les pièces que le bureau dessinera.",
+   "ensuite": "Il peut ensuite demander l'étude de son projet, le formulaire de contact déjà rempli.",
+   "forme": "main",
+   "mecanique": "SVG paramétré (géométrie en mètres), poignée bouton role slider au pointeur et au clavier, boutons +/−, verdict en tampon GSAP, démonstration après 1,8 s arrêtée au premier geste",
+   "pour": [
+    "bâtiment",
+    "immobilier",
+    "artisanat",
+    "juridique",
+    "collectivité"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/concept-plan-3d-maquette/dossier-1.jpg"
+   ]
+  },
+  {
    "depot": "geraldine-auret-maquette",
    "section": "geraldine-auret-maquette/parcours",
    "nom": "Le trait d'outremer",
