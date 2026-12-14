@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "cablab-maquette",
+   "section": "cablab-maquette/annee",
+   "nom": "L'année qui vient",
+   "principal": true,
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "voit": "Le visiteur fait avancer un point sur un chemin qui traverse des collines du Lauragais dessinées, de la saison d'aujourd'hui à la même saison l'an prochain ; chaque étape du suivi s'allume avec sa vraie date calculée depuis aujourd'hui.",
+   "comprend": "Il comprend le rythme : première consultation, deuxième environ 3 semaines après (résultats et plan), bilan à 2 mois, puis tous les 4 à 6 mois, puis une fois par an.",
+   "ensuite": "Il peut ensuite prendre son premier rendez-vous sur Doctolib, au cabinet ou en visio.",
+   "forme": "defilement",
+   "mecanique": "scène collante de 4,7 écrans ; paysage SVG à deux géométries dont les couleurs (variables CSS) sont interpolées selon le jour de l'année ; chemin pathLength 1, table de 240 points mesurée une fois pour le marqueur ; arrêts de 62 % sur chaque étape ; dates par Intl à l'heure de Paris",
+   "pour": [
+    "santé",
+    "bien-être",
+    "formation",
+    "conseil",
+    "sport"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/cablab-maquette/annee-1.jpg",
+    "moments/cablab-maquette/annee-2.jpg"
+   ]
+  },
+  {
    "depot": "chalet-regina-maquette",
    "section": "chalet-regina-maquette/route",
    "nom": "De Genève à la neige",

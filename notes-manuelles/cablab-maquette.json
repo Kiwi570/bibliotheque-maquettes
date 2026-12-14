@@ -1,0 +1,725 @@
+{
+ "maquette": {
+  "client": "cabinet de médecine fonctionnelle et nutritionnelle",
+  "activite": [
+   "santé"
+  ],
+  "concept": [
+   "carnet"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "végétal"
+  ],
+  "palette": {
+   "fond": "#ECF1EC",
+   "texte": "#16302B",
+   "accent": "#B4472C",
+   "secondaire": "#DCE7E0"
+  },
+  "polices": {
+   "titres": "Tenor Sans",
+   "texte": "Plus Jakarta Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment « L'année qui vient » : suivi daté depuis aujourd'hui, saisons qui colorent un paysage dessiné",
+   "Logo vectorisé réutilisé comme arbre du paysage et grand visuel",
+   "Honoraires rendus lisibles (95 € qui se partage en 35 + 60)",
+   "Lieux réels dessinés en code, jamais générés"
+  ],
+  "reserves": [
+   "Pas de portrait du médecin",
+   "Plusieurs sections intérieures typographiques"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "parallaxe",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement"
+  ],
+  "interactions": [
+   "aucune"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "carnet",
+  "grille": {
+   "objet": "trois cercles photo (le corps, le mode de vie, l'environnement)",
+   "fil": "le suivi du patient dans le temps"
+  },
+  "moment": {
+   "nom": "L'année qui vient",
+   "section": "annee",
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "forme": "defilement",
+   "voit": "Le visiteur fait avancer un point sur un chemin qui traverse des collines du Lauragais dessinées, de la saison d'aujourd'hui à la même saison l'an prochain ; chaque étape du suivi s'allume avec sa vraie date calculée depuis aujourd'hui.",
+   "comprend": "Il comprend le rythme : première consultation, deuxième environ 3 semaines après (résultats et plan), bilan à 2 mois, puis tous les 4 à 6 mois, puis une fois par an.",
+   "ensuite": "Il peut ensuite prendre son premier rendez-vous sur Doctolib, au cabinet ou en visio.",
+   "mecanique": "scène collante de 4,7 écrans ; paysage SVG à deux géométries dont les couleurs (variables CSS) sont interpolées selon le jour de l'année ; chemin pathLength 1, table de 240 points mesurée une fois pour le marqueur ; arrêts de 62 % sur chaque étape ; dates par Intl à l'heure de Paris",
+   "pour": [
+    "santé",
+    "bien-être",
+    "formation",
+    "conseil",
+    "sport"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "médecin nutritionniste",
+  "titres": "capitales"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile",
+   "role": "transition-de-page",
+   "description": "Voile de transition en iris entre les pages, couleur encre pétrole.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Intro : trois cercles se tracent, le nom CABLAB apparaît, puis l'iris s'ouvre sur les trois cercles photo de l'ouverture.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête opaque vert d'eau : logo vectorisé, liens en ligne, bouton Rendez-vous (Doctolib).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran encre pétrole, liens en capitales, bouton Doctolib et rappel cabinet ou visio.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le corps, le mode de vie, l'environnement",
+   "role": "ouverture",
+   "description": "Grand titre en capitales sur trois lignes, info clé cabinet ou visio, trois cercles photo qui se chevauchent et respirent, étiquettes posées hors des cercles.",
+   "animations": [
+    "révélation-texte",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une étiquette posée dans un élément qui respire (scale, translate) sort de sa pastille pendant la mesure du contraste sur image : la sortir de l'élément animé.",
+    "La mention « Illustration générée » d'un cercle recouvert par un autre doit être déplacée dans la partie visible du cercle."
+   ]
+  },
+  "motifs": {
+   "titre": "Ce qui amène au cabinet",
+   "role": "services",
+   "description": "Cinq motifs de consultation en liste, pictogrammes tracés (dont des ondes qui s'apaisent), titre collant à gauche.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Un ScrollTrigger dont le déclencheur est l'élément animé lui-même (scaleY) change de position au rafraîchissement : déclencher sur un parent fixe."
+   ]
+  },
+  "approche": {
+   "titre": "Chercher ce qui se passe dessous",
+   "role": "manifeste",
+   "description": "Photo en arche avec parallaxe, texte de l'approche et trois cercles qui se rejoignent en Venn au défilement.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "annee": {
+   "titre": "L'année qui vient",
+   "role": "étapes",
+   "description": "Le moment : scène collante où un point parcourt un chemin dans des collines dessinées ; saisons, dates réelles et compteur de semaines ; fiche de l'étape à gauche (au-dessous sur téléphone).",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, le paysage plein écran passait sous la fiche : colonne flex, paysage carré dessous.",
+    "Une année complète revient à la même saison : l'aperçu mesure peu de changement entre le début et la fin, c'est voulu."
+   ]
+  },
+  "bilans": {
+   "titre": "Ce que regardent les bilans",
+   "role": "méthode",
+   "description": "Cinq tubes à essai dessinés en CSS qui se remplissent au défilement, chacun avec ses marqueurs en pastilles.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Cinq colonnes en capitales débordent vers 1000 px : deux colonnes jusqu'à 1100 px."
+   ]
+  },
+  "honoraires": {
+   "titre": "95 €, et ce qui est remboursé",
+   "role": "tarifs",
+   "description": "95 € en très grand, barre qui se partage en 35 € Assurance Maladie et 60 € complémentaire, puis les autres cas.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "docteure": {
+   "titre": "Médecin, pharmacienne, formatrice",
+   "role": "équipe",
+   "description": "Microscope en grand, médecin pharmacienne formatrice, frise de cinq années qui monte au défilement.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une frise de cinq colonnes avec des mots longs se chevauche vers 1000 px : verticale jusqu'à 1180 px.",
+    "Pas d'opacité sur un texte animé au défilement : axe le mesure à mi-course."
+   ]
+  },
+  "ressources": {
+   "titre": "Lire, écouter, regarder",
+   "role": "articles",
+   "description": "Deux articles, un podcast et le film en cartes ; rangée qui défile à l'horizontale sur téléphone.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rendez-vous": {
+   "titre": "Au cabinet, ou en visio",
+   "role": "appel",
+   "description": "Appel final encre pétrole avec la carte dessinée : trait de Toulouse au cabinet et onde au cabinet.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied de page encre pétrole : nom, adresse, Doctolib, sommaire, mentions à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette page ne figure pas au bilan",
+   "role": "page-404",
+   "description": "Titre « Cette page ne figure pas au bilan » et tube de verre vide généré.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-debut": {
+   "titre": "Médecin, pharmacienne, formatrice",
+   "role": "ouverture",
+   "description": "Grand titre en capitales et l'arbre du logo vectorisé qui pousse depuis ses racines (clip-path).",
+   "animations": [
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Titre en capitales trop large à 320 px : taille en vw plus petite sur téléphone."
+   ]
+  },
+  "a-propos-diplomes": {
+   "titre": "De la biologie à la médecine",
+   "role": "preuves",
+   "description": "Fil vertical des diplômes 1991 à 2025 qui se trace au défilement.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-biologie": {
+   "titre": "La biologie, premier métier",
+   "role": "manifeste",
+   "description": "Microscope en parallaxe, la biologie comme premier métier et les formations.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-travaux": {
+   "titre": "Travaux et publications",
+   "role": "preuves",
+   "description": "Travaux et publications en cartes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-film": {
+   "titre": "Le jeûne à la croisée des chemins",
+   "role": "portfolio",
+   "description": "Le film documentaire : affiche et lien vers la VOD, fond encre.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-fin": {
+   "titre": "La rencontrer",
+   "role": "appel",
+   "description": "Bande de fin courte : la rencontrer, Doctolib.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-debut": {
+   "titre": "Deux consultations, puis un suivi qui s'espace",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre en capitales à gauche, carnet en photo à droite (zoom).",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-pour-qui": {
+   "titre": "Pour qui",
+   "role": "services",
+   "description": "Cinq cartes de motifs avec pictogrammes tracés.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-deroule": {
+   "titre": "Comment ça se passe",
+   "role": "étapes",
+   "description": "Déroulé en cinq temps, ligne qui se trace (verticale sur téléphone).",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-bilans": {
+   "titre": "Les bilans de biologie fonctionnelle",
+   "role": "méthode",
+   "description": "Cinq familles de bilans numérotées, marqueurs qui tombent en place.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-plan": {
+   "titre": "Le plan personnalisé",
+   "role": "méthode",
+   "description": "Plan personnalisé en cinq piliers et bol en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "consultations-questions": {
+   "titre": "Questions pratiques",
+   "role": "faq",
+   "description": "Quatre questions pratiques dépliables.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Après l'ouverture d'un details, rafraîchir ScrollTrigger sur l'événement toggle."
+   ]
+  },
+  "consultations-fin": {
+   "titre": "Prêt pour la première consultation ?",
+   "role": "appel",
+   "description": "Bande de fin : prêt pour la première consultation, 95 €.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "infos-pratiques-debut": {
+   "titre": "11 bis avenue du Lauragais",
+   "role": "ouverture",
+   "description": "Adresse en très grand sur fond encre et carte dessinée de Toulouse au cabinet.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "infos-pratiques-lieux": {
+   "titre": "Deux façons de consulter",
+   "role": "services",
+   "description": "Au cabinet (vraie photo de la façade) ou en visio (écran dessiné, deux interlocuteurs qui respirent).",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "infos-pratiques-honoraires": {
+   "titre": "Honoraires",
+   "role": "tarifs",
+   "description": "Trois cas d'honoraires avec barres qui se remplissent et détail des parts.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "infos-pratiques-rendez-vous": {
+   "titre": "Prendre rendez-vous",
+   "role": "appel",
+   "description": "Bande Doctolib sur fond encre pétrole entre les honoraires et la question pratique, titre révélé ligne à ligne et bouton clair vers la vraie page de rendez-vous.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "infos-pratiques-question": {
+   "titre": "Une question pratique ?",
+   "role": "contact",
+   "description": "Question pratique : formulaire simulé avec mention des données.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ressources-debut": {
+   "titre": "Lire, écouter, regarder",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau photo pleine largeur en parallaxe.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ressources-articles": {
+   "titre": "Articles",
+   "role": "articles",
+   "description": "Deux articles en alternance image et texte, résumé et points abordés visibles.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ressources-podcast": {
+   "titre": "Neuroatypie : haut potentiel, TDAH, dys, autisme",
+   "role": "articles",
+   "description": "Podcast sur fond encre avec égaliseur animé.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ressources-film": {
+   "titre": "Le jeûne à la croisée des chemins",
+   "role": "portfolio",
+   "description": "Le documentaire sur le jeûne auquel le médecin a participé : affiche du film révélée en rideau, texte court et bouton vers la vidéo à la demande.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ressources-fin": {
+   "titre": "Une question sur votre situation ?",
+   "role": "appel",
+   "description": "Bande de fin sauge : les articles ne remplacent pas une consultation.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
