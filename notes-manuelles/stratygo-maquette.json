@@ -25,15 +25,14 @@
    "mono": ""
   },
   "points_forts": [
-   "Un moment propre au porte-à-porte : la rue de briques que l'on parcourt de porte en porte, avec les vraies marques derrière chaque porte",
+   "Un moment propre au porte-à-porte : la rue de briques en profondeur, le commercial qui frappe, les vraies marques derrière chaque porte",
    "Palette tenue (ciel du Nord, anthracite, rouge du logo) sur toutes les pages, titres unis en Zilla Slab",
-   "Pages intérieures au niveau de l'accueil, chacune avec son ouverture et ses petites animations (badges, tampons, billets, plan qui se dessine)",
-   "Candidature en trois étapes avec récapitulatif, formulaires préremplis par l'adresse",
+   "Pages intérieures au niveau de l'accueil, chacune avec son ouverture et ses petites animations",
+   "Quiz « Quel poste vous ressemble ? » relié à la candidature en trois étapes",
    "Audit complet sans échec sur 13 tailles"
   ],
   "reserves": [
    "Photos réelles du client rares : les scènes de terrain sont des illustrations générées",
-   "Peu d'interactions à la main en dehors du moment et des formulaires",
    "Téléphone repris du véhicule floqué, à confirmer"
   ],
   "animations": [
@@ -49,7 +48,8 @@
    "bouton-magnétique"
   ],
   "interactions": [
-   "formulaire-par-étapes"
+   "formulaire-par-étapes",
+   "quiz"
   ],
   "change_depuis_audit": null,
   "accueil": "debut",
@@ -134,7 +134,7 @@
   "debut": {
    "titre": "Une porte, puis une autre. Puis une carrière.",
    "role": "ouverture",
-   "description": "Photo plein cadre d'un commercial qui sonne à une porte de briques, dégradé à gauche, titre en deux lignes qui montent de leur masque, lumière chaude qui respire autour de la porte, halo « toc » à la sonnette.",
+   "description": "Photo plein cadre d'un commercial qui sonne à une porte de briques, titre en trois lignes dont « carrière » soulignée d'un trait rouge qui se trace, lumière chaude qui respire autour de la porte, halo « toc » à la sonnette.",
    "animations": [
     "révélation-texte",
     "ouverture-orchestrée"
@@ -153,7 +153,7 @@
   "tournee": {
    "titre": "La tournée",
    "role": "outil-interactif",
-   "description": "Le moment : une rue de briques dessinée glisse au défilement, le commercial marche de l'agence au véhicule floqué, quatre portes rouges s'ouvrent sur les quatre métiers et leurs marques, un carnet de tournée coche les portes, la fin donne les chiffres.",
+   "description": "Le moment : une rue de briques dessinée glisse au défilement devant un plan lointain plus lent et des nuages qui passent tout seuls ; le commercial marche de l'agence au véhicule floqué, frappe à chaque porte (bulle « Toc toc ! »), la porte s'ouvre et sa lumière se répand sur le trottoir ; une fiche par métier, un carnet qui coche, les chiffres à la fin.",
    "animations": [
     "section-fixée",
     "progression-fixée",
@@ -168,7 +168,9 @@
    "module": null,
    "pieges": [
     "Le commercial vit en unités de rue et la caméra est bornée aux bords : avec un commerçant fixe à l'écran, la rue trop courte sur ordinateur décalait l'arrêt devant les portes.",
-    "Sur téléphone en paysage, les fiches s'alignent en haut (sinon le titre de la fiche est coupé par le cadre)."
+    "Sur téléphone en paysage, les fiches s'alignent en haut (sinon le titre de la fiche est coupé par le cadre).",
+    "Les nuages passent derrière les textes : le ciel a un z-index plus bas que l'en-tête de la scène et que la rue.",
+    "Le plan lointain défile à une fraction calculée de la caméra, bornée pour ne jamais montrer son bord."
    ]
   },
   "pourquoi": {
@@ -307,7 +309,7 @@
   "contact-formulaire": {
    "titre": "Votre message",
    "role": "contact",
-   "description": "Formulaire simulé, objet prérempli par l'adresse (candidature, partenariat, autre), réseaux.",
+   "description": "Formulaire simulé, objet prérempli par l'adresse ; à gauche, réseaux, vraie photo du véhicule floqué et bouton d'appel direct.",
    "animations": [
     "révélation-texte"
    ],
@@ -600,6 +602,25 @@
    "reutilisable": false,
    "module": null,
    "pieges": []
+  },
+  "rejoindre-quiz": {
+   "titre": "Quel poste vous ressemble ?",
+   "role": "outil-interactif",
+   "description": "Trois questions à la main (motivation, journée idéale, ce qu'on veut apprendre), un poste conseillé qui descend au bout de son cordon rouge, et « Postuler à ce poste » qui coche le poste dans la candidature.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "quiz"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Le résultat coche le bouton radio de la candidature et déclenche « change » pour mettre à jour le récapitulatif : un simple lien avec paramètre rechargerait la page."
+   ]
   }
  }
 }

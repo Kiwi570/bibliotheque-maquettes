@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "La tournée",
  "role": "outil-interactif",
- "description": "Le moment : une rue de briques dessinée glisse au défilement, le commercial marche de l'agence au véhicule floqué, quatre portes rouges s'ouvrent sur les quatre métiers et leurs marques, un carnet de tournée coche les portes, la fin donne les chiffres.",
+ "description": "Le moment : une rue de briques dessinée glisse au défilement devant un plan lointain plus lent et des nuages qui passent tout seuls ; le commercial marche de l'agence au véhicule floqué, frappe à chaque porte (bulle « Toc toc ! »), la porte s'ouvre et sa lumière se répand sur le trottoir ; une fiche par métier, un carnet qui coche, les chiffres à la fin.",
  "animations": [
   "section-fixée",
   "progression-fixée",
@@ -23,9 +23,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:127-209",
-  "css": "assets/css/site.css:95-166,233",
-  "js": "assets/js/site.js:2,18-77,250,254 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+  "html": "index.html:127-211",
+  "css": "assets/css/site.css:101-192,260",
+  "js": "assets/js/site.js:2,18-97,325,329 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
  },
  "medias": {
   "capture": "medias/stratygo-maquette/tournee-p1440.jpg",
@@ -34,7 +34,9 @@
  },
  "pieges": [
   "Le commercial vit en unités de rue et la caméra est bornée aux bords : avec un commerçant fixe à l'écran, la rue trop courte sur ordinateur décalait l'arrêt devant les portes.",
-  "Sur téléphone en paysage, les fiches s'alignent en haut (sinon le titre de la fiche est coupé par le cadre)."
+  "Sur téléphone en paysage, les fiches s'alignent en haut (sinon le titre de la fiche est coupé par le cadre).",
+  "Les nuages passent derrière les textes : le ciel a un z-index plus bas que l'en-tête de la scène et que la rue.",
+  "Le plan lointain défile à une fraction calculée de la caméra, bornée pour ne jamais montrer son bord."
  ],
  "mesures": {
   "hauteur_p1440": 4320,
