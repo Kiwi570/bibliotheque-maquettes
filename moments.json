@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "en-corps-mieux-maquette",
+   "section": "en-corps-mieux-maquette/profondeurs",
+   "nom": "De la peau au muscle",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "voit": "Le visiteur descend, en défilant, dans une coupe dessinée de la peau jusqu'au muscle, pendant qu'un doigt appuie de plus en plus fort.",
+   "comprend": "Il comprend où travaille chacun des sept soins, avec leur durée et leur prix réels : le Kobido en surface (1 h, 85 €), le drainage et la pressothérapie JOLT dans la lymphe (1 h, 85 € ; 30 min, 35 €), la madérothérapie dans les tissus profonds (1 h, 85 €), le Deep Tissue jusqu'au muscle (1 h, 75 €), le shiatsu et la réflexologie par points (1 h 30, 90 € ; 50 min, 65 €).",
+   "ensuite": "Il peut ensuite réserver le soin de son palier.",
+   "forme": "defilement",
+   "mecanique": "cadre collant de 480svh, couches SVG dont les bords se creusent sous une gaussienne (profondeur = pression), cinq paliers à 30 % de marche et 70 % d'arrêt, fiches empilées dans une cellule de grille",
+   "pour": [
+    "bien-être",
+    "santé",
+    "sport",
+    "bâtiment",
+    "artisanat"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/en-corps-mieux-maquette/profondeurs-1.jpg",
+    "moments/en-corps-mieux-maquette/profondeurs-2.jpg"
+   ]
+  },
+  {
    "depot": "geraldine-auret-maquette",
    "section": "geraldine-auret-maquette/parcours",
    "nom": "Le trait d'outremer",

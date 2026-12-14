@@ -1,0 +1,50 @@
+{
+ "id": "en-corps-mieux-maquette/ouverture-panneau",
+ "maquette": "en-corps-mieux-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "404",
+  "contact",
+  "helene",
+  "soins",
+  "tarifs"
+ ],
+ "titre": "Intro",
+ "role": "transition-de-page",
+ "description": "Le cercle et les mains du logo vectorisé se tracent (masque en cercle), « En corps mieux » s'écrit, puis le logo glisse jusqu'à la photo d'ouverture et s'ouvre en cercle sur elle.",
+ "animations": [
+  "ouverture-orchestrée",
+  "trace-svg"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:65-73",
+  "css": "assets/css/socle.css:230-233 ; assets/css/site.css:46-50",
+  "js": "assets/js/site.js:285-288 ; assets/js/socle/ouverture.js:22-30,160-237"
+ },
+ "medias": {},
+ "pieges": [
+  "Animer la largeur d'un rect de clipPath par attr (attr: { width }), jamais par la propriété CSS width : le script restait invisible"
+ ],
+ "mesures": {
+  "hauteur_p1440": 0,
+  "hauteur_m390": null,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "en-corps-mieux-maquette/profondeurs",
+ "maquette": "en-corps-mieux-maquette",
+ "page": "index",
+ "titre": "De la peau au muscle",
+ "role": "outil-interactif",
+ "description": "Le moment : coupe dessinée de la peau au muscle, un doigt appuie de plus en plus profond au défilement ; cinq paliers montrent les sept soins avec durée, prix, vignette et bouton Réserver.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "trace-svg"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:127-234",
+  "css": "assets/css/socle.css:283-288 ; assets/css/site.css:83-152",
+  "js": "assets/js/site.js:2,24-110,274 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/en-corps-mieux-maquette/profondeurs-p1440.jpg",
+  "capture_m390": "medias/en-corps-mieux-maquette/profondeurs-m390.jpg",
+  "video": "medias/en-corps-mieux-maquette/profondeurs-p720.mp4"
+ },
+ "pieges": [
+  "Fiches empilées en grid-area 1/1, inactives en visibility hidden",
+  "Barre fixe du bas masquée sur la scène (data-masque-barre), sinon elle coupe la fiche sur téléphone",
+  "Sur téléphone, la coupe dans la rangée du haut seulement (preserveAspectRatio slice) : sous la fiche, le muscle disparaissait"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4320,
+  "hauteur_m390": 4389,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}
