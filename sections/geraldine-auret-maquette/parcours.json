@@ -1,0 +1,52 @@
+{
+ "id": "geraldine-auret-maquette/parcours",
+ "maquette": "geraldine-auret-maquette",
+ "page": "index",
+ "titre": "Le trait d'outremer",
+ "role": "outil-interactif",
+ "description": "Le moment : carte de France et Atlantique dessinées en code, un trait relie six lieux d'exposition ; compteur de kilomètres ; fiche de chaque étape avec photo réelle.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "trace-svg",
+  "compteur"
+ ],
+ "interactions": [
+  "carte-interactive"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:220-304",
+  "css": "assets/css/site.css:125-164,245-260,265-272,278,286-289,589,594-602,611-612,619-620",
+  "js": "assets/js/site.js:102-154 ; assets/js/pages.js:137-237 ; assets/js/socle/effets.js:17,21,25,151-158,236-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/geraldine-auret-maquette/parcours-p1440.jpg",
+  "capture_m390": "medias/geraldine-auret-maquette/parcours-m390.jpg",
+  "video": "medias/geraldine-auret-maquette/parcours-p720.mp4"
+ },
+ "pieges": [
+  "une carte plus large que haute a besoin d'une géométrie étroite pour le téléphone",
+  "sans JavaScript, donner une hauteur au conteneur de la carte, sinon les étiquettes sont coupées",
+  "sur écran bas (1000×560, 844×390), masquer photo et texte de l'étape"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4788,
+  "hauteur_m390": 4288,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}

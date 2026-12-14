@@ -2,6 +2,30 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "geraldine-auret-maquette",
+   "section": "geraldine-auret-maquette/parcours",
+   "nom": "Le trait d'outremer",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur fait avancer, en défilant, un trait d'encre outremer qui relie les lieux où ses toiles ont été montrées : Montpellier, Elne, Marseille, Mougins, Lille, puis New York.",
+   "comprend": "Il comprend un parcours réel, une étape par lieu avec ce qui y a été exposé et ses dates, jusqu'à la Maison de l'Occitanie (2024), où elle fut la première femme artiste exposée seule ; un compteur donne la distance depuis l'atelier (125 à 6 181 km).",
+   "ensuite": "Il peut ensuite ouvrir la galerie ou l'actualité.",
+   "forme": "defilement",
+   "mecanique": "carte SVG calculée à la génération (longitude, latitude), segments en stroke-dashoffset pilotés par une timeline GSAP lue au défilement ; deux géométries (large, étroite) ; fiches empilées dans une seule cellule",
+   "pour": [
+    "spectacle",
+    "services-b2b",
+    "commerce",
+    "tourisme"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/geraldine-auret-maquette/parcours-1.jpg",
+    "moments/geraldine-auret-maquette/parcours-2.jpg"
+   ]
+  },
+  {
    "depot": "stratygo-maquette",
    "section": "stratygo-maquette/tournee",
    "nom": "La tournée",

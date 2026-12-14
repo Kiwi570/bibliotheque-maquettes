@@ -1,0 +1,848 @@
+{
+ "maquette": {
+  "client": "artiste peintre abstraite (abstraction gestuelle, outremer et noir)",
+  "activite": [
+   "culture",
+   "commerce"
+  ],
+  "concept": [
+   "galerie",
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "luxueux"
+  ],
+  "palette": {
+   "fond": "#F1F3F7",
+   "texte": "#12141B",
+   "accent": "#2B3BD1",
+   "secondaire": "#0E1016"
+  },
+  "polices": {
+   "titres": "Jost",
+   "texte": "Albert Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Toiles toujours entières, cartels complets, prix visibles",
+   "Le trait d'outremer : un trajet réel jusqu'à New York, avec la distance depuis l'atelier",
+   "Voir au mur à l'échelle (mur de 4 m, canapé de 2 m)",
+   "Palette galerie tenue sur les six pages, titres en capitales espacées"
+  ],
+  "reserves": [
+   "COSMOSE #4 et #5 découpées dans des intérieurs mis en scène (pas de photo de face)",
+   "BEYOND BLUE en 720 px seulement",
+   "Étape de Lille sans image"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "trace-svg",
+   "section-fixée",
+   "progression-fixée",
+   "galerie-horizontale",
+   "compteur",
+   "révélation-image",
+   "transition-de-page",
+   "fil-conducteur"
+  ],
+  "interactions": [
+   "filtres",
+   "panier-simule",
+   "galerie-cliquable",
+   "configurateur",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "le trait d'encre outremer",
+   "fil": "le trait d'outremer, de l'intro à l'appel final"
+  },
+  "moment": {
+   "nom": "Le trait d'outremer",
+   "section": "parcours",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur fait avancer, en défilant, un trait d'encre outremer qui relie les lieux où ses toiles ont été montrées : Montpellier, Elne, Marseille, Mougins, Lille, puis New York.",
+   "comprend": "Il comprend un parcours réel, une étape par lieu avec ce qui y a été exposé et ses dates, jusqu'à la Maison de l'Occitanie (2024), où elle fut la première femme artiste exposée seule ; un compteur donne la distance depuis l'atelier (125 à 6 181 km).",
+   "ensuite": "Il peut ensuite ouvrir la galerie ou l'actualité.",
+   "mecanique": "carte SVG calculée à la génération (longitude, latitude), segments en stroke-dashoffset pilotés par une timeline GSAP lue au défilement ; deux géométries (large, étroite) ; fiches empilées dans une seule cellule",
+   "pour": [
+    "spectacle",
+    "services-b2b",
+    "commerce",
+    "tourisme"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "artiste peintre abstraite",
+  "titres": "capitales"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur technique"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro : panneau d'encre",
+   "role": "transition-de-page",
+   "description": "Panneau noir d'encre, trait d'outremer qui se trace, monogramme GA qui glisse jusqu'à la toile accrochée, ouverture en cercle depuis elle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Logo vectorisé GA., liens, bouton « Acquérir une œuvre » qui préremplit le formulaire.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu plein écran",
+   "role": "menu",
+   "description": "Menu noir d'encre en capitales espacées, e-mail en bas.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "La toile accrochée",
+   "role": "ouverture",
+   "description": "Nom en capitales espacées souligné d'un trait d'outremer ; à droite, une toile entière accrochée sur un mur, son cartel, et une lumière de galerie qui respire (sans jamais toucher la toile).",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "souffle": {
+   "titre": "La citation du souffle",
+   "role": "manifeste",
+   "description": "Citation de l'artiste mot à mot ; une onde d'outremer la parcourt au défilement ; pigment outremer à côté.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "series": {
+   "titre": "La salle des séries",
+   "role": "galerie",
+   "description": "Rangée de toiles entières qui glisse à l'horizontale au défilement ; le fond prend la teinte de la toile au centre.",
+   "animations": [
+    "galerie-horizontale",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours": {
+   "titre": "Le trait d'outremer",
+   "role": "outil-interactif",
+   "description": "Le moment : carte de France et Atlantique dessinées en code, un trait relie six lieux d'exposition ; compteur de kilomètres ; fiche de chaque étape avec photo réelle.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg",
+    "compteur"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "une carte plus large que haute a besoin d'une géométrie étroite pour le téléphone",
+    "sans JavaScript, donner une hauteur au conteneur de la carte, sinon les étiquettes sont coupées",
+    "sur écran bas (1000×560, 844×390), masquer photo et texte de l'étape"
+   ]
+  },
+  "boutique-noel": {
+   "titre": "Boutique de Noël",
+   "role": "produits",
+   "description": "Quatre pièces avec prix ; les cadres tombent et se balancent avant de s'accrocher ; compte des jours jusqu'à la fin de l'offre.",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste": {
+   "titre": "L'artiste",
+   "role": "équipe",
+   "description": "Portrait couleur révélé par un coup de pinceau au défilement, deux repères (17 ans, 2024).",
+   "animations": [
+    "révélation-image",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "actualites": {
+   "titre": "Actualités",
+   "role": "agenda",
+   "description": "Trois dates avec statut calculé à la date du jour ; tampons « Terminé » qui se posent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "acquerir": {
+   "titre": "Acquérir, exposer, collaborer",
+   "role": "appel",
+   "description": "Seul grand appel du site, sur noir d'encre ; le trait d'outremer souligne l'e-mail au défilement.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Noir d'encre, sommaire, réseaux, mentions « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette toile n'est pas accrochée ici",
+   "role": "page-404",
+   "description": "Titre du métier, cadre vide généré, deux boutons.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "actualites-debut": {
+   "titre": "Actualités : en ce moment",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau noir « où voir les toiles en ce moment », pastilles qui battent.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "actualites-agenda": {
+   "titre": "L'agenda",
+   "role": "agenda",
+   "description": "Liste filtrable (expositions, salons, galeries) à statuts calculés, tampons.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "actualites-journal": {
+   "titre": "Le journal d'atelier",
+   "role": "articles",
+   "description": "Sujets des articles du site actuel, numérotés.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "actualites-lettre": {
+   "titre": "La lettre d'information",
+   "role": "contact",
+   "description": "Formulaire simulé sur noir d'encre, trait tracé.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-debut": {
+   "titre": "L'artiste : portrait d'atelier",
+   "role": "ouverture",
+   "description": "Ouverture scindée : grand portrait noir et blanc à gauche, citation et action à droite.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-demarche": {
+   "titre": "La démarche",
+   "role": "méthode",
+   "description": "Le geste, le souffle, l'outremer ; photo réelle d'une main couverte d'outremer devant les vignes.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-parcours": {
+   "titre": "Le parcours",
+   "role": "étapes",
+   "description": "Frise sur noir d'encre qui se trace au défilement ; jalons qui s'allument.",
+   "animations": [
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-expositions": {
+   "titre": "Expositions",
+   "role": "preuves",
+   "description": "Villes en grandes capitales, salons en liste.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-boutique-noel": {
+   "titre": "Rappel de la boutique",
+   "role": "appel",
+   "description": "Bande courte encadrée d'outremer.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-debut": {
+   "titre": "Boutique : l'affiche de Noël",
+   "role": "ouverture",
+   "description": "La date de fin en très grand dans un cadre outremer, chiffres des jours qui tournent, prix d'appel.",
+   "animations": [
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-catalogue": {
+   "titre": "Les 15 pièces",
+   "role": "produits",
+   "description": "Grille filtrable (toiles, encres, bois peint), prix, ajout au panier avec envol de la vignette.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "les cartes arrivent en cascade : la marge des liens directs doit en tenir compte"
+   ]
+  },
+  "boutique-mur": {
+   "titre": "Voir au mur",
+   "role": "outil-interactif",
+   "description": "Salon dessiné à l'échelle : mur de 4 m, canapé de 2 m, la pièce à sa vraie largeur, trois couleurs de mur.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "configurateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "une photo d'objet en situation ne se pose pas sur le mur dessiné : réserver l'outil aux œuvres photographiées seules"
+   ]
+  },
+  "boutique-garanties": {
+   "titre": "Avec chaque pièce",
+   "role": "preuves",
+   "description": "Signée, certificat d'authenticité, livraison, paiement ; papiers de coton en image.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-hors-boutique": {
+   "titre": "Une œuvre hors boutique ?",
+   "role": "appel",
+   "description": "Carte outremer qui renvoie au contact prérempli.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-b-panier-bouton": {
+   "titre": "Bouton du panier",
+   "role": "barre-fixe",
+   "description": "Pastille flottante avec le nombre de pièces.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-panier": {
+   "titre": "Panier en tiroir",
+   "role": "outil-interactif",
+   "description": "Tiroir avec total hors livraison, commande simulée, synchronisé entre onglets.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Écrire à l'artiste",
+   "role": "ouverture",
+   "description": "Titre, e-mail en grand, portrait noir et blanc devant un mur de pierre.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé, objet et œuvre préremplis par l'adresse, trait qui part à l'envoi.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-atelier": {
+   "titre": "L'atelier",
+   "role": "contact",
+   "description": "Ville, e-mail, réseaux en grandes capitales.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-debut": {
+   "titre": "Les œuvres : la salle",
+   "role": "ouverture",
+   "description": "Trois toiles qui s'accrochent l'une après l'autre sur un bandeau de mur.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-series": {
+   "titre": "Filtres par série",
+   "role": "menu",
+   "description": "Barre de filtres collante, gardée dans l'adresse.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-cosmose": {
+   "titre": "Série : cosmose",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-noir-calme-volupte": {
+   "titre": "Série : noir-calme-volupte",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-beyond-blue": {
+   "titre": "Série : beyond-blue",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-resonances": {
+   "titre": "Série : resonances",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-femme-peau-bleue": {
+   "titre": "Série : femme-peau-bleue",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-vibrations": {
+   "titre": "Série : vibrations",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-encres": {
+   "titre": "Série : encres",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-courbes": {
+   "titre": "Série : courbes",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-objets": {
+   "titre": "Série : objets",
+   "role": "galerie",
+   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-acquerir": {
+   "titre": "Une toile vous attend peut-être",
+   "role": "appel",
+   "description": "Fin de page courte, trait tracé, boutique et contact.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-visionneuse": {
+   "titre": "Visionneuse avec loupe",
+   "role": "outil-interactif",
+   "description": "Plein écran noir, loupe à la souris, zoom au toucher, flèches, lien direct par œuvre.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
