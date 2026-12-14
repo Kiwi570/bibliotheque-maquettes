@@ -1,0 +1,690 @@
+{
+ "maquette": {
+  "client": "Labo Perspectives (Esbly, 77) : conception, aménagement et installation de laboratoires de prothèse dentaire",
+  "activite": [
+   "services-b2b",
+   "industrie",
+   "santé"
+  ],
+  "concept": [
+   "dossier",
+   "laboratoire"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "froid"
+  ],
+  "palette": {
+   "fond": "#EEF2F4",
+   "texte": "#22276B",
+   "accent": "#C8382B",
+   "secondaire": "#191D50"
+  },
+  "polices": {
+   "titres": "Zilla Slab",
+   "texte": "Onest",
+   "mono": ""
+  },
+  "points_forts": [
+   "Le moment montre la vraie méthode du client avec ses propres documents : plan 2D réel et photo d'une réalisation",
+   "Encre reprise du bleu du logo, rouge de cote comme seul accent, capitales Zilla Slab tenues partout",
+   "Une ouverture différente par page : scindée, grand titre et « 40 », « 5 » et mosaïque, plein cadre, carte dessinée"
+  ],
+  "reserves": [
+   "Photos du client moyennes (notées 3) et rendus 3D petits : grandes images limitées",
+   "Quelques sections typographiques (fabricants, missions, bandes d'appel)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "compteur",
+   "parallaxe"
+  ],
+  "interactions": [
+   "formulaire-par-étapes",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "",
+   "fil": ""
+  },
+  "moment": {
+   "nom": "Du trait au laboratoire",
+   "section": "methode",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur fait avancer un projet en défilant : le plan d'une pièce vide se trace, s'élève en 3D et se meuble (établis, aspiration centralisée, éclairage, sièges, avec les fabricants en repères), puis le vrai plan 2D et la feuille de devis arrivent, et la photo d'un laboratoire réalisé prend la place du dessin.",
+   "comprend": "Il comprend les quatre temps de la méthode (plan 3D avec rendu, validation, plan 2D avec devis, fabrication et pose) et ce qu'apporte chaque fabricant.",
+   "ensuite": "Il peut ensuite demander l'étude de son laboratoire, préremplie en création.",
+   "mecanique": "Scène collante de 4,7 écrans, dessin isométrique en SVG généré au build (points absolus, aucun transform), timeline GSAP scrubée : traits en pathLength, meubles qui tombent en place, cartes du plan 2D et du devis, puis photo révélée en clip-path ; cartouche PL 01 à 04 qui compte les planches.",
+   "pour": [
+    "bâtiment",
+    "artisanat",
+    "industrie",
+    "services-b2b",
+    "immobilier"
+   ]
+  },
+  "wouhaou": null
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Rideau bleu nuit qui couvre l'écran entre deux pages, logo clair et nom de la page d'arrivée, puis s'ouvre sur l'objet de la page.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro : feuille de calque",
+   "role": "ouverture",
+   "description": "Feuille de calque claire, logo du client, une cote rouge se trace sous lui avec « Laboratoires dentaires · 40 ans », puis le logo glisse vers la photo d'ouverture et le panneau s'ouvre en cercle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête opaque calque, logo du client, liens en ligne, bouton rouge Demander une étude.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran bleu nuit, liens en capitales Zilla Slab.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Votre labo, vu avant d'être construit",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre en capitales sur trois lignes (la dernière en rouge), vraie photo du laboratoire Denil encadrée de pointillés de sélection qui avancent, cote rouge qui se trace au-dessus « du plan à la pose », photo qui respire.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "L'état de départ des textes d'ouverture se pose en CSS par mode d'arrivée, sinon flash avant l'intro"
+   ]
+  },
+  "methode": {
+   "titre": "Du trait au laboratoire",
+   "role": "méthode",
+   "description": "Le moment : scène collante, dessin isométrique d'un labo qui se trace, se meuble en 3D (repères 1 à 4 des fabricants), puis le vrai plan 2D du client et un devis « À valider », enfin la photo d'une réalisation ; cartouche de plan qui compte PL 01 à 04.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, lignes de la grille en minmax(0,1fr) auto : le dessin rétrécit, le texte garde sa hauteur (texte coupé à 320×568 sinon)",
+    "Texte des planches basculé par visibility et transform, jamais par fondu (contraste mesuré à mi-chemin)"
+   ]
+  },
+  "references": {
+   "titre": "Quelques références",
+   "role": "preuves",
+   "description": "Une grande carte et quatre (5 laboratoires), nom du labo sur un cartouche, cote rouge qui mesure la rangée.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fabricants": {
+   "titre": "Des fabricants spécialisés",
+   "role": "preuves",
+   "description": "Quatre fabricants en grille réglée, pictogrammes qui se tracent : siège Dauphin qui pivote, air qui file dans le conduit Zubler.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "missions": {
+   "titre": "Nos missions",
+   "role": "services",
+   "description": "Bande bleu nuit : les cinq missions numérotées et une carte claire des contrats de maintenance dont les deux points se cochent.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact": {
+   "titre": "Parlons de votre laboratoire",
+   "role": "appel",
+   "description": "Grand appel final : titre géant, trait de crayon rouge qui souligne, boutons et coordonnées en liste réglée.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "pied",
+   "role": "pied-de-page",
+   "description": "Pied bleu nuit, logo clair, coordonnées, sommaire, mentions « à compléter » en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette pièce n'est pas sur le plan",
+   "role": "page-404",
+   "description": "Rouleau de calque sur établi vide (illustration générée) et petit plan dont la pièce manquante clignote en pointillés.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Parlons de votre laboratoire",
+   "role": "ouverture",
+   "description": "Ouverture scindée inversée : carte d'Esbly dessinée en SVG (Seine, Marne, route depuis Paris) avec une onde qui part du point, adresse et bouton d'appel.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-etude": {
+   "titre": "Demande d'étude",
+   "role": "contact",
+   "description": "Demande d'étude en trois étapes (projet, laboratoire, coordonnées), choix en pastilles, hauteur animée, récapitulatif en direct dans une colonne collante, envoi simulé.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-debut": {
+   "titre": "Des fabricants spécialisés",
+   "role": "ouverture",
+   "description": "Plein cadre sur des échantillons de matériaux (illustration générée), boîte bleu nuit avec titre, information clé et bouton.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-annees": {
+   "titre": "Les fabricants dans le temps",
+   "role": "chiffres",
+   "description": "Frise 1969, 1973, aujourd'hui qui se trace.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-dental-art": {
+   "titre": "Dental Art",
+   "role": "preuves",
+   "description": "Dental Art : nom en très grand, rôle et texte du site, images produit du site ou pictogramme animé.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-rossi-caws": {
+   "titre": "Rossi Caws",
+   "role": "preuves",
+   "description": "Rossi Caws : nom en très grand, rôle et texte du site, images produit du site ou pictogramme animé.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-zubler": {
+   "titre": "Zubler",
+   "role": "preuves",
+   "description": "Zubler : nom en très grand, rôle et texte du site, images produit du site ou pictogramme animé.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-dauphin": {
+   "titre": "Dauphin",
+   "role": "preuves",
+   "description": "Dauphin : nom en très grand, rôle et texte du site, images produit du site ou pictogramme animé.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "partenaires-contact": {
+   "titre": "Un large choix de modèles",
+   "role": "appel",
+   "description": "Bande bleu nuit « Un large choix de modèles ».",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-debut": {
+   "titre": "5laboratoires de prothèse dentaire",
+   "role": "ouverture",
+   "description": "« 5 » en très grand et mosaïque des cinq laboratoires qui se pose comme des planches.",
+   "animations": [
+    "révélation-texte",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-lg-caraibes": {
+   "titre": "LG Caraïbes",
+   "role": "portfolio",
+   "description": "Laboratoire LG Caraïbes : numéro, nom en capitales collant, crédit, trois photos en rideau qui ouvrent la visionneuse.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-beaupere": {
+   "titre": "Beaupère",
+   "role": "portfolio",
+   "description": "Laboratoire Beaupère : numéro, nom en capitales collant, crédit, trois photos en rideau qui ouvrent la visionneuse.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-grall": {
+   "titre": "Grall",
+   "role": "portfolio",
+   "description": "Laboratoire Grall : numéro, nom en capitales collant, crédit, trois photos en rideau qui ouvrent la visionneuse.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-iclinic": {
+   "titre": "Iclinic",
+   "role": "portfolio",
+   "description": "Laboratoire Iclinic : numéro, nom en capitales collant, crédit, trois photos en rideau qui ouvrent la visionneuse.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-denil": {
+   "titre": "Denil",
+   "role": "portfolio",
+   "description": "Laboratoire Denil : numéro, nom en capitales collant, crédit, trois photos en rideau qui ouvrent la visionneuse.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-references": {
+   "titre": "Parmi nos références",
+   "role": "preuves",
+   "description": "Logos des références du site (Denil, Fondation Foch, Université Paris Descartes).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-contact": {
+   "titre": "Votre laboratoire, le prochain sur cette page ?",
+   "role": "appel",
+   "description": "Carte d'appel bleu nuit « Votre laboratoire, le prochain sur cette page ? ».",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-visionneuse": {
+   "titre": "Visionneuse",
+   "role": "outil-interactif",
+   "description": "Visionneuse plein écran, flèches, glissement, Échap, lien propre à chaque photo (#grall-2).",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-debut": {
+   "titre": "Voir le labo avant de le fabriquer",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau (tracé au tire-ligne, illustration générée), « 40 ans » en très grand qui compte.",
+   "animations": [
+    "révélation-texte",
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-societe": {
+   "titre": "Un interlocuteur, du relevé à la pose",
+   "role": "manifeste",
+   "description": "Texte et geste du prothésiste (illustration générée) en rideau.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-methode": {
+   "titre": "Quatre temps, une validation",
+   "role": "étapes",
+   "description": "Frise des quatre temps qui se trace et s'allume, puis les vrais rendus 3D, plan 2D et élévation du client en vignettes.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-missions": {
+   "titre": "Nos missions",
+   "role": "services",
+   "description": "Cinq missions numérotées en grille réglée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-maintenance": {
+   "titre": "Contrats de maintenance",
+   "role": "offre",
+   "description": "Fond bleu nuit sur poussière dans un rayon de lumière (illustration générée), carte des contrats dont les points se cochent.",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "savoir-faire-contact": {
+   "titre": "Un projet de laboratoire ?",
+   "role": "appel",
+   "description": "Bande courte « Un projet de laboratoire ? » avec bouton et téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

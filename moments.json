@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "laboperspectives-maquette",
+   "section": "laboperspectives-maquette/methode",
+   "nom": "Du trait au laboratoire",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur fait avancer un projet en défilant : le plan d'une pièce vide se trace, s'élève en 3D et se meuble (établis, aspiration centralisée, éclairage, sièges, avec les fabricants en repères), puis le vrai plan 2D et la feuille de devis arrivent, et la photo d'un laboratoire réalisé prend la place du dessin.",
+   "comprend": "Il comprend les quatre temps de la méthode (plan 3D avec rendu, validation, plan 2D avec devis, fabrication et pose) et ce qu'apporte chaque fabricant.",
+   "ensuite": "Il peut ensuite demander l'étude de son laboratoire, préremplie en création.",
+   "forme": "defilement",
+   "mecanique": "Scène collante de 4,7 écrans, dessin isométrique en SVG généré au build (points absolus, aucun transform), timeline GSAP scrubée : traits en pathLength, meubles qui tombent en place, cartes du plan 2D et du devis, puis photo révélée en clip-path ; cartouche PL 01 à 04 qui compte les planches.",
+   "pour": [
+    "bâtiment",
+    "artisanat",
+    "industrie",
+    "services-b2b",
+    "immobilier"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/laboperspectives-maquette/methode-1.jpg",
+    "moments/laboperspectives-maquette/methode-2.jpg"
+   ]
+  },
+  {
    "depot": "lanaturenouseleve-maquette",
    "section": "lanaturenouseleve-maquette/debut",
    "nom": "Le temps qu'il fait à Metzeral",
