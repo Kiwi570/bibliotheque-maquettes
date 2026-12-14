@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "stratygo-maquette",
+   "section": "stratygo-maquette/tournee",
+   "nom": "La tournée",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur fait marcher le commercial de porte en porte dans une rue de maisons de briques dessinée en code.",
+   "comprend": "Il comprend les quatre métiers et pour qui Stratygo frappe (la fibre Free, le gaz et l'électricité Eni Plenitude, le thermostat connecté Tiko, la collecte de dons pour l'association Valentin Haüy), puis 380 vendeurs, 13 agences, 76 arrondissements, 83 000 ventes par an.",
+   "ensuite": "Il peut ensuite choisir son poste ou confier une campagne.",
+   "forme": "defilement",
+   "mecanique": "Scène collante de 4,8 écrans : rue en SVG fixe (fichier) et portes en SVG en ligne dans le même viewBox, glissées au défilement par une caméra bornée ; le commercial marche en unités de rue (jambes liées à la distance), chaque porte s'ouvre par une variable CSS (--p1 à --p4), une fiche par porte et un carnet qui coche.",
+   "pour": [
+    "services-b2b",
+    "association",
+    "immobilier",
+    "bâtiment",
+    "santé",
+    "tourisme"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/stratygo-maquette/tournee-1.jpg",
+    "moments/stratygo-maquette/tournee-2.jpg"
+   ]
+  },
+  {
    "depot": "cablab-maquette",
    "section": "cablab-maquette/annee",
    "nom": "L'année qui vient",

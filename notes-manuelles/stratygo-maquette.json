@@ -1,0 +1,605 @@
+{
+ "maquette": {
+  "client": "Stratygo",
+  "activite": [
+   "services-b2b"
+  ],
+  "concept": [
+   "carnet",
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "énergique",
+   "chaleureux"
+  ],
+  "palette": {
+   "fond": "#edf1f2",
+   "texte": "#1f2124",
+   "accent": "#c8232c",
+   "secondaire": "#26282b"
+  },
+  "polices": {
+   "titres": "Zilla Slab",
+   "texte": "Inter Tight",
+   "mono": ""
+  },
+  "points_forts": [
+   "Un moment propre au porte-à-porte : la rue de briques que l'on parcourt de porte en porte, avec les vraies marques derrière chaque porte",
+   "Palette tenue (ciel du Nord, anthracite, rouge du logo) sur toutes les pages, titres unis en Zilla Slab",
+   "Pages intérieures au niveau de l'accueil, chacune avec son ouverture et ses petites animations (badges, tampons, billets, plan qui se dessine)",
+   "Candidature en trois étapes avec récapitulatif, formulaires préremplis par l'adresse",
+   "Audit complet sans échec sur 13 tailles"
+  ],
+  "reserves": [
+   "Photos réelles du client rares : les scènes de terrain sont des illustrations générées",
+   "Peu d'interactions à la main en dehors du moment et des formulaires",
+   "Téléphone repris du véhicule floqué, à confirmer"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "compteur",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "",
+   "fil": ""
+  },
+  "moment": {
+   "nom": "La tournée",
+   "section": "tournee",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur fait marcher le commercial de porte en porte dans une rue de maisons de briques dessinée en code.",
+   "comprend": "Il comprend les quatre métiers et pour qui Stratygo frappe (la fibre Free, le gaz et l'électricité Eni Plenitude, le thermostat connecté Tiko, la collecte de dons pour l'association Valentin Haüy), puis 380 vendeurs, 13 agences, 76 arrondissements, 83 000 ventes par an.",
+   "ensuite": "Il peut ensuite choisir son poste ou confier une campagne.",
+   "mecanique": "Scène collante de 4,8 écrans : rue en SVG fixe (fichier) et portes en SVG en ligne dans le même viewBox, glissées au défilement par une caméra bornée ; le commercial marche en unités de rue (jambes liées à la distance), chaque porte s'ouvre par une variable CSS (--p1 à --p4), une fiche par porte et un carnet qui coche.",
+   "pour": [
+    "services-b2b",
+    "association",
+    "immobilier",
+    "bâtiment",
+    "santé",
+    "tourisme"
+   ]
+  },
+  "wouhaou": null
+ },
+ "sections": {
+  "div": {
+   "ignorer": "conteneur technique du socle"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Panneau anthracite : une porte rouge se trace puis se remplit, le logo apparaît, puis la porte glisse jusqu'à la sonnette de la photo et le panneau s'ouvre en cercle sur elle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Logo vectorisé, liens sur une rangée, bouton Postuler rouge ; se cache en descendant et pendant la tournée.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran anthracite, liens en Zilla Slab, appel direct.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Une porte, puis une autre. Puis une carrière.",
+   "role": "ouverture",
+   "description": "Photo plein cadre d'un commercial qui sonne à une porte de briques, dégradé à gauche, titre en deux lignes qui montent de leur masque, lumière chaude qui respire autour de la porte, halo « toc » à la sonnette.",
+   "animations": [
+    "révélation-texte",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "La photo qui respire s'anime sur picture, pas sur la figure : sinon la mention « Illustration générée » sort de la section et l'audit la voit coupée."
+   ]
+  },
+  "tournee": {
+   "titre": "La tournée",
+   "role": "outil-interactif",
+   "description": "Le moment : une rue de briques dessinée glisse au défilement, le commercial marche de l'agence au véhicule floqué, quatre portes rouges s'ouvrent sur les quatre métiers et leurs marques, un carnet de tournée coche les portes, la fin donne les chiffres.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Le commercial vit en unités de rue et la caméra est bornée aux bords : avec un commerçant fixe à l'écran, la rue trop courte sur ordinateur décalait l'arrêt devant les portes.",
+    "Sur téléphone en paysage, les fiches s'alignent en haut (sinon le titre de la fiche est coupé par le cadre)."
+   ]
+  },
+  "pourquoi": {
+   "titre": "Pourquoi nous rejoindre",
+   "role": "offre",
+   "description": "Quatre cartes : une jauge rouge qui crève son plafond (commissions non plafonnées), un trophée qui monte, la signature du CDI qui s'écrit, un escalier de carrière qui se trace.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "journee": {
+   "titre": "Un brief, un café, puis la tournée.",
+   "role": "équipe",
+   "description": "Vraie photo de l'équipe en parallaxe, texte de la journée et devise de l'entreprise avec une tasse qui fume.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "postes": {
+   "titre": "Trois façons d'entrer",
+   "role": "services",
+   "description": "Les trois postes en badges qui descendent au bout de leur cordon rouge et se balancent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pas de rotation des badges sur téléphone : la carte pleine largeur dépasse de l'écran pendant l'animation."
+   ]
+  },
+  "marques": {
+   "titre": "Vous cherchez une force de vente ?",
+   "role": "preuves",
+   "description": "Bande anthracite pour les marques ; carnet blanc où les logos clients se posent comme des tampons.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Et si vous rejoigniez notre équipe ?",
+   "role": "appel",
+   "description": "La question écrite sur les voitures de l'entreprise ; la vraie photo du véhicule arrive en glissant et freine.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo, coordonnées, sommaire, réseaux ; mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Personne n'a ouvert.",
+   "role": "page-404",
+   "description": "Porte verte close avec une feuille morte sur le paillasson, titre du métier.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Parlons-en.",
+   "role": "contact",
+   "description": "Ouverture scindée : coordonnées et plan schématique dont les rues se dessinent, épingle qui rebondit.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé, objet prérempli par l'adresse (candidature, partenariat, autre), réseaux.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "metiers-debut": {
+   "titre": "83 000 ventes par an",
+   "role": "ouverture",
+   "description": "Chiffre géant qui défile jusqu'à 83 000, titre pour les marques, puis bandeau d'une rue de briques au crépuscule.",
+   "animations": [
+    "compteur",
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "metiers-metiers": {
+   "titre": "Les quatre métiers",
+   "role": "services",
+   "description": "Quatre rangées alternées photo et texte, logo de la marque partenaire.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "metiers-methode": {
+   "titre": "Comment nous travaillons",
+   "role": "méthode",
+   "description": "Cinq étapes reliées par un fil rouge qui se trace, pastilles qui apparaissent.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "metiers-references": {
+   "titre": "Ils nous confient leur terrain",
+   "role": "preuves",
+   "description": "Logos clients en grandes cartes, accréditations, logos des organismes sur pastille sombre (logos blancs).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les logos ORIAS et CNCEF du site actuel sont blancs : sur fond clair ils disparaissent."
+   ]
+  },
+  "metiers-partenariat": {
+   "titre": "Confier une campagne",
+   "role": "contact",
+   "description": "Formulaire de partenariat simulé sur bande anthracite, secteur prérempli par l'adresse.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-debut": {
+   "titre": "Trois postes. Un CDI pour chacun.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : deux commerciaux de dos dans une rue de briques, titre, pastille CDI, liens vers les trois postes.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-postes": {
+   "titre": "Les postes",
+   "role": "services",
+   "description": "Trois cartes avec les missions réelles de chaque poste, grand numéro en filigrane, lien Postuler qui préremplit le formulaire.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-attend": {
+   "titre": "Ce qui vous attend",
+   "role": "offre",
+   "description": "Bande anthracite, titre collant, liste numérotée des quatre promesses.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-carriere": {
+   "titre": "Un plan de carrière, marche après marche.",
+   "role": "étapes",
+   "description": "Trois marches qui montent et un trait rouge en escalier qui se trace.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-candidature": {
+   "titre": "Postuler en trois étapes",
+   "role": "contact",
+   "description": "Formulaire en trois étapes (poste, disponibilités, coordonnées) avec repères et récapitulatif collant.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "rejoindre-faq": {
+   "titre": "Vos questions",
+   "role": "faq",
+   "description": "Questions aux réponses tirées du site, bande de fin vers le contact.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-debut": {
+   "titre": "La vie chez Stratygo",
+   "role": "ouverture",
+   "description": "Grand titre en lettres puis bandeau du brief du matin (gobelets de café, carnets).",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-journee": {
+   "titre": "Une journée, en quatre temps",
+   "role": "étapes",
+   "description": "Frise brief, café, tournée, entraide : trait qui se trace et points qui apparaissent.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-formation": {
+   "titre": "La formation se fait sur le terrain.",
+   "role": "équipe",
+   "description": "Texte et vraie photo de l'équipe révélée en rideau.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-challenges": {
+   "titre": "Les challenges",
+   "role": "preuves",
+   "description": "Les noms des challenges en billets découpés qui se retournent ; visuels de films du site actuel non repris.",
+   "animations": [
+    "flip"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-care": {
+   "titre": "Care by Stratygo",
+   "role": "services",
+   "description": "Cœur qui se remplit au défilement, texte, logo de l'association, porte entrouverte d'où sort la lumière.",
+   "animations": [
+    "masque",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "vie-chez-stratygo-suite": {
+   "titre": "Prochaine étape : postuler.",
+   "role": "appel",
+   "description": "Carte rouge courte vers les postes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

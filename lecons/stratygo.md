@@ -1,0 +1,5 @@
+# Leçons · stratygo-maquette
+
+- 2026-12-14 · stratygo · problème : l'image Grok « gros plan de torse sans visage » a rendu un polo vide, sans personne, tenu par deux mains · cause : la consigne « chest-level close-up, no face » laisse Grok retirer la personne · règle : demander une personne vue de dos ou de trois quarts arrière (« a person seen from behind »), jamais « no face » seul.
+- 2026-12-14 · stratygo · problème : la page débordait de 32 px sur téléphone (320 à 760 px) · cause : des cartes pleine largeur animées avec une rotation dépassaient de l'écran pendant l'animation · règle : pas de rotation sur les cartes pleine largeur sous 860 px, et main { overflow-x: clip } (jamais sur la section, qui couperait la carte).
+- 2026-12-14 · stratygo · problème : les logos ORIAS et CNCEF étaient invisibles sur fond clair · cause : récupérés dans un pied de page sombre, ils étaient blancs sur fond transparent · règle : mesurer la couleur moyenne des pixels opaques de chaque logo récupéré avant de le poser, et le mettre sur une pastille sombre s'il est clair.
