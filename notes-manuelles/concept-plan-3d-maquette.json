@@ -1,0 +1,558 @@
+{
+ "maquette": {
+  "client": "bureau d'études : plans 2D et 3D, permis de construire, extensions et surélévations",
+  "activite": [
+   "bâtiment"
+  ],
+  "concept": [
+   "dossier"
+  ],
+  "ambiance": [
+   "sobre",
+   "froid"
+  ],
+  "palette": {
+   "fond": "#12305a",
+   "texte": "#ffffff",
+   "accent": "#f5c542",
+   "secondaire": "#f3f5f7"
+  },
+  "polices": {
+   "titres": "Archivo",
+   "texte": "Schibsted Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "Le moment répond à la première question du visiteur avec les seuils officiels",
+   "Vrais visuels 3D et chantiers du client en grand",
+   "Dossier PCMI réel planche par planche"
+  ],
+  "reserves": [
+   "Dessin du moment petit sur téléphone",
+   "Photos de quatre chantiers en vignettes seulement"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "trace-svg",
+   "parallaxe",
+   "compteur",
+   "filtre-anime"
+  ],
+  "interactions": [
+   "simulateur",
+   "filtres",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "la maison dessinée qu'on agrandit ou surélève à la poignée",
+   "fil": "le plan de tirage : grille bleue, cotes, planches, tampons"
+  },
+  "moment": {
+   "nom": "Quel dossier pour agrandir ?",
+   "section": "dossier",
+   "famille": "outil-utile",
+   "forme": "main",
+   "voit": "Le visiteur tire la poignée de la maison dessinée pour l'agrandir, ou fait monter un étage : les m² créés comptent et le tampon passe de déclaration préalable à permis, puis à permis et architecte au-delà de 150 m² au total.",
+   "comprend": "Il comprend de quelle autorisation il a besoin, d'après les seuils officiels (20 m², 40 m² en zone urbaine d'un PLU, 150 m² au total) et les pièces que le bureau dessinera.",
+   "ensuite": "Il peut ensuite demander l'étude de son projet, le formulaire de contact déjà rempli.",
+   "mecanique": "SVG paramétré (géométrie en mètres), poignée bouton role slider au pointeur et au clavier, boutons +/−, verdict en tampon GSAP, démonstration après 1,8 s arrêtée au premier geste",
+   "pour": [
+    "bâtiment",
+    "immobilier",
+    "artisanat",
+    "juridique",
+    "collectivité"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "dessinateur en bâtiment, bureau d'études",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du socle"
+  },
+  "ouverture-panneau": {
+   "ignorer": "panneau d'intro du socle"
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête bleu opaque, logo vectorisé en blanc, quatre liens et bouton jaune.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran sur la grille bleue, liens en Archivo large.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "debut": {
+   "titre": "Agrandir sans déménager.",
+   "role": "ouverture",
+   "description": "Titre géant « Agrandir sans déménager » et vrai visuel 3D du client encadré comme une planche cotée (cotes qui se tracent, cartouche, trait jaune qui balaie le rendu).",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Le titre très large débordait à 1440 : taille bornée par vw et vh."
+  },
+  "dossier": {
+   "titre": "Quel dossier pour agrandir ?",
+   "role": "outil-interactif",
+   "description": "Le moment : maison dessinée qu'on agrandit ou surélève à la poignée ; verdict déclaration ou permis en tampon, jauge 20/40 m², total sur 150 m², pièces du dossier, lien prérempli.",
+   "animations": [
+    "morphing",
+    "compteur"
+   ],
+   "interactions": [
+    "simulateur",
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Un chemin SVG de largeur nulle garde son trait : écrire M0 0 quand le volume est vide. Texte des verdicts injecté par JavaScript : y appliquer la typographie française avant."
+  },
+  "prestations": {
+   "titre": "Trois façons de gagner de la place",
+   "role": "services",
+   "description": "Trois cartes photo (rénover, étendre, surélever) avec une cote qui se trace sous chaque image.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "chantier": {
+   "titre": "Carbon-Blanc : un étage en ossature bois",
+   "role": "preuves",
+   "description": "Le chantier de Carbon-Blanc en quatre tirages photo qui tombent et se posent sur la grille bleue.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "realisations": {
+   "titre": "Sept chantiers, six visuels 3D",
+   "role": "carte",
+   "description": "Carte schématique de la Gironde (côte, bassin, estuaire, rivières) tracée au défilement, sept chantiers numérotés qui s'allument et six visuels 3D, liste liée.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Le texte SVG est mesuré avec sa propriété color, pas fill : la poser. Étiquette tournée de l'océan coupée par le cadre : la placer bas."
+  },
+  "avis": {
+   "titre": "« Notre permis du premier coup »",
+   "role": "témoignages",
+   "description": "Onze avis réels en calques papier qui glissent, cinq de plus au bouton.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "fin": {
+   "titre": "Votre maison a de la place. Dessinons-la.",
+   "role": "appel",
+   "description": "Grand appel jaune avec la maison au trait qui se dessine.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied bleu nuit, mentions légales à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "404-debut": {
+   "titre": "Ce plan n'existe pas (encore).",
+   "role": "page-404",
+   "description": "Calque froissé (image générée) et titre « Ce plan n'existe pas (encore) ».",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "contact-debut": {
+   "titre": "Parlons de votre maison.",
+   "role": "contact",
+   "description": "Coordonnées en grand, photo de charpente en parallaxe.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "contact-formulaire": {
+   "titre": "Votre projet",
+   "role": "contact",
+   "description": "Formulaire simulé prérempli par l'outil de l'accueil, carte de la zone avec l'onde depuis Cestas.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "plans-permis-debut": {
+   "titre": "Déclaration ou permis ?",
+   "role": "ouverture",
+   "description": "Table à dessin en plein cadre (image générée), carte bleue du titre, maison au trait qui se dessine.",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "plans-permis-seuils": {
+   "titre": "Ce que dit la règle",
+   "role": "tarifs",
+   "description": "Les seuils officiels déclaration / permis en barres qui se remplissent, deux colonnes (zone urbaine, ailleurs).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Barre à texte long : hauteur minimale, jamais nowrap."
+  },
+  "plans-permis-dossier-permis": {
+   "titre": "Un permis, planche par planche",
+   "role": "galerie",
+   "description": "Le vrai dossier PCMI : planches qui s'étalent depuis un tas, visionneuse au clavier et au doigt.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "plans-permis-surfaces": {
+   "titre": "Quelques surfaces dessinées",
+   "role": "chiffres",
+   "description": "Surfaces réelles déposées en très grands chiffres.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Grands chiffres nowrap à deux colonnes sur 320 px : une colonne."
+  },
+  "plans-permis-faq": {
+   "titre": "Vos questions",
+   "role": "faq",
+   "description": "Six questions du site actuel en accordéon.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "plans-permis-appel": {
+   "titre": "Un terrain, une idée ?",
+   "role": "appel",
+   "description": "Bande papier courte en fin de Plans et permis : « Un terrain, une idée ? », bouton bleu et téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "prestations-debut": {
+   "titre": "Rénover, étendre, surélever.",
+   "role": "ouverture",
+   "description": "Titre sur toute la largeur, trois ancres numérotées, bandeau du visuel 3D qui s'ouvre depuis le centre.",
+   "animations": [
+    "ouverture-orchestrée",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "prestations-projets": {
+   "titre": "Trois projets, trois façons de faire",
+   "role": "services",
+   "description": "Trois projets alternés, numéros géants qui glissent, points techniques réels (FAQ).",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "prestations-etapes": {
+   "titre": "Six étapes, un seul interlocuteur",
+   "role": "étapes",
+   "description": "Six étapes de l'accompagnement, numéros posés comme des tampons.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "prestations-visualisation": {
+   "titre": "Du plan au rendu",
+   "role": "portfolio",
+   "description": "Du plan au rendu : façades du permis de Montussan, flèche tracée, visuel 3D qui se révèle.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "prestations-budget": {
+   "titre": "Comparer, puis décider",
+   "role": "offre",
+   "description": "Échantillons de matériaux (image générée), estimation sur mesure.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "realisations-debut": {
+   "titre": "Treize projets, du Bassin à Bergerac.",
+   "role": "ouverture",
+   "description": "Grand 13 jaune et mosaïque de quatre rendus posés comme des tirages.",
+   "animations": [
+    "compteur",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "realisations-projets": {
+   "titre": "Tous les projets",
+   "role": "portfolio",
+   "description": "Treize projets filtrables (filtre gardé dans l'adresse), fondu sans déplacement.",
+   "animations": [
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "realisations-carbon-blanc": {
+   "titre": "Carbon-Blanc, un étage en ossature bois",
+   "role": "galerie",
+   "description": "Chantier de Carbon-Blanc en rangée de photos qui glisse au défilement sans épinglage (au doigt sur téléphone).",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "role region sur la liste ul cassait la liste (axe) : un cadre défilant autour."
+  },
+  "realisations-cauderan": {
+   "titre": "Caudéran, une extension à toit plat",
+   "role": "galerie",
+   "description": "Chantier de Caudéran en mur de photos en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "realisations-appel": {
+   "titre": "Votre projet sera le prochain.",
+   "role": "appel",
+   "description": "Bande bleue courte en fin de Réalisations : « Votre projet sera le prochain », bouton jaune vers le formulaire.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  }
+ }
+}
