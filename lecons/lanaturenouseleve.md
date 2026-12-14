@@ -1,0 +1,3 @@
+# Leçons · lanaturenouseleve-maquette
+
+- 2026-12-14 · lanaturenouseleve · problème : le moment de l'accueil lit la météo en direct (Open-Meteo), et l'audit compte toute requête réseau échouée comme une erreur de console, alors que la session d'audit n'a pas de réseau extérieur · cause : un appel à un service extérieur depuis la page échoue dans l'audit et dans les films de l'aperçu · règle : un moment qui appelle un service extérieur saute l'appel quand navigator.webdriver est vrai, joue un repli honnête (la saison, annoncé « Imaginons… ») et se force par l'adresse (?meteo=pluie) pour les démonstrations et l'aperçu.

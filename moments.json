@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "lanaturenouseleve-maquette",
+   "section": "lanaturenouseleve-maquette/debut",
+   "nom": "Le temps qu'il fait à Metzeral",
+   "principal": true,
+   "famille": "matiere-vivante",
+   "voit": "Le visiteur voit tomber sur l'ouverture le temps qu'il fait en ce moment à Metzeral (pluie, neige, feuilles ou braises, poussées par le vent réel), sur la vraie photo d'un atelier par ce temps.",
+   "comprend": "Il comprend qu'un atelier ne s'annule pas pour la météo et ce que les enfants feraient cet après-midi : abri à construire, repli dans la grange, poêle à bois par grand froid.",
+   "ensuite": "Il peut ensuite inscrire son enfant à un après-midi (14 h – 18 h, 25 €), ou toucher Soleil, Pluie, Neige, Grand froid pour voir les autres cas.",
+   "forme": "seul",
+   "mecanique": "météo Open-Meteo du lieu (code et vent) ou saison en repli, cinq vraies photos en fondu, particules en canvas 2D, carte de texte qui change, boutons pour forcer un temps, ?meteo= dans l'adresse",
+   "pour": [
+    "tourisme",
+    "sport",
+    "restauration",
+    "hébergement",
+    "association",
+    "culture"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/lanaturenouseleve-maquette/debut-1.jpg",
+    "moments/lanaturenouseleve-maquette/debut-2.jpg"
+   ]
+  },
+  {
    "depot": "geraldine-auret-maquette",
    "section": "geraldine-auret-maquette/parcours",
    "nom": "Le trait d'outremer",

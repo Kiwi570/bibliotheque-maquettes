@@ -1,0 +1,697 @@
+{
+ "maquette": {
+  "client": "ateliers nature en forêt pour enfants de 6 à 11 ans",
+  "activite": [
+   "formation",
+   "tourisme",
+   "association"
+  ],
+  "concept": [
+   "atelier",
+   "carnet"
+  ],
+  "ambiance": [
+   "clair",
+   "végétal",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#FBFBF8",
+   "texte": "#1B2620",
+   "accent": "#B5431A",
+   "secondaire": "#1E3A2F"
+  },
+  "polices": {
+   "titres": "Young Serif",
+   "texte": "Figtree",
+   "mono": ""
+  },
+  "points_forts": [
+   "ouverture qui montre la météo réelle du lieu sur la vraie photo du temps qu'il fait",
+   "vraies photos des ateliers partout, rangées par geste",
+   "prix et conditions visibles dès l'accueil",
+   "petites animations tirées du métier dans chaque section (boussole, tampons, fil à linge, enveloppe)"
+  ],
+  "reserves": [
+   "photos du client prises au téléphone, certaines petites (cabanes en 768 px)",
+   "signature dessinée approximative",
+   "météo réelle non testée dans l'audit (pas de réseau) : la saison joue à sa place"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "canvas-2d",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "parallaxe",
+   "trace-svg",
+   "compteur",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "simulateur",
+   "filtres",
+   "galerie-cliquable",
+   "formulaire-par-étapes",
+   "calculateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "la carte météo de Metzeral et ses cinq temps",
+   "fil": "le temps qu'il fait dehors"
+  },
+  "moment": {
+   "nom": "Le temps qu'il fait à Metzeral",
+   "section": "debut",
+   "famille": "matiere-vivante",
+   "forme": "seul",
+   "voit": "Le visiteur voit tomber sur l'ouverture le temps qu'il fait en ce moment à Metzeral (pluie, neige, feuilles ou braises, poussées par le vent réel), sur la vraie photo d'un atelier par ce temps.",
+   "comprend": "Il comprend qu'un atelier ne s'annule pas pour la météo et ce que les enfants feraient cet après-midi : abri à construire, repli dans la grange, poêle à bois par grand froid.",
+   "ensuite": "Il peut ensuite inscrire son enfant à un après-midi (14 h – 18 h, 25 €), ou toucher Soleil, Pluie, Neige, Grand froid pour voir les autres cas.",
+   "mecanique": "météo Open-Meteo du lieu (code et vent) ou saison en repli, cinq vraies photos en fondu, particules en canvas 2D, carte de texte qui change, boutons pour forcer un temps, ?meteo= dans l'adresse",
+   "pour": [
+    "tourisme",
+    "sport",
+    "restauration",
+    "hébergement",
+    "association",
+    "culture"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "ateliers nature pour enfants",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "voile de transition (socle)"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "panneau d'intro du socle"
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête lait opaque, logo sapin et soleil, liens et bouton orange Inscrire mon enfant.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran vert sapin, liens en Young Serif, bouton d'inscription et e-mail.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "jouer et apprendre, naturellement",
+   "role": "ouverture",
+   "description": "Le moment : météo réelle de Metzeral sur la vraie photo du temps (soleil, nuages, pluie, neige, feu devant la grange), particules en canvas, carte qui dit ce que font les enfants aujourd'hui, cinq temps à essayer.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "parallaxe"
+   ],
+   "interactions": [
+    "simulateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "fetch externe : sauté sous navigator.webdriver pour éviter une erreur console à l'audit",
+    "titre borné en cqi pour ne pas toucher la carte sur grand écran"
+   ]
+  },
+  "gestes": {
+   "titre": "Neuf gestes pour un après-midi",
+   "role": "galerie",
+   "description": "Neuf gestes (prendre de la hauteur, cabane, bricoler…) en photos 4:5 décalées, trait de crayon qui se trace, rangée au doigt sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "formules": {
+   "titre": "Un après-midi ou une journée",
+   "role": "tarifs",
+   "description": "Quatre formules en cartes avec prix en grand et compteurs, encadré « le prix comprend » qui monte au défilement.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "elise": {
+   "titre": "Élise Leclercq, professeure des écoles et passeuse de nature",
+   "role": "équipe",
+   "description": "Portrait en arche, signature qui s'écrit, formations datées.",
+   "animations": [
+    "révélation-image",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "paroles": {
+   "titre": "Ce que disent les familles",
+   "role": "témoignages",
+   "description": "Messages de parents pincés sur un fil à linge qui se trace, notes qui se balancent ; rangée au doigt sur téléphone.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ecoles": {
+   "titre": "Pour les écoles et à la maison",
+   "role": "offre",
+   "description": "Écoles et cours à domicile : lignes avec prix en grand et photo en parallaxe.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cadeau": {
+   "titre": "Une carte cadeau, pour Noël ou un anniversaire",
+   "role": "offre",
+   "description": "Fond orange renard, vraie carte cadeau qui sort d'une enveloppe dessinée en CSS au défilement.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pratique": {
+   "titre": "Bon à savoir",
+   "role": "carte",
+   "description": "Bon à savoir en liste et croquis SVG de la vallée avec une onde qui part de Metzeral.",
+   "animations": [
+    "apparition-au-défilement",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Faisons connaissance",
+   "role": "appel",
+   "description": "Photo de groupe avec les chiens en parallaxe, panneau sapin « Faisons connaissance ».",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied vert sapin, contact, réseaux, sommaire, mentions à compléter en texte.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Même avec une carte, on se perd parfois",
+   "role": "page-404",
+   "description": "« Même avec une carte, on se perd parfois », photo de carte de randonnée.",
+   "animations": [
+    "révélation-texte",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-debut": {
+   "titre": "Les ateliers nature",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre en deux mots, photo à coin arrondi, boussole dont l'aiguille tourne avec le défilement.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-formules": {
+   "titre": "Les formules",
+   "role": "tarifs",
+   "description": "Formules en lignes de tableau : nom, horaires, contenu, prix en grand, bouton.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-prix": {
+   "titre": "Le prix comprend",
+   "role": "offre",
+   "description": "Le prix comprend : image générée d'outils d'explorateur, six coches qui se dessinent une à une.",
+   "animations": [
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-programme": {
+   "titre": "Les derniers ateliers",
+   "role": "agenda",
+   "description": "Derniers ateliers en billets pointillés avec tampon « Terminé » qui tombe, affiche à déplier.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "tampon en flux sous le texte : en absolu il chevauchait le texte à 320 px"
+   ]
+  },
+  "ateliers-ecoles": {
+   "titre": "Pour les écoles",
+   "role": "offre",
+   "description": "Fond mousse, deux offres écoles avec prix, photo en arche qui zoome.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-maison": {
+   "titre": "Après l'école et à la maison",
+   "role": "services",
+   "description": "Après l'école et cours à domicile en deux cartes photo.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-questions": {
+   "titre": "Les questions des parents",
+   "role": "faq",
+   "description": "Questions des parents dépliables, boîte à goûter générée collante à côté.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-fin": {
+   "titre": "Une question avant d'inscrire votre enfant ?",
+   "role": "appel",
+   "description": "Bande orange courte avec feuille qui tombe au défilement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "inscription-debut": {
+   "titre": "Inscrire votre enfant",
+   "role": "ouverture",
+   "description": "Ouverture scindée inversée, photo à gauche, titre en deux mots, prix en encadré.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "inscription-demande": {
+   "titre": "Votre demande",
+   "role": "contact",
+   "description": "Demande en quatre étapes avec barre de progression, récapitulatif collant au total estimé (10 % dès 3 enfants), feuille qui s'envole à l'envoi.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "inscription-contact": {
+   "titre": "Écrire directement",
+   "role": "contact",
+   "description": "E-mail en grand, réseaux, croquis de la vallée avec onde.",
+   "animations": [
+    "apparition-au-défilement",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "photos-debut": {
+   "titre": "Neuf gestes, en photos",
+   "role": "ouverture",
+   "description": "Photo plein cadre et panneau sapin en bas, nombre de photos en information clé.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "photos-galerie": {
+   "titre": "",
+   "role": "galerie",
+   "description": "Filtres par geste gardés dans l'adresse, compteur qui compte, mur en colonnes, photos ouvertes en visionneuse.",
+   "animations": [
+    "filtre-anime",
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "image de la visionneuse créée à la première ouverture : une img sans source échoue à l'audit"
+   ]
+  },
+  "photos-visionneuse": {
+   "titre": "Visionneuse de photos",
+   "role": "outil-interactif",
+   "description": "Visionneuse au clavier, au doigt et Échap.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "photos-fin": {
+   "titre": "Envie d'y être ?",
+   "role": "appel",
+   "description": "Carte mousse centrée, prix d'un après-midi en grand, feuille qui tombe.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-debut": {
+   "titre": "Élise Leclercq",
+   "role": "ouverture",
+   "description": "Grand titre Élise Leclercq puis bandeau photo pleine largeur en parallaxe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-parcours": {
+   "titre": "Un sentier jusqu'à la forêt",
+   "role": "étapes",
+   "description": "Sentier SVG qui se trace à côté de six étapes marquées d'empreintes.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-valeurs": {
+   "titre": "La nature aide à grandir",
+   "role": "manifeste",
+   "description": "Trois convictions et carnet d'herbier généré qui s'incline à la vitesse.",
+   "animations": [
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-citations": {
+   "titre": "Ce qui la guide",
+   "role": "manifeste",
+   "description": "Deux citations sur fond sapin, feuilles qui passent au vent.",
+   "animations": [
+    "révélation-texte",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "rotation GSAP d'un groupe SVG sans transformOrigin : les feuilles montaient sur les citations"
+   ]
+  },
+  "qui-suis-je-bientot": {
+   "titre": "Bientôt",
+   "role": "offre",
+   "description": "Ce qui arrive bientôt, chiens de la maison, pattes qui apparaissent.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "qui-suis-je-fin": {
+   "titre": "Une question pour Élise ?",
+   "role": "appel",
+   "description": "Carte mousse : écrire à Élise.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

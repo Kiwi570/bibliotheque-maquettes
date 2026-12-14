@@ -1,0 +1,50 @@
+{
+ "id": "lanaturenouseleve-maquette/debut",
+ "maquette": "lanaturenouseleve-maquette",
+ "page": "index",
+ "titre": "jouer et apprendre, naturellement",
+ "role": "ouverture",
+ "description": "Le moment : météo réelle de Metzeral sur la vraie photo du temps (soleil, nuages, pluie, neige, feu devant la grange), particules en canvas, carte qui dit ce que font les enfants aujourd'hui, cinq temps à essayer.",
+ "animations": [
+  "ouverture-orchestrée",
+  "canvas-2d",
+  "parallaxe"
+ ],
+ "interactions": [
+  "simulateur"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:109-158",
+  "css": "assets/css/socle.css:246-251,256,265,270,283-289 ; assets/css/site.css:23,59-129,560-564",
+  "js": "assets/js/site.js:39-116,214-221,240-242 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/lanaturenouseleve-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/lanaturenouseleve-maquette/debut-m390.jpg",
+  "video": "medias/lanaturenouseleve-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "fetch externe : sauté sous navigator.webdriver pour éviter une erreur console à l'audit",
+  "titre borné en cqi pour ne pas toucher la carte sur grand écran"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 1131,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "particules"
+ ],
+ "impact": "spectaculaire"
+}
