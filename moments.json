@@ -2,6 +2,26 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "shiatsu-montreux-esther-maquette",
+   "section": "shiatsu-montreux-esther-maquette/debut",
+   "nom": "La pression",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur appuie et maintient sur la photo des mains d'Esther : une onde part sous son doigt, et plus il tient, plus la pression descend, du bout des doigts aux pouces puis aux paumes.",
+   "comprend": "Il comprend ce que veut dire shiatsu (shi, le doigt ; atsu, la pression) et ce qui sépare le crânien du bout des doigts (30 min, 60 CHF) du shiatsu aux pouces et aux paumes (60 min, 120 CHF ; 90 min, 180 CHF).",
+   "ensuite": "Il peut ensuite réserver la séance affichée, déjà choisie dans le formulaire.",
+   "forme": "main",
+   "mecanique": "bouton plein cadre sur la photo, pression montant en 2 s, ondes en canvas 2D, photo qui s'enfonce vers le point, fiche à trois paliers ; démonstration seule jusqu'au premier geste",
+   "pour": [
+    "bien-être",
+    "santé",
+    "artisanat",
+    "sport"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "laboperspectives-maquette",
    "section": "laboperspectives-maquette/methode",
    "nom": "Du trait au laboratoire",

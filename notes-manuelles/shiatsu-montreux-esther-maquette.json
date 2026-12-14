@@ -1,0 +1,739 @@
+{
+ "maquette": {
+  "client": "cabinet de shiatsu à Montreux (Suisse)",
+  "activite": [
+   "bien-être",
+   "santé"
+  ],
+  "concept": [
+   "affiche"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "doux"
+  ],
+  "palette": {
+   "fond": "--papier",
+   "texte": "--encre",
+   "accent": "--vermillon",
+   "secondaire": "--pierre"
+  },
+  "polices": {
+   "titres": "Host Grotesk",
+   "texte": "Instrument Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment sur la vraie photo du client : presser les mains d'Esther",
+   "Grille suisse et point vermillon : rigueur suisse, geste japonais",
+   "Ouvertures toutes différentes d'une page à l'autre"
+  ],
+  "reserves": [
+   "Accueil un peu long sur ordinateur (10 écrans)",
+   "Sections tarifs et avis sans photo"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "canvas-2d",
+   "compteur",
+   "parallaxe"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "réservation-simulee",
+   "saisie-personnalisee",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "index",
+  "grille": {
+   "objet": "le point de pression vermillon",
+   "fil": "la pression des doigts, du point au sceau"
+  },
+  "moment": {
+   "nom": "La pression",
+   "section": "debut",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur appuie et maintient sur la photo des mains d'Esther : une onde part sous son doigt, et plus il tient, plus la pression descend, du bout des doigts aux pouces puis aux paumes.",
+   "comprend": "Il comprend ce que veut dire shiatsu (shi, le doigt ; atsu, la pression) et ce qui sépare le crânien du bout des doigts (30 min, 60 CHF) du shiatsu aux pouces et aux paumes (60 min, 120 CHF ; 90 min, 180 CHF).",
+   "ensuite": "Il peut ensuite réserver la séance affichée, déjà choisie dans le formulaire.",
+   "mecanique": "bouton plein cadre sur la photo, pression montant en 2 s, ondes en canvas 2D, photo qui s'enfonce vers le point, fiche à trois paliers ; démonstration seule jusqu'au premier geste",
+   "pour": [
+    "bien-être",
+    "santé",
+    "artisanat",
+    "sport"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "praticienne en shiatsu",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du socle"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "Panneau encre, ensō clair et nom ; le logo glisse jusqu'au point de pression et la page s'ouvre en cercle depuis lui.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Ensō vectorisé et nom, cinq liens, bouton Réserver vermillon.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran encre, liens papier.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Shi, le doigt. Atsu, la pression.",
+   "role": "outil-interactif",
+   "description": "Le moment : titre à gauche sur papier, photo des mains à droite ; on presse la photo, onde et point vermillon, jauge et fiche à trois paliers avec séance, prix et réservation.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Masques des lignes du titre à retirer après l'arrivée (accents coupés)",
+    "min-height de la section à lever sous 560 px de haut, sinon la fiche sort de l'écran"
+   ]
+  },
+  "seance": {
+   "titre": "Une heure, habillé, sur un matelas.",
+   "role": "étapes",
+   "description": "Quatre temps d'une séance, quatre vraies photos ; chaque carte s'enfonce un instant comme sous un appui.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs": {
+   "titre": "Trente, soixante ou quatre-vingt-dix minutes.",
+   "role": "tarifs",
+   "description": "Bande encre, cinq lignes en index : cadran de durée qui se remplit, nom, prix en très grands chiffres, réserver préremplie.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther": {
+   "titre": "Esther, diplômée en 2006.",
+   "role": "équipe",
+   "description": "Portrait rond, citation du site, trois repères (2006, 150 h, 4 langues), Bonjour / Grüezi / Buongiorno / Hello qui tournent une fois.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mots qui tournent : empilés dans une cellule de grille, les inactifs en visibility hidden (sinon texte coupé et chevauchements)"
+   ]
+  },
+  "avis": {
+   "titre": "On en sort requinqué.",
+   "role": "témoignages",
+   "description": "Quatre avis Google repris des captures du site, étoiles qui se remplissent une à une (fond SVG, steps).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir": {
+   "titre": "Trois séances pour commencer, ou une carte à offrir.",
+   "role": "offre",
+   "description": "Offre découverte au prix barré qui se barre, vraie carte cadeau qui sort de son enveloppe dessinée en CSS.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "venir": {
+   "titre": "Grand'Rue 42, troisième étage.",
+   "role": "contact",
+   "description": "Statut à l'heure de Montreux, horaires, accès, schéma de l'immeuble (pas une carte) avec une onde au 3e étage.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Schéma blanc dans une section encre : redéfinir ses couleurs, sinon la légende tombe sous 2:1"
+   ]
+  },
+  "rendez-vous": {
+   "titre": "Mercredi ou samedi ?",
+   "role": "appel",
+   "description": "Grand appel encre, le prochain jour d'ouverture allumé, réserver et WhatsApp, photo des mains tenues.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Encre, ensō clair, contact, sommaire, mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Pas de point de pression ici.",
+   "role": "page-404",
+   "description": "Titre du métier et photo de mains.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Mercredi et samedi.",
+   "role": "ouverture",
+   "description": "Horaires en très grand, statut, bandeau photo du cabinet.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-venir": {
+   "titre": "À pied depuis la gare.",
+   "role": "contact",
+   "description": "Adresse, accès, schéma d'accès sur fond encre.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Une question avant de réserver ?",
+   "role": "contact",
+   "description": "Coordonnées et formulaire simulé.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-debut": {
+   "titre": "Esther, praticienne en shiatsu.",
+   "role": "ouverture",
+   "description": "Portrait rond qui se resserre, titre en trois lignes, langues en information clé.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-parcours": {
+   "titre": "Trois ans d'école, vingt ans de formation continue.",
+   "role": "étapes",
+   "description": "Frise verticale qui se trace, photo du bras tatoué en parallaxe.",
+   "animations": [
+    "trace-svg",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-formation": {
+   "titre": "Ce qu'elle a appris depuis.",
+   "role": "preuves",
+   "description": "Formation continue en liste sur fond encre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-diplomes": {
+   "titre": "Les originaux, sur demande au cabinet.",
+   "role": "preuves",
+   "description": "Diplômes en vignettes qui s'ouvrent dans un dialog ; un tampon vermillon 2006 se pose sur chacun.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-cabinet": {
+   "titre": "Troisième étage, au calme.",
+   "role": "galerie",
+   "description": "Trois photos verticales du cabinet en parallaxe décalée.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-avis": {
+   "titre": "Ce qu'en disent ses clients.",
+   "role": "témoignages",
+   "description": "Tous les avis à texte, étoiles qui se remplissent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "esther-rendez-vous": {
+   "titre": "Mercredi ou samedi, au troisième étage.",
+   "role": "appel",
+   "description": "Carte d'appel courte en fin de page : réserver en ligne ou écrire à Esther sur WhatsApp.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-debut": {
+   "titre": "La pression des doigts.",
+   "role": "ouverture",
+   "description": "Grand titre, sceau 指圧 vermillon (glyphes Noto Serif JP en SVG) qui se pose comme un tampon, bandeau photo.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Caractères japonais : chemins SVG tirés de la police, pas de police CJK à charger ni de carrés vides sur Linux"
+   ]
+  },
+  "le-shiatsu-ce-que-c-est": {
+   "titre": "Des pressions pour aider le corps à se réguler.",
+   "role": "manifeste",
+   "description": "Définition et gestes d'une séance en liste numérotée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-cranien": {
+   "titre": "Trente minutes, du bout des doigts.",
+   "role": "services",
+   "description": "Crânien sur fond encre : déroulé, consignes, prix, réserver.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-reperes": {
+   "titre": "Du Japon à Montreux.",
+   "role": "étapes",
+   "description": "Frise horizontale de 1905 à 2006 qui se trace, Esther en vermillon au bout.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-pourquoi": {
+   "titre": "Huit raisons de prendre rendez-vous.",
+   "role": "services",
+   "description": "Huit motifs du site en index, sans promesse de soin.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-rythme": {
+   "titre": "Une fois par mois, ou à chaque saison.",
+   "role": "outil-interactif",
+   "description": "Trois rythmes, puis les cinq saisons chinoises (images Grok) : saison en cours et prochain changement calculés à la date du jour.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-shiatsu-rendez-vous": {
+   "titre": "Le printemps chinois commence le 4 février.",
+   "role": "appel",
+   "description": "Carte d'appel liée à la prochaine saison.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir-debut": {
+   "titre": "Offrir une heure de shiatsu.",
+   "role": "ouverture",
+   "description": "Vraie carte cadeau posée de biais sur un aplat pierre.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir-carte": {
+   "titre": "Le montant que vous voulez.",
+   "role": "outil-interactif",
+   "description": "Carte cadeau composée en direct : montant qui roule, bénéficiaire, date de fin à six mois calculée.",
+   "animations": [
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir-decouverte": {
+   "titre": "Trois séances pour découvrir.",
+   "role": "offre",
+   "description": "Trois ronds qui se remplissent, prix barré, formulaire.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir-question": {
+   "titre": "Une question sur un cadeau ?",
+   "role": "appel",
+   "description": "Carte d'appel WhatsApp et téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-debut": {
+   "titre": "Trente à quatre-vingt-dix minutes.",
+   "role": "ouverture",
+   "description": "Titre, photo et « de 60 à 180 CHF » en chiffres géants qui comptent.",
+   "animations": [
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-liste": {
+   "titre": "Choisissez votre durée.",
+   "role": "tarifs",
+   "description": "Cinq cartes avec cadran de durée ; Choisir remplit la réservation.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-reserver": {
+   "titre": "Votre séance, en quatre choix.",
+   "role": "outil-interactif",
+   "description": "Réservation simulée : séance, jours d'ouverture réels sur six semaines (passés barrés), heures selon la durée, récapitulatif collant.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Jour et heure en champs cachés : les vérifier dans un écouteur submit en capture, avant celui du socle"
+   ]
+  },
+  "seances-conditions": {
+   "titre": "Ce qu'il faut savoir.",
+   "role": "faq",
+   "description": "Questions pratiques en details.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-decouvrir": {
+   "titre": "Pour une première fois : l'offre découverte.",
+   "role": "appel",
+   "description": "Carte d'appel vers l'offre découverte.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
