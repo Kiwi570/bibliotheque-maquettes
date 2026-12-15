@@ -27,8 +27,9 @@
   },
   "points_forts": [
    "Toiles toujours entières, cartels complets, prix visibles",
-   "Le trait d'outremer : un trajet réel jusqu'à New York, avec la distance depuis l'atelier",
-   "Voir au mur à l'échelle (mur de 4 m, canapé de 2 m)",
+   "Le trait d'outremer : un trajet réel jusqu'à New York, la carte suit le trait comme une caméra",
+   "Accrochage de galerie partout : cimaise, fils, toiles qui se balancent ; vitrine de la boutique à l'échelle",
+   "Voir au mur à l'échelle (mur de 4 m, canapé de 2 m, cotes de la pièce)",
    "Palette galerie tenue sur les six pages, titres en capitales espacées"
   ],
   "reserves": [
@@ -45,7 +46,9 @@
    "compteur",
    "révélation-image",
    "transition-de-page",
-   "fil-conducteur"
+   "fil-conducteur",
+   "survol-image",
+   "masque"
   ],
   "interactions": [
    "filtres",
@@ -54,7 +57,7 @@
    "configurateur",
    "formulaire-par-étapes"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : revue complète de l'expérience (caméra du moment, accrochage à fils, mises en page des séries, vitrine à l'échelle, éventail de photos, aperçu des villes, coup de pinceau dans la visionneuse)",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
@@ -66,10 +69,10 @@
    "section": "parcours",
    "famille": "trajet",
    "forme": "defilement",
-   "voit": "Le visiteur fait avancer, en défilant, un trait d'encre outremer qui relie les lieux où ses toiles ont été montrées : Montpellier, Elne, Marseille, Mougins, Lille, puis New York.",
-   "comprend": "Il comprend un parcours réel, une étape par lieu avec ce qui y a été exposé et ses dates, jusqu'à la Maison de l'Occitanie (2024), où elle fut la première femme artiste exposée seule ; un compteur donne la distance depuis l'atelier (125 à 6 181 km).",
+   "voit": "Le visiteur fait avancer, en défilant, un trait d'encre outremer qui relie les lieux où ses toiles ont été montrées, du plus proche de l'atelier au plus lointain : Montpellier, Marseille, Elne, Mougins, Lille, puis New York ; la carte cadre d'abord le sud, recule sur la France, puis sur l'Atlantique.",
+   "comprend": "Il comprend un parcours réel, une étape par lieu avec ce qui y a été exposé et ses dates, jusqu'à la Maison de l'Occitanie (2024), où elle fut la première femme artiste exposée seule ; un compteur donne la distance depuis l'atelier (125 à 6 181 km), toujours croissante.",
    "ensuite": "Il peut ensuite ouvrir la galerie ou l'actualité.",
-   "mecanique": "carte SVG calculée à la génération (longitude, latitude), segments en stroke-dashoffset pilotés par une timeline GSAP lue au défilement ; deux géométries (large, étroite) ; fiches empilées dans une seule cellule",
+   "mecanique": "carte SVG calculée à la génération (longitude, latitude), segments en stroke-dashoffset pilotés par une timeline GSAP lue au défilement ; caméra par étape (viewBox interpolée), traits et étiquettes contre-mis à l'échelle (variable --z) ; deux géométries (large, étroite) ; fiches empilées dans une seule cellule",
    "pour": [
     "spectacle",
     "services-b2b",
@@ -149,7 +152,7 @@
   "debut": {
    "titre": "La toile accrochée",
    "role": "ouverture",
-   "description": "Nom en capitales espacées souligné d'un trait d'outremer ; à droite, une toile entière accrochée sur un mur, son cartel, et une lumière de galerie qui respire (sans jamais toucher la toile).",
+   "description": "Nom en capitales espacées souligné d'un trait d'outremer ; à droite, une toile entière accrochée sur un mur légèrement rafraîchi vers le bleu, son cartel, et une lumière de galerie qui respire.",
    "animations": [
     "ouverture-orchestrée",
     "trace-svg",
@@ -184,7 +187,7 @@
   "series": {
    "titre": "La salle des séries",
    "role": "galerie",
-   "description": "Rangée de toiles entières qui glisse à l'horizontale au défilement ; le fond prend la teinte de la toile au centre.",
+   "description": "Salle des séries sous une cimaise : chaque toile pend à deux fils et se balance au survol ou au toucher ; la rangée glisse à l'horizontale au défilement, le fond prend la teinte de la toile au centre ; sur téléphone, les toiles oscillent sur leurs fils.",
    "animations": [
     "galerie-horizontale",
     "filtre-anime"
@@ -201,7 +204,7 @@
   "parcours": {
    "titre": "Le trait d'outremer",
    "role": "outil-interactif",
-   "description": "Le moment : carte de France et Atlantique dessinées en code, un trait relie six lieux d'exposition ; compteur de kilomètres ; fiche de chaque étape avec photo réelle.",
+   "description": "Le moment : carte de France et Atlantique dessinées en code, un trait relie six lieux d'exposition du plus proche au plus lointain ; la carte suit le trait comme une caméra ; compteur de kilomètres ; fiche de chaque étape avec photo de l'accrochage.",
    "animations": [
     "section-fixée",
     "progression-fixée",
@@ -241,7 +244,7 @@
   "artiste": {
    "titre": "L'artiste",
    "role": "équipe",
-   "description": "Portrait couleur révélé par un coup de pinceau au défilement, deux repères (17 ans, 2024).",
+   "description": "Portrait couleur révélé par un coup de pinceau au défilement (sans reste), deux repères (17 ans, 2024).",
    "animations": [
     "révélation-image",
     "compteur"
@@ -274,7 +277,7 @@
   "acquerir": {
    "titre": "Acquérir, exposer, collaborer",
    "role": "appel",
-   "description": "Seul grand appel du site, sur noir d'encre ; le trait d'outremer souligne l'e-mail au défilement.",
+   "description": "Seul grand appel du site, sur noir d'encre ; le trait d'outremer souligne l'e-mail au défilement ; un filet le sépare du pied de page.",
    "animations": [
     "trace-svg",
     "révélation-texte"
@@ -324,7 +327,7 @@
   "actualites-debut": {
    "titre": "Actualités : en ce moment",
    "role": "ouverture",
-   "description": "Grand titre puis bandeau noir « où voir les toiles en ce moment », pastilles qui battent.",
+   "description": "Grand titre et trois tirages photo des accrochages posés en éventail, qui s'ouvrent à l'arrivée, au survol et au défilement ; bandeau noir « où voir les toiles en ce moment », pastilles qui battent.",
    "animations": [
     "révélation-texte"
    ],
@@ -340,7 +343,7 @@
   "actualites-agenda": {
    "titre": "L'agenda",
    "role": "agenda",
-   "description": "Liste filtrable (expositions, salons, galeries) à statuts calculés, tampons.",
+   "description": "Liste filtrable (expositions, salons, galeries) à statuts calculés, tampons ; photo de l'accrochage sur les cartes qui en ont une.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -438,9 +441,10 @@
   "artiste-expositions": {
    "titre": "Expositions",
    "role": "preuves",
-   "description": "Villes en grandes capitales, salons en liste.",
+   "description": "Villes en grandes capitales : celles qui ont une photo d'accrochage la montrent au survol (elle suit la souris) ou au toucher ; salons en liste.",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "survol-image"
    ],
    "interactions": [
     "aucune"
@@ -470,7 +474,7 @@
   "boutique-debut": {
    "titre": "Boutique : l'affiche de Noël",
    "role": "ouverture",
-   "description": "La date de fin en très grand dans un cadre outremer, chiffres des jours qui tournent, prix d'appel.",
+   "description": "L'affiche de Noël (date de fin en très grand, jours qui tournent, prix d'appel) et une vitrine : six pièces accrochées à l'échelle les unes des autres, étiquettes de prix qui se balancent, règle d'un mètre.",
    "animations": [
     "compteur",
     "révélation-texte"
@@ -506,7 +510,7 @@
   "boutique-mur": {
    "titre": "Voir au mur",
    "role": "outil-interactif",
-   "description": "Salon dessiné à l'échelle : mur de 4 m, canapé de 2 m, la pièce à sa vraie largeur, trois couleurs de mur.",
+   "description": "Salon dessiné à l'échelle : mur de 4 m gradué, canapé de 2 m avec accoudoirs et coussins, lampe, plante, parquet ; la pièce à sa vraie taille avec ses cotes ; trois couleurs de mur.",
    "animations": [
     "révélation-image"
    ],
@@ -638,7 +642,7 @@
   "oeuvres-debut": {
    "titre": "Les œuvres : la salle",
    "role": "ouverture",
-   "description": "Trois toiles qui s'accrochent l'une après l'autre sur un bandeau de mur.",
+   "description": "Un vrai mur de salle : cimaise, fils mesurés jusqu'aux crochets, lumière et plinthe ; trois toiles s'accrochent l'une après l'autre et se balancent au survol ou au toucher.",
    "animations": [
     "ouverture-orchestrée",
     "parallaxe"
@@ -671,7 +675,7 @@
   "oeuvres-cosmose": {
    "titre": "Série : cosmose",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -687,7 +691,7 @@
   "oeuvres-noir-calme-volupte": {
    "titre": "Série : noir-calme-volupte",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -703,7 +707,7 @@
   "oeuvres-beyond-blue": {
    "titre": "Série : beyond-blue",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -719,7 +723,7 @@
   "oeuvres-resonances": {
    "titre": "Série : resonances",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -735,7 +739,7 @@
   "oeuvres-femme-peau-bleue": {
    "titre": "Série : femme-peau-bleue",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -751,7 +755,7 @@
   "oeuvres-vibrations": {
    "titre": "Série : vibrations",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -767,7 +771,7 @@
   "oeuvres-encres": {
    "titre": "Série : encres",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -783,7 +787,7 @@
   "oeuvres-courbes": {
    "titre": "Série : courbes",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -799,7 +803,7 @@
   "oeuvres-objets": {
    "titre": "Série : objets",
    "role": "galerie",
-   "description": "Une série : en-tête collant (numéro, nom, phrase), toiles entières en grille avec cartels dont le filet d'outremer se trace.",
+   "description": "Une série, mise en page selon le nombre de pièces (toile seule en grand, duo décalé, trio, frise en quinconce ou pièce en vedette), texte à gauche ou à droite une série sur deux ; toiles entières, cartels dont le filet d'outremer se trace.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -831,9 +835,9 @@
   "oeuvres-visionneuse": {
    "titre": "Visionneuse avec loupe",
    "role": "outil-interactif",
-   "description": "Plein écran noir, loupe à la souris, zoom au toucher, flèches, lien direct par œuvre.",
+   "description": "Plein écran noir, loupe à la souris, zoom au toucher, flèches ; la toile suivante arrive d'un coup de pinceau (masque aux bords de brosse) ; lien direct par œuvre.",
    "animations": [
-    "aucune"
+    "masque"
    ],
    "interactions": [
     "galerie-cliquable"
