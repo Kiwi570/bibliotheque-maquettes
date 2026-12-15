@@ -1,8 +1,8 @@
 {
  "depot": "chalet-regina-maquette",
- "commit": "e974002",
- "date_commit": "2026-12-14T18:49:09+01:00",
- "genere": "2026-12-14T17:56:06.865Z",
+ "commit": "8c8fe42",
+ "date_commit": "2026-12-15T18:54:08+01:00",
+ "genere": "2026-12-15T18:00:44.255Z",
  "pages": {
   "404": {
    "fichier": "404.html",
@@ -516,7 +516,7 @@
    "code": {
     "html": "index.html:68-73",
     "css": "assets/css/socle.css:230-233 ; assets/css/site.css:51-56",
-    "js": "assets/js/site.js:327-331 ; assets/js/socle/ouverture.js:22-30,160-237"
+    "js": "assets/js/site.js:387-391 ; assets/js/socle/ouverture.js:22-30,160-237"
    },
    "titre": "",
    "hauteur": 0,
@@ -706,7 +706,7 @@
    "code": {
     "html": "index.html:114-128",
     "css": "assets/css/site.css:59-93",
-    "js": "assets/js/site.js:15-42,309-311 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:15-42,369-371 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Au centre des Gets,à 80 m des pistes",
    "hauteur": 900,
@@ -778,9 +778,9 @@
    "sig": "section#route.route",
    "dans_main": true,
    "code": {
-    "html": "index.html:129-242",
-    "css": "assets/css/site.css:96-164",
-    "js": "assets/js/site.js:45-132,321 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/entete.js:84-165"
+    "html": "index.html:129-253",
+    "css": "assets/css/site.css:96-168",
+    "js": "assets/js/site.js:45-135,138-145,381 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/entete.js:84-165"
    },
    "titre": "De Genève à la neige60 km de route, puis 80 m à pied.",
    "hauteur": 3420,
@@ -825,11 +825,13 @@
     "route-svg",
     "route-relief",
     "route-lac",
-    "route-frontiere",
     "lbl-doux",
+    "lbl-lac",
+    "route-frontiere",
     "route-fantome",
     "route-trace",
     "route-point",
+    "route-num",
     "lbl-grand",
     "route-marqueur",
     "village",
@@ -846,8 +848,7 @@
     "jauge",
     "route-etapes",
     "route-etape",
-    "actif",
-    "etape-n"
+    "actif"
    ],
    "data": [
     "data-moment",
@@ -857,12 +858,17 @@
     "data-lib-fin",
     "data-collant",
     "data-route-trace",
+    "data-route-num",
     "data-route-marqueur",
     "data-effet",
+    "data-voiture",
     "data-village",
+    "data-telesiege",
+    "data-siege",
     "data-sentier",
     "data-quatre-vingts",
     "data-skieur",
+    "data-skieur-corps",
     "data-compteur-route",
     "data-compteur-unite",
     "data-compteur-libelle",
@@ -886,13 +892,13 @@
    "sig": "section#logements.section",
    "dans_main": true,
    "code": {
-    "html": "index.html:243-328",
-    "css": "assets/css/site.css:33-34,167-190,394,413-415",
-    "js": "assets/js/site.js:133-166,280-307,321"
+    "html": "index.html:254-342",
+    "css": "assets/css/site.css:33-34,171-201,410,429-431",
+    "js": "assets/js/site.js:146-187,213-234,339-367,381"
    },
    "titre": "Une chambre pour deux, un T4 pour la bande",
    "hauteur": 1545,
-   "hauteur_m390": 3040,
+   "hauteur_m390": 1046,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -930,14 +936,16 @@
     "logements-tete",
     "combien",
     "combien-l",
+    "logements-defile",
     "logements",
     "logement",
     "logement-corps",
     "logement-faits",
     "logement-prix",
     "prix-rouleau",
-    "chiffres-roul",
+    "prix-n",
     "prix-sep",
+    "glisser",
     "logements-pied",
     "bouton--sombre"
    ],
@@ -947,9 +955,11 @@
     "data-combien",
     "data-n",
     "data-combien-annonce",
+    "data-logements-defile",
     "data-max",
+    "data-survol",
     "data-prix",
-    "data-chiffre",
+    "data-prix-n",
     "data-effet",
     "data-libelle"
    ],
@@ -969,9 +979,9 @@
    "sig": "section#t4.section",
    "dans_main": true,
    "code": {
-    "html": "index.html:329-354",
-    "css": "assets/css/site.css:25,194-204,336",
-    "js": "assets/js/site.js:168-179,321"
+    "html": "index.html:343-368",
+    "css": "assets/css/site.css:25,207-217,352",
+    "js": "assets/js/site.js:189-200,381"
    },
    "titre": "80 m² au premier étage, vue sur les pistes",
    "hauteur": 959,
@@ -1050,8 +1060,8 @@
    "sig": "section#services.section",
    "dans_main": true,
    "code": {
-    "html": "index.html:355-377",
-    "css": "assets/css/site.css:208-219",
+    "html": "index.html:369-391",
+    "css": "assets/css/site.css:221-232",
     "js": null
    },
    "titre": "Au chalet",
@@ -1128,13 +1138,13 @@
    "sig": "section#savoir.section",
    "dans_main": true,
    "code": {
-    "html": "index.html:378-395",
-    "css": "assets/css/site.css:222-233",
-    "js": "assets/js/site.js:181-189,321 ; assets/js/socle/effets.js:151-158"
+    "html": "index.html:392-411",
+    "css": "assets/css/site.css:235-249",
+    "js": "assets/js/site.js:202-210,381 ; assets/js/socle/effets.js:151-158"
    },
    "titre": "Bon à savoir",
    "hauteur": 922,
-   "hauteur_m390": 1032,
+   "hauteur_m390": 1047,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1142,16 +1152,16 @@
     {
      "pin": false,
      "scrub": null,
-     "debut": 7558,
-     "fin": 8573,
+     "debut": 7548,
+     "fin": 8583,
      "anime": false,
      "toggle": false
     },
     {
      "pin": false,
      "scrub": 0.6,
-     "debut": 7513,
-     "fin": 8348,
+     "debut": 7503,
+     "fin": 8358,
      "anime": true,
      "toggle": false
     }
@@ -1184,7 +1194,10 @@
     "escalier",
     "palier",
     "marche",
+    "nez",
+    "pastille",
     "etage",
+    "rampe",
     "grimpeur",
     "savoir-liste"
    ],
@@ -1212,9 +1225,9 @@
    "sig": "section#decor.decor",
    "dans_main": true,
    "code": {
-    "html": "index.html:396-427",
-    "css": "assets/css/site.css:236-247",
-    "js": "assets/js/site.js:192-197,321 ; assets/js/socle/effets.js:14,236-267"
+    "html": "index.html:412-443",
+    "css": "assets/css/site.css:252-263",
+    "js": "assets/js/site.js:213-234,381 ; assets/js/socle/effets.js:14,236-267"
    },
    "titre": "Bois, balcons et coussins écossais",
    "hauteur": 794,
@@ -1284,9 +1297,9 @@
    "sig": "section#reserver.appel",
    "dans_main": true,
    "code": {
-    "html": "index.html:428-441",
-    "css": "assets/css/site.css:250-262",
-    "js": "assets/js/site.js:200-202,321 ; assets/js/socle/transitions.js:74-115"
+    "html": "index.html:444-457",
+    "css": "assets/css/site.css:266-278",
+    "js": "assets/js/site.js:165-187,237-239,381 ; assets/js/socle/transitions.js:74-115"
    },
    "titre": "Réservez en direct, −10 %",
    "hauteur": 885,
@@ -1370,9 +1383,9 @@
    "sig": "footer#pied.pied",
    "dans_main": false,
    "code": {
-    "html": "index.html:443-464",
-    "css": "assets/css/socle.css:328-333 ; assets/css/site.css:265-271",
-    "js": "assets/js/site.js:45-130 ; assets/js/socle/mesures.js:42-78"
+    "html": "index.html:459-480",
+    "css": "assets/css/socle.css:328-333 ; assets/css/site.css:281-287",
+    "js": "assets/js/site.js:45-135 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "",
    "hauteur": 429,
@@ -1427,8 +1440,8 @@
    "dans_main": true,
    "code": {
     "html": "404.html:109-121",
-    "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:26-29,176-177,195-197,210-211,218,239-240,244-247,253,285,293,323,361-364,397-399,415,501-509",
-    "js": "assets/js/site.js:2,15-42,255-273 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,27,40,151-158,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:26-29,180-181,208-210,223-224,231,255-256,260-263,269,301,309,339,377-380,413-415,431,517-525",
+    "js": "assets/js/site.js:2,15-42,213-234,292-310,327-338 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,27,40,151-158,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Hors piste",
    "hauteur": 900,
@@ -1492,8 +1505,8 @@
    "dans_main": true,
    "code": {
     "html": "chambres.html:114-137",
-    "css": "assets/css/site.css:25,69-71,77-79,279-283,290-298,310,320-325,334-336",
-    "js": "assets/js/site.js:208-215,309-311,322,338 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/site.css:25,69-71,77-79,295-299,306-314,326,336-341,350-352",
+    "js": "assets/js/site.js:245-252,369-371,382,398 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "De la chambre doubleau T4 de 80 m²",
    "hauteur": 900,
@@ -1573,12 +1586,12 @@
    "dans_main": true,
    "code": {
     "html": "chambres.html:138-279",
-    "css": "assets/css/site.css:27,170-179,186,377,392-415",
-    "js": "assets/js/site.js:133-166,216-224,280-307,321 ; assets/js/socle/lecture.js:2"
+    "css": "assets/css/site.css:27,174-183,189,199,393,408-431",
+    "js": "assets/js/site.js:146-187,253-261,339-367,381 ; assets/js/socle/lecture.js:2"
    },
    "titre": "Chambres",
    "hauteur": 5449,
-   "hauteur_m390": 6054,
+   "hauteur_m390": 5985,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1708,7 +1721,7 @@
    "dans_main": true,
    "code": {
     "html": "chambres.html:280-288",
-    "css": "assets/css/site.css:26-29,416-420",
+    "css": "assets/css/site.css:26-29,432-436",
     "js": null
    },
    "titre": "Dans chaque chambre",
@@ -1763,8 +1776,8 @@
    "dans_main": true,
    "code": {
     "html": "chambres.html:289-295",
-    "css": "assets/css/site.css:33-34,379-383,388-389,516",
-    "js": "assets/js/site.js:199 ; assets/js/socle/ouverture.js:160-237 ; assets/js/socle/voile.js:33 ; assets/js/socle/gouttiere.js:2-4,8,11,20,59-91,94,97,105 ; assets/js/socle/transitions.js:54-72"
+    "css": "assets/css/site.css:33-34,395-399,404-405,532",
+    "js": "assets/js/site.js:236 ; assets/js/socle/ouverture.js:160-237 ; assets/js/socle/voile.js:33 ; assets/js/socle/gouttiere.js:2-4,8,11,20,59-91,94,97,105 ; assets/js/socle/transitions.js:54-72"
    },
    "titre": "Votre logement est trouvé ?",
    "hauteur": 229,
@@ -1822,8 +1835,8 @@
    "dans_main": true,
    "code": {
     "html": "contact.html:114-127",
-    "css": "assets/css/socle.css:126,293-297 ; assets/css/site.css:25-29,69-71,77-79,176-177,195-197,210-211,218,239-240,246-247,279,283-285,291-293,307-315,320-330,335-336,361-364,397-399,415",
-    "js": "assets/js/site.js:15-42,264-273,309-311,339 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/socle.css:126,293-297 ; assets/css/site.css:25-29,69-71,77-79,180-181,208-210,223-224,231,255-256,262-263,295,299-301,307-309,323-331,336-346,351-352,377-380,413-415,431",
+    "js": "assets/js/site.js:15-42,213-234,301-310,369-371,399 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Appelez,on vous répond",
    "hauteur": 900,
@@ -1893,8 +1906,8 @@
    "dans_main": true,
    "code": {
     "html": "contact.html:128-136",
-    "css": "assets/css/site.css:28,484-492",
-    "js": "assets/js/site.js:274-279,322"
+    "css": "assets/css/site.css:28,500-508",
+    "js": "assets/js/site.js:311-316,382 ; assets/js/socle/index.js:13 ; assets/js/socle/effets.js:24-25,40,358-402"
    },
    "titre": "Venir aux Gets",
    "hauteur": 696,
@@ -1951,6 +1964,7 @@
    "data": [
     "data-anime",
     "data-fx",
+    "data-survol",
     "data-gps",
     "data-effet"
    ],
@@ -1971,7 +1985,7 @@
    "dans_main": true,
    "code": {
     "html": "contact.html:137-160",
-    "css": "assets/css/socle.css:304-311 ; assets/css/site.css:27,365-372,376,443-446,493-498",
+    "css": "assets/css/socle.css:304-311 ; assets/css/site.css:27,381-388,392,459-462,509-514",
     "js": "assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Une question avant de réserver ?",
@@ -2033,8 +2047,8 @@
    "dans_main": true,
    "code": {
     "html": "en/le-chalet.html:114-127",
-    "css": "assets/css/site.css:25,69-71,77-79,279-283,287-291,310,318-321,334-336",
-    "js": "assets/js/site.js:309-311 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/site.css:25,69-71,77-79,295-299,303-307,326,334-337,350-352",
+    "js": "assets/js/site.js:369-371 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "A Savoyard chaletin the centre of Les Gets",
    "hauteur": 900,
@@ -2103,19 +2117,30 @@
    "sig": "section.section",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:128-138",
-    "css": "assets/css/site.css:38,339-343",
-    "js": "assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36"
+    "html": "en/le-chalet.html:128-139",
+    "css": "assets/css/site.css:38,355-359,535-537",
+    "js": "assets/js/site.js:317-321 ; assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36"
    },
    "titre": "The chalet in four numbers",
    "hauteur": 426,
    "hauteur_m390": 354,
    "masque_m390": false,
-   "position": "static",
+   "position": "relative",
    "cache": false,
-   "scrolltriggers": [],
-   "tweens": 0,
-   "proprietes": [],
+   "scrolltriggers": [
+    {
+     "pin": false,
+     "scrub": 0.6,
+     "debut": 135,
+     "fin": 966,
+     "anime": true,
+     "toggle": false
+    }
+   ],
+   "tweens": 1,
+   "proprietes": [
+    "clipPath"
+   ],
    "boucles_css": 0,
    "animations_css": 0,
    "canvas": [],
@@ -2136,18 +2161,22 @@
    },
    "classes_exclusives": [
     "bref",
+    "bref-montagne",
     "bref-liste",
     "bref-n",
     "chiffre-tab",
     "bref-l"
    ],
    "data": [
+    "data-bref-montagne",
+    "data-effet",
     "data-anime",
     "data-compteur"
    ],
    "medias": {
     "capture": "medias/chalet-regina-maquette/en-le-chalet-fond-nuit-p1440.jpg",
-    "capture_m390": "medias/chalet-regina-maquette/en-le-chalet-fond-nuit-m390.jpg"
+    "capture_m390": "medias/chalet-regina-maquette/en-le-chalet-fond-nuit-m390.jpg",
+    "video": "medias/chalet-regina-maquette/en-le-chalet-fond-nuit-p720.mp4"
    }
   },
   {
@@ -2160,9 +2189,9 @@
    "sig": "section#services.section",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:139-153",
-    "css": "assets/css/site.css:344-353",
-    "js": "assets/js/site.js:225-230"
+    "html": "en/le-chalet.html:140-154",
+    "css": "assets/css/site.css:360-369",
+    "js": "assets/js/site.js:262-267"
    },
    "titre": "What is included, what is extra",
    "hauteur": 734,
@@ -2228,9 +2257,9 @@
    "sig": "section#petit-dejeuner.section",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:154-173",
-    "css": "assets/css/site.css:355-358",
-    "js": "assets/js/site.js:231-237,280-307,322 ; assets/js/socle/effets.js:151-158"
+    "html": "en/le-chalet.html:155-174",
+    "css": "assets/css/site.css:371-374",
+    "js": "assets/js/site.js:268-274,324,339-367,382 ; assets/js/socle/effets.js:151-158"
    },
    "titre": "Breakfast, from 7.45 to 10 am",
    "hauteur": 702,
@@ -2309,9 +2338,9 @@
    "sig": "section#ete.section",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:174-194",
-    "css": "assets/css/site.css:357-364",
-    "js": "assets/js/site.js:238-242,322"
+    "html": "en/le-chalet.html:175-195",
+    "css": "assets/css/site.css:373-380",
+    "js": "assets/js/site.js:275-279,382"
    },
    "titre": "Summer too",
    "hauteur": 702,
@@ -2391,8 +2420,8 @@
    "sig": "section#pratique.section",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:195-205",
-    "css": "assets/css/site.css:365-368,373-376",
+    "html": "en/le-chalet.html:196-206",
+    "css": "assets/css/site.css:381-384,389-392",
     "js": null
    },
    "titre": "Opening hours",
@@ -2447,9 +2476,9 @@
    "sig": "section.bande",
    "dans_main": true,
    "code": {
-    "html": "en/le-chalet.html:206-212",
-    "css": "assets/css/site.css:33-34,379-385,389,516",
-    "js": "assets/js/site.js:199 ; assets/js/socle/ouverture.js:160-237 ; assets/js/socle/voile.js:33 ; assets/js/socle/gouttiere.js:2-4,8,11,20,59-91,94,97,105 ; assets/js/socle/transitions.js:54-72"
+    "html": "en/le-chalet.html:207-213",
+    "css": "assets/css/site.css:33-34,395-401,405,532",
+    "js": "assets/js/site.js:236 ; assets/js/socle/ouverture.js:160-237 ; assets/js/socle/voile.js:33 ; assets/js/socle/gouttiere.js:2-4,8,11,20,59-91,94,97,105 ; assets/js/socle/transitions.js:54-72"
    },
    "titre": "Fancy staying here?",
    "hauteur": 229,
@@ -2519,8 +2548,8 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:114-127",
-    "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:25,69-71,77-79,176-177,195-197,210-211,218,239-240,244-247,253,279-285,291-293,300-305,310,318-323,331-336,361-364,397-399,415",
-    "js": "assets/js/site.js:15-42,255-263,309-311,322 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:25,69-71,77-79,180-181,208-210,223-224,231,255-256,260-263,269,295-301,307-309,316-321,326,334-339,347-352,377-380,413-415,431",
+    "js": "assets/js/site.js:15-42,213-234,292-300,369-371,382 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "The best rateis right here",
    "hauteur": 900,
@@ -2595,8 +2624,8 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:128-162",
-    "css": "assets/css/site.css:423-439",
-    "js": "assets/js/site.js:243-248"
+    "css": "assets/css/site.css:439-455",
+    "js": "assets/js/site.js:280-285"
    },
    "titre": "Prices, room by room",
    "hauteur": 928,
@@ -2664,8 +2693,8 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:163-184",
-    "css": "assets/css/socle.css:304-309 ; assets/css/site.css:38,441-467",
-    "js": "assets/js/site.js:154-166,280-307 ; assets/js/socle/ouverture.js:35-44 ; assets/js/socle/voile.js:9,33,54-74,138-168 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:2,111-140,214-234,300-313 ; assets/js/socle/onde.js:45,67-190 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:3,8,12-32 ; assets/js/socle/transitions.js:54-72 ; assets/js/socle/entete.js:6,42-56,60-165"
+    "css": "assets/css/socle.css:304-309 ; assets/css/site.css:38,457-483,539-540",
+    "js": "assets/js/site.js:165-187,327-367 ; assets/js/socle/ouverture.js:35-44 ; assets/js/socle/voile.js:9,33,54-74,138-168 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/apparitions.js:35-56 ; assets/js/socle/effets.js:2,111-140,214-234,300-313 ; assets/js/socle/onde.js:45,67-190 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:3,8,12-32 ; assets/js/socle/transitions.js:54-72 ; assets/js/socle/entete.js:6,42-56,60-165"
    },
    "titre": "Estimate my stay",
    "hauteur": 978,
@@ -2700,6 +2729,7 @@
     "champ",
     "champ--pas",
     "pas",
+    "pictos",
     "champ--radio",
     "est-total",
     "est-total-l",
@@ -2716,6 +2746,7 @@
     "data-pas",
     "data-cible",
     "data-valeur",
+    "data-pictos",
     "data-est-total",
     "data-prix",
     "data-est-a",
@@ -2742,8 +2773,8 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:185-195",
-    "css": "assets/css/site.css:469-476",
-    "js": "assets/js/site.js:249-254,322"
+    "css": "assets/css/site.css:485-492",
+    "js": "assets/js/site.js:286-291,382"
    },
    "titre": "Conditions",
    "hauteur": 596,
@@ -2808,7 +2839,7 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:196-201",
-    "css": "assets/css/site.css:477-481",
+    "css": "assets/css/site.css:493-497",
     "js": null
    },
    "titre": "Extras",
@@ -2861,12 +2892,12 @@
    "dans_main": true,
    "code": {
     "html": "en/tarifs.html:202-208",
-    "css": "assets/css/site.css:33-34,383-387,512-516",
-    "js": "assets/js/site.js:200-202"
+    "css": "assets/css/site.css:33-34,399-403,528-532,541",
+    "js": "assets/js/site.js:237-239"
    },
    "titre": "Ready to book?",
-   "hauteur": 573,
-   "hauteur_m390": 431,
+   "hauteur": 604,
+   "hauteur_m390": 462,
    "masque_m390": false,
    "position": "static",
    "cache": false,
