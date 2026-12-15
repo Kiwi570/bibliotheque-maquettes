@@ -1,0 +1,683 @@
+{
+ "maquette": {
+  "client": "centre de formation cantonal des jeunes footballeurs d'élite (Fribourg) : filières de FE-12 à M18, stages net+ FR, tournoi TPF St-Nicolas Cup",
+  "activite": [
+   "sport",
+   "formation",
+   "association"
+  ],
+  "concept": [
+   "jeu"
+  ],
+  "ambiance": [
+   "énergique",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "#0B4A8F",
+   "texte": "#ffffff",
+   "accent": "#E4FF3A",
+   "secondaire": "#F3F1E8"
+  },
+  "polices": {
+   "titres": "Unbounded",
+   "texte": "Instrument Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Le moment vend l'offre : la zone du but touchée ouvre la fiche du stage, inscription préremplie",
+   "Photos pro du club partout, aucune image générée",
+   "Filière lisible par année de naissance, du stage aux Young Boys"
+  ],
+  "reserves": [
+   "Ouvertures Formation et Stages de composition voisine",
+   "Vainqueurs de la dernière St-Nicolas Cup repris d'une image, à confirmer"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "trace-svg",
+   "parallaxe",
+   "compteur",
+   "révélation-image",
+   "canvas-2d",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "jeu",
+   "formulaire-par-étapes",
+   "saisie-personnalisee"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "le ballon qui tombe sur le rond central puis jongle",
+   "fil": "le terrain : lignes de craie, chasubles jaunes, plots"
+  },
+  "moment": {
+   "nom": "Le tir au but",
+   "section": "stages-tir",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur tire au but d'un geste, en glissant le ballon ou en touchant une zone : le gardien plonge du mauvais côté, le filet tremble, « But ! », et la zone touchée ouvre l'un des quatre stages net+ FR.",
+   "comprend": "Il comprend l'offre des stages : Basic (7 à 12 ans, 5 jours, CHF 320.–, 60 places), Gardiens (7 à 15 ans, 3 jours, CHF 210.–), Girls (CHF 210.–) et Futsal (CHF 250.–), chacun avec sa prochaine date.",
+   "ensuite": "Il peut ensuite s'inscrire au stage qu'il a marqué : le formulaire de la page Stages s'ouvre déjà rempli.",
+   "mecanique": "but en SVG (filet en motif, poteaux), quatre zones en vrais boutons avec nom et prix visibles, ballon bouton au pointeur et au doigt (glisser-lâcher, direction ou point de lâcher), trajectoire GSAP en arc, gardien qui plonge, fiches empilées dans une cellule de grille, démonstration arrêtée au premier geste",
+   "pour": [
+    "sport",
+    "tourisme",
+    "formation",
+    "association",
+    "commerce"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "centre de formation de football, club de jeunes, stages de football",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du socle"
+  },
+  "ouverture-panneau": {
+   "ignorer": "panneau d'intro du socle"
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête bleu du club, logo au loup, liens et bouton jaune « S'inscrire ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "menu": {
+   "ignorer": "menu plein écran du socle"
+  },
+  "debut": {
+   "titre": "Un canton. Un team. Un rêve.",
+   "role": "ouverture",
+   "description": "Slogan du club en Unbounded capitales, « rêve. » sur chasuble jaune, vraie photo d'un stage en carré arrondi ; un ballon dessiné tombe sur le rond central pendant l'intro puis jongle à côté de la photo, qui respire.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Le premier écran sur ordinateur était mesuré immobile : la photo respire nettement (échelle et glissement) en plus du ballon."
+  },
+  "stages-tir": {
+   "titre": "Tire, et choisis ton stage.",
+   "role": "outil-interactif",
+   "description": "Le moment : pelouse rayée, but dessiné avec quatre zones (Basic, Girls, Futsal, Gardiens, nom et prix visibles) ; tirer fait plonger le gardien, trembler le filet et ouvre la fiche du stage (âge, durée, places, prix, prochaine date, inscription préremplie).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Fiches empilées dans une seule cellule de grille (visibility) pour que la hauteur ne change pas ; gardien et filet aria-hidden, étiquettes des zones sur fond plein."
+  },
+  "filiere": {
+   "titre": "De la détection aux M18.",
+   "role": "étapes",
+   "description": "Ligne de touche qui se trace au défilement, plots qui s'allument par catégorie et année de naissance (E-11 à M18 puis Young Boys), bascule garçons et filles.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Les deux pistes empilées dans une cellule de grille : la bascule changeait la hauteur de la section (écran différent au rechargement)."
+  },
+  "team": {
+   "titre": "Un seul team pour tout le canton.",
+   "role": "chiffres",
+   "description": "Texte de présentation, quatre repères (1996, 99 clubs, 5 régions, 1 équipe dès M15) en grands chiffres jaunes, photo d'un entraînement en parallaxe.",
+   "animations": [
+    "compteur",
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "cup": {
+   "titre": "En décembre, l'Europe est venue jouer à Fribourg.",
+   "role": "preuves",
+   "description": "Bande encre : la TPF St-Nicolas Cup, les vainqueurs de la 9e édition (le Team surligné), photo sous la neige, et neuf ballons, un par édition.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "philosophie": {
+   "titre": "Le développement individuel de chaque joueur prime.",
+   "role": "manifeste",
+   "description": "Grande citation en Unbounded soulignée d'un trait qui se dessine, photo d'un joueur en chasuble qui se resserre.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "partenaires": {
+   "titre": "Ils font jouer le canton.",
+   "role": "preuves",
+   "description": "Partenaire principal en pleine largeur puis cinq logos en tuiles blanches sur le bleu.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Logos du site actuel avec de grandes marges blanches : détourés et recadrés avant le pipeline."
+  },
+  "appel": {
+   "titre": "Le ballon au pied, et l'envie d'aller plus loin ?",
+   "role": "appel",
+   "description": "Photo de groupe d'un stage en plein cadre, carte craie qui se pose comme une chasuble au défilement, deux boutons : stage ou essai.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo, slogan en jaune, contact, heures de réception, sommaire, réseaux ; mentions légales en texte « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "404-debut": {
+   "titre": "Arrêté !",
+   "role": "page-404",
+   "description": "Le gardien a bloqué le ballon : titre en lettres, vraie photo d'un jeune gardien.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "contact-debut": {
+   "titre": "Parlons football.",
+   "role": "contact",
+   "description": "Téléphone et e-mail en grand, carte craie avec un repère qui tombe et une onde, heures de réception avec le jour du jour repéré.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "contact-essai": {
+   "titre": "Postuler pour un essai.",
+   "role": "contact",
+   "description": "Candidature à une période d'essai : garçons ou filles, année de naissance qui donne la catégorie (FE-12 à M18), attestation du club d'origine, mention nLPD.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "contact-message": {
+   "titre": "Écrire au secrétariat.",
+   "role": "contact",
+   "description": "Formulaire simple, sujet prérempli par l'adresse, liens vers les réseaux.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-debut": {
+   "titre": "Former les meilleurs jeunes du canton.",
+   "role": "ouverture",
+   "description": "Titre et photo de toutes les équipes devant un pont couvert ; cinq plots orange tombent, un par région.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-team": {
+   "titre": "Quatre objectifs depuis 1996.",
+   "role": "manifeste",
+   "description": "Quatre objectifs du site actuel en cartes, coches qui se tracent une à une.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-regions": {
+   "titre": "Cinq régions, un seul team.",
+   "role": "méthode",
+   "description": "Schéma dessiné : cinq ronds (Sarine, Sud, Singine, Broye, Lac) reliés au rond jaune « Un team », traits qui se tracent.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Texte SVG sur des ronds frères : contraste mesuré sur le fond de la section, d'où la carte craie derrière le schéma."
+  },
+  "formation-filieres": {
+   "titre": "Les filières, année par année.",
+   "role": "étapes",
+   "description": "Deux colonnes garçons et filles, une carte par catégorie avec l'année de naissance, puis les détections E-11.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-young-boys": {
+   "titre": "Jusqu'aux Young Boys.",
+   "role": "preuves",
+   "description": "Collaboration avec le BSC Young Boys : flèche M15 → BSC YB qui se trace, photo des jeunes au Stadion Wankdorf.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-feminin": {
+   "titre": "Le football féminin a sa filière.",
+   "role": "services",
+   "description": "Photo de deux joueuses, trois équipes féminines et lien vers le stage Girls.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-philosophie": {
+   "titre": "Le développement individuel de chaque joueur prime.",
+   "role": "manifeste",
+   "description": "Trois piliers (le terrain, la personne, l'école) en cartes craie, photo d'une jeune gardienne.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-organigramme": {
+   "titre": "Qui fait tourner le Team.",
+   "role": "équipe",
+   "description": "Organigramme du site (capture d'écran) refait en HTML : comité, directeur, cinq pôles et leurs services ; traits qui se tracent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "formation-essai-bande": {
+   "titre": "Ton club pense que tu as le niveau ?",
+   "role": "appel",
+   "description": "Bande encre courte vers la candidature.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-debut": {
+   "titre": "TPF St-Nicolas Cup",
+   "role": "ouverture",
+   "description": "Titre géant sur encre avec le logo du tournoi, puis bandeau photo sous la neige où tombe une neige dessinée en canvas.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-lieux": {
+   "titre": "Dehors, puis dedans.",
+   "role": "services",
+   "description": "Deux cartes : photo de match dehors, terrain de salle dessiné en SVG ; un ballon passe de l'une à l'autre au défilement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-vainqueurs": {
+   "titre": "Les vainqueurs de la 9e édition.",
+   "role": "preuves",
+   "description": "Quatre catégories et leurs vainqueurs, le Team surligné, photo qui se resserre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-editions": {
+   "titre": "Neuf éditions depuis 2016.",
+   "role": "chiffres",
+   "description": "Frise de neuf années qui se trace et s'allume, clubs du palmarès en pastilles.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-partenaires": {
+   "titre": "Avec le soutien de",
+   "role": "preuves",
+   "description": "Huit logos des partenaires du tournoi en tuiles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "st-nicolas-cup-organisateurs": {
+   "titre": "Un club qui voudrait jouer la prochaine édition ?",
+   "role": "appel",
+   "description": "Bande bleue courte vers le message aux organisateurs.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": "Bande en flex : le titre découpé en lignes changeait de largeur et le bouton passait à la ligne (CLS 0,38) ; colonnes fixées en flex-basis."
+  },
+  "stages-debut": {
+   "titre": "Des vacances au centre de formation.",
+   "role": "ouverture",
+   "description": "Prix d'appel géant « dès CHF 210.– » qui se pose, titre, prochain stage avec compte à rebours, photo de futsal.",
+   "animations": [
+    "ouverture-orchestrée",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-stages-liste": {
+   "titre": "Quatre stages, un même terrain.",
+   "role": "offre",
+   "description": "Quatre cartes photo (Basic, Gardiens, Girls, Futsal) avec public, durée, places, prix et bouton qui préremplit l'inscription.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-compris": {
+   "titre": "Compris dans le prix.",
+   "role": "offre",
+   "description": "Les quatre « plus » du site actuel avec des pictogrammes dessinés en CSS (chasuble, ballon, joueur, coulisses).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-calendrier": {
+   "titre": "Les prochaines dates.",
+   "role": "agenda",
+   "description": "Sept dates en lignes : jour en grand, période et heures, places, prix, statut calculé (dans N jours, en cours, terminé) et bouton qui choisit la date.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-inscription": {
+   "titre": "Inscription.",
+   "role": "contact",
+   "description": "Formulaire en trois étapes (le stage, l'enfant, vos coordonnées) avec récapitulatif jaune collé et total.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-questions": {
+   "titre": "Questions pratiques.",
+   "role": "faq",
+   "description": "Cinq questions tirées du site actuel.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  },
+  "stages-secretariat": {
+   "titre": "Une question avant d'inscrire votre enfant ?",
+   "role": "appel",
+   "description": "Rappel de la prochaine date en tuile jaune, prix, bouton vers le secrétariat.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": ""
+  }
+ }
+}

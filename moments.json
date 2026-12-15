@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "teamaff-maquette",
+   "section": "teamaff-maquette/stages-tir",
+   "nom": "Le tir au but",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur tire au but d'un geste, en glissant le ballon ou en touchant une zone : le gardien plonge du mauvais côté, le filet tremble, « But ! », et la zone touchée ouvre l'un des quatre stages net+ FR.",
+   "comprend": "Il comprend l'offre des stages : Basic (7 à 12 ans, 5 jours, CHF 320.–, 60 places), Gardiens (7 à 15 ans, 3 jours, CHF 210.–), Girls (CHF 210.–) et Futsal (CHF 250.–), chacun avec sa prochaine date.",
+   "ensuite": "Il peut ensuite s'inscrire au stage qu'il a marqué : le formulaire de la page Stages s'ouvre déjà rempli.",
+   "forme": "main",
+   "mecanique": "but en SVG (filet en motif, poteaux), quatre zones en vrais boutons avec nom et prix visibles, ballon bouton au pointeur et au doigt (glisser-lâcher, direction ou point de lâcher), trajectoire GSAP en arc, gardien qui plonge, fiches empilées dans une cellule de grille, démonstration arrêtée au premier geste",
+   "pour": [
+    "sport",
+    "tourisme",
+    "formation",
+    "association",
+    "commerce"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/teamaff-maquette/stages-tir-1.jpg",
+    "moments/teamaff-maquette/stages-tir-2.jpg"
+   ]
+  },
+  {
    "depot": "exaps-maquette",
    "section": "exaps-maquette/rythme",
    "nom": "Tenez le rythme",
