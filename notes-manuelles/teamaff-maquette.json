@@ -48,9 +48,10 @@
   "interactions": [
    "jeu",
    "formulaire-par-étapes",
-   "saisie-personnalisee"
+   "saisie-personnalisee",
+   "filtres"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : défi des quatre zones dans le tir au but, « Choisis ton année » sur la filière, macaron qui tourne sur l'ouverture, nouvelle ouverture de La formation (photo bord à bord), étiquettes de filières, pictogrammes dessinés des stages.",
   "accueil": "debut",
   "plan": "outil-d-abord",
   "grille": {
@@ -62,10 +63,10 @@
    "section": "stages-tir",
    "famille": "geste",
    "forme": "main",
-   "voit": "Le visiteur tire au but d'un geste, en glissant le ballon ou en touchant une zone : le gardien plonge du mauvais côté, le filet tremble, « But ! », et la zone touchée ouvre l'un des quatre stages net+ FR.",
+   "voit": "Le visiteur tire au but d'un geste, en glissant le ballon ou en touchant une zone : le gardien plonge du mauvais côté, le filet tremble, « But ! », et la zone touchée ouvre l'un des quatre stages net+ FR ; un défi l'invite à marquer les quatre zones jusqu'au « Carton plein ! ».",
    "comprend": "Il comprend l'offre des stages : Basic (7 à 12 ans, 5 jours, CHF 320.–, 60 places), Gardiens (7 à 15 ans, 3 jours, CHF 210.–), Girls (CHF 210.–) et Futsal (CHF 250.–), chacun avec sa prochaine date.",
    "ensuite": "Il peut ensuite s'inscrire au stage qu'il a marqué : le formulaire de la page Stages s'ouvre déjà rempli.",
-   "mecanique": "but en SVG (filet en motif, poteaux), quatre zones en vrais boutons avec nom et prix visibles, ballon bouton au pointeur et au doigt (glisser-lâcher, direction ou point de lâcher), trajectoire GSAP en arc, gardien qui plonge, fiches empilées dans une cellule de grille, démonstration arrêtée au premier geste",
+   "mecanique": "but en SVG (filet en motif, poteaux), quatre zones en vrais boutons avec nom et prix visibles, ballon bouton au pointeur et au doigt (glisser-lâcher, direction ou point de lâcher), trajectoire GSAP en arc, gardien qui plonge, fiches empilées dans une cellule de grille, démonstration arrêtée au premier geste ; défi des quatre zones (coches, compteur de ballons), descente vers la fiche sur téléphone",
    "pour": [
     "sport",
     "tourisme",
@@ -107,7 +108,7 @@
   "debut": {
    "titre": "Un canton. Un team. Un rêve.",
    "role": "ouverture",
-   "description": "Slogan du club en Unbounded capitales, « rêve. » sur chasuble jaune, vraie photo d'un stage en carré arrondi ; un ballon dessiné tombe sur le rond central pendant l'intro puis jongle à côté de la photo, qui respire.",
+   "description": "Slogan du club en Unbounded capitales, « rêve. » sur chasuble jaune, vraie photo d'un stage en carré arrondi ; un ballon dessiné tombe sur le rond central pendant l'intro puis jongle à côté de la photo, qui respire. Un macaron « Depuis 1996 · Un canton · Un team » tourne sur la photo.",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte"
@@ -140,16 +141,17 @@
   "filiere": {
    "titre": "De la détection aux M18.",
    "role": "étapes",
-   "description": "Ligne de touche qui se trace au défilement, plots qui s'allument par catégorie et année de naissance (E-11 à M18 puis Young Boys), bascule garçons et filles.",
+   "description": "Choisis ton année de naissance (2009 à 2019) : la catégorie de la saison s'affiche et son plot s'allume ; ligne de touche qui se trace au défilement, plots par catégorie et année (E-11 à M18 puis Young Boys), bascule garçons et filles.",
    "animations": [
     "progression-fixée",
     "révélation-texte"
    ],
    "interactions": [
-    "filtres"
+    "filtres",
+    "saisie-personnalisee"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": false,
    "module": null,
    "pieges": "Les deux pistes empilées dans une cellule de grille : la bascule changeait la hauteur de la section (écran différent au rechargement)."
@@ -323,7 +325,7 @@
   "formation-debut": {
    "titre": "Former les meilleurs jeunes du canton.",
    "role": "ouverture",
-   "description": "Titre et photo de toutes les équipes devant un pont couvert ; cinq plots orange tombent, un par région.",
+   "description": "Photo de toutes les équipes devant un pont couvert, bord à bord à gauche sur toute la hauteur ; titre à droite et cinq plots orange qui tombent, un par région.",
    "animations": [
     "ouverture-orchestrée",
     "parallaxe"
@@ -373,7 +375,7 @@
   "formation-filieres": {
    "titre": "Les filières, année par année.",
    "role": "étapes",
-   "description": "Deux colonnes garçons et filles, une carte par catégorie avec l'année de naissance, puis les détections E-11.",
+   "description": "Deux colonnes garçons et filles, une carte par catégorie avec l'année de naissance, puis les détections E-11. Étiquettes de couleur Footeco, Élite et Féminin.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -602,7 +604,7 @@
   "stages-compris": {
    "titre": "Compris dans le prix.",
    "role": "offre",
-   "description": "Les quatre « plus » du site actuel avec des pictogrammes dessinés en CSS (chasuble, ballon, joueur, coulisses).",
+   "description": "Les quatre « plus » du site actuel avec des pictogrammes dessinés en SVG (chasuble, ballon, bulle et étoile, porte des coulisses).",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -650,7 +652,7 @@
   "stages-questions": {
    "titre": "Questions pratiques.",
    "role": "faq",
-   "description": "Cinq questions tirées du site actuel.",
+   "description": "Cinq questions tirées du site actuel, à côté d'une photo du stage Girls.",
    "animations": [
     "apparition-au-défilement"
    ],
