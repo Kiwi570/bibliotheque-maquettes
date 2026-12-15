@@ -31,8 +31,8 @@
   ],
   "reserves": [
    "Pas de logo client : mot EXAPS composé dans la police des titres",
-   "Portraits de l'équipe petits (600 à 780 px) et attribués d'après l'ordre de la page",
-   "Plan du siège très schématique"
+   "Portraits de l’équipe petits (600 à 780 px)",
+   "Mention « Illustration générée » à 12 px"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -50,7 +50,7 @@
    "recherche",
    "formulaire-par-étapes"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : liens préremplis réparés (?[object Object]), moment enrichi (écran quadrillé, anneau vert ou ambre, graphique des compressions au débriefing), catalogue regroupé en 9 fiches, chrono QUALISIM qui suit l’onglet, carte de l’interlocutrice à la place d’un faux plan, faits non vérifiés retirés.",
   "accueil": "debut",
   "plan": "recit-lineaire",
   "grille": {
@@ -65,7 +65,7 @@
    "voit": "Le visiteur pose les mains sur le scope : chaque appui (clic, doigt ou barre d'espace) est une compression qui s'inscrit sur la courbe, et le compteur affiche son rythme.",
    "comprend": "Il comprend ce que la simulation entraîne : le bon geste au bon rythme (100 à 120 par minute, recommandations ERC 2025), puis le débriefing qui suit, comme après chacune des quatre mises en situation d'une journée QUALISIM.",
    "ensuite": "Il peut ensuite choisir la formation de son service.",
-   "mecanique": "canvas 2D à balayage (ECG en fibrillation + artefacts de compression, courbe de compression), rythme calculé sur les derniers appuis, jauge 60-160, démonstration fantôme arrêtée au premier geste, débriefing après 20 appuis",
+   "mecanique": "canvas 2D à balayage sur écran quadrillé (ECG en fibrillation + artefacts de compression, courbe de compression), rythme sur les derniers appuis, anneau du bouton vert ou ambre selon la cible, jauge 60-160, démonstration fantôme arrêtée au premier geste, débriefing après 20 appuis avec un graphique de chaque compression face à la bande 100-120",
    "pour": [
     "santé",
     "sport",
@@ -183,7 +183,7 @@
   "rythme": {
    "titre": "Tenez le rythme",
    "role": "outil-interactif",
-   "description": "Le moment : scope plein écran, deux voies (ECG et compression), rythme, compteur, jauge 100-120 et gros bouton ; débriefing après 20 appuis.",
+   "description": "Le moment : scope plein écran quadrillé, deux voies (ECG en FV et compression), rythme, compteur, jauge 100-120, gros bouton dont l’anneau passe au vert dans la cible ; débriefing après 20 appuis avec le graphique de chaque compression.",
    "animations": [
     "canvas-2d"
    ],
@@ -197,7 +197,8 @@
    "module": null,
    "pieges": [
     "Sur téléphone, masquer la barre fixe pendant la scène (data-masque-barre)",
-    "À 320 px, passer le bouton sous les valeurs : le libellé « Compressions » était coupé"
+    "À 320 px, passer le bouton sous les valeurs : le libellé « Compressions » était coupé",
+    "Le graphique du débriefing se construit en barres HTML (hauteur en %), pas en canvas : il reste net et accessible (role img)"
    ]
   },
   "session": {
@@ -253,7 +254,7 @@
   "reconnaissance": {
    "titre": "Certifié, accrédité, finançable",
    "role": "preuves",
-   "description": "Qualiopi (tampon qui se pose), DPC, OPCO, bande verte « À partir de 550 € » et devis.",
+   "description": "Qualiopi, DPC, OPCO au même format (grand sigle), tampon Qualiopi qui se pose, bande verte « À partir de 550 € » et devis.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -269,7 +270,7 @@
   "appel": {
    "titre": "Votre service, vos scénarios",
    "role": "appel",
-   "description": "Grand appel typographique sur vert profond, trace ECG pleine largeur, bouton.",
+   "description": "Grand appel typographique sur vert profond ; la trace ECG pleine largeur finit sur le bouton.",
    "animations": [
     "trace-svg",
     "révélation-texte"
@@ -400,7 +401,7 @@
   "a-propos-reseaux": {
    "titre": "Des réseaux de la simulation",
    "role": "preuves",
-   "description": "SIFEM, SoFraSimS, ABASS, HAS en tuiles.",
+   "description": "SIFEM, SoFraSimS, universités (Strasbourg, Laval) et HAS en tuiles vert profond.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -433,7 +434,7 @@
   "contact-interlocuteurs": {
    "titre": "Vos interlocuteurs",
    "role": "contact",
-   "description": "Cartes Julie et Morgan, handicap, plan schématique du siège avec un pouls.",
+   "description": "Carte de Julie Barenghi, l’interlocutrice, avec portrait, liens et « Réponse sous 48 heures » qui bat ; Morgan Jaffrelot et l’accessibilité à côté.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -466,7 +467,7 @@
   "formations-catalogue": {
    "titre": "Trouver sa formation",
    "role": "produits",
-   "description": "Recherche, filtres par service ou thème dans l’adresse, fiches avec jauge de durée et demande préremplie.",
+   "description": "Recherche, filtres par service ou thème dans l’adresse, 9 fiches où les variantes de durée sont regroupées avec une jauge par format, demande préremplie.",
    "animations": [
     "apparition-au-défilement",
     "filtre-anime"
@@ -534,7 +535,7 @@
   "qualisim-deroule": {
    "titre": "Quatre scénarios, quatre débriefings",
    "role": "méthode",
-   "description": "Onglets bloc et maternité, chrono des quatre scénarios qui se cochent au défilement.",
+   "description": "Onglets bloc et maternité ; le chrono des quatre scénarios montre les exemples réels du programme et suit l’onglet, chacun se coche au défilement.",
    "animations": [
     "progression-fixée",
     "révélation-image"

@@ -4,7 +4,7 @@
  "page": "index",
  "titre": "Tenez le rythme",
  "role": "outil-interactif",
- "description": "Le moment : scope plein écran, deux voies (ECG et compression), rythme, compteur, jauge 100-120 et gros bouton ; débriefing après 20 appuis.",
+ "description": "Le moment : scope plein écran quadrillé, deux voies (ECG en FV et compression), rythme, compteur, jauge 100-120, gros bouton dont l’anneau passe au vert dans la cible ; débriefing après 20 appuis avec le graphique de chaque compression.",
  "animations": [
   "canvas-2d"
  ],
@@ -21,9 +21,9 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:211-257",
-  "css": "assets/css/site.css:37,129-192,447-451,467-480,516-518,526-531,547-551,565-568",
-  "js": "assets/js/site.js:2,14-64,73-195,372-378 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/onde.js:59 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/formulaires.js:34-58"
+  "html": "index.html:211-261",
+  "css": "assets/css/site.css:37,129-192,447-451,467-480,516-518,526-531,547-551,565-568,580-600",
+  "js": "assets/js/site.js:2,14-64,73-205,386-392 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/onde.js:59 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/formulaires.js:34-58"
  },
  "medias": {
   "capture": "medias/exaps-maquette/rythme-p1440.jpg",
@@ -32,7 +32,8 @@
  },
  "pieges": [
   "Sur téléphone, masquer la barre fixe pendant la scène (data-masque-barre)",
-  "À 320 px, passer le bouton sous les valeurs : le libellé « Compressions » était coupé"
+  "À 320 px, passer le bouton sous les valeurs : le libellé « Compressions » était coupé",
+  "Le graphique du débriefing se construit en barres HTML (hauteur en %), pas en canvas : il reste net et accessible (role img)"
  ],
  "mesures": {
   "hauteur_p1440": 900,
