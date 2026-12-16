@@ -1,8 +1,8 @@
 {
  "depot": "jonglerie-maquette",
- "commit": "90ef765",
- "date_commit": "2026-12-16T20:20:23+01:00",
- "genere": "2026-12-16T19:26:21.650Z",
+ "commit": "227051a",
+ "date_commit": "2026-12-16T21:22:48+01:00",
+ "genere": "2026-12-16T20:28:42.292Z",
  "pages": {
   "404": {
    "fichier": "404.html",
@@ -341,7 +341,7 @@
    "dans_main": false,
    "code": {
     "html": "index.html:64-64",
-    "css": "assets/css/socle.css:221-222 ; assets/css/site.css:60-61",
+    "css": "assets/css/socle.css:221-222 ; assets/css/site.css:60-61,595-598",
     "js": "assets/js/socle/voile.js:2,20-24 ; assets/js/socle/transitions.js:54-72"
    },
    "titre": "",
@@ -353,8 +353,8 @@
    "scrolltriggers": [],
    "tweens": 0,
    "proprietes": [],
-   "boucles_css": 0,
-   "animations_css": 0,
+   "boucles_css": 3,
+   "animations_css": 3,
    "canvas": [],
    "decoupe": 0,
    "sticky": 0,
@@ -372,7 +372,8 @@
     "liens": 0
    },
    "classes_exclusives": [
-    "voile-contenu"
+    "voile-contenu",
+    "voile-balles"
    ],
    "data": [
     "data-voile",
@@ -400,7 +401,7 @@
    "code": {
     "html": "index.html:65-69",
     "css": "assets/css/socle.css:230-233 ; assets/css/site.css:52-56",
-    "js": "assets/js/site.js:275-278 ; assets/js/socle/ouverture.js:22-30,160-237"
+    "js": "assets/js/site.js:290-293 ; assets/js/socle/ouverture.js:22-30,160-237"
    },
    "titre": "",
    "hauteur": 0,
@@ -576,9 +577,9 @@
    "sig": "section#debut.hero",
    "dans_main": true,
    "code": {
-    "html": "index.html:108-138",
-    "css": "assets/css/site.css:71-89,213,221-225,244-252,274,280,538-539",
-    "js": "assets/js/site.js:24-37,280-285,293-296,300-304 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
+    "html": "index.html:108-136",
+    "css": "assets/css/site.css:71-85,89,213,221-224,244-252,274,280,538-539,549-552",
+    "js": "assets/js/site.js:24-37,295-300,308-311,315-319 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "La jonglerie à la portée de tous",
    "hauteur": 900,
@@ -604,7 +605,7 @@
     "details": 0,
     "onglets": 0,
     "deplies": 0,
-    "images": 2,
+    "images": 0,
     "liens": 2
    },
    "classes_exclusives": [
@@ -621,10 +622,10 @@
     "hero-visuel",
     "hero-huit",
     "huit-groupe",
+    "avant-bras",
+    "paume",
     "huit-ombre",
-    "huit",
-    "main-trait",
-    "hero-photo"
+    "huit"
    ],
    "data": [
     "data-anime",
@@ -634,8 +635,7 @@
     "data-action-principale",
     "data-survol",
     "data-info-cle",
-    "data-iris-centre",
-    "data-prioritaire"
+    "data-iris-centre"
    ],
    "medias": {
     "capture": "medias/jonglerie-maquette/debut-p1440.jpg",
@@ -651,9 +651,9 @@
    "sig": "section#trucs.trucs",
    "dans_main": true,
    "code": {
-    "html": "index.html:139-228",
-    "css": "assets/css/socle.css:283-288 ; assets/css/site.css:92-121,214-218,226-228,233-234,253-261,278-279",
-    "js": "assets/js/site.js:40-106,115-153 ; assets/js/socle/index.js:37-58 ; assets/js/socle/ouverture.js:22-30 ; assets/js/socle/effets.js:13,111-140,214-234,346,407-428 ; assets/js/socle/onde.js:12,33 ; assets/js/socle/mesures.js:42-78"
+    "html": "index.html:137-226",
+    "css": "assets/css/socle.css:283-288 ; assets/css/site.css:92-121,214-218,226-228,233-234,253-261,278-279,546,555,613",
+    "js": "assets/js/site.js:52-120,129-167 ; assets/js/socle/index.js:37-58 ; assets/js/socle/ouverture.js:22-30 ; assets/js/socle/effets.js:13,111-140,214-234,346,407-428 ; assets/js/socle/onde.js:12,33 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Touchez un truc : sa trajectoire se dessine",
    "hauteur": 900,
@@ -695,6 +695,7 @@
     "jambes",
     "traces",
     "trace",
+    "nom-truc",
     "trucs-aide",
     "trucs-fiches",
     "fiche-truc",
@@ -716,6 +717,7 @@
     "data-pose",
     "data-bras",
     "data-jambes",
+    "data-nom-truc",
     "data-fiche",
     "data-inactive",
     "data-libelle",
@@ -735,9 +737,9 @@
    "sig": "section#disciplines.disciplines",
    "dans_main": true,
    "code": {
-    "html": "index.html:229-289",
-    "css": "assets/css/site.css:124-134,235,262,332",
-    "js": "assets/js/site.js:115-153 ; assets/js/socle/voile.js:54-74 ; assets/js/socle/onde.js:8 ; assets/js/socle/boucles.js:2"
+    "html": "index.html:227-287",
+    "css": "assets/css/site.css:124-134,235,262,332,563",
+    "js": "assets/js/site.js:129-167 ; assets/js/socle/voile.js:54-74 ; assets/js/socle/effets.js:358-402 ; assets/js/socle/onde.js:8 ; assets/js/socle/boucles.js:2"
    },
    "titre": "Cinq façons de commencer",
    "hauteur": 965,
@@ -787,6 +789,8 @@
    ],
    "data": [
     "data-anime",
+    "data-survol",
+    "data-survol-force",
     "data-libelle",
     "data-grok"
    ],
@@ -805,13 +809,13 @@
    "sig": "section#ateliers.ateliers-accueil",
    "dans_main": true,
    "code": {
-    "html": "index.html:290-307",
-    "css": "assets/css/site.css:27,137-147,263-265,335,487,496",
-    "js": "assets/js/site.js:115-153"
+    "html": "index.html:288-305",
+    "css": "assets/css/site.css:27,137-147,263-265,335,487,496,603-605",
+    "js": "assets/js/site.js:129-167"
    },
    "titre": "Des ateliers qui viennent à vous",
    "hauteur": 1146,
-   "hauteur_m390": 1927,
+   "hauteur_m390": 1296,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -892,9 +896,9 @@
    "sig": "section#olympiades.olympiades-accueil",
    "dans_main": true,
    "code": {
-    "html": "index.html:308-328",
-    "css": "assets/css/site.css:151-165,237-239,263,269",
-    "js": "assets/js/site.js:115-153 ; assets/js/socle/effets.js:214-234"
+    "html": "index.html:306-326",
+    "css": "assets/css/site.css:151-165,237-239,263,269,558-560",
+    "js": "assets/js/site.js:129-167 ; assets/js/socle/effets.js:214-234"
    },
    "titre": "Les Olympiades de jonglerie",
    "hauteur": 741,
@@ -981,9 +985,9 @@
    "sig": "section#boutique.boutique-accueil",
    "dans_main": true,
    "code": {
-    "html": "index.html:329-394",
-    "css": "assets/css/site.css:28,36-37,168-178,236,266-268,439",
-    "js": "assets/js/site.js:115-153,266 ; assets/js/socle/voile.js:8,42,95,136-168 ; assets/js/socle/onde.js:59 ; assets/js/socle/transitions.js:25-46,52,74-115"
+    "html": "index.html:327-392",
+    "css": "assets/css/site.css:28,36-37,168-178,236,266-268,439,580",
+    "js": "assets/js/site.js:129-167,281 ; assets/js/socle/voile.js:8,42,95,136-168 ; assets/js/socle/onde.js:59 ; assets/js/socle/transitions.js:25-46,52,74-115"
    },
    "titre": "Le matériel pour s’y mettre",
    "hauteur": 883,
@@ -1054,9 +1058,9 @@
    "sig": "section#fondateur.fondateur",
    "dans_main": true,
    "code": {
-    "html": "index.html:395-413",
-    "css": "assets/css/site.css:181-187,263,270",
-    "js": "assets/js/site.js:115-153"
+    "html": "index.html:393-411",
+    "css": "assets/css/site.css:64-68,181-187,263,270,360",
+    "js": "assets/js/site.js:129-167"
    },
    "titre": "Bernard Lebel, jongleur depuis plus de 25 ans",
    "hauteur": 690,
@@ -1098,6 +1102,7 @@
     "fondateur",
     "fondateur-grille",
     "fondateur-media",
+    "photo-scotchee",
     "valeurs-titre",
     "valeurs"
    ],
@@ -1120,9 +1125,9 @@
    "sig": "section#fin.fin",
    "dans_main": true,
    "code": {
-    "html": "index.html:414-434",
+    "html": "index.html:412-432",
     "css": "assets/css/socle.css:304-311 ; assets/css/site.css:31-32,190-203,263,286-287",
-    "js": "assets/js/site.js:115-153 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+    "js": "assets/js/site.js:129-167 ; assets/js/socle/ouverture.js:18,55-80,92-146 ; assets/js/socle/voile.js:138-168 ; assets/js/socle/gouttiere.js:14,59-91 ; assets/js/socle/apparitions.js:21 ; assets/js/socle/effets.js:18,185,214-234 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/compteurs.js:6-36 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Un atelier dans votre école ?",
    "hauteur": 608,
@@ -1204,13 +1209,13 @@
    "sig": "footer#pied.pied",
    "dans_main": false,
    "code": {
-    "html": "index.html:436-455",
-    "css": "assets/css/socle.css:328-333 ; assets/css/site.css:207-209",
-    "js": "assets/js/socle/mesures.js:42-78 ; assets/js/socle/transitions.js:16-23"
+    "html": "index.html:434-457",
+    "css": "assets/css/socle.css:328-333 ; assets/css/site.css:207-209,588-592",
+    "js": "assets/js/site.js:40-49 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/transitions.js:16-23"
    },
    "titre": "",
-   "hauteur": 446,
-   "hauteur_m390": 985,
+   "hauteur": 588,
+   "hauteur_m390": 1127,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1237,11 +1242,15 @@
    },
    "classes_exclusives": [
     "pied",
+    "pied-signature",
+    "pied-huit",
+    "pied-phrase",
     "pied-grille",
     "pied-logo",
     "pied-bas"
    ],
    "data": [
+    "data-effet",
     "data-libelle",
     "data-sans-transition"
    ],
@@ -1261,7 +1270,7 @@
    "code": {
     "html": "404.html:108-120",
     "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:26,40,64-68,94,175,204,223,264,278,328,341,360,478-480,492-493,498-499,521,534-538",
-    "js": "assets/js/site.js:115-153,283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:129-167,298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Cette balle est tombée",
    "hauteur": 810,
@@ -1327,7 +1336,7 @@
    "code": {
     "html": "apprendre.html:108-120",
     "css": "assets/css/socle.css:246-251,256,265,270,283-289 ; assets/css/site.css:26,81,94,223,251,274-278,293-294,300-305,492-495,515,520-522,530-531,538",
-    "js": "assets/js/site.js:283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,33,43-51,54-74,138-168 ; assets/js/socle/etat.js:28 ; assets/js/socle/gouttiere.js:1-2,20 ; assets/js/socle/effets.js:236-267 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/defilement.js:48-86 ; assets/js/socle/lecture.js:1-2,5-30 ; assets/js/socle/transitions.js:25-46,54-72 ; assets/js/socle/entete.js:42-56"
+    "js": "assets/js/site.js:298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,33,43-51,54-74,138-168 ; assets/js/socle/etat.js:28 ; assets/js/socle/gouttiere.js:1-2,20 ; assets/js/socle/effets.js:236-267 ; assets/js/socle/mesures.js:25-34 ; assets/js/socle/defilement.js:48-86 ; assets/js/socle/lecture.js:1-2,5-30 ; assets/js/socle/transitions.js:25-46,54-72 ; assets/js/socle/entete.js:42-56"
    },
    "titre": "Apprendre à jongler, gratuitement",
    "hauteur": 900,
@@ -1393,12 +1402,12 @@
    "dans_main": true,
    "code": {
     "html": "apprendre.html:121-285",
-    "css": "assets/css/site.css:295-297,306-317,496",
-    "js": "assets/js/site.js:156-170,265-266 ; assets/js/socle/mesures.js:42-78"
+    "css": "assets/css/site.css:295-297,306-317,496,566-577,606-610",
+    "js": "assets/js/site.js:170-184,280-281 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Les 27 tutoriels à trois balles",
-   "hauteur": 2160,
-   "hauteur_m390": 3352,
+   "hauteur": 1813,
+   "hauteur_m390": 2699,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -1433,7 +1442,10 @@
     "niveau-desc",
     "liste-tutos",
     "tuto",
+    "tuto--trace",
     "tuto-num",
+    "mini-traj",
+    "tuto-texte",
     "tuto-nom",
     "tuto-duree",
     "tuto-lien"
@@ -1471,8 +1483,8 @@
     {
      "pin": false,
      "scrub": 0.5,
-     "debut": 2489,
-     "fin": 2905,
+     "debut": 2142,
+     "fin": 2558,
      "anime": true,
      "toggle": false
     }
@@ -1591,8 +1603,8 @@
    "dans_main": true,
    "code": {
     "html": "apprendre.html:362-373",
-    "css": "assets/css/site.css:33-34,143-146,265,334-335,487,496",
-    "js": "assets/js/site.js:115-153"
+    "css": "assets/css/site.css:33-34,143-146,265,334-335,487,496,603-605",
+    "js": "assets/js/site.js:129-167"
    },
    "titre": "Pour les enseignants",
    "hauteur": 617,
@@ -1702,7 +1714,7 @@
    "code": {
     "html": "ateliers.html:108-121",
     "css": "assets/css/socle.css:283-288,298-301 ; assets/css/site.css:26,81,94,148,204,223,251,273-278,338-343,500-504,515,521-524,528-538",
-    "js": "assets/js/site.js:283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Des ateliers qui viennent à vous",
    "hauteur": 900,
@@ -1780,7 +1792,7 @@
    "code": {
     "html": "ateliers.html:122-130",
     "css": "assets/css/site.css:344-349",
-    "js": "assets/js/site.js:172-195,246-258"
+    "js": "assets/js/site.js:186-209,260-272"
    },
    "titre": "Pour qui ?",
    "hauteur": 481,
@@ -1845,8 +1857,8 @@
    "dans_main": true,
    "code": {
     "html": "ateliers.html:131-147",
-    "css": "assets/css/site.css:33-34,144-147,350-352,496",
-    "js": "assets/js/site.js:115-153,172-195"
+    "css": "assets/css/site.css:33-34,144-147,350-352,496,603-604",
+    "js": "assets/js/site.js:129-167,186-209"
    },
    "titre": "Six formules",
    "hauteur": 827,
@@ -1904,7 +1916,7 @@
    "code": {
     "html": "ateliers.html:148-158",
     "css": "assets/css/site.css:285,353-357,492",
-    "js": "assets/js/site.js:246-258"
+    "js": "assets/js/site.js:260-272"
    },
    "titre": "Ce qu’on fait en atelier",
    "hauteur": 487,
@@ -2022,7 +2034,7 @@
    "code": {
     "html": "ateliers.html:194-236",
     "css": "assets/css/socle.css:304-311 ; assets/css/site.css:27,200-203,361-377,492,496,505",
-    "js": "assets/js/site.js:173-195,267 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+    "js": "assets/js/site.js:187-209,282 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
    },
    "titre": "Votre soumission",
    "hauteur": 1639,
@@ -2142,7 +2154,7 @@
    "code": {
     "html": "boutique.html:108-139",
     "css": "assets/css/socle.css:283-288 ; assets/css/site.css:26,81,94,148,223,251,274-278,293,430-435,492-493,509-510,515,521-522,530-531,538",
-    "js": "assets/js/site.js:2,246-258,283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:27,40,151-158 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:260-272,298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Le matériel pour s’y mettre",
    "hauteur": 828,
@@ -2204,11 +2216,11 @@
    "dans_main": true,
    "code": {
     "html": "boutique.html:140-548",
-    "css": "assets/css/site.css:27,33-34,173-178,295-297,436-452,484,508,512",
-    "js": "assets/js/site.js:157-170,198-244,265-266 ; assets/js/socle/mesures.js:42-78"
+    "css": "assets/css/site.css:27,33-34,173-178,295-297,436-452,484,508,512,580-582",
+    "js": "assets/js/site.js:171-184,212-258,280-281 ; assets/js/socle/mesures.js:42-78"
    },
    "titre": "Le catalogue",
-   "hauteur": 4650,
+   "hauteur": 3592,
    "hauteur_m390": 8755,
    "masque_m390": false,
    "position": "relative",
@@ -2300,8 +2312,8 @@
     {
      "pin": false,
      "scrub": 0.5,
-     "debut": 4835,
-     "fin": 5355,
+     "debut": 3777,
+     "fin": 4297,
      "anime": true,
      "toggle": false
     }
@@ -2410,7 +2422,7 @@
    "code": {
     "html": "contact.html:108-121",
     "css": "assets/css/socle.css:126,283-288,293-301 ; assets/css/site.css:26,33-34,40,64-68,81,94,175,204,223,251,264,274-278,293,328,341,360,461-464,492-493,498-499,515,521-522,530-538",
-    "js": "assets/js/site.js:115-153,283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:129-167,298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Parlons de votre projet",
    "hauteur": 774,
@@ -2551,7 +2563,7 @@
    "code": {
     "html": "contact.html:141-157",
     "css": "assets/css/site.css:27,285,467-475,492",
-    "js": "assets/js/site.js:2,17-21,24-37,40-106 ; assets/js/socle/voile.js:95-130 ; assets/js/socle/effets.js:15,27,40,151-158,214-234,407-428 ; assets/js/socle/onde.js:1,192-204 ; assets/js/socle/transitions.js:52-115"
+    "js": "assets/js/site.js:17-21,24-37,40-49,52-120 ; assets/js/socle/voile.js:95-130 ; assets/js/socle/effets.js:15,214-234,407-428 ; assets/js/socle/onde.js:1,192-204 ; assets/js/socle/transitions.js:52-115"
    },
    "titre": "Nous nous déplaçons partout au Québec",
    "hauteur": 506,
@@ -2615,7 +2627,7 @@
    "code": {
     "html": "olympiades.html:108-125",
     "css": "assets/css/socle.css:283-288 ; assets/css/site.css:26,81,94,148,223,251,274,278,381-385,492,511,516-517,521-523,531,538",
-    "js": "assets/js/site.js:283,286-287,293,302,306 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+    "js": "assets/js/site.js:298,301-302,308,317,321 ; assets/js/socle/ouverture.js:32,160-237 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
    },
    "titre": "Les Olympiades de jonglerie",
    "hauteur": 836,
@@ -2744,12 +2756,12 @@
    "dans_main": true,
    "code": {
     "html": "olympiades.html:132-164",
-    "css": "assets/css/site.css:163-164,388-398,485,506",
+    "css": "assets/css/site.css:163-164,388-398,485,506,559,585",
     "js": "assets/js/socle/effets.js:214-234"
    },
    "titre": "Cinq épreuves",
-   "hauteur": 642,
-   "hauteur_m390": 1356,
+   "hauteur": 666,
+   "hauteur_m390": 1428,
    "masque_m390": false,
    "position": "static",
    "cache": false,
@@ -2758,7 +2770,7 @@
      "pin": false,
      "scrub": 0.5,
      "debut": 655,
-     "fin": 1111,
+     "fin": 1135,
      "anime": true,
      "toggle": false
     },
@@ -2766,7 +2778,7 @@
      "pin": false,
      "scrub": 0.5,
      "debut": 655,
-     "fin": 1111,
+     "fin": 1135,
      "anime": true,
      "toggle": false
     },
@@ -2774,7 +2786,7 @@
      "pin": false,
      "scrub": 0.5,
      "debut": 655,
-     "fin": 1111,
+     "fin": 1135,
      "anime": true,
      "toggle": false
     },
@@ -2782,7 +2794,7 @@
      "pin": false,
      "scrub": 0.5,
      "debut": 655,
-     "fin": 1111,
+     "fin": 1135,
      "anime": true,
      "toggle": false
     },
@@ -2790,7 +2802,7 @@
      "pin": false,
      "scrub": 0.5,
      "debut": 655,
-     "fin": 1111,
+     "fin": 1135,
      "anime": true,
      "toggle": false
     }
@@ -2851,7 +2863,7 @@
    "code": {
     "html": "olympiades.html:165-185",
     "css": "assets/css/site.css:27,33-34,285,399-405,492,506",
-    "js": "assets/js/site.js:261 ; assets/js/socle/index.js:5,37-58 ; assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36"
+    "js": "assets/js/site.js:275 ; assets/js/socle/index.js:5,37-58 ; assets/js/socle/effets.js:40 ; assets/js/socle/compteurs.js:1,6-36"
    },
    "titre": "Préparer sa classe",
    "hauteur": 673,
@@ -2863,8 +2875,8 @@
     {
      "pin": false,
      "scrub": 0.4,
-     "debut": 1095,
-     "fin": 1739,
+     "debut": 1119,
+     "fin": 1763,
      "anime": true,
      "toggle": false
     }
@@ -2925,7 +2937,7 @@
    "code": {
     "html": "olympiades.html:186-197",
     "css": "assets/css/site.css:35,406-415,486,507",
-    "js": "assets/js/site.js:246-258"
+    "js": "assets/js/site.js:260-272"
    },
    "titre": "Treize éditions",
    "hauteur": 626,
@@ -2937,8 +2949,8 @@
     {
      "pin": false,
      "scrub": null,
-     "debut": 1851,
-     "fin": 3151,
+     "debut": 1875,
+     "fin": 3175,
      "anime": false,
      "toggle": false
     }
@@ -2992,7 +3004,7 @@
    "code": {
     "html": "olympiades.html:198-229",
     "css": "assets/css/site.css:64-68,360,416-427,492",
-    "js": "assets/js/site.js:246-258"
+    "js": "assets/js/site.js:260-272"
    },
    "titre": "Le rêve : un record Guinness",
    "hauteur": 802,
@@ -3004,8 +3016,8 @@
     {
      "pin": false,
      "scrub": null,
-     "debut": 2566,
-     "fin": 3953,
+     "debut": 2590,
+     "fin": 3977,
      "anime": false,
      "toggle": false
     }
