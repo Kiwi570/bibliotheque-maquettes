@@ -1,0 +1,651 @@
+{
+ "maquette": {
+  "client": "Les Murmures du Viroin, gîte rural de 9 personnes classé trois épis, à Treignes (Viroinval, Belgique), au bord du Viroin, avec verger jusqu'à la rivière",
+  "activite": [
+   "hébergement",
+   "tourisme"
+  ],
+  "concept": [
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "végétal",
+   "doux"
+  ],
+  "palette": {
+   "fond": "--creme",
+   "texte": "--encre",
+   "accent": "--brique",
+   "secondaire": "--vert"
+  },
+  "polices": {
+   "titres": "Petrona",
+   "texte": "Nunito Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment tiré des 180 vraies photos du client, une par saison : une roue des douze mois que l'on fait tourner au doigt, à la souris ou au clavier ; la photo du mois change dans le cercle, la fiche donne la saison, le prix du week-end et trois choses à faire autour, et le lien ouvre la demande réglée sur le premier week-end de ce mois",
+   "Le moment s'ouvre seul sur le mois réel (heure de Bruxelles, script en ligne avant le premier affichage) et avance seul d'un mois toutes les 3 s si l'on s'attarde, jusqu'au premier geste",
+   "Intro qui finit sur une pastille ronde du mois en cours (saison et prix) posée sur la photo d'ouverture : le voile en iris s'ouvre dessus",
+   "Ouverture sur la vraie photo du verger et du vieux pont choisie avec l'utilisateur, feuilles et pétales du verger qui tombent en canvas, photo qui respire",
+   "Une ouverture propre à chaque page : plein cadre, scindée avec la terrasse, prix géant avec tampon qui se pose, grand titre puis bandeau, adresse géante et plan de situation dessiné avec une onde",
+   "Outils utiles : calendrier de démonstration, demande de séjour en trois étapes avec estimation (saison, suppléments, capacité), 22 lieux filtrables par envie et par distance gardés dans l'adresse",
+   "Aucune image générée : tout vient des photos du client, lieux compris"
+  ],
+  "reserves": [
+   "Pas de WebGL : le niveau tient au moment, aux photos et aux petites animations",
+   "Prix de la moyenne saison et de la semaine absents du site du client : « Sur demande »",
+   "Photos d'intérieur un peu floues (chambres, salle de bain), acceptées en grand comme photos du lieu"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "compteur",
+   "canvas-2d",
+   "trace-svg",
+   "révélation-image"
+  ],
+  "interactions": [
+   "simulateur",
+   "calculateur",
+   "formulaire-par-étapes",
+   "filtres",
+   "réservation-simulee"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "territoire",
+  "grille": {
+   "objet": "la roue des douze mois",
+   "fil": ""
+  },
+  "moment": {
+   "nom": "L'année au bord de l'eau",
+   "section": "annee",
+   "famille": "temps-qui-passe",
+   "forme": "main",
+   "voit": "Le visiteur fait tourner la roue des douze mois : la vraie photo du mois change dans le cercle, du jardin sous la neige au chat devant le poêle.",
+   "comprend": "Il comprend ce que vaut chaque saison au gîte et ce qu'elle coûte : basse, moyenne ou haute saison, week-end à 240 € ou 290 €, semaine prioritaire en juillet-août, train à vapeur d'avril à octobre, orchidées au printemps.",
+   "ensuite": "Il peut ensuite demander ses dates pour ce mois-là, le formulaire déjà réglé sur le premier week-end du mois.",
+   "mecanique": "anneau SVG à arcs de saison qui tourne par une variable CSS (--rot), douze boutons placés par sin() et cos() en CSS, douze photos empilées en fondu, fiches empilées dans une cellule de grille, glisser angulaire au pointeur et flèches du clavier",
+   "pour": [
+    "hébergement",
+    "restauration",
+    "tourisme",
+    "sport",
+    "commerce"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "gîte rural",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile vert Viroin en iris : un disque grandit depuis le clic, puis la page s'ouvre en cercle sur son objet d'ouverture.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "decor",
+   "description": "Intro de 2,3 s sur vert : le logo (deux arches et l'eau), le nom en Petrona, un fil d'eau ondulé qui se trace, puis le logo glisse jusqu'à la pastille du mois et le panneau s'ouvre en cercle.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête blanc lin opaque : logo dessiné, quatre liens et « Demander vos dates » en brique.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran blanc lin sur téléphone, liens en Petrona, bouton Appeler.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Un gîte lumineux au bord du Viroin",
+   "role": "ouverture",
+   "description": "Photo plein cadre du verger et du vieux pont, dégradé vert à gauche, feuilles et pétales qui tombent en canvas, photo qui respire ; titre en trois lignes, Demander vos dates, et pastille ronde du mois en cours (saison, prix du week-end) posée sur la photo.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le premier écran ne bougeait qu'à 2 % (photo qui respire trop lentement) : feuilles en canvas au-dessus du dégradé, photo qui respire et glisse un peu plus"
+   ]
+  },
+  "maison": {
+   "titre": "Une maison les pieds dans le verger",
+   "role": "offre",
+   "description": "La maison en chiffres (9 personnes, 2 chambres, 8 couchages et un lit bébé, 2 terrasses) avec neuf petits lits qui tombent un à un, et un collage de trois photos (salon, terrasse, chambre).",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement",
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "annee": {
+   "titre": "Chaque saison a son charme. Tournez la roue.",
+   "role": "outil-interactif",
+   "description": "Le moment : roue des douze mois sur fond vert, la vraie photo du mois dans le cercle, arcs de couleur par saison, fiche du mois à droite (saison, prix, formule, trois choses à faire, lien vers la demande réglée sur ce mois).",
+   "animations": [
+    "révélation-texte",
+    "morphing"
+   ],
+   "interactions": [
+    "simulateur",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Les libellés des mois posés sur les arcs se lisaient mal : anneau resserré (rayon 39,5 sur 100), libellés à l'extérieur à 46,5 % de la largeur",
+    "Fiches inactives en visibility: hidden dans une seule cellule de grille, jamais display: none",
+    "La démonstration qui avance seule part 1,8 s après l'arrivée sur la section et s'arrête au premier geste"
+   ]
+  },
+  "pour-qui": {
+   "titre": "Pensé pour vous, quoi que vous veniez faire",
+   "role": "services",
+   "description": "Cinq cartes photo (familles, vélo, randonnée, pêche, chiens) avec un pictogramme rond dont une partie bouge (roue qui tourne, truite qui saute, queue qui remue).",
+   "animations": [
+    "apparition-au-défilement",
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-pied": {
+   "titre": "Tout le village à deux pas",
+   "role": "carte",
+   "description": "Liste des distances à pied (20 m à 3 km) le long d'un trait vertical qui se trace, points qui se posent un à un.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "hotes": {
+   "titre": "Une famille installée dans la vallée depuis plus de vingt ans",
+   "role": "équipe",
+   "description": "Photo de la famille propriétaire pendant les travaux, texte des hôtes et frise 20 ans, 2018, 2019, aujourd'hui qui se trace.",
+   "animations": [
+    "parallaxe",
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver": {
+   "titre": "Le Viroin vous attend",
+   "role": "appel",
+   "description": "Grand appel final sur la photo du vieux pont qui se resserre, carte blanc lin avec Demander vos dates et le téléphone.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied de page vert : adresse, liens, les deux labels sur pastilles blanches, mentions légales et confidentialité à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce sentier ne mène nulle part",
+   "role": "page-404",
+   "description": "404 sur un sentier dans la brume : « Ce sentier ne mène nulle part ».",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "autour-du-gite-debut": {
+   "titre": "Tout ce qui est à portée",
+   "role": "ouverture",
+   "description": "Grand titre « Tout ce qui est à portée », bouton vers les filtres, chiffres clés, puis bandeau de la vallée vue des hauteurs en parallaxe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "autour-du-gite-lieux": {
+   "titre": "Nature, musées, sport",
+   "role": "outil-interactif",
+   "description": "22 lieux filtrables par envie et par rayon (à pied, 15 min, 35 min), filtres gardés dans l'adresse, sentier pointillé qui se dessine au défilement le long de la liste.",
+   "animations": [
+    "apparition-au-défilement",
+    "trace-svg"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "autour-du-gite-train": {
+   "titre": "Le train à vapeur passe par Treignes",
+   "role": "manifeste",
+   "description": "Le train à vapeur sur fond vert : photo qui se resserre, petite locomotive dessinée dont la vapeur monte en boucle.",
+   "animations": [
+    "révélation-image",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "autour-du-gite-terroir": {
+   "titre": "Le terroir, de la ferme à la brasserie",
+   "role": "produits",
+   "description": "Neuf producteurs et brasseries en cartes texte, deux photos superposées, marché de Nismes.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "autour-du-gite-fin": {
+   "titre": "La farde d’accueil vous attend au gîte",
+   "role": "appel",
+   "description": "Bande courte « La farde d'accueil vous attend au gîte » avec Demander vos dates.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Venir au gîte",
+   "role": "ouverture",
+   "description": "Adresse en très grand, Appeler, e-mail, et plan de situation dessiné en SVG (Viroin, Meuse, N5, frontière) avec une onde qui part du gîte en boucle.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-question": {
+   "titre": "Une question ?",
+   "role": "contact",
+   "description": "Formulaire de question simulé, photo de l'arrivée au village qui se resserre.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-commerces": {
+   "titre": "Tout ce qu’il faut, à deux pas",
+   "role": "carte",
+   "description": "Les commerces à deux pas, distance en grand, sur fond vert.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-debut": {
+   "titre": "La maison, pièce par pièce",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre « La maison, pièce par pièce », pastilles des faits clés, Voir les tarifs, et la photo de la terrasse couverte en parallaxe.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-rez": {
+   "titre": "Au rez-de-chaussée, on vit autour du poêle",
+   "role": "galerie",
+   "description": "Le rez-de-chaussée en trois photos légendées (salon, salle à manger, cuisine).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-etage": {
+   "titre": "À l’étage, deux chambres et la douche pluie",
+   "role": "offre",
+   "description": "L'étage : schéma de deux lits de 90 qui se rapprochent en lit double puis s'écartent, en boucle à l'écran, le total des couchages et les trois pièces en photos.",
+   "animations": [
+    "apparition-au-défilement",
+    "morphing"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-dehors": {
+   "titre": "Dehors, le jardin descend jusqu’à l’eau",
+   "role": "manifeste",
+   "description": "Dehors sur fond vert : liste du jardin, du verger et du garage, deux photos superposées en parallaxe et rideau.",
+   "animations": [
+    "parallaxe",
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-equipements": {
+   "titre": "Tout est déjà là",
+   "role": "services",
+   "description": "Quatre colonnes d'équipements (cuisine, petits, détente, pratique).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-galerie": {
+   "titre": "Quelques regards de plus",
+   "role": "galerie",
+   "description": "Six photos du gîte en grille (hall, fenêtre ouverte sur la vallée, tarte et théière, jeux de société, train en bois, vue du balcon), qui arrivent en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-gite-fin": {
+   "titre": "Les dates vous tentent ?",
+   "role": "appel",
+   "description": "Bande courte vers les tarifs, prix d'appel.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs-debut": {
+   "titre": "Tarifs et réservation",
+   "role": "ouverture",
+   "description": "Prix géant « 240 € » qui compte, tampon « Charges comprises » qui se pose à côté, Demander vos dates, et la photo de la table devant la baie vitrée.",
+   "animations": [
+    "ouverture-orchestrée",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le tampon posé sur le prix était un « élément recouvert » : placé à côté (left: 100% + 18px), et sur téléphone dans une marge réservée"
+   ]
+  },
+  "tarifs-saisons": {
+   "titre": "Trois saisons, deux formules",
+   "role": "tarifs",
+   "description": "Trois saisons en cartes de couleur (prix ou « Sur demande »), trois formules, quatre suppléments.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs-demande": {
+   "titre": "Demander vos dates",
+   "role": "calculateur",
+   "description": "Calendrier de démonstration (jours passés barrés, aujourd'hui marqué, nuits réservées d'exemple) et demande de séjour en trois étapes avec récapitulatif en direct (saison, prix, suppléments, capacité).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee",
+    "formulaire-par-étapes",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Cases du calendrier à 43 px sur téléphone : calendrier pleine largeur sous 480 px, écarts de 1 px, 44,9 px à 320 px"
+   ]
+  },
+  "tarifs-conditions": {
+   "titre": "Les conditions, en clair",
+   "role": "faq",
+   "description": "Conditions en accordéon (paiement, caution, ménage, animaux, tabac et feu, arrivée).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs-question": {
+   "titre": "Une question avant de réserver ?",
+   "role": "appel",
+   "description": "Carte d'appel : téléphone et e-mail.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
