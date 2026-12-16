@@ -4,10 +4,11 @@
  "page": "projets",
  "titre": "Index des projets",
  "role": "portfolio",
- "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie, filtres et total des m² de la sélection.",
+ "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie comparée au plus grand projet, photo qui suit la souris au survol, tri par date ou par surface, filtres et total des m² de la sélection.",
  "animations": [
   "compteur",
-  "filtre-anime"
+  "filtre-anime",
+  "survol-image"
  ],
  "interactions": [
   "filtres"
@@ -17,14 +18,14 @@
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
+ "note_qualite": 5,
  "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "projets.html:156-704",
-  "css": "assets/css/site.css:124-128,150,169-171,321-361,371-373,380-383",
-  "js": "assets/js/site.js:17-129,220-264 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78"
+  "html": "projets.html:156-709",
+  "css": "assets/css/site.css:133-137,151,165,184-186,336-376,386-388,395-398,567-576",
+  "js": "assets/js/site.js:17-156,247-319 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/curseur.js:5-34"
  },
  "medias": {
   "capture": "medias/antonuccio-wieland-maquette/projets-index-p1440.jpg",
@@ -37,11 +38,13 @@
   "Nombre qui change de largeur : le mettre sur sa propre ligne, sinon la légende passe à la ligne et décale la page"
  ],
  "mesures": {
-  "hauteur_p1440": 1656,
-  "hauteur_m390": 2469,
+  "hauteur_p1440": 1716,
+  "hauteur_m390": 2529,
   "epinglee": false,
-  "scrolltriggers": 9
+  "scrolltriggers": 1
  },
- "familles": [],
+ "familles": [
+  "lumiere-pointeur"
+ ],
  "impact": "vivant"
 }

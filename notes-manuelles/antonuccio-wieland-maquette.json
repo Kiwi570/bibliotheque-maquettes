@@ -29,12 +29,14 @@
    "La table des 20 projets en volumes à la même échelle (base = surface de plancher réelle) : le métier se comprend d'un regard",
    "Palette tirée des dessins du bureau (gris des planches, trait rouge) et de l'orange de ses voeux",
    "Vraies images du client partout : rendus, dessins au trait, photos de chantier ; aucune image générée",
-   "Chaque page a sa propre ouverture : table, « 20 » géant, portrait en volet, rendu qui se calcule par tuiles, vitrine"
+   "Chaque page a sa propre ouverture : table, « 20 » géant, portrait en volet, rendu qui se calcule par tuiles, vitrine",
+   "Index d'architecte vivant : photo qui suit la souris, tri par surface, axonométrie comparée au plus grand projet"
   ],
   "reserves": [
    "Sur téléphone, la rangée des visualisations et la bande de photos des projets ne bougent pas au défilement",
-   "Huit projets sans photo : une axonométrie de leur volume les remplace",
-   "Correspondance image et mandat inconnue pour la galerie des visualisations"
+   "Correspondance image et mandat inconnue pour la galerie des visualisations",
+   "Huit projets sans photo : axonométrie comparée au plus grand projet à la place",
+   "Une illustration générée (planche des matériaux), marquée"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -50,12 +52,12 @@
    "galerie-horizontale"
   ],
   "interactions": [
-   "schema-interactif",
    "filtres",
+   "formulaire-par-étapes",
    "galerie-cliquable",
-   "formulaire-par-étapes"
+   "schema-interactif"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 : table plus grande avec lumière d'atelier, commandes regroupées, étiquette au survol, photo du projet dans la fiche ; index des projets avec aperçu photo au survol, tri et axonométrie à l'échelle du plus grand projet ; visionneuse en grand rendue par tuiles ; lacs hachurés sur les schémas.",
   "accueil": "debut",
   "plan": "index",
   "grille": {
@@ -152,7 +154,7 @@
   "debut": {
    "titre": "La table de maquettes",
    "role": "outil-interactif",
-   "description": "Ouverture et moment : titre « Chaque projet à sa juste mesure », fiche du projet choisi à gauche, table 3D des vingt projets à droite (volumes à l'échelle de leur surface, couleurs par type), filtres, rotation, projet précédent et suivant.",
+   "description": "Ouverture et moment : titre « Chaque projet à sa juste mesure », fiche du projet choisi avec sa photo à gauche, table 3D des vingt projets sous une lumière d'atelier (volumes à l'échelle de leur surface, couleurs par type), étiquette qui suit la souris, filtres colorés, rotation, projet précédent et suivant.",
    "animations": [
     "ouverture-orchestrée",
     "révélation-texte"
@@ -288,7 +290,7 @@
   "appel": {
    "titre": "Appel final",
    "role": "appel",
-   "description": "Fond orange plein, deux téléphones directs, schéma de la Riviera dont la rive se trace et une onde part de Vevey.",
+   "description": "Fond orange plein, deux téléphones directs, schéma de la Riviera au lac hachuré comme sur un plan, rive qui se trace et onde qui part de Vevey.",
    "animations": [
     "trace-svg"
    ],
@@ -386,7 +388,7 @@
   "bureau-matieres": {
    "titre": "Des matières qui reviennent",
    "role": "manifeste",
-   "description": "Le bois d'un projet à l'autre (mélèze, chêne, bois brûlé, tavillon) sur la photo du comptoir du Buffet de la Gare.",
+   "description": "Le bois d'un projet à l'autre (mélèze, chêne, bois brûlé, tavillon) : photo du comptoir du Buffet de la Gare et planche des matériaux (illustration générée).",
    "animations": [
     "révélation-image"
    ],
@@ -504,16 +506,17 @@
   "projets-index": {
    "titre": "Index des projets",
    "role": "portfolio",
-   "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie, filtres et total des m² de la sélection.",
+   "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie comparée au plus grand projet, photo qui suit la souris au survol, tri par date ou par surface, filtres et total des m² de la sélection.",
    "animations": [
     "compteur",
-    "filtre-anime"
+    "filtre-anime",
+    "survol-image"
    ],
    "interactions": [
     "filtres"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": true,
    "module": null,
    "pieges": [
@@ -590,7 +593,7 @@
   "visualisations-galerie": {
    "titre": "Douze images",
    "role": "galerie",
-   "description": "Grille de rendus sur graphite, visionneuse (clavier, glisser, Échap) et lien par image #image-n.",
+   "description": "Grille de rendus sur graphite, visionneuse en grand qui calcule l'image par tuiles (clavier, glisser, Échap) et lien par image #image-n.",
    "animations": [
     "apparition-au-défilement"
    ],
