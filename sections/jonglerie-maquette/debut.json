@@ -1,0 +1,48 @@
+{
+ "id": "jonglerie-maquette/debut",
+ "maquette": "jonglerie-maquette",
+ "page": "index",
+ "titre": "La jonglerie à la portée de tous",
+ "role": "ouverture",
+ "description": "Titre en trois lignes, « portée » surligné au feutre jaune ; la cascade en 8 tracée en rouge, trois balles qui tournent avec une traînée jaune ; photo d’atelier scotchée qui se balance.",
+ "animations": [
+  "ouverture-orchestrée",
+  "révélation-texte",
+  "trace-svg",
+  "bouton-magnétique"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:108-138",
+  "css": "assets/css/site.css:71-89,213,221-225,244-252,274,280,538-539",
+  "js": "assets/js/site.js:24-37,280-285,293-296,300-304 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/jonglerie-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/jonglerie-maquette/debut-m390.jpg"
+ },
+ "pieges": [
+  "Les masques des lignes du titre (overflow hidden) coupaient les jambages à l’audit : ils ne servent que pendant l’arrivée, une classe les retire ensuite",
+  "La boucle du premier écran ne bougeait que 5 % de l’écran (trois petites balles) : traînée en pointillés qui suit les balles et dessin qui se balance (groupe intérieur, jamais le svg)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 844,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}

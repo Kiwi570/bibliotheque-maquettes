@@ -1,0 +1,46 @@
+{
+ "id": "jonglerie-maquette/trucs",
+ "maquette": "jonglerie-maquette",
+ "page": "index",
+ "titre": "Touchez un truc : sa trajectoire se dessine",
+ "role": "outil-interactif",
+ "description": "Le moment : neuf trucs à toucher (trois par niveau), trajectoire tracée au feutre sur un jongleur au crayon, trois balles qui la parcourent, fiche avec niveau, durée et lien vers le tutoriel.",
+ "animations": [
+  "trace-svg",
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:139-228",
+  "css": "assets/css/socle.css:283-288 ; assets/css/site.css:92-121,214-218,226-228,233-234,253-261,278-279",
+  "js": "assets/js/site.js:40-106,115-153 ; assets/js/socle/index.js:37-58 ; assets/js/socle/ouverture.js:22-30 ; assets/js/socle/effets.js:13,111-140,214-234,346,407-428 ; assets/js/socle/onde.js:12,33 ; assets/js/socle/mesures.js:42-78"
+ },
+ "medias": {
+  "capture": "medias/jonglerie-maquette/trucs-p1440.jpg",
+  "capture_m390": "medias/jonglerie-maquette/trucs-m390.jpg"
+ },
+ "pieges": [
+  "Sur téléphone, les trucs passent en une rangée qui défile au doigt sous le dessin ; la barre fixe se masque pendant la section (data-masque-barre)",
+  "Fiches empilées dans une seule cellule de grille, inactives en visibility hidden"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 870,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}

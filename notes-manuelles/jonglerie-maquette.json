@@ -1,0 +1,769 @@
+{
+ "maquette": {
+  "client": "organisme québécois qui enseigne la jonglerie : tutoriels gratuits, ateliers pour écoles et CPE, Olympiades de jonglerie, boutique de matériel",
+  "activite": [
+   "formation",
+   "sport",
+   "commerce"
+  ],
+  "concept": [
+   "cahier"
+  ],
+  "ambiance": [
+   "clair",
+   "ludique",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#FFFFFF",
+   "texte": "#1A1D24",
+   "accent": "#D80040",
+   "secondaire": "#2457C5"
+  },
+  "polices": {
+   "titres": "Parkinsans",
+   "texte": "Figtree",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment utile et propre au métier : on touche un des neuf trucs, sa trajectoire se trace au feutre, avec niveau et durée du tutoriel",
+   "Direction cahier tenue partout : papier quadrillé, feutres, photos scotchées, intercalaires, fiches bristol",
+   "Contenu réel en grand : 27 tutoriels, 5 épreuves chiffrées, 13 éditions, 51 produits avec prix",
+   "Petites animations du métier dans chaque page (bâtons de comptage, chrono, balles dans le panier, autocollants, jauges du record)"
+  ],
+  "reserves": [
+   "Photos du client faibles (vignettes YouTube) : la boutique garde 22 pictogrammes et quelques photos produits petites",
+   "Tracés des trucs simplifiés (le méli-mélo surtout), dit à l’écran",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "trace-svg",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "compteur",
+   "parallaxe",
+   "révélation-image",
+   "canvas-2d",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "filtres",
+   "panier-simule",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "carnet",
+  "grille": {
+   "objet": "la cascade tracée au feutre, puis les neuf trajectoires du moment",
+   "fil": "le cahier d’école : quadrillé, feutres, ruban adhésif"
+  },
+  "moment": {
+   "nom": "Le cahier des trajectoires",
+   "section": "trucs",
+   "famille": "outil-utile",
+   "forme": "main",
+   "voit": "Le visiteur touche un truc dans le tableau des trois niveaux : sa trajectoire se trace au feutre sur la page quadrillée et trois balles la parcourent.",
+   "comprend": "Il comprend la figure, son niveau et la durée de son tutoriel (1,5 · Le tennis · 59 s), parmi les 27 tutoriels gratuits.",
+   "ensuite": "Il peut ensuite ouvrir le tutoriel ou demander un atelier pour sa classe.",
+   "mecanique": "SVG au crayon (jongleur en traits) et tracés en chemins (données JSON), tracé par strokeDashoffset, balles placées sur des chemins échantillonnés une fois, boucle du socle ; démonstration qui tourne seule jusqu’au premier toucher",
+   "pour": [
+    "sport",
+    "formation",
+    "spectacle",
+    "bien-être"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "organisme d’enseignement de la jonglerie",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile rouge du logo qui glisse comme une feuille, logo inversé et nom de la page.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "ouverture",
+   "description": "Page de cahier quadrillée : le logo se colle comme un autocollant, la cascade se trace au feutre, puis le logo glisse sur le dessin de l’accueil.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête blanc opaque, logo, cinq liens soulignés au surligneur, bouton de soumission.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran blanc, liens en Parkinsans.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "La jonglerie à la portée de tous",
+   "role": "ouverture",
+   "description": "Titre en trois lignes, « portée » surligné au feutre jaune ; la cascade en 8 tracée en rouge, trois balles qui tournent avec une traînée jaune ; photo d’atelier scotchée qui se balance.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "trace-svg",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les masques des lignes du titre (overflow hidden) coupaient les jambages à l’audit : ils ne servent que pendant l’arrivée, une classe les retire ensuite",
+    "La boucle du premier écran ne bougeait que 5 % de l’écran (trois petites balles) : traînée en pointillés qui suit les balles et dessin qui se balance (groupe intérieur, jamais le svg)"
+   ]
+  },
+  "trucs": {
+   "titre": "Touchez un truc : sa trajectoire se dessine",
+   "role": "outil-interactif",
+   "description": "Le moment : neuf trucs à toucher (trois par niveau), trajectoire tracée au feutre sur un jongleur au crayon, trois balles qui la parcourent, fiche avec niveau, durée et lien vers le tutoriel.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, les trucs passent en une rangée qui défile au doigt sous le dessin ; la barre fixe se masque pendant la section (data-masque-barre)",
+    "Fiches empilées dans une seule cellule de grille, inactives en visibility hidden"
+   ]
+  },
+  "disciplines": {
+   "titre": "Cinq façons de commencer",
+   "role": "services",
+   "description": "Cinq intercalaires de classeur à onglets colorés, photo, titre, texte et lien vers Apprendre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers": {
+   "titre": "Des ateliers qui viennent à vous",
+   "role": "offre",
+   "description": "Grande photo générée d’élèves de dos avec des foulards, compteur « plus de 100 écoles », six fiches bristol lignées qui se posent.",
+   "animations": [
+    "parallaxe",
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades": {
+   "titre": "Les Olympiades de jonglerie",
+   "role": "chiffres",
+   "description": "Texte, chrono de 120 s dont l’aiguille fait un tour, cinq chiffres des épreuves qui comptent.",
+   "animations": [
+    "compteur",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique": {
+   "titre": "Le matériel pour s’y mettre",
+   "role": "produits",
+   "description": "Six produits réels avec prix, panier dessiné où trois balles tombent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fondateur": {
+   "titre": "Bernard Lebel, jongleur depuis plus de 25 ans",
+   "role": "équipe",
+   "description": "Avatar 3D de Monsieur Ben en photo scotchée, parcours en deux phrases, quatre valeurs soulignées au feutre une à une.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Un atelier dans votre école ?",
+   "role": "appel",
+   "description": "Grand appel sur le rouge du logo, carte blanche de l’infolettre avec un avion de papier qui arrive.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Un bloc blanc dans une section rouge porte une classe fond-… : sinon --texte-doux reste celui du rouge et la mention devient illisible"
+   ]
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Logo, contact, sommaire, réseaux, mentions « à compléter » en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette balle est tombée",
+   "role": "page-404",
+   "description": "Balle rouge seule sur un plancher de gymnase en photo scotchée, « Cette balle est tombée ».",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "apprendre-debut": {
+   "titre": "Apprendre à jongler, gratuitement",
+   "role": "ouverture",
+   "description": "Les 27 tutoriels comptés en bâtons qui se tracent, un « 27 » en étiquette.",
+   "animations": [
+    "trace-svg",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "apprendre-tutoriels": {
+   "titre": "Les 27 tutoriels à trois balles",
+   "role": "articles",
+   "description": "Les 27 tutoriels en trois niveaux, numéro, nom, durée et lien, filtres par niveau dans l’adresse.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Cible d’un lien profond dans une liste data-anime cascade : position mesurée décalée, « cachée sous l’en-tête » à l’audit ; retirer la cascade de la liste"
+   ]
+  },
+  "apprendre-methode": {
+   "titre": "Chaque tutoriel, en trois temps",
+   "role": "méthode",
+   "description": "Trois temps numérotés reliés par des flèches au feutre.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "apprendre-disciplines": {
+   "titre": "Cinq disciplines",
+   "role": "services",
+   "description": "Cinq disciplines en alternance photo scotchée et texte, onglet de couleur.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "apprendre-enseignants": {
+   "titre": "Pour les enseignants",
+   "role": "services",
+   "description": "Quatre fiches bristol de ressources, coaching et Olympiades.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "apprendre-fin": {
+   "titre": "Envie d’un atelier pour votre classe ?",
+   "role": "appel",
+   "description": "Bande bleue courte vers la soumission.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-debut": {
+   "titre": "Des ateliers qui viennent à vous",
+   "role": "ouverture",
+   "description": "Gymnase préparé en plein cadre (image générée), fiche blanche posée dessus avec ombre rouge ; sur téléphone, bandeau puis fiche.",
+   "animations": [
+    "parallaxe",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "La mention « Illustration générée » déplacée en haut s’étirait jusqu’en bas : poser aussi bottom: auto"
+   ]
+  },
+  "ateliers-publics": {
+   "titre": "Pour qui ?",
+   "role": "services",
+   "description": "Sept publics en autocollants qui se collent, chacun préremplit la soumission.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-formules": {
+   "titre": "Six formules",
+   "role": "offre",
+   "description": "Six formules en fiches bristol, sans prix (soumission gratuite).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-disciplines": {
+   "titre": "Ce qu’on fait en atelier",
+   "role": "services",
+   "description": "Disciplines en mots entourés au feutre l’un après l’autre, sur fond jaune.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-ecoles": {
+   "titre": "Dans les écoles",
+   "role": "galerie",
+   "description": "Six vraies photos d’ateliers scotchées en mur.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-soumission": {
+   "titre": "Votre soumission",
+   "role": "contact",
+   "description": "Soumission simulée en quatre blocs numérotés, récapitulatif collant en direct.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ateliers-appel": {
+   "titre": "Préférez-vous en parler ?",
+   "role": "appel",
+   "description": "Bande rouge courte, appel de 15 minutes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-debut": {
+   "titre": "Le matériel pour s’y mettre",
+   "role": "ouverture",
+   "description": "Étal de cinq vraies photos produits en cartes inclinées qui flottent.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-catalogue": {
+   "titre": "Le catalogue",
+   "role": "produits",
+   "description": "51 produits réels, filtres par famille dans l’adresse, panier simulé en tiroir synchronisé entre onglets.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-livraison": {
+   "titre": "Livraison",
+   "role": "faq",
+   "description": "Livraison Postes Canada, frais, matériel d’équilibre, colis dessiné.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-question": {
+   "titre": "Une question sur le matériel ?",
+   "role": "appel",
+   "description": "Bande bleue courte avec le téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Parlons de votre projet",
+   "role": "ouverture",
+   "description": "Coordonnées en grand, photo générée d’un pupitre scotchée.",
+   "animations": [
+    "parallaxe",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Écrire à Jonglerie.ca",
+   "role": "contact",
+   "description": "Formulaire simulé à deux colonnes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-trajet": {
+   "titre": "Nous nous déplaçons partout au Québec",
+   "role": "carte",
+   "description": "Trajet au feutre de Beloeil à « votre école », onde qui part du point de départ.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-debut": {
+   "titre": "Les Olympiades de jonglerie",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau du plancher de gymnase vu du dessus (image générée).",
+   "animations": [
+    "parallaxe",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-principe": {
+   "titre": "Le principe",
+   "role": "manifeste",
+   "description": "Principe et créateurs en deux paragraphes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-epreuves": {
+   "titre": "Cinq épreuves",
+   "role": "étapes",
+   "description": "Cinq épreuves en cartes avec schéma tracé (chrono, zigzag, 25 traits, 8 cercles, terrain et 6 points).",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-preparer": {
+   "titre": "Préparer sa classe",
+   "role": "chiffres",
+   "description": "Préparer sa classe en quatre chiffres, photo générée d’élèves de dos.",
+   "animations": [
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-editions": {
+   "titre": "Treize éditions",
+   "role": "agenda",
+   "description": "Frise des treize éditions passées barrées « Terminée », prochaine à annoncer.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-record": {
+   "titre": "Le rêve : un record Guinness",
+   "role": "chiffres",
+   "description": "Le rêve du record Guinness : jauges de 25 à 2 000 jongleurs, photo réelle d’un essai.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "olympiades-inscrire": {
+   "titre": "Des Olympiades dans votre école ?",
+   "role": "appel",
+   "description": "Bande rouge courte vers la soumission Olympiades.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
