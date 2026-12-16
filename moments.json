@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "antonuccio-wieland-maquette",
+   "section": "antonuccio-wieland-maquette/debut",
+   "nom": "La table de maquettes",
+   "principal": true,
+   "famille": "outil-utile",
+   "voit": "Le visiteur fait tourner la table où les vingt projets du bureau sont posés en volumes blancs, à la même échelle, et touche un volume pour le soulever.",
+   "comprend": "Il comprend l'étendue du travail : de la suite parentale de 45 m² à Montreux au collège de Bahyse et ses 6 754 m² (1er prix), avec commune, années et maître d'ouvrage.",
+   "ensuite": "Il peut ensuite ouvrir la fiche du projet ou ne garder que les concours.",
+   "forme": "main",
+   "mecanique": "CSS 3D (preserve-3d) : un cube par projet, arête = racine de la surface de plancher, ombres en clip-path, rotation au glisser avec inertie, sélection au plus proche du doigt, filtres qui enfoncent les volumes",
+   "pour": [
+    "bâtiment",
+    "immobilier",
+    "industrie",
+    "services-b2b",
+    "collectivité",
+    "conseil"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/antonuccio-wieland-maquette/debut-1.jpg"
+   ]
+  },
+  {
    "depot": "teamaff-maquette",
    "section": "teamaff-maquette/stages-tir",
    "nom": "Le tir au but",

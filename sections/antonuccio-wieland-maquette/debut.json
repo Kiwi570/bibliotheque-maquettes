@@ -1,0 +1,51 @@
+{
+ "id": "antonuccio-wieland-maquette/debut",
+ "maquette": "antonuccio-wieland-maquette",
+ "page": "index",
+ "titre": "La table de maquettes",
+ "role": "outil-interactif",
+ "description": "Ouverture et moment : titre « Chaque projet à sa juste mesure », fiche du projet choisi à gauche, table 3D des vingt projets à droite (volumes à l'échelle de leur surface, couleurs par type), filtres, rotation, projet précédent et suivant.",
+ "animations": [
+  "ouverture-orchestrée",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "schema-interactif",
+  "filtres"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:108-155",
+  "css": "assets/css/socle.css:246-251,256,265,270,283-289 ; assets/css/site.css:29,66-180,451,485,498",
+  "js": "assets/js/site.js:3,11-129,132-136,220-264,279-288,309-356,366,374,388,394-398 ; assets/js/socle/index.js:13 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/effets.js:24-25,40,358-402 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/antonuccio-wieland-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/antonuccio-wieland-maquette/debut-m390.jpg"
+ },
+ "pieges": [
+  "Des volumes de quelques pixels ne peuvent pas être des boutons de 44 px : la table est un visuel (aria-hidden), la sélection se fait au plus proche du doigt et par des boutons précédent et suivant",
+  "Écrire la rotation directement dans style.transform : une variable CSS héritée faisait recalculer les 120 faces à chaque image (fluidité sur téléphone)",
+  "Sur téléphone, la fiche passe juste sous la table (display: contents), sinon le visiteur ne voit pas ce qu'il a touché"
+ ],
+ "particularites": [
+  "cubes CSS 3D à l'échelle de données réelles (surface de plancher)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 1346,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "3d"
+ ],
+ "impact": "spectaculaire"
+}

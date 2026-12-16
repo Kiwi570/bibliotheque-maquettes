@@ -1,0 +1,47 @@
+{
+ "id": "antonuccio-wieland-maquette/projets-index",
+ "maquette": "antonuccio-wieland-maquette",
+ "page": "projets",
+ "titre": "Index des projets",
+ "role": "portfolio",
+ "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie, filtres et total des m² de la sélection.",
+ "animations": [
+  "compteur",
+  "filtre-anime"
+ ],
+ "interactions": [
+  "filtres"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "projets.html:156-704",
+  "css": "assets/css/site.css:124-128,150,169-171,321-361,371-373,380-383",
+  "js": "assets/js/site.js:17-129,220-264 ; assets/js/socle/effets.js:151-158 ; assets/js/socle/mesures.js:42-78"
+ },
+ "medias": {
+  "capture": "medias/antonuccio-wieland-maquette/projets-index-p1440.jpg",
+  "capture_m390": "medias/antonuccio-wieland-maquette/projets-index-m390.jpg",
+  "video": "medias/antonuccio-wieland-maquette/projets-index-p720.mp4"
+ },
+ "pieges": [
+  "Jamais d'id cible d'un lien profond dans une cascade (data-anime=cascade) : la fiche arrivait 17 px sous l'en-tête",
+  "Déclencheur du total sur la section, pas sur un bloc en cours d'apparition",
+  "Nombre qui change de largeur : le mettre sur sa propre ligne, sinon la légende passe à la ligne et décale la page"
+ ],
+ "mesures": {
+  "hauteur_p1440": 1656,
+  "hauteur_m390": 2469,
+  "epinglee": false,
+  "scrolltriggers": 9
+ },
+ "familles": [],
+ "impact": "vivant"
+}

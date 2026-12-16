@@ -1,0 +1,625 @@
+{
+ "maquette": {
+  "client": "bureau d'architecture (transformations, concours publics, visualisations)",
+  "activite": [
+   "bâtiment",
+   "services-b2b"
+  ],
+  "concept": [
+   "atelier",
+   "catalogue"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre",
+   "minéral"
+  ],
+  "palette": {
+   "fond": "#F2F1ED",
+   "texte": "#1B1C1A",
+   "accent": "#EE5A2F",
+   "secondaire": "#E4E1DA"
+  },
+  "polices": {
+   "titres": "Epilogue",
+   "texte": "Red Hat Text",
+   "mono": ""
+  },
+  "points_forts": [
+   "La table des 20 projets en volumes à la même échelle (base = surface de plancher réelle) : le métier se comprend d'un regard",
+   "Palette tirée des dessins du bureau (gris des planches, trait rouge) et de l'orange de ses voeux",
+   "Vraies images du client partout : rendus, dessins au trait, photos de chantier ; aucune image générée",
+   "Chaque page a sa propre ouverture : table, « 20 » géant, portrait en volet, rendu qui se calcule par tuiles, vitrine"
+  ],
+  "reserves": [
+   "Sur téléphone, la rangée des visualisations et la bande de photos des projets ne bougent pas au défilement",
+   "Huit projets sans photo : une axonométrie de leur volume les remplace",
+   "Correspondance image et mandat inconnue pour la galerie des visualisations"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "compteur",
+   "trace-svg",
+   "révélation-image",
+   "masque",
+   "bouton-magnétique",
+   "galerie-horizontale"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "filtres",
+   "galerie-cliquable",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "index",
+  "grille": {
+   "objet": "la table des vingt projets en volumes blancs",
+   "fil": "aucun"
+  },
+  "moment": {
+   "nom": "La table de maquettes",
+   "section": "debut",
+   "famille": "outil-utile",
+   "forme": "main",
+   "voit": "Le visiteur fait tourner la table où les vingt projets du bureau sont posés en volumes blancs, à la même échelle, et touche un volume pour le soulever.",
+   "comprend": "Il comprend l'étendue du travail : de la suite parentale de 45 m² à Montreux au collège de Bahyse et ses 6 754 m² (1er prix), avec commune, années et maître d'ouvrage.",
+   "ensuite": "Il peut ensuite ouvrir la fiche du projet ou ne garder que les concours.",
+   "mecanique": "CSS 3D (preserve-3d) : un cube par projet, arête = racine de la surface de plancher, ombres en clip-path, rotation au glisser avec inertie, sélection au plus proche du doigt, filtres qui enfoncent les volumes",
+   "pour": [
+    "bâtiment",
+    "immobilier",
+    "industrie",
+    "services-b2b",
+    "collectivité",
+    "conseil"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "architecte",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur technique du voile"
+  },
+  "ouverture-panneau": {
+   "titre": "Intro a·w·ar",
+   "role": "transition-de-page",
+   "description": "Panneau graphite : le mot-symbole a·w·ar redessiné en vecteur glisse jusqu'à la table et ouvre le panneau en cercle ; voile en iris entre les pages.",
+   "animations": [
+    "ouverture-orchestrée",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête papier opaque : mot-symbole, quatre liens, bouton orange « Parler de votre projet ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran graphite, liens en Epilogue.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "La table de maquettes",
+   "role": "outil-interactif",
+   "description": "Ouverture et moment : titre « Chaque projet à sa juste mesure », fiche du projet choisi à gauche, table 3D des vingt projets à droite (volumes à l'échelle de leur surface, couleurs par type), filtres, rotation, projet précédent et suivant.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "schema-interactif",
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Des volumes de quelques pixels ne peuvent pas être des boutons de 44 px : la table est un visuel (aria-hidden), la sélection se fait au plus proche du doigt et par des boutons précédent et suivant",
+    "Écrire la rotation directement dans style.transform : une variable CSS héritée faisait recalculer les 120 faces à chaque image (fluidité sur téléphone)",
+    "Sur téléphone, la fiche passe juste sous la table (display: contents), sinon le visiteur ne voit pas ce qu'il a touché"
+   ],
+   "particularites": [
+    "cubes CSS 3D à l'échelle de données réelles (surface de plancher)"
+   ]
+  },
+  "realisations": {
+   "titre": "Trois chantiers livrés",
+   "role": "portfolio",
+   "description": "Une photo pleine largeur (tour de Villeneuve) puis deux décalées ; sous chaque photo, une cote d'architecte qui se trace avec la surface du projet.",
+   "animations": [
+    "parallaxe",
+    "révélation-image",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "La cote s'anime par clip-path sur son conteneur, pas par un trait de 1 px (l'audit le jugerait immobile)"
+   ]
+  },
+  "metier": {
+   "titre": "Le métier en quatre dessins",
+   "role": "services",
+   "description": "Fond carton, quatre compétences avec un petit dessin au trait rouge qui se trace (parcelle, plan, coupe, perspective), formations complémentaires.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "concours": {
+   "titre": "Concours",
+   "role": "preuves",
+   "description": "Fond graphite : 1er prix, 3e prix, 2e tour en chiffres orange qui tombent en place, image du projet lauréat.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pas d'overflow: clip sur le bloc du rang : les chiffres étaient « coupés » pour l'audit ; animer opacité et position à la place"
+   ]
+  },
+  "images": {
+   "titre": "Visualisations pour d'autres bureaux",
+   "role": "galerie",
+   "description": "Rangée de rendus qui glisse au défilement ; le premier se calcule par tuiles en spirale avec un pourcentage, comme un moteur de rendu.",
+   "animations": [
+    "galerie-horizontale",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "simplifié",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "particularites": [
+    "rendu par tuiles en spirale (buckets) avec pourcentage"
+   ]
+  },
+  "chantiers": {
+   "titre": "Chantiers en cours",
+   "role": "agenda",
+   "description": "Deux chantiers ouverts avec le nombre de jours de chantier calculé à la date du jour (heure de Vevey) et une marque par semaine, puis les dernières livraisons.",
+   "animations": [
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "associes": {
+   "titre": "Les associés",
+   "role": "équipe",
+   "description": "Portrait des deux associés, leurs noms qui se rejoignent autour du point orange, leurs titres et l'équipe.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Animer les noms par transform, jamais l'écart (gap) : CLS de 0,09"
+   ]
+  },
+  "appel": {
+   "titre": "Appel final",
+   "role": "appel",
+   "description": "Fond orange plein, deux téléphones directs, schéma de la Riviera dont la rive se trace et une onde part de Vevey.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Graphite : adresse, téléphones des deux associés, sommaire, Instagram, PILOTI, mentions légales à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "404",
+   "role": "page-404",
+   "description": "« Cette pièce n'est pas au plan. » avec la vraie maquette d'étude du bureau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-debut": {
+   "titre": "Ouverture du bureau",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre et portrait des associés qui s'ouvre en volet.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-associes": {
+   "titre": "Associés et équipe",
+   "role": "équipe",
+   "description": "Deux fiches d'associés avec téléphone direct, photo au travail, équipe.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-metier": {
+   "titre": "Ce que le bureau fait",
+   "role": "services",
+   "description": "Quatre compétences illustrées par une vraie maquette, une coupe, un chantier, un rendu ; formations.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-matieres": {
+   "titre": "Des matières qui reviennent",
+   "role": "manifeste",
+   "description": "Le bois d'un projet à l'autre (mélèze, chêne, bois brûlé, tavillon) sur la photo du comptoir du Buffet de la Gare.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-histoire": {
+   "titre": "Quatre ans, deux adresses",
+   "role": "étapes",
+   "description": "Frise datée et schéma de Vevey où un point orange déménage de la rue du Centre à la Place de l'Ancien-Port au défilement.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "bureau-fin": {
+   "titre": "Appel court",
+   "role": "appel",
+   "description": "Bande courte : rencontrer le bureau.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Ouverture contact",
+   "role": "contact",
+   "description": "Titre, téléphones des deux associés, e-mail et vraie photo de la vitrine du bureau.",
+   "animations": [
+    "révélation-texte",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Formulaire",
+   "role": "contact",
+   "description": "Type de projet en pastilles (prérempli par ?type=), coordonnées, commune, message, mention nLPD.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une pastille radio se fait avec l'input transparent qui couvre toute la pastille, jamais un input de 1 px caché (focus sur un élément caché)"
+   ]
+  },
+  "contact-venir": {
+   "titre": "Venir au bureau",
+   "role": "carte",
+   "description": "Schéma de la Riviera, rive qui se trace, bureau en orange.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-debut": {
+   "titre": "Vingt projets",
+   "role": "ouverture",
+   "description": "« 20 » géant en orange qui compte, titre, bande de photos qui glisse au défilement.",
+   "animations": [
+    "compteur",
+    "galerie-horizontale",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-index": {
+   "titre": "Index des projets",
+   "role": "portfolio",
+   "description": "Tableau d'architecte (code, projet, commune, années, surface) en détails dépliables avec photos ou axonométrie, filtres et total des m² de la sélection.",
+   "animations": [
+    "compteur",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Jamais d'id cible d'un lien profond dans une cascade (data-anime=cascade) : la fiche arrivait 17 px sous l'en-tête",
+    "Déclencheur du total sur la section, pas sur un bloc en cours d'apparition",
+    "Nombre qui change de largeur : le mettre sur sa propre ligne, sinon la légende passe à la ligne et décale la page"
+   ]
+  },
+  "projets-dessins": {
+   "titre": "Le trait du bureau",
+   "role": "galerie",
+   "description": "Quatre dessins du bureau (situation, coupe, façade, plan) au trait rouge sur gris.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-fin": {
+   "titre": "Appel court",
+   "role": "appel",
+   "description": "Bande courte : votre projet n'est pas dans la liste ?",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "visualisations-debut": {
+   "titre": "Le rendu qui se calcule",
+   "role": "ouverture",
+   "description": "Rendu plein cadre révélé par tuiles en spirale à l'ouverture, texte sur un panneau graphite.",
+   "animations": [
+    "révélation-image",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "visualisations-pour-qui": {
+   "titre": "Pour qui",
+   "role": "preuves",
+   "description": "Liste des onze mandats : code, projet, commune, bureau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "visualisations-galerie": {
+   "titre": "Douze images",
+   "role": "galerie",
+   "description": "Grille de rendus sur graphite, visionneuse (clavier, glisser, Échap) et lien par image #image-n.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "L'image de la visionneuse se crée à l'ouverture : une balise img sans source est une image non chargée pour l'audit"
+   ]
+  },
+  "visualisations-fin": {
+   "titre": "Appel court",
+   "role": "appel",
+   "description": "Bande courte : une image pour votre concours ?",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
