@@ -116,8 +116,9 @@ if (modeMoments) {
     const s = lireJson(path.join(RACINE, 'sections', e.section + '.json'), null);
     const { p, pourquoi } = proximite({ activites: m.activite, metierTexte: [m.metier, m.client].join(' ') });
     // Ce qui plaît à l'utilisateur : sa note wouhaou (3 : « je la mettrais en favorite », 2 : « un vrai moment », 1 : « propre,
-    // attendu ») ou sa liste de favorites. Une note provisoire de Claude ne compte pas.
-    const q = (e.wouhaou === 3 ? 3 : e.wouhaou === 2 ? 2 : e.wouhaou === 1 ? -1 : 0) + (favoris.has(e.depot) ? 2.5 : e.reference ? 2 : 0) + (e.principal ? 0.5 : 0);
+    // attendu ») ou sa liste de favorites. Sans note de l'utilisateur, la note de Claude (wouhaou_provisoire) compte pour moitié.
+    const nc = e.wouhaou == null ? e.wouhaou_provisoire?.note : null;
+    const q = (e.wouhaou === 3 ? 3 : e.wouhaou === 2 ? 2 : e.wouhaou === 1 ? -1 : nc === 3 ? 1.5 : nc === 2 ? 1 : nc === 1 ? -0.5 : 0) + (favoris.has(e.depot) ? 2.5 : e.reference ? 2 : 0) + (e.principal ? 0.5 : 0);
     const transposable = f.activite.length > 0 && (e.pour || []).some((a) => f.activite.includes(a));
     const dejaVu = [...(evFamille.has(e.famille) || evFamille.has(e.famille_2) ? ['famille des trois dernières'] : [])];
     cands.push({ e, m, s, p, q, pourquoi, transposable, dejaVu, proche: pourquoi.includes('même métier') || pourquoi.includes('même activité') });
@@ -142,19 +143,21 @@ if (modeMoments) {
   // 1. Proches du client : même métier, même activité ou activité voisine. Montrés même si leur famille revient (c'est dit).
   const proches = prendre(cands.filter((c) => c.p >= 2.5), nProches, (c) => c.p + c.q - 1.5 * c.dejaVu.length);
   // 2. D'autres métiers : ce qui se transpose à l'activité du client d'abord, puis ce qui plaît ; le déjà-vu passe derrière.
-  // Deux des moments montrés au moins ne sont pas des scènes au défilement (ils répondent à la main, sur place, ou jouent tout
-  // seuls) : on les prend d'abord, puis le reste.
+  // Les deux formes sont montrées (v11.2.5) : deux des moments au moins ne sont pas des scènes au défilement (ils répondent à la
+  // main, sur place, ou jouent tout seuls) et deux au moins en sont. On prend d'abord ce qui manque, puis le reste.
   const noteAilleurs = (c) => c.q + (c.transposable ? 3 : 0) - (evFamille.has(c.e.famille) ? 3 : evFamille.has(c.e.famille_2) ? 1.5 : 0);
   const nAilleurs = max - proches.length, manque = Math.max(0, Math.min(2, max) - proches.filter(horsDefilement).length);
   const autresFormes = prendre(cands.filter((c) => !c.proche && horsDefilement(c)), Math.min(manque, nAilleurs), noteAilleurs);
-  const ailleurs = [...autresFormes, ...prendre(cands.filter((c) => !c.proche), nAilleurs - autresFormes.length, noteAilleurs)];
+  const manqueScenes = Math.max(0, Math.min(2, max) - proches.filter((c) => !horsDefilement(c)).length);
+  const scenesEnPlus = prendre(cands.filter((c) => !c.proche && !horsDefilement(c)), Math.min(manqueScenes, nAilleurs - autresFormes.length), noteAilleurs);
+  const ailleurs = [...autresFormes, ...scenesEnPlus, ...prendre(cands.filter((c) => !c.proche), nAilleurs - autresFormes.length - scenesEnPlus.length, noteAilleurs)];
   const fiche = (c, groupe) => ({ groupe, maquette: c.e.depot, metier: c.m.metier, activite: c.m.activite, nom: c.e.nom, principal: !!c.e.principal,
     famille: c.e.famille, famille_2: c.e.famille_2 || null, forme: c.e.forme, voit: c.e.voit, comprend: c.e.comprend, ensuite: c.e.ensuite, mecanique: c.e.mecanique,
-    favorite: favoris.has(c.e.depot), reference: !!c.e.reference, wouhaou: c.e.wouhaou ?? null,
+    favorite: favoris.has(c.e.depot), reference: !!c.e.reference, wouhaou: c.e.wouhaou ?? null, note_claude: c.e.wouhaou == null ? c.e.wouhaou_provisoire?.note ?? null : null,
     pourquoi: [...(groupe === 'proche' ? c.pourquoi : c.transposable ? [`se transpose (${(c.e.pour || []).filter((a) => f.activite.includes(a)).join(', ')})`] : []), ...c.dejaVu, ...(horsDefilement(c) ? ["n'est pas une scène au défilement"] : [])], forme_groupe: groupeForme(c.e.forme),
     fiche: `sections/${c.e.section}.json`, capture: c.s?.medias?.capture || null, video: c.s?.medias?.video || null, images: c.e.images || [], module: c.s?.module || null,
     en_ligne: c.m.url || null });
-  const sortie = { explication: "Moments déjà faits, pour trouver l'idée du moment de l'accueil : des proches du métier, puis d'autres métiers. Une idée se transpose, elle ne se recopie pas (ni le dessin, ni la mise en page). Ne pas reprendre la famille du moment des trois dernières maquettes. Au moins une des directions propose un moment qui n'est pas une scène au défilement : il répond à la main, sur place, ou il joue tout seul ; l'utilisateur choisit.",
+  const sortie = { explication: "Moments déjà faits, pour trouver l'idée du moment de l'accueil : des proches du métier, puis d'autres métiers. Une idée se transpose, elle ne se recopie pas (ni le dessin, ni la mise en page). Ne pas reprendre la famille du moment des trois dernières maquettes. Les directions proposent les deux formes : au moins une scène au défilement et au moins un moment à la main, sur place, ou qui joue tout seul ; l'utilisateur choisit.",
     a_eviter: { maquettes: recentes.map((m) => ({ depot: m.depot, date: m.date, moment: m.moment })), familles: [...evFamille] },
     familles_libres: (TAXO.famille_moment || []).filter((x) => !evFamille.has(x)),
     forme: { scenes_au_defilement: scenes, sur: dix.length, groupes: Object.fromEntries(Object.keys(GROUPES_FORME).map((g) => [g, dix.filter((m) => groupeForme(m.moment.forme) === g).length])) },
@@ -166,8 +169,9 @@ if (modeMoments) {
   for (const m of recentes) L.push(`  ${m.date}  ${m.depot.replace(/-maquette$/, '')}  · ${m.moment ? `${libFamille(m.moment.famille)}${m.moment.famille_2 ? ' et ' + libFamille(m.moment.famille_2) : ''} · ${libForme(m.moment.forme)} · « ${m.moment.nom || 'sans nom'} »` : 'moment non noté'}`);
   L.push(`  Familles à éviter : ${[...evFamille].map(libFamille).join(', ') || 'aucune notée'} · libres : ${sortie.familles_libres.map(libFamille).join(', ') || 'aucune'}`,
     `  Forme : ${scenes} des ${dix.length} dernières maquettes qui ont un moment sont des scènes qui avancent au défilement (avec ou sans la main).`,
-    "  Au moins une des directions propose un moment qui n'est pas une scène au défilement : il répond à la main, sur place (objet à",
-    "  tourner, gratter, allumer, composer ; il marche au doigt sur téléphone), ou il joue tout seul. L'utilisateur choisit.\n");
+    `  ${scenes * 2 < dix.length - 3 ? 'La scène au défilement est la forme la moins vue : la proposer dans deux directions sur trois.' : scenes * 2 > dix.length + 3 ? 'Le moment à la main (ou qui joue seul) est la forme la moins vue : le proposer dans deux directions sur trois.' : 'Les deux formes sont à l’équilibre.'}`,
+    "  Les directions proposent les deux formes : au moins une scène au défilement et au moins un moment à la main, sur place (objet à",
+    "  tourner, gratter, allumer, composer ; il marche au doigt sur téléphone), ou qui joue tout seul. L'utilisateur choisit.\n");
   const ecrire = (titre, groupe) => {
     const l = sortie.moments.filter((x) => x.groupe === groupe); if (!l.length) return;
     L.push(titre);

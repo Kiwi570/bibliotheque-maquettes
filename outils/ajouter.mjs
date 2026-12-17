@@ -51,7 +51,7 @@ if (!fs.existsSync(fNotes)) {
     maquette: { client: '', activite: [], concept: [], ambiance: [], palette: { fond: '', texte: '', accent: '', secondaire: '' }, polices: { titres: '', texte: '', mono: '' },
       points_forts: [], reserves: [], animations: [], interactions: ['aucune'], change_depuis_audit: null, accueil: inv.blocs.find(b => b.dans_main)?.id || '',
       plan: '', grille: { objet: '', fil: '' },
-      moment: { nom: '', section: '', famille: '', forme: '', voit: 'Le visiteur ', comprend: 'Il comprend ', ensuite: 'Il peut ensuite ', mecanique: '', pour: [] }, wouhaou: null },
+      moment: { nom: '', section: '', famille: '', forme: '', voit: 'Le visiteur ', comprend: 'Il comprend ', ensuite: 'Il peut ensuite ', mecanique: '', pour: [] }, wouhaou: null, wouhaou_claude: null },
     sections: Object.fromEntries(inv.blocs.map(b => [b.id, { titre: b.titre || '', role: '', description: '', animations: [], interactions: ['aucune'], telephone: 'adapté', note_qualite: 3, reutilisable: false, module: null, pieges: [] }])),
   };
   ecrireJson(fNotes, gabarit);
@@ -59,7 +59,7 @@ if (!fs.existsSync(fNotes)) {
   try { execFileSync('python3', [outil('planche.py'), depot, planche], { cwd: RACINE, stdio: 'ignore', env: { ...process.env, BIBLIO: RACINE } }); } catch {}
   console.log(`\nGabarit écrit : notes-manuelles/${depot}.json (${inv.blocs.length} blocs).`);
   console.log(`Planche contact : ${path.relative(RACINE, planche)}. Valeurs permises : taxonomie.json ; format : en tête de outils/fiches.mjs.`);
-  console.log(`Le moment de l'accueil : maquette.moment (famille et forme dans taxonomie.json, la phrase à trois temps des directions, la section qui porte data-moment) et maquette.wouhaou (la note de l'utilisateur, 1 à 3, null s'il ne l'a pas donnée). Format : en tête de outils/moments.mjs.`);
+  console.log(`Le moment de l'accueil : maquette.moment (famille et forme dans taxonomie.json, la phrase à trois temps des directions, la section qui porte data-moment) maquette.wouhaou (la note de l'utilisateur, 1 à 3, seulement s'il l'a donnée de lui-même : on ne la lui demande pas) et maquette.wouhaou_claude (la note de Claude, 1 à 3, donnée en regardant le film du moment). Format : en tête de outils/moments.mjs.`);
   console.log(`Complète rôle, description, animations, note et pièges de chaque bloc (ou "ignorer": "raison"), puis relance : node outils/ajouter.mjs ${depot} --sans-inventaire`);
   process.exit(0);
 }

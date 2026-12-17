@@ -1,4 +1,4 @@
-// Régénère index.json : une ligne par maquette, par section et par module. Claude peut le lire en entier (150 Ko au plus, allégé tout seul : voir plus bas).
+// Régénère index.json : une ligne par maquette, par section et par module. Personne ne le lit plus en entier (la recherche le remplace) : plafond de 600 Ko, allégé tout seul au-delà (voir plus bas).
 // Il garde les sections notées 5 et les sections notées 4 dont un module est tiré ; site/index-site.json (lu par le site de consultation)
 // garde toutes les sections notées 4 ou 5. Les autres sont trouvables par chercher.mjs.
 // node outils/indexer.mjs
@@ -44,7 +44,11 @@ const ligne = x => JSON.stringify(x);
 const ecrire = (ix) => '{\n' + Object.entries(ix).map(([k, v]) => Array.isArray(v) ? ` "${k}": [\n${v.map(x => '  ' + ligne(x)).join(',\n')}\n ]` : ` "${k}": ${ligne(v)}`).join(',\n') + '\n}\n';
 /* Plafond de 150 Ko (octets, accents compris) : au-delà, les points forts des maquettes se raccourcissent (3, puis 2, puis 1)
    au lieu de faire échouer la validation après coup (l'index était à 36 octets du plafond ; audit externe). Le site garde tout. */
-const PLAFOND = 150 * 1024;
+/* 17 décembre 2026 (245 maquettes) : le plafond passe de 150 à 600 Ko. Il datait du temps où Claude lisait l'index en entier ;
+   depuis, la skill et le README l'interdisent (chercher.mjs le remplace) et le plafond ne protégeait plus rien : il bloquait
+   les ajouts (index à 8 octets de la limite, cm2s-maquette restée hors de l'index). À 600 Ko, l'index complet (385 Ko pour
+   245 maquettes) tient sans allègement ; les paliers ci-dessous ne reprennent qu'au-delà. */
+const PLAFOND = 600 * 1024;
 /* 13 novembre 2026 (99 maquettes, 149 Ko) : l'adresse habituelle s'écrit 1 dans index.json, et la description du client se
    raccourcit après les points forts (90, 60 caractères, puis plus de client : le métier reste).
    18 novembre 2026 (107 maquettes, 148,6 Ko, vingt de plus à venir) : dernier recours, les sections notées 5 sans module se
@@ -89,7 +93,7 @@ for (; etape < ETAPES.length; etape++) {
   if (Buffer.byteLength(txt) <= PLAFOND) break;
 }
 etape = Math.min(etape, ETAPES.length - 1); pointsForts = ETAPES[etape][0];
-if (Buffer.byteLength(txt) > PLAFOND) console.log(`ATTENTION : index.json dépasse 150 Ko même au plus léger : alléger l'index (colonnes) avant d'ajouter des maquettes.`);
+if (Buffer.byteLength(txt) > PLAFOND) console.log(`ATTENTION : index.json dépasse 600 Ko même au plus léger : alléger l'index (colonnes) avant d'ajouter des maquettes.`);
 fs.writeFileSync(path.join(RACINE, 'index.json'), txt);
 fs.writeFileSync(path.join(RACINE, 'site', 'index-site.json'), ecrire({ ...index, aide: 'Copie de index.json pour le site de consultation, avec toutes les sections notées 4 ou 5 et la liste des maquettes favorites (favoris.json).', favoris: lireFavoris().map((f) => f.depot), sections: toutes }));
 console.log(`index.json : ${maquettes.length} maquettes, ${nbSections} sections (site : ${toutes.length}), ${modules.length} modules, ${Math.round(Buffer.byteLength(txt) / 102.4) / 10} Ko${pointsForts < 3 ? ` (${pointsForts} point(s) fort(s) par maquette${ETAPES[etape][1] > 0 ? `, client en ${ETAPES[etape][1]} caractères` : ETAPES[etape][1] < 0 ? ', sans client' : ''}${ETAPES[etape][3] ? `, point fort en ${ETAPES[etape][3]} caractères` : ''}${ETAPES[etape][4] ? ', colonne ambiance vide' : ''}${ETAPES[etape][5] ? `, objet de la grille en ${ETAPES[etape][5]} caractères` : ''}${ETAPES[etape][2] === 0 ? ', seulement les sections tirées en module' : Number.isFinite(ETAPES[etape][2]) ? `, ${ETAPES[etape][2]} section(s) notée(s) 5 sans module par maquette` : ''} pour rester sous 150 Ko)` : ''}`);

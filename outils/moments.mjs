@@ -20,9 +20,12 @@
 // defilement-et-main ou seul. La fiche maquette en garde un résumé (moment : nom, section, famille, forme ; wouhaou) ; la phrase à
 // trois temps, la mécanique et les images vivent ici, dans le catalogue, avec les moments secondaires des favorites.
 //
-// La note wouhaou est celle de l'utilisateur (1 « propre, attendu », 2 « un vrai moment », 3 « je la mettrais en favorite ») : Claude ne
-// note jamais sa propre maquette. Une note d'attente donnée par Claude à la demande de l'utilisateur va dans wouhaou_provisoire
-// ({ "note": 2, "par": "Claude" }) : elle ne compte nulle part, et s'efface quand l'utilisateur donne la sienne.
+// Deux notes, jamais mêlées (1 « propre, attendu », 2 « un vrai moment », 3 « je la mettrais en favorite ») :
+// - wouhaou : la note de l'utilisateur, quand il la donne de lui-même. C'est la référence ; on ne la lui demande plus (v11.2.5) ;
+// - wouhaou_provisoire ({ "note": 2, "par": "Claude" }) : la note de Claude, donnée à l'ajout de la maquette d'après le film du
+//   moment (notes manuelles : "maquette": { "wouhaou_claude": 2 }, ou node outils/moments.mjs <dépôt> --note-claude 2). Elle compte
+//   pour moitié dans la recherche des moments, et s'efface dès que l'utilisateur donne la sienne.
+//   node outils/moments.mjs <dépôt> --note-claude 2      écrit la note de Claude (1, 2 ou 3 ; « aucune » pour l'effacer)
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -84,7 +87,9 @@ function synchroniser(depots) {
     Object.assign(e, { section, nom: mo.nom || e.nom || null, principal: true, famille: mo.famille, voit: mo.voit ?? e.voit, comprend: mo.comprend ?? e.comprend, ensuite: mo.ensuite ?? e.ensuite,
       forme: mo.forme ?? e.forme ?? null, mecanique: mo.mecanique ?? e.mecanique ?? '', pour: Array.isArray(mo.pour) && mo.pour.length ? mo.pour : e.pour || fiche.activite || [], wouhaou: w });
     if (mo.famille_2) e.famille_2 = mo.famille_2; else delete e.famille_2;
+    const wc = notes.maquette.wouhaou_claude;
     if (w != null) delete e.wouhaou_provisoire;
+    else if ([1, 2, 3].includes(wc)) e.wouhaou_provisoire = { note: wc, par: 'Claude' };
     n++;
   }
   ecrire();
@@ -136,10 +141,21 @@ if (args[0] === '--synchroniser') {
   }
   ecrire();
   console.log(`Images des moments : ${faites} moment(s) fait(s), ${gardees} déjà là${sans ? `, ${sans} sans média` : ''}.`);
+} else if (args.includes('--note-claude')) {
+  const brut = args[args.indexOf('--note-claude') + 1], nom = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--note-claude');
+  const note = /^(aucune|null|0)$/i.test(brut || '') ? null : Number(brut);
+  if (!nom || !(note === null || [1, 2, 3].includes(note))) { console.error('usage : node outils/moments.mjs <dépôt> --note-claude <1|2|3|aucune>   (la note de Claude, rangée à part de celle de l’utilisateur)'); process.exit(1); }
+  const depot = nomDepot(nom);
+  const e = moments.find((x) => x.depot === depot && x.principal);
+  if (!e) { console.error(`${depot} n'a pas de moment principal au catalogue.`); process.exit(1); }
+  const dansNotes = ecrireNote(depot, 'wouhaou_claude', note);
+  if (e.wouhaou != null) console.log(`${depot} : l'utilisateur a déjà noté ce moment (${e.wouhaou} sur 3) ; sa note reste la seule affichée.`);
+  else { if (note == null) delete e.wouhaou_provisoire; else e.wouhaou_provisoire = { note, par: 'Claude' }; ecrire(); }
+  console.log(`${depot} : note de Claude ${note ?? 'effacée'}${note ? ' sur 3' : ''} (catalogue des moments${dansNotes ? ', notes manuelles' : ''}).`);
 } else if (args.includes('--wouhaou')) {
   const brut = args[args.indexOf('--wouhaou') + 1], nom = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--wouhaou');
   const note = /^(aucune|null|0)$/i.test(brut || '') ? null : Number(brut);
-  if (!nom || !(note === null || [1, 2, 3].includes(note))) { console.error('usage : node outils/moments.mjs <dépôt> --wouhaou <1|2|3|aucune>   (la note est celle de l’utilisateur, jamais celle de Claude)'); process.exit(1); }
+  if (!nom || !(note === null || [1, 2, 3].includes(note))) { console.error('usage : node outils/moments.mjs <dépôt> --wouhaou <1|2|3|aucune>   (la note de l’utilisateur ; celle de Claude : --note-claude)'); process.exit(1); }
   const depot = nomDepot(nom);
   if (!fs.existsSync(path.join(RACINE, 'maquettes', `${depot}.json`))) { console.error(`${depot} n'est pas dans la bibliothèque.`); process.exit(1); }
   const dansNotes = ecrireNote(depot, 'wouhaou', note);
@@ -156,13 +172,14 @@ if (args[0] === '--synchroniser') {
   console.log(`Familles (principaux) : ${compte(principaux, 'famille', libFamille)}`);
   console.log(`Formes (principaux)   : ${compte(principaux, 'forme', libForme)}\n`);
   for (const e of principaux) {
-    const note = e.wouhaou ? `wouhaou ${e.wouhaou}/3` : e.wouhaou_provisoire ? `provisoire ${e.wouhaou_provisoire.note}/3 (${e.wouhaou_provisoire.par}), pas encore de note de l'utilisateur` : favoris.has(e.depot) ? '★ favorite' : e.reference ? 'référence' : 'pas encore de note';
+    const note = e.wouhaou ? `wouhaou ${e.wouhaou}/3` : e.wouhaou_provisoire ? `${e.wouhaou_provisoire.par} ${e.wouhaou_provisoire.note}/3` : favoris.has(e.depot) ? '★ favorite' : e.reference ? 'référence' : 'pas encore de note';
     console.log(`${e.depot.replace(/-maquette$/, '').padEnd(24)} ${libFamille(e.famille).padEnd(33)} ${libForme(e.forme).padEnd(21)} ${note.padEnd(18)} « ${e.nom} »`);
   }
-  const sansNote = principaux.filter((e) => !e.wouhaou && !favoris.has(e.depot) && !e.reference);
-  if (sansNote.length) console.log(`\nSans note de l'utilisateur : ${sansNote.map((e) => e.depot.replace(/-maquette$/, '')).join(', ')} (node outils/moments.mjs <dépôt> --wouhaou <1|2|3>).`);
+  const sansNote = principaux.filter((e) => !e.wouhaou && !e.wouhaou_provisoire && !favoris.has(e.depot) && !e.reference);
+  if (sansNote.length) console.log(`\nSans aucune note : ${sansNote.map((e) => e.depot.replace(/-maquette$/, '')).join(', ')} (node outils/moments.mjs <dépôt> --note-claude <1|2|3>).`);
+  console.log(`\nNotes de l'utilisateur : ${principaux.filter((e) => e.wouhaou).length} · notes de Claude : ${principaux.filter((e) => !e.wouhaou && e.wouhaou_provisoire).length}.`);
   /* Deux usages réussis (notes 2 ou 3) d'une même famille et d'une même forme : la mécanique peut devenir un module. */
-  const reussis = principaux.filter((e) => e.wouhaou >= 2), groupes = {};
+  const reussis = principaux.filter((e) => e.wouhaou >= 2), groupes = {}; // la note de l'utilisateur seulement : celle de Claude ne suffit pas à faire un module
   for (const e of reussis) (groupes[`${e.famille}|${e.forme}`] ||= []).push(e);
   const murs = Object.entries(groupes).filter(([, l]) => l.length >= 2);
   if (murs.length) { console.log('\nNotés 2 ou 3 au moins deux fois (même famille, même forme) : à regarder pour un module si la mécanique est la même.'); for (const [k, l] of murs) console.log(`  ${libFamille(k.split('|')[0])} · ${libForme(k.split('|')[1])} : ${l.map((e) => e.depot.replace(/-maquette$/, '')).join(', ')}`); }

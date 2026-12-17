@@ -193,7 +193,7 @@ if (fs.existsSync(path.join(RACINE, 'lecons.md'))) {
   });
 }
 let medias = 0, octets = 0; for (const d of liste(path.join(RACINE, 'medias'))) for (const f of liste(path.join(RACINE, 'medias', d))) { medias++; octets += fs.statSync(path.join(RACINE, 'medias', d, f)).size; }
-if (fs.existsSync(path.join(RACINE, 'index.json'))) { const s = fs.statSync(path.join(RACINE, 'index.json')).size; if (s > 160 * 1024) err.push(`index.json : ${Math.round(s / 1024)} Ko (max 160)`); }
+if (fs.existsSync(path.join(RACINE, 'index.json'))) { const s = fs.statSync(path.join(RACINE, 'index.json')).size; if (s > 640 * 1024) err.push(`index.json : ${Math.round(s / 1024)} Ko (max 640 ; plafond de indexer.mjs : 600)`); }
 console.log(`${liste(path.join(RACINE, 'maquettes')).length} maquettes, ${nSec} sections, ${modules.size} modules (${nAPart} créés à part), ${medias} médias (${Math.round(octets / 1048576)} Mo)`);
 avert.forEach(a => console.log('  avertissement : ' + a));
 err.forEach(e => console.log('  ERREUR : ' + e));

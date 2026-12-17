@@ -26,6 +26,9 @@
 //   main », prise par les cinq directions du 7 décembre, donc encore une scène collante. Les formes se comptent maintenant en trois
 //   groupes (commun.mjs, groupeForme) et la règle change : au moins une direction propose un moment qui n'est pas une scène au
 //   défilement ; c'est l'utilisateur qui choisit.
+// 17 décembre 2026 (skill v11.2.5). Le balancier était parti de l'autre côté : 17 moments « à la main » sur les 28 maquettes du
+// 11 au 17 décembre, 10 scènes au défilement. Or les deux seules notes 3 de l'utilisateur vont à des scènes au défilement. La règle
+// devient un équilibre : les directions proposent les deux formes, et l'outil dit laquelle est la moins vue des dix dernières.
 // Ce que l'outil ne voit pas : la mise en page, les photos, le ton, et un projet mené en même temps dans une autre conversation
 // (il n'est pas encore dans la bibliothèque). Il compte ce qui est noté dans les fiches, rien d'autre.
 import { TAXO, dernieresMaquettes, libFamille, libTitres, FONDS, groupeForme, libGroupeForme, GROUPES_FORME } from './commun.mjs';
@@ -106,7 +109,8 @@ const resultats = CRITERES.map((c) => {
 const pourIndice = resultats.filter((r) => r.indice && r.comptees >= 3);
 const indice = pourIndice.length ? Math.round(pourIndice.reduce((s, r) => s + r.part, 0) / pourIndice.length) : null;
 const rForme = resultats.find((r) => r.cle === 'forme'), scenes = rForme.repartition.find((x) => x.valeur === 'defilement')?.nombre || 0;
-const regleForme = `Au moins une des directions propose un moment qui n'est pas une scène au défilement : il répond à la main, sur place, ou il joue tout seul. Les directions n'ont pas toutes la même forme. C'est l'utilisateur qui choisit.`;
+const penche = scenes * 2 < rForme.comptees - 3 ? ' La scène au défilement est la forme la moins vue : la proposer dans deux directions sur trois.' : scenes * 2 > rForme.comptees + 3 ? ' Le moment à la main (ou qui joue seul) est la forme la moins vue : le proposer dans deux directions sur trois.' : ' Les deux formes sont à l’équilibre.';
+const regleForme = `Les directions proposent les deux formes : au moins une scène au défilement et au moins un moment qui répond à la main, sur place, ou qui joue tout seul.${penche} C'est l'utilisateur qui choisit.`;
 const sortie = { explication: "Ce qui s'est répété sur les dernières maquettes. Trop semblable : une même valeur sur plus de la moitié. La prochaine maquette ne reprend ni la famille du moment des trois dernières, ni la police de titres des dix dernières ; au moins une de ses directions propose un moment qui n'est pas une scène au défilement ; sa direction contre-pied prend un autre fond, un autre traitement des titres et un autre plan.",
   maquettes: l.map((m) => ({ depot: m.depot, date: m.date, moment: m.moment, forme_groupe: groupeForme(m.moment?.forme), fond: m.fond, fond_famille: m.fond_famille, titres: m.titres, police_titres: m.police_titres, police_texte: m.police_texte, plan: m.plan, wouhaou: m.wouhaou })), indice, criteres: resultats,
   forme: { scenes_au_defilement: scenes, comptees: rForme.comptees, regle: regleForme },
