@@ -1,0 +1,663 @@
+{
+ "maquette": {
+  "client": "spécialiste en prospective et curatrice culturelle",
+  "activite": [
+   "conseil",
+   "formation",
+   "culture"
+  ],
+  "concept": [
+   "laboratoire"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre"
+  ],
+  "palette": {
+   "fond": "#F1F1EE",
+   "texte": "--encre",
+   "accent": "--accent",
+   "secondaire": "--rose"
+  },
+  "polices": {
+   "titres": "Familjen Grotesk",
+   "texte": "Newsreader",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment « Sous la prévision » : la prévision s'ouvre en éventail de futurs, réglette et glisser, vraies formules d'atelier",
+   "Six pages dans un seul système, ouvertures toutes différentes",
+   "Petites animations tirées de la méthode : schémas, matrice, frises, éventails"
+  ],
+  "reserves": [
+   "Projets illustrés surtout par des logos",
+   "Carte schématique sans géographie"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "trace-svg",
+   "parallaxe",
+   "compteur",
+   "marquee",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "transition-de-page",
+   "bouton-magnétique",
+   "filtre-anime"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "filtres",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": "v2 : glisser sur l'éventail, schémas dans la frise de l'accueil, chiffres clés des projets, éventail de l'appel final, polices de repli recalées (CLS).",
+  "accueil": "debut",
+  "plan": "outil-d-abord",
+  "grille": {
+   "objet": "la réglette qui ouvre la prévision en éventail de futurs",
+   "fil": "l'éventail des futurs : moment, frise, appel final, citation"
+  },
+  "moment": {
+   "nom": "Sous la prévision",
+   "section": "debut",
+   "famille": "derriere-dessous",
+   "forme": "main",
+   "voit": "Le visiteur fait avancer la réglette, ou glisse sur le graphique : sous la courbe unique de la prévision, l'éventail des futurs s'ouvre (croissance continue, effondrement, discipline, transformation, puis jusqu'à 6 scénarios, le fil de la stratégie robuste et la feuille de route).",
+   "comprend": "Il comprend ce que chaque formule d'atelier explore, de 2 incertitudes et 4 scénarios en 3 à 4 h (Découverte) jusqu'à 9 incertitudes et une feuille de route en 1,5 à 2,5 jours (Stratégie).",
+   "ensuite": "Il peut ensuite demander la formule choisie, déjà cochée dans le formulaire de contact.",
+   "mecanique": "SVG en viewBox 1000 × 1000 sans proportions (traits non mis à l'échelle), branches recalculées par interpolation de Hermite selon un paramètre p de 0 à 4 (range natif + crans + glisser au pointeur), étiquettes HTML placées en % du cadre, fiches empilées dans une seule cellule de grille, souffle en boucle",
+   "pour": [
+    "conseil",
+    "finance",
+    "collectivité",
+    "formation",
+    "services-b2b"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "prospectiviste"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile de transition en iris, couleur encre, qui s'ouvre sur l'objet d'ouverture de chaque page.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "ouverture",
+   "description": "Panneau de l'intro : la marque (un point et trois futurs) glisse jusqu'au point « aujourd'hui » de l'accueil, puis s'ouvre en cercle.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête opaque gris clair, marque typographique, liens et bouton « Premier échange ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran encre sur téléphone, page en cours en orange clair.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Le futur n’existe pas. Il existe des futurs.",
+   "role": "ouverture",
+   "description": "Le moment : titre « Le futur n'existe pas. Il existe des futurs. », fiche de la formule à droite, graphique plein largeur (passé, aujourd'hui, prévision, éventail), réglette à cinq crans.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Fiche qui apparaît puis disparaît pendant l'intro : figer la fiche sur la formule de départ tant que l'éventail s'ouvre",
+    "Le souffle des branches doit être assez ample (2 % de la hauteur) pour que l'aperçu le voie bouger"
+   ]
+  },
+  "bonjour": {
+   "titre": "Je suis Isabelle Vuong, prospectiviste.",
+   "role": "manifeste",
+   "description": "Portrait plein cadre sur fond rose, texte posé sur le rose, trois repères chiffrés.",
+   "animations": [
+    "parallaxe",
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Ne pas compter une année avec un compteur : le format ajoute une espace des milliers"
+   ]
+  },
+  "services": {
+   "titre": "Quatre façons d’ouvrir vos futurs",
+   "role": "services",
+   "description": "Écran partagé : titre collant à gauche, quatre services en matrice 2 × 2 avec petites photos d'ateliers ; les axes se tracent.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode": {
+   "titre": "Quatre étapes, un horizon de 5 à 20 ans",
+   "role": "méthode",
+   "description": "Bande encre : frise des quatre étapes, chaque étape avec son schéma qui se dessine.",
+   "animations": [
+    "trace-svg",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets": {
+   "titre": "Des futurs explorés sur deux continents",
+   "role": "preuves",
+   "description": "Trois projets phares : année, logo, chiffre clé (horizon 2030, 11 pays, 70 personnes) ; une ligne du temps court au-dessus.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "clients": {
+   "titre": "Ils m’ont confié leurs questions d’avenir",
+   "role": "preuves",
+   "description": "Logos des clients en cartes blanches qui défilent, bouton pause.",
+   "animations": [
+    "marquee"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "temoignage": {
+   "titre": "Témoignage",
+   "role": "témoignages",
+   "description": "Témoignage Raiffeisen en anglais, en grande italique, traduit, avec le logo.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Et vous, quels futurs voulez-vous explorer ?",
+   "role": "appel",
+   "description": "Grand appel sur encre : un éventail de futurs s'ouvre depuis « aujourd'hui » au défilement.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Contact",
+   "role": "pied-de-page",
+   "description": "Pied encre : marque, contacts suisse et allemand, sommaire, mentions à compléter en texte simple.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce futur-là n’a pas eu lieu.",
+   "role": "page-404",
+   "description": "« Ce futur-là n'a pas eu lieu. » : un trait de prévision qui s'arrête net, image générée d'une carte blanche.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-debut": {
+   "titre": "Isabelle Vuong",
+   "role": "ouverture",
+   "description": "Nom géant (Isabelle / Vuong en italique orange) et portrait 4:5 sur fond rose.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-parcours": {
+   "titre": "De la culture à la prospective",
+   "role": "étapes",
+   "description": "Parcours de 2005 à 2025 en frise verticale qui descend.",
+   "animations": [
+    "progression-fixée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-engagements": {
+   "titre": "Engagée dans la communauté des futurs",
+   "role": "preuves",
+   "description": "Engagements (swissfuture, APF, Genève internationale, Grand Genève) sur encre.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-culture": {
+   "titre": "La culture, un terrain d’avenir",
+   "role": "galerie",
+   "description": "La culture comme terrain : trois images qui glissent à trois vitesses.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-villes": {
+   "titre": "Où la trouver",
+   "role": "decor",
+   "description": "Lausanne, Zurich, Berlin en très grand, reliées par un trait qui se dessine.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "a-propos-suite": {
+   "titre": "Envie d’en savoir plus sur son approche ?",
+   "role": "appel",
+   "description": "Bande d'appel rose courte, trait d'accent qui court.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Parlons de votre horizon",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau (table générée pour un premier échange).",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-demande": {
+   "titre": "Votre demande en trois étapes",
+   "role": "contact",
+   "description": "Demande en trois étapes (vous, votre question, la formule) avec récapitulatif collant ; formule préchoisie par ?formule=.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-coordonnees": {
+   "titre": "Ou directement, de vive voix",
+   "role": "contact",
+   "description": "Coordonnées en grand sur encre : e-mail, Suisse, Allemagne, villes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-debut": {
+   "titre": "Penser plusieurs futurs pour décider aujourd’hui",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre et photo au tableau couvert de notes adhésives.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-explorer": {
+   "titre": "Explorer ce qui est plausible, ou viser ce qui est désirable",
+   "role": "méthode",
+   "description": "Exploratoire ou normative : deux petits schémas (éventail, convergence) qui se tracent.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-etapes": {
+   "titre": "Quatre étapes, de l’incertitude à la décision",
+   "role": "étapes",
+   "description": "Les quatre étapes sur encre, un schéma dessiné par étape (arbre, matrice, projection, fil robuste).",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-futurs-types": {
+   "titre": "Quatre futurs pour commencer",
+   "role": "méthode",
+   "description": "Les quatre futurs génériques de Jim Dator en cartes blanches, courbes qui se tracent.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-formules": {
+   "titre": "Quatre formules, une conçue pour vous",
+   "role": "tarifs",
+   "description": "Comparateur des quatre formules en cartes, barres qui se remplissent (groupe, incertitudes, scénarios), lien vers la demande.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-citation": {
+   "titre": "Citation",
+   "role": "manifeste",
+   "description": "Citation de Piet Hein sous un éventail tracé.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "methode-suite": {
+   "titre": "Une question d’avenir à explorer ?",
+   "role": "appel",
+   "description": "Bande d'appel rose courte en fin de page Méthode, un trait d'accent court sur le haut de la carte au défilement.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-debut": {
+   "titre": "Des futurs explorés depuis 2020",
+   "role": "ouverture",
+   "description": "Plein cadre : photo d'un atelier en cercle, panneau encre avec « 25+ pays ».",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une marge sur la figure d'une section sans padding se replie et décale la section à la fin de l'intro (CLS 0,057) : mettre le décalage en padding sur la section"
+   ]
+  },
+  "projets-liste": {
+   "titre": "Ateliers, études et enseignements",
+   "role": "portfolio",
+   "description": "Douze projets datés, filtres par domaine gardés dans l'adresse, logos ou images.",
+   "animations": [
+    "filtre-anime",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-carte": {
+   "titre": "D’Europe jusqu’au Cap",
+   "role": "carte",
+   "description": "Carte schématique d'Europe au Cap, arcs qui se tracent, ondes sur les lieux, distance de 9 000 km.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-temoignage": {
+   "titre": "Témoignage",
+   "role": "témoignages",
+   "description": "Témoignage de Nelly Niwa (UNIL) avec logo.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "projets-suite": {
+   "titre": "Votre question d’avenir pourrait être la prochaine.",
+   "role": "appel",
+   "description": "Bande d'appel encre courte en fin de page Projets, un trait orange clair court sur le haut de la carte au défilement.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
