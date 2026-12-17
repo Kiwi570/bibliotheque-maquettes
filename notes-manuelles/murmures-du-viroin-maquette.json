@@ -36,7 +36,7 @@
   "reserves": [
    "Pas de WebGL : le niveau tient au moment, aux photos et aux petites animations",
    "Prix de la moyenne saison et de la semaine absents du site du client : « Sur demande »",
-   "Photos d'intérieur un peu floues (chambres, salle de bain), acceptées en grand comme photos du lieu"
+   "Photos des chambres un peu floues, acceptées comme photos du lieu ; répartition des huit couchages déduite, à confirmer par le client"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -50,13 +50,14 @@
    "révélation-image"
   ],
   "interactions": [
-   "simulateur",
    "calculateur",
-   "formulaire-par-étapes",
    "filtres",
-   "réservation-simulee"
+   "formulaire-par-étapes",
+   "réservation-simulee",
+   "simulateur",
+   "galerie-cliquable"
   ],
-  "change_depuis_audit": null,
+  "change_depuis_audit": "v2 (17/12/2026) : audit qualitatif de la v1 puis ajustements : photos de la maison, « Où chacun dort » dessiné, invitation et retour au mois du jour sur la roue, photo du mois qui s'ouvre en cercle, marcheur sur le chemin à pied, lits vus d'en haut, visionneuse de galerie, année des saisons en douze cases sur Tarifs, lieux d'Autour groupés par distance.",
   "accueil": "debut",
   "plan": "territoire",
   "grille": {
@@ -68,10 +69,10 @@
    "section": "annee",
    "famille": "temps-qui-passe",
    "forme": "main",
-   "voit": "Le visiteur fait tourner la roue des douze mois : la vraie photo du mois change dans le cercle, du jardin sous la neige au chat devant le poêle.",
+   "voit": "Le visiteur fait tourner la roue des douze mois : la vraie photo du mois s'ouvre en cercle depuis le repère, du jardin sous la neige au chat devant le poêle.",
    "comprend": "Il comprend ce que vaut chaque saison au gîte et ce qu'elle coûte : basse, moyenne ou haute saison, week-end à 240 € ou 290 €, semaine prioritaire en juillet-août, train à vapeur d'avril à octobre, orchidées au printemps.",
    "ensuite": "Il peut ensuite demander ses dates pour ce mois-là, le formulaire déjà réglé sur le premier week-end du mois.",
-   "mecanique": "anneau SVG à arcs de saison qui tourne par une variable CSS (--rot), douze boutons placés par sin() et cos() en CSS, douze photos empilées en fondu, fiches empilées dans une cellule de grille, glisser angulaire au pointeur et flèches du clavier",
+   "mecanique": "anneau SVG à arcs de saison qui tourne par une variable CSS (--rot), douze boutons placés par sin() et cos() en CSS, douze photos empilées qui s'ouvrent en cercle (clip-path) depuis le repère par-dessus la précédente, fiches empilées dans une cellule de grille, glisser angulaire au pointeur et flèches du clavier, main animée « Glissez ou touchez un mois » jusqu'au premier geste, point sous le mois du jour et bouton « Revenir à décembre »",
    "pour": [
     "hébergement",
     "restauration",
@@ -172,7 +173,7 @@
   "maison": {
    "titre": "Une maison les pieds dans le verger",
    "role": "offre",
-   "description": "La maison en chiffres (9 personnes, 2 chambres, 8 couchages et un lit bébé, 2 terrasses) avec neuf petits lits qui tombent un à un, et un collage de trois photos (salon, terrasse, chambre).",
+   "description": "La maison en chiffres (9 personnes, 2 chambres, 8 couchages et un lit bébé, 2 terrasses), « Où chacun dort » en quatre cases dessinées (lits vus d'en haut qui tombent en place : chambre 1, chambre familiale avec superposé, canapé convertible, lit bébé), et un collage : le verger et sa grande table en large, la table dressée et une chambre en parallaxe.",
    "animations": [
     "compteur",
     "apparition-au-défilement",
@@ -191,7 +192,7 @@
   "annee": {
    "titre": "Chaque saison a son charme. Tournez la roue.",
    "role": "outil-interactif",
-   "description": "Le moment : roue des douze mois sur fond vert, la vraie photo du mois dans le cercle, arcs de couleur par saison, fiche du mois à droite (saison, prix, formule, trois choses à faire, lien vers la demande réglée sur ce mois).",
+   "description": "Le moment : roue des douze mois sur fond vert, la vraie photo du mois dans le cercle, arcs de couleur par saison, fiche du mois à droite (saison, prix, formule, trois choses à faire, lien vers la demande réglée sur ce mois) ; main animée qui invite à tourner jusqu'au premier geste, photo qui s'ouvre en cercle depuis le repère, point sous le mois du jour, bouton pour y revenir.",
    "animations": [
     "révélation-texte",
     "morphing"
@@ -213,7 +214,7 @@
   "pour-qui": {
    "titre": "Pensé pour vous, quoi que vous veniez faire",
    "role": "services",
-   "description": "Cinq cartes photo (familles, vélo, randonnée, pêche, chiens) avec un pictogramme rond dont une partie bouge (roue qui tourne, truite qui saute, queue qui remue).",
+   "description": "Cinq cartes photo (familles, vélo, randonnée, pêche, chiens) avec un pictogramme rond dont une partie bouge (roue qui tourne, truite qui saute, queue qui remue) ; sur téléphone, les cartes défilent de côté avec des points de repère.",
    "animations": [
     "apparition-au-défilement",
     "morphing"
@@ -230,10 +231,11 @@
   "a-pied": {
    "titre": "Tout le village à deux pas",
    "role": "carte",
-   "description": "Liste des distances à pied (20 m à 3 km) le long d'un trait vertical qui se trace, points qui se posent un à un.",
+   "description": "Sur fond vert pâle : titre, texte et photo du vieux pont de Treignes à gauche ; à droite, les distances à pied (20 m à 3 km) le long d'un trait vertical, et un petit marcheur qui descend le chemin au fil du défilement en allumant chaque distance.",
    "animations": [
     "trace-svg",
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "fil-conducteur"
    ],
    "interactions": [
     "aucune"
@@ -331,7 +333,7 @@
   "autour-du-gite-lieux": {
    "titre": "Nature, musées, sport",
    "role": "outil-interactif",
-   "description": "22 lieux filtrables par envie et par rayon (à pied, 15 min, 35 min), filtres gardés dans l'adresse, sentier pointillé qui se dessine au défilement le long de la liste.",
+   "description": "22 lieux filtrables par envie et par rayon, filtres gardés dans l'adresse ; lieux rangés en trois groupes de distance posés sur un sentier pointillé qui se dessine ; cartes en colonnes sans trous, pictogramme d'envie, cartes à photo en ligne sur téléphone.",
    "animations": [
     "apparition-au-défilement",
     "trace-svg"
@@ -382,7 +384,7 @@
   "autour-du-gite-fin": {
    "titre": "La farde d’accueil vous attend au gîte",
    "role": "appel",
-   "description": "Bande courte « La farde d'accueil vous attend au gîte » avec Demander vos dates.",
+   "description": "Bande courte « La farde d'accueil vous attend au gîte » avec médaillon rond d'une promenade et Demander vos dates.",
    "animations": [
     "révélation-texte"
    ],
@@ -480,7 +482,7 @@
   "le-gite-etage": {
    "titre": "À l’étage, deux chambres et la douche pluie",
    "role": "offre",
-   "description": "L'étage : schéma de deux lits de 90 qui se rapprochent en lit double puis s'écartent, en boucle à l'écran, le total des couchages et les trois pièces en photos.",
+   "description": "L'étage : plan des lits vu d'en haut (chevets et lampes, oreillers, draps) où deux lits de 90 se rapprochent et une couette double se pose, puis ils s'écartent, en boucle à l'écran ; le total des couchages et les trois pièces en photos.",
    "animations": [
     "apparition-au-défilement",
     "morphing"
@@ -497,7 +499,7 @@
   "le-gite-dehors": {
    "titre": "Dehors, le jardin descend jusqu’à l’eau",
    "role": "manifeste",
-   "description": "Dehors sur fond vert : liste du jardin, du verger et du garage, deux photos superposées en parallaxe et rideau.",
+   "description": "Dehors sur fond vert : liste du jardin, du verger et du garage, photo du jardin clos au soleil en parallaxe et médaillon rond d'une pomme du verger.",
    "animations": [
     "parallaxe",
     "révélation-image",
@@ -515,9 +517,10 @@
   "le-gite-equipements": {
    "titre": "Tout est déjà là",
    "role": "services",
-   "description": "Quatre colonnes d'équipements (cuisine, petits, détente, pratique).",
+   "description": "Quatre colonnes d'équipements (cuisine, petits, détente, pratique), chacune sous un pictogramme au trait brique qui se dessine.",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "trace-svg"
    ],
    "interactions": [
     "aucune"
@@ -531,12 +534,13 @@
   "le-gite-galerie": {
    "titre": "Quelques regards de plus",
    "role": "galerie",
-   "description": "Six photos du gîte en grille (hall, fenêtre ouverte sur la vallée, tarte et théière, jeux de société, train en bois, vue du balcon), qui arrivent en cascade.",
+   "description": "Six photos carrées du gîte avec loupe ; un toucher ouvre une visionneuse plein écran qui part de la vignette (précédente, suivante, glisser, Échap).",
    "animations": [
-    "apparition-au-défilement"
+    "apparition-au-défilement",
+    "flip"
    ],
    "interactions": [
-    "aucune"
+    "galerie-cliquable"
    ],
    "telephone": "adapté",
    "note_qualite": 3,
@@ -547,7 +551,7 @@
   "le-gite-fin": {
    "titre": "Les dates vous tentent ?",
    "role": "appel",
-   "description": "Bande courte vers les tarifs, prix d'appel.",
+   "description": "Bande courte vers les tarifs avec médaillon rond du vieux pont.",
    "animations": [
     "révélation-texte"
    ],
@@ -582,12 +586,12 @@
   "tarifs-saisons": {
    "titre": "Trois saisons, deux formules",
    "role": "tarifs",
-   "description": "Trois saisons en cartes de couleur (prix ou « Sur demande »), trois formules, quatre suppléments.",
+   "description": "L'année en douze cases colorées par saison qui se remplissent (mois du jour marqué ; un toucher règle la demande sur le premier week-end du mois sans recharger), puis trois saisons en cartes, trois formules, quatre suppléments.",
    "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "simulateur"
    ],
    "telephone": "adapté",
    "note_qualite": 3,
@@ -634,7 +638,7 @@
   "tarifs-question": {
    "titre": "Une question avant de réserver ?",
    "role": "appel",
-   "description": "Carte d'appel : téléphone et e-mail.",
+   "description": "Carte d'appel avec médaillon rond de la famille des hôtes : téléphone et e-mail.",
    "animations": [
     "révélation-texte"
    ],
