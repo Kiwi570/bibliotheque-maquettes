@@ -1,0 +1,50 @@
+{
+ "id": "cm2s-maquette/skid",
+ "maquette": "cm2s-maquette",
+ "page": "index",
+ "titre": "Une seule équipe pour chaque couche",
+ "role": "outil-interactif",
+ "description": "Le moment : skid de pompage en isométrique éclaté en cinq couches au défilement, traits et étiquettes, liste des couches qui met une couche en valeur et choisit le métier de la demande.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée",
+  "trace-svg"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:135-163",
+  "css": "assets/css/site.css:22-26,102-121,130-176",
+  "js": "assets/js/site.js:116 ; assets/js/skid.js:3,7-127 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/cm2s-maquette/skid-p1440.jpg",
+  "capture_m390": "medias/cm2s-maquette/skid-m390.jpg",
+  "video": "medias/cm2s-maquette/skid-p720.mp4"
+ },
+ "pieges": [
+  "épinglé sur téléphone seulement en portrait d'au moins 740 px de haut : en dessous, l'objet s'éclate en traversant l'écran",
+  "data-effet posé dans le HTML sur la couche du haut (un attribut posé par le JavaScript manque à l'audit ciblé d'une autre page)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 844,
+  "epinglee": true,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}

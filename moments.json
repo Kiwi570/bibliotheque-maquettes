@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "cm2s-maquette",
+   "section": "cm2s-maquette/skid",
+   "nom": "Un skid, cinq métiers",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "voit": "Le visiteur fait éclater un skid de pompage en défilant, couche par couche : le plan d'étude, le châssis, la tuyauterie, la motopompe, l'armoire électrique.",
+   "comprend": "Il comprend que chaque couche est un métier de CM2S (études, constructions métalliques, pipes et chaudronnerie, machines électromécaniques, électricité industrielle).",
+   "ensuite": "Il peut ensuite demander une étude, le métier déjà choisi.",
+   "forme": "defilement",
+   "mecanique": "module vue-eclatee (section épinglée, scrub), dessin isométrique calculé à la génération (boîtes et cylindres, enveloppe convexe), écart vertical et horizontal par couche, lien de demande qui suit la couche choisie ; épinglé aussi sur téléphone en portrait (hauteur 740 px et plus)",
+   "pour": [
+    "bâtiment",
+    "artisanat",
+    "auto-moto",
+    "commerce",
+    "numérique"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/cm2s-maquette/skid-1.jpg",
+    "moments/cm2s-maquette/skid-2.jpg"
+   ]
+  },
+  {
    "depot": "galerie-baugier-maquette",
    "section": "galerie-baugier-maquette/toiles",
    "nom": "Les toiles contre le mur",
