@@ -1,0 +1,677 @@
+{
+ "maquette": {
+  "client": "télépilote de drone (photo, vidéo, inspection)",
+  "activite": [
+   "média",
+   "services-b2b"
+  ],
+  "concept": [
+   "cockpit"
+  ],
+  "ambiance": [
+   "clair",
+   "énergique",
+   "océanique"
+  ],
+  "palette": {
+   "fond": "--papier",
+   "texte": "--encre",
+   "accent": "--accent",
+   "secondaire": "--gris"
+  },
+  "polices": {
+   "titres": "Space Grotesk",
+   "texte": "Be Vietnam Pro",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment sur sept vraies prises de vue du client, dont une vraie image thermique",
+   "Visée de drone en fil (réticule, coins, curseur, iris)",
+   "Une ouverture différente par page"
+  ],
+  "reserves": [
+   "Vidéo d'ouverture du client pas encore posée",
+   "Logo du client provisoire"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "révélation-texte",
+   "révélation-image",
+   "parallaxe",
+   "trace-svg",
+   "curseur-personnalisé",
+   "apparition-au-défilement"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "galerie-cliquable",
+   "filtres",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "l'écran de vol du télépilote",
+   "fil": "la visée de drone : réticule, coins de cadrage, REC"
+  },
+  "moment": {
+   "nom": "L'écran du télépilote",
+   "section": "ecran",
+   "famille": "outil-utile",
+   "forme": "main",
+   "voit": "Le visiteur choisit ce qu'il veut faire voler (tourisme, événement, immobilier, chantier, toiture, thermographie, orthophoto) : l'écran de pilotage change d'image et de mode, toujours sur une vraie prise de vue du client (PHOTO 20 Mpx, VIDÉO 4K, SUIVI, INSPECTION, THERMO, ORTHO).",
+   "comprend": "Il comprend en un geste que le même vol sert à communiquer ou à mesurer, et ce qui lui est livré (SNCF Réseau et les toitures de Kergonan à l'appui).",
+   "ensuite": "Il peut ensuite demander son devis, la mission déjà choisie dans le formulaire.",
+   "mecanique": "écran collé en grille, sept images empilées ouvertes en iris (clip-path circle), coins et réticule qui se recalent, mode et fiche qui changent, démonstration seule après 1,8 s arrêtée au premier geste, glisser au doigt",
+   "pour": [
+    "immobilier",
+    "bâtiment",
+    "tourisme",
+    "industrie",
+    "média",
+    "artisanat"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "télépilote de drone",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile encre en iris, comme un objectif qui se ferme et s'ouvre sur l'objet de la page suivante.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "decor",
+   "description": "Panneau encre : deux coins de visée orange se resserrent, trait, logo qui glisse sur le réticule de la page, iris.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Variable CSS animée (--serre) sans unité, l'unité dans calc avec repli"
+   ]
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête papier opaque, logo, quatre liens, bouton devis orange.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran encre, liens clairs en Space Grotesk, page en cours en orange.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Fond de menu sombre : régler la couleur des liens dans site.css"
+   ]
+  },
+  "debut": {
+   "titre": "Prenez de la hauteur.",
+   "role": "ouverture",
+   "description": "Photo du client plein cadre dans une visée de drone : coins, REC qui clignote, 4K · 20 Mpx, réticule dont l'arc tourne ; la photo dérive comme une image de drone, bouton pause.",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Une dérive trop lente sur une mer sombre ne se mesure pas : 0 % à l'aperçu, à rendre plus ample (3 % de translation)"
+   ]
+  },
+  "metiers": {
+   "titre": "Un drone, deux métiers",
+   "role": "services",
+   "description": "Deux grandes cartes photo (audiovisuel, technique) avec étiquette de mode et coins de visée qui se calent à l'entrée.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ecran": {
+   "titre": "L'écran du télépilote",
+   "role": "outil-interactif",
+   "description": "Le moment : écran de vol avec sept projets, vraie photo par projet, mode et fiche (ce qui est livré, référence, lien devis prérempli).",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Boutons à 42 px sur tablette basse : garder 44 px",
+    "Sur téléphone, une rangée de boutons à faire défiler cache les choix : étiquettes courtes en grille",
+    "Hauteur : min-height calc(100svh - entête) sinon l'écran est centré sous la ligne de flottaison"
+   ]
+  },
+  "methode": {
+   "titre": "Du devis au décollage",
+   "role": "étapes",
+   "description": "Cinq étapes reliées par un trait qui se trace ; carte des 10 jours ouvrés dont les cases s'allument ; drone en vol stationnaire.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Mention « Illustration générée » sous une carte qui chevauche l'image : la poser en haut"
+   ]
+  },
+  "realisations": {
+   "titre": "Vu d'en haut",
+   "role": "portfolio",
+   "description": "Rangée de photos qui glisse pendant que la section passe, liens profonds vers la visionneuse.",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "certifications": {
+   "titre": "Certifié, autorisé, assuré",
+   "role": "preuves",
+   "description": "Quatre cartes (OPEN, SPECIFIC, DGAC · EASA, réseau HOsiHO) avec tampons qui s'abattent l'un après l'autre, référence SNCF Réseau.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "zone": {
+   "titre": "Au départ de Vannes",
+   "role": "carte",
+   "description": "Carte SVG des départements (contours IGN simplifiés), traits de vol qui partent de Vannes vers les villes, onde sur la base.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Étiquettes des villes proches qui recouvrent un point : placer chaque étiquette à la main (gauche ou droite)",
+    "SVG en overflow hidden : les départements voisins débordaient sur le texte"
+   ]
+  },
+  "appel": {
+   "titre": "Offrez-vous le ciel.",
+   "role": "appel",
+   "description": "Coucher de soleil sur des aiguilles de roche plein cadre, slogan du client, devis et téléphone.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Pied encre : certifications, contact, sommaire, réseaux, mentions à compléter, RCS.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Hors zone de vol.",
+   "role": "page-404",
+   "description": "Photo d'îlot vue d'en haut, réticule qui cherche, retour à l'accueil.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "audiovisuel-debut": {
+   "titre": "Communiquez autrement.",
+   "role": "ouverture",
+   "description": "Ouverture scindée : titre à gauche, vue verticale du bateau suiveur à droite avec coins et REC.",
+   "animations": [
+    "parallaxe",
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Titre trop grand qui mord sur l'image : taille bornée par la colonne"
+   ]
+  },
+  "audiovisuel-pour-qui": {
+   "titre": "Pour qui ?",
+   "role": "services",
+   "description": "Quatre secteurs en grandes photos verticales avec coins, puis les autres secteurs en pastilles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "audiovisuel-etapes": {
+   "titre": "Une prestation complète",
+   "role": "étapes",
+   "description": "Cinq étapes avec trait, photo de tournage collante.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "audiovisuel-montage": {
+   "titre": "Du rush au film",
+   "role": "outil-interactif",
+   "description": "Banc de montage : les plans tombent sur la piste, la tête de lecture avance et le moniteur change de plan avec le timecode.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "audiovisuel-films": {
+   "titre": "Quelques films",
+   "role": "galerie",
+   "description": "Affiches de films reliées à la chaîne ou à la vidéo YouTube.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "audiovisuel-fin": {
+   "titre": "Un tournage à prévoir ?",
+   "role": "appel",
+   "description": "Bande grise avec plan de vol qui se trace au-dessus.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Préparons votre vol.",
+   "role": "ouverture",
+   "description": "Ouverture scindée photo et téléphone en très grand.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-devis": {
+   "titre": "Décrivez votre vol",
+   "role": "contact",
+   "description": "Devis en trois étapes, récapitulatif collant, jauge des jours ouvrés (week-ends et fériés français retirés) avec seuil des 10 jours d'autorisation.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "contact-zone": {
+   "titre": "Zone d'intervention",
+   "role": "contact",
+   "description": "Photo du télépilote de dos et liste des départements.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-debut": {
+   "titre": "Vu d'en haut.",
+   "role": "ouverture",
+   "description": "Ouverture en mosaïque : une grande photo et trois petites.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-galerie": {
+   "titre": "Galerie",
+   "role": "portfolio",
+   "description": "Mur de 21 photos filtrable par secteur (filtre gardé dans l'adresse), un lien par photo.",
+   "animations": [
+    "révélation-image",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Jamais d'id de lien profond dans une cascade : rideau sur chaque image à la place"
+   ]
+  },
+  "realisations-visionneuse": {
+   "titre": "Visionneuse",
+   "role": "galerie",
+   "description": "Visionneuse qui s'ouvre en obturateur depuis la vignette, coins de visée et compteur.",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pas de balise img sans source : la créer à la première ouverture"
+   ]
+  },
+  "realisations-films": {
+   "titre": "Les films",
+   "role": "galerie",
+   "description": "Six affiches de films, dont deux reliées à leur vidéo YouTube.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "realisations-fin": {
+   "titre": "Votre projet sera la prochaine réalisation ?",
+   "role": "appel",
+   "description": "Bande avec plan de vol qui se trace.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-debut": {
+   "titre": "Voir ce qu'on ne voit pas d'en bas.",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau vertical du viaduc avec mire et ligne de balayage qui passe.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-usages": {
+   "titre": "À quoi sert un drone technique ?",
+   "role": "services",
+   "description": "Cinq usages en colonnes, pictogrammes qui se dessinent.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-kergonan": {
+   "titre": "Toitures de l'abbaye Saint-Michel de Kergonan",
+   "role": "preuves",
+   "description": "Référence d'inspection : plan des toitures A à D et trois photos de toiture avec coins.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-techniques": {
+   "titre": "Trois façons de regarder",
+   "role": "services",
+   "description": "Orthophoto, thermographie, photogrammétrie, chacune sur une vraie image.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-sncf": {
+   "titre": "SNCF Réseau, viaduc sur le Lay",
+   "role": "preuves",
+   "description": "Deux photos du chantier et l'affiche du film relié à sa vidéo YouTube.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-securite": {
+   "titre": "Un vol balisé, autorisé, assuré",
+   "role": "méthode",
+   "description": "Quatre étapes, matériel de sécurité, clients cibles, valise générée et ruban de balisage qui se déroule au défilement.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "technique-fin": {
+   "titre": "Un ouvrage à inspecter ?",
+   "role": "appel",
+   "description": "Bande encre avec plan de vol qui se trace.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "flyupdrone-maquette",
+   "section": "flyupdrone-maquette/ecran",
+   "nom": "L'écran du télépilote",
+   "principal": true,
+   "famille": "outil-utile",
+   "voit": "Le visiteur choisit ce qu'il veut faire voler (tourisme, événement, immobilier, chantier, toiture, thermographie, orthophoto) : l'écran de pilotage change d'image et de mode, toujours sur une vraie prise de vue du client (PHOTO 20 Mpx, VIDÉO 4K, SUIVI, INSPECTION, THERMO, ORTHO).",
+   "comprend": "Il comprend en un geste que le même vol sert à communiquer ou à mesurer, et ce qui lui est livré (SNCF Réseau et les toitures de Kergonan à l'appui).",
+   "ensuite": "Il peut ensuite demander son devis, la mission déjà choisie dans le formulaire.",
+   "forme": "main",
+   "mecanique": "écran collé en grille, sept images empilées ouvertes en iris (clip-path circle), coins et réticule qui se recalent, mode et fiche qui changent, démonstration seule après 1,8 s arrêtée au premier geste, glisser au doigt",
+   "pour": [
+    "immobilier",
+    "bâtiment",
+    "tourisme",
+    "industrie",
+    "média",
+    "artisanat"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/flyupdrone-maquette/ecran-1.jpg",
+    "moments/flyupdrone-maquette/ecran-2.jpg"
+   ]
+  },
+  {
    "depot": "murmures-du-viroin-maquette",
    "section": "murmures-du-viroin-maquette/annee",
    "nom": "L'année au bord de l'eau",

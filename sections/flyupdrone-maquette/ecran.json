@@ -1,0 +1,47 @@
+{
+ "id": "flyupdrone-maquette/ecran",
+ "maquette": "flyupdrone-maquette",
+ "page": "index",
+ "titre": "L'écran du télépilote",
+ "role": "outil-interactif",
+ "description": "Le moment : écran de vol avec sept projets, vraie photo par projet, mode et fiche (ce qui est livré, référence, lien devis prérempli).",
+ "animations": [
+  "masque"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:165-277",
+  "css": "assets/css/site.css:26,80-81,126-185,189-200,355,485,542,549-550",
+  "js": "assets/js/site.js:51-126,182-199,306-355 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/onde.js:67-190"
+ },
+ "medias": {
+  "capture": "medias/flyupdrone-maquette/ecran-p1440.jpg",
+  "capture_m390": "medias/flyupdrone-maquette/ecran-m390.jpg",
+  "video": "medias/flyupdrone-maquette/ecran-p720.mp4"
+ },
+ "pieges": [
+  "Boutons à 42 px sur tablette basse : garder 44 px",
+  "Sur téléphone, une rangée de boutons à faire défiler cache les choix : étiquettes courtes en grille",
+  "Hauteur : min-height calc(100svh - entête) sinon l'écran est centré sous la ligne de flottaison"
+ ],
+ "mesures": {
+  "hauteur_p1440": 835,
+  "hauteur_m390": 1083,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "masque"
+ ],
+ "impact": "vivant"
+}
