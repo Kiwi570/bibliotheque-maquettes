@@ -2,6 +2,27 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "isabellevuong-maquette",
+   "section": "isabellevuong-maquette/debut",
+   "nom": "Sous la prévision",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "voit": "Le visiteur fait avancer la réglette, ou glisse sur le graphique : sous la courbe unique de la prévision, l'éventail des futurs s'ouvre (croissance continue, effondrement, discipline, transformation, puis jusqu'à 6 scénarios, le fil de la stratégie robuste et la feuille de route).",
+   "comprend": "Il comprend ce que chaque formule d'atelier explore, de 2 incertitudes et 4 scénarios en 3 à 4 h (Découverte) jusqu'à 9 incertitudes et une feuille de route en 1,5 à 2,5 jours (Stratégie).",
+   "ensuite": "Il peut ensuite demander la formule choisie, déjà cochée dans le formulaire de contact.",
+   "forme": "main",
+   "mecanique": "SVG en viewBox 1000 × 1000 sans proportions (traits non mis à l'échelle), branches recalculées par interpolation de Hermite selon un paramètre p de 0 à 4 (range natif + crans + glisser au pointeur), étiquettes HTML placées en % du cadre, fiches empilées dans une seule cellule de grille, souffle en boucle",
+   "pour": [
+    "conseil",
+    "finance",
+    "collectivité",
+    "formation",
+    "services-b2b"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "laura-vitrac-maquette",
    "section": "laura-vitrac-maquette/realisations",
    "nom": "L'envers des tirages",
