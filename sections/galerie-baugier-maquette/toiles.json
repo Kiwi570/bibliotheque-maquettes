@@ -1,0 +1,49 @@
+{
+ "id": "galerie-baugier-maquette/toiles",
+ "maquette": "galerie-baugier-maquette",
+ "page": "index",
+ "titre": "Les toiles contre le mur",
+ "role": "outil-interactif",
+ "description": "Le moment : cinq toiles sortent de la pile de dos, se retournent et s'accrochent à l'échelle sur la tringle, une par période, avec la phrase du site et le cartel ; règle de 1 m.",
+ "animations": [
+  "section-fixée",
+  "progression-fixée"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:128-219",
+  "css": "assets/css/site.css:23,73-127,421",
+  "js": "assets/js/site.js:20-92,96-108,133-152,199-283,298,315,339 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/galerie-baugier-maquette/toiles-p1440.jpg",
+  "capture_m390": "medias/galerie-baugier-maquette/toiles-m390.jpg",
+  "video": "medias/galerie-baugier-maquette/toiles-p720.mp4"
+ },
+ "pieges": [
+  "Sur téléphone, la pile doit être dans la scène (pas sur le sol) sinon elle recouvre le texte",
+  "L'étiquette du dos est réduite par l'échelle : data-audit-ignorer",
+  "Une seule boîte par étape, empilées en grid-area 1/1, visibilité seulement"
+ ],
+ "mesures": {
+  "hauteur_p1440": 6300,
+  "hauteur_m390": 5908,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee"
+ ],
+ "impact": "vivant"
+}

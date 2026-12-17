@@ -2,6 +2,31 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "galerie-baugier-maquette",
+   "section": "galerie-baugier-maquette/toiles",
+   "nom": "Les toiles contre le mur",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "famille_2": "geste",
+   "voit": "Le visiteur fait sortir en défilant les toiles rangées dos au mur : chacune se retourne et s'accroche sur la tringle, une par période, à sa taille relative quand le format est connu (de 41 × 24 à 240 × 145 cm).",
+   "comprend": "Il comprend le chemin du peintre, des premières recherches abstraites des années 1980 à la maturité, avec les phrases de son propre site.",
+   "ensuite": "Il peut ensuite ouvrir les 113 œuvres.",
+   "forme": "defilement",
+   "mecanique": "cadre collant de 7 écrans, timeline GSAP liée au défilement : pile de dos (lin et châssis en CSS), retournement 3D, accrochage sur un rail mis à l'échelle en px par cm",
+   "pour": [
+    "culture",
+    "artisanat",
+    "commerce",
+    "immobilier"
+   ],
+   "wouhaou": null,
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/galerie-baugier-maquette/toiles-1.jpg",
+    "moments/galerie-baugier-maquette/toiles-2.jpg"
+   ]
+  },
+  {
    "depot": "communik-maquette",
    "section": "communik-maquette/debut",
    "nom": "La montée au-dessus du brouillard",

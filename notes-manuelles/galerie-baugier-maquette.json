@@ -1,0 +1,547 @@
+{
+ "maquette": {
+  "client": "Marcel Baugier, peintre abstrait à Barjols ; seconde maquette, « Cimaise blanche »",
+  "activite": [
+   "culture",
+   "commerce"
+  ],
+  "concept": [
+   "galerie"
+  ],
+  "ambiance": [
+   "clair",
+   "sobre"
+  ],
+  "palette": {
+   "fond": "#f4f2ee",
+   "texte": "#1d1c1a",
+   "accent": "#b8321b",
+   "secondaire": "#23221f"
+  },
+  "polices": {
+   "titres": "Bodoni Moda",
+   "texte": "DM Sans",
+   "mono": null
+  },
+  "points_forts": [
+   "Moment : toiles dos au mur qui se retournent et s'accrochent à l'échelle",
+   "« Voir au mur » à l'échelle sur un salon généré",
+   "113 œuvres jamais recadrées, filtres dans l'adresse, visionneuse"
+  ],
+  "reserves": [
+   "32 œuvres sans cartel complet sur le site du client"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "section-fixée",
+   "progression-fixée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "parallaxe",
+   "compteur",
+   "trace-svg"
+  ],
+  "interactions": [
+   "galerie-cliquable",
+   "filtres",
+   "simulateur"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "galerie",
+  "grille": {
+   "objet": "toiles retournées",
+   "fil": "le mur blanc de la galerie"
+  },
+  "moment": {
+   "nom": "Les toiles contre le mur",
+   "section": "toiles",
+   "famille": "derriere-dessous",
+   "famille_2": "geste",
+   "forme": "defilement",
+   "voit": "Le visiteur fait sortir en défilant les toiles rangées dos au mur : chacune se retourne et s'accroche sur la tringle, une par période, à sa taille relative quand le format est connu (de 41 × 24 à 240 × 145 cm).",
+   "comprend": "Il comprend le chemin du peintre, des premières recherches abstraites des années 1980 à la maturité, avec les phrases de son propre site.",
+   "ensuite": "Il peut ensuite ouvrir les 113 œuvres.",
+   "mecanique": "cadre collant de 7 écrans, timeline GSAP liée au défilement : pile de dos (lin et châssis en CSS), retournement 3D, accrochage sur un rail mis à l'échelle en px par cm",
+   "pour": [
+    "culture",
+    "artisanat",
+    "commerce",
+    "immobilier"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "peintre",
+  "titres": "mot-marque-parfois",
+  "besoins": [
+   "portfolio"
+  ]
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile béton en rideau, deux pans depuis les côtés, nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "ouverture",
+   "description": "Panneau béton, nom en Bodoni italique et trait, puis le logo glisse jusqu'à la toile N°1388 et le panneau s'ouvre en cercle sur elle.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Marque carrée (toile et bandes grises), nom en Bodoni, liens et bouton vermillon.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran clair, liens en Bodoni.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "La dernière toile au mur",
+   "role": "ouverture",
+   "description": "Nom en très grand (romain puis italique) à gauche, la toile N°1388 entière avec son cartel à droite ; une lumière de verrière glisse en boucle sur le mur.",
+   "animations": [
+    "ouverture-orchestrée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "toiles": {
+   "titre": "Les toiles contre le mur",
+   "role": "outil-interactif",
+   "description": "Le moment : cinq toiles sortent de la pile de dos, se retournent et s'accrochent à l'échelle sur la tringle, une par période, avec la phrase du site et le cartel ; règle de 1 m.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Sur téléphone, la pile doit être dans la scène (pas sur le sol) sinon elle recouvre le texte",
+    "L'étiquette du dos est réduite par l'échelle : data-audit-ignorer",
+    "Une seule boîte par étape, empilées en grid-area 1/1, visibilité seulement"
+   ]
+  },
+  "vautrin": {
+   "titre": "Jean Vautrin",
+   "role": "témoignages",
+   "description": "Grande citation « un peu le Matisse de l'abstraction », extrait, trait vermillon qui se trace sous le nom.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "recentes": {
+   "titre": "Les toiles de 2023 et 2024",
+   "role": "galerie",
+   "description": "Huit toiles 2023-2024 sur fond mur, accrochées à un clou, qui se balancent puis s'immobilisent (elastic).",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier": {
+   "titre": "L’atelier des Tanneurs",
+   "role": "preuves",
+   "description": "Photo de l'atelier en parallaxe, 1985 qui se pose comme un tampon, 300 m² qui compte, portrait du peintre en rideau.",
+   "animations": [
+    "parallaxe",
+    "compteur",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours": {
+   "titre": "Du Louvre à Barjols",
+   "role": "preuves",
+   "description": "Trois repères (Paris et le Louvre, 1971, période abstraite) et les villes des expositions dont les points s'allument au défilement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "venir": {
+   "titre": "Voir les toiles en vrai",
+   "role": "appel",
+   "description": "Fond béton, « Voir les toiles en vrai » en italique, appeler, préparer sa visite, Rise Art et Singulart.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Coordonnées, sommaire, mentions légales en texte « à compléter ».",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette page est restée dos au mur",
+   "role": "page-404",
+   "description": "« Cette page est restée dos au mur » avec un dos de toile dessiné qui se balance.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-debut": {
+   "titre": "L’atelier des Tanneurs",
+   "role": "ouverture",
+   "description": "Photo de la salle en plein cadre qui se resserre, titre blanc romain et italique sur dégradé sombre.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-histoire": {
+   "titre": "Une salle des anciennes tanneries",
+   "role": "preuves",
+   "description": "L'histoire de la salle des tanneries, repères 1985, 300 m², deux parties, photo de la façade en rideau.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-galerie": {
+   "titre": "Ce que l’on voit à la galerie",
+   "role": "galerie",
+   "description": "Texte, liste des techniques (office de tourisme) et deux photos de l'atelier en parallaxe décalées.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier-venir": {
+   "titre": "Venir à l’atelier",
+   "role": "carte",
+   "description": "Adresse, ouverture, langues, paiement, et carte schématique où les trajets depuis Aix, Marseille, Hyères et Nice se tracent ; halo de Barjols qui respire.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Venir à l’atelier",
+   "role": "contact",
+   "description": "Adresse en grand, appeler, e-mail ; formulaire simulé prérempli par ?oeuvre= avec la vignette de la toile qui glisse.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-sur-place": {
+   "titre": "Sur place",
+   "role": "contact",
+   "description": "Photo de la façade et informations pratiques.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-debut": {
+   "titre": "Œuvres",
+   "role": "ouverture",
+   "description": "« Œuvres » géant en italique, quatre périodes en cartes avec trois toiles en éventail dont la première passe derrière en boucle ; elles filtrent la grille.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-grille": {
+   "titre": "Les 113 œuvres",
+   "role": "portfolio",
+   "description": "Grille en colonnes aux proportions réelles, barre de filtres collante (période, support) gardés dans l'adresse, compteur.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres",
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les cartes ciblées par un lien direct ont un scroll-margin qui tient compte de la barre de filtres"
+   ]
+  },
+  "oeuvres-acheter": {
+   "titre": "Acquérir une toile",
+   "role": "offre",
+   "description": "Fond béton : à l'atelier, en ligne (Rise Art, Singulart), prix sur demande.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "oeuvres-visionneuse": {
+   "titre": "Visionneuse et « Voir au mur »",
+   "role": "outil-interactif",
+   "description": "Visionneuse plein écran (clavier, glissement, lien #n1388) ; « Voir au mur » pose la toile à l'échelle au-dessus d'un canapé de 2,2 m sur un salon généré, salon réduit si la toile ne tient pas.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "galerie-cliquable",
+    "simulateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "L'image est créée en JavaScript : jamais de balise img sans source dans la page"
+   ]
+  },
+  "parcours-debut": {
+   "titre": "Né à Barjols en 1946",
+   "role": "ouverture",
+   "description": "Écran partagé : portrait du peintre à sa table, « Né à Barjols en 1946 » romain puis italique.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-frise": {
+   "titre": "De Barjols au Louvre, et retour",
+   "role": "étapes",
+   "description": "Frise verticale dont le trait vermillon se trace au défilement, onze dates, vignettes d'œuvres aux périodes clés.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-critiques": {
+   "titre": "Ce qu’on en a écrit",
+   "role": "témoignages",
+   "description": "Extraits du texte de présentation et texte de Jean Vautrin sur deux colonnes.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-expositions": {
+   "titre": "Expositions",
+   "role": "agenda",
+   "description": "Trois années datées en très grand, puis les lieux par région.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "parcours-suite": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande béton courte : voir les œuvres, l'atelier.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
