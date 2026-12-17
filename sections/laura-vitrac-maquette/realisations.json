@@ -1,0 +1,50 @@
+{
+ "id": "laura-vitrac-maquette/realisations",
+ "maquette": "laura-vitrac-maquette",
+ "page": "index",
+ "titre": "Derrière chaque image, une stratégie",
+ "role": "portfolio",
+ "description": "Le moment : pile de six tirages sur fond chambre noire, à retourner (dos : client, années, travail fait, photo en couleur) et à faire défiler ; index des clients et lien vers la fiche.",
+ "animations": [
+  "flip",
+  "survol-image"
+ ],
+ "interactions": [
+  "galerie-cliquable",
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:160-328",
+  "css": "assets/css/site.css:26,32,64,98-143,236-247,258,263-265,271-279,346,519-531,537-541",
+  "js": "assets/js/site.js:10-119,122-138,363-364 ; assets/js/socle/voile.js:6 ; assets/js/socle/effets.js:151-158"
+ },
+ "medias": {
+  "capture": "medias/laura-vitrac-maquette/realisations-p1440.jpg",
+  "capture_m390": "medias/laura-vitrac-maquette/realisations-m390.jpg",
+  "video": "medias/laura-vitrac-maquette/realisations-p720.mp4"
+ },
+ "pieges": [
+  "Les tirages empilés passent pour des chevauchements : data-superpose sur chaque carte.",
+  "Sur écran bas, le dos des tirages déborde : lignes et photo du dos retirées sous 640 px de haut.",
+  "Pas de min-height sur la section : à 1000×560 les boutons sortaient de l'écran.",
+  "Le moment ne dépend d'aucune image générée : fond en dégradé CSS."
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 844,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "recomposition"
+ ],
+ "impact": "vivant"
+}
