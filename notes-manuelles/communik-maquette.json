@@ -1,0 +1,680 @@
+{
+  "maquette": {
+    "client": "Communik · Yann Chappuis (coach, formateur et médiateur, Lausanne)",
+    "activite": [
+      "conseil",
+      "formation",
+      "bien-être"
+    ],
+    "concept": [
+      "voyage"
+    ],
+    "ambiance": [
+      "nocturne",
+      "montagne",
+      "doux"
+    ],
+    "palette": {
+      "fond": "#172235",
+      "texte": "#EEF1F5",
+      "accent": "#F0A35E",
+      "secondaire": "#E9ECF0"
+    },
+    "polices": {
+      "titres": "Newsreader",
+      "texte": "DM Sans",
+      "mono": ""
+    },
+    "points_forts": [
+      "Moment tiré de la vraie identité du client (la mer de brouillard de sa vidéo et de ses photos)",
+      "Illustrations générées très cohérentes (murs bleus, aube, brouillard) à la place de photos de banques d'images",
+      "Une petite animation propre au métier dans chaque section, pages intérieures comprises"
+    ],
+    "reserves": [
+      "Étiquettes des trois cimes serrées sur téléphone",
+      "Photo du client du coucher de soleil limitée à 1000 px, gardée en moyen"
+    ],
+    "animations": [
+      "webgl-shader",
+      "progression-fixée",
+      "ouverture-orchestrée",
+      "transition-de-page",
+      "révélation-texte",
+      "apparition-au-défilement",
+      "compteur",
+      "trace-svg",
+      "parallaxe",
+      "morphing"
+    ],
+    "interactions": [
+      "quiz",
+      "formulaire-par-étapes",
+      "schema-interactif"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "grille": {
+      "objet": "",
+      "fil": ""
+    },
+    "moment": {
+      "nom": "La montée au-dessus du brouillard",
+      "section": "debut",
+      "famille": "matiere-vivante",
+      "famille_2": "trajet",
+      "forme": "defilement-et-main",
+      "voit": "Le visiteur monte en défilant à travers une mer de brouillard dessinée en WebGL : dans la brume, les trois situations qui ne se règlent pas seules (une équipe qui s'évite, un conflit qui dure, un manager qui s'épuise), puis les trois temps de l'intervention (30 minutes offertes, évaluation, accompagnement sur mesure) ; le doigt ou la souris écarte la brume.",
+      "comprend": "Il comprend comment Yann intervient, de la situation floue à l'accompagnement.",
+      "ensuite": "Il peut ensuite choisir l'une des trois cimes nommées au-dessus du brouillard : coaching, formation ou médiation.",
+      "mecanique": "Scène collante de 430svh (360 sur téléphone) ; un shader plein cadre à basse résolution (bruit fbm à domaine déformé) dont la surface de la mer de brouillard descend avec la progression, ciel d'aube et soleil en CSS, chaîne de montagnes en SVG, étapes de texte par paliers (classe actif, révélation en clip-path), trou dans la brume sous le pointeur qui se referme en une seconde.",
+      "pour": [
+        "conseil",
+        "bien-être",
+        "santé",
+        "tourisme",
+        "formation"
+      ]
+    },
+    "wouhaou": null
+  },
+  "sections": {
+    "div": {
+      "ignorer": "conteneurs techniques du socle (lien d'évitement, voile)"
+    },
+    "ouverture-panneau": {
+      "titre": "Intro vers le soleil voilé",
+      "role": "transition-de-page",
+      "description": "Panneau nuit : le mot-symbole et un trait d'aube, puis le logo glisse jusqu'au soleil voilé de la page et le panneau s'ouvre en cercle depuis lui.",
+      "animations": [
+        "ouverture-orchestrée",
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "header": {
+      "titre": "En-tête nuit",
+      "role": "menu",
+      "description": "En-tête opaque nuit, mot-symbole bulle et soleil, quatre liens et le bouton « 30 min offertes ».",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu plein écran",
+      "role": "menu",
+      "description": "Menu nuit plein écran sur téléphone, liens en Newsreader.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "debut": {
+      "titre": "La montée au-dessus du brouillard",
+      "role": "ouverture",
+      "description": "Le moment de l'accueil : scène collante où la brume WebGL s'éclaircit en défilant, trois situations puis trois temps, et trois cimes nommées au-dessus de la mer de brouillard.",
+      "animations": [
+        "webgl-shader",
+        "progression-fixée",
+        "section-fixée",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Ne pas nommer une variable de progression comme une couleur de la palette : --aube vidait le fond des boutons",
+        "Les étapes de texte se révèlent en clip-path, jamais en fondu : axe mesure le contraste à mi-chemin",
+        "Le cadre collant change de couleur de fond au palier du sommet pour que le contraste se mesure juste",
+        "Grille des étapes en minmax(0,1fr) : sinon le titre du sommet sort du cadre en 844×390"
+      ]
+    },
+    "constat": {
+      "titre": "Le constat et la bulle",
+      "role": "manifeste",
+      "description": "Grand titre « Vos équipes s'engagent sans compter. Mais osent-elles dire quand ça ne va pas ? » ; une bulle de parole se trace autour de « ça ne va pas » au défilement ; trois mots raturés.",
+      "animations": [
+        "trace-svg",
+        "révélation-texte",
+        "rature"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "La bulle est un pseudo-élément découpé par clip-path : un enfant positionné dans un titre agrandit sa boîte mesurée"
+      ]
+    },
+    "securite": {
+      "titre": "Le premier facteur",
+      "role": "chiffres",
+      "description": "180 équipes étudiées par Google en compteur, et les cinq facteurs en barres : la première pousse jusqu'au bout et s'allume.",
+      "animations": [
+        "compteur",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "formations": {
+      "titre": "Six formations",
+      "role": "offre",
+      "description": "Titre et photo générée, règle « quelques heures → plusieurs jours » qui se trace, trois grandes cartes et trois autres en liste.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "yann": {
+      "titre": "Qui vous accompagne",
+      "role": "équipe",
+      "description": "Vrai portrait en parallaxe, trois chiffres du parcours et une ligne 2012 → 2025 qui se trace.",
+      "animations": [
+        "parallaxe",
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Les deux jalons de la ligne se chevauchaient sur tablette : requête de conteneur qui passe le second sous le premier"
+      ]
+    },
+    "mediation": {
+      "titre": "Quand le conflit s'enlise",
+      "role": "méthode",
+      "description": "Texte, trois temps numérotés et photo générée de deux tasses face à face ; deux bulles venues des bords se rejoignent au défilement.",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "appel": {
+      "titre": "Faisons le point, en 30 minutes",
+      "role": "appel",
+      "description": "Grand appel nuit, un soleil qui se lève derrière le titre au défilement, la vraie photo du coucher de soleil sur la mer de brouillard.",
+      "animations": [
+        "apparition-au-défilement",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Pied de page",
+      "role": "pied-de-page",
+      "description": "Mot-symbole, accroche en italique, contact, sommaire, mentions légales à compléter en texte simple.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Perdu dans le brouillard ?",
+      "role": "page-404",
+      "description": "Poteau indicateur dans le brouillard en plein écran, titre sur une plaque nuit, retour à l'accueil.",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "L'image générée montrait des blocs de compression dans le ciel : lissée avec un grain fin avant produire"
+      ]
+    },
+    "a-propos-debut": {
+      "titre": "Portrait et titre",
+      "role": "ouverture",
+      "description": "Vrai portrait en grand à gauche, nom en très grand et sous-titre en italique à droite.",
+      "animations": [
+        "parallaxe",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "a-propos-parcours": {
+      "titre": "La frise du parcours",
+      "role": "étapes",
+      "description": "Quatre jalons (infirmier, formateur, coach et médiateur depuis 2012, sécurité psychologique 2025) reliés par une frise qui se trace.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "a-propos-themes": {
+      "titre": "Avec qui, et les thèmes",
+      "role": "services",
+      "description": "Publics en pastilles d'aube, thèmes en pastilles au trait.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "a-propos-brouillard": {
+      "titre": "Au-dessus du brouillard",
+      "role": "decor",
+      "description": "La vraie photo du client, en moyen, et le sens de l'image choisie pour le site.",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "a-propos-fin": {
+      "titre": "On en parle ?",
+      "role": "appel",
+      "description": "Bande courte avec le téléphone et le bouton.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Faisons le point",
+      "role": "contact",
+      "description": "Titre, boutons Écrire et Appeler, illustration générée d'une tasse devant le brouillard.",
+      "animations": [
+        "parallaxe",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-message": {
+      "titre": "Formulaire et coordonnées",
+      "role": "contact",
+      "description": "Coordonnées en grand avec des ondes qui partent du téléphone ; formulaire simulé (sujet pré-rempli selon le bouton d'origine, téléphone ou visio).",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "formulaire-par-étapes"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-debut": {
+      "titre": "Trois situations, puis le bandeau",
+      "role": "ouverture",
+      "description": "Grand titre sur trois lignes (une équipe qui s'évite, un conflit qui dure, un manager qui s'épuise), puis bandeau des deux fauteuils face à face.",
+      "animations": [
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-sous-nav": {
+      "titre": "Sous-navigation",
+      "role": "menu",
+      "description": "Sous-navigation collante sous l'en-tête, partie lue signalée.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-demarche": {
+      "titre": "La démarche en trois temps",
+      "role": "étapes",
+      "description": "Trois temps numérotés reliés par un chemin qui se trace (vertical sur téléphone).",
+      "animations": [
+        "trace-svg",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-coaching": {
+      "titre": "Coaching cadres et équipes",
+      "role": "services",
+      "description": "Deux cartes décalées avec photos générées (chaise près de la fenêtre, table après la réunion).",
+      "animations": [
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-formations": {
+      "titre": "Six formations",
+      "role": "offre",
+      "description": "Citation en grand, six formations en lignes avec lien « Demander cette formation » qui pré-remplit le formulaire.",
+      "animations": [
+        "révélation-texte",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-mediation": {
+      "titre": "La médiation",
+      "role": "méthode",
+      "description": "Texte, trois temps, et une carte collante où une table rectangulaire s'arrondit (cadre neutre) avec quatre chaises.",
+      "animations": [
+        "morphing",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-confiance": {
+      "titre": "Personne de confiance",
+      "role": "services",
+      "description": "Court bloc sur le rôle de PCE, sans détail inventé.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "interventions-fin": {
+      "titre": "Échangeons",
+      "role": "appel",
+      "description": "Bande courte sur fond brume : « Échangeons sur votre situation », 30 minutes offertes et le bouton, sans grand appel répété.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-debut": {
+      "titre": "180 en très grand",
+      "role": "ouverture",
+      "description": "« 180 » géant, titre en deux temps et 180 points dessinés en code qui s'allument en vague.",
+      "animations": [
+        "apparition-au-défilement",
+        "chargement-orchestré"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-definition": {
+      "titre": "La définition",
+      "role": "manifeste",
+      "description": "La définition d'Amy Edmondson en très grande phrase.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-facteurs": {
+      "titre": "Les cinq facteurs",
+      "role": "chiffres",
+      "description": "Cinq facteurs classés, le premier en aube.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-conditions": {
+      "titre": "Quatre conditions ensemble",
+      "role": "méthode",
+      "description": "Quatre cartes de Timothy Clark avec ce qui arrive sans chacune ; quatre jauges qui montent ensemble au défilement.",
+      "animations": [
+        "progression-fixée",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-impact": {
+      "titre": "L'impact",
+      "role": "preuves",
+      "description": "Ce qui augmente et ce qui diminue, en deux colonnes.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-diagnostic": {
+      "titre": "Et dans votre équipe ?",
+      "role": "outil-interactif",
+      "description": "Quatre questions à trois réponses, sans score ; une phrase qui oriente selon les réponses, puis l'appel.",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe"
+      ],
+      "interactions": [
+        "quiz"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-ressources": {
+      "titre": "Pour aller plus loin",
+      "role": "articles",
+      "description": "Trois ressources externes en cartes.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "securite-psychologique-fin": {
+      "titre": "Formations, coaching, points d'étape",
+      "role": "appel",
+      "description": "Carte blanche centrée sur brume.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}

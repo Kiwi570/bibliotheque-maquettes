@@ -1,0 +1,54 @@
+{
+ "id": "communik-maquette/debut",
+ "maquette": "communik-maquette",
+ "page": "index",
+ "titre": "La montée au-dessus du brouillard",
+ "role": "ouverture",
+ "description": "Le moment de l'accueil : scène collante où la brume WebGL s'éclaircit en défilant, trois situations puis trois temps, et trois cimes nommées au-dessus de la mer de brouillard.",
+ "animations": [
+  "webgl-shader",
+  "progression-fixée",
+  "section-fixée",
+  "révélation-texte"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:109-163",
+  "css": "assets/css/site.css:83-190,194-208,213-239,243-256",
+  "js": "assets/js/site.js:10,94,98,124 ; assets/js/brume.js:2-5,48-179 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/gouttiere.js:59-91 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/curseur.js:5-34 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/communik-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/communik-maquette/debut-m390.jpg",
+  "video": "medias/communik-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "Ne pas nommer une variable de progression comme une couleur de la palette : --aube vidait le fond des boutons",
+  "Les étapes de texte se révèlent en clip-path, jamais en fondu : axe mesure le contraste à mi-chemin",
+  "Le cadre collant change de couleur de fond au palier du sommet pour que le contraste se mesure juste",
+  "Grille des étapes en minmax(0,1fr) : sinon le titre du sommet sort du cadre en 844×390"
+ ],
+ "mesures": {
+  "hauteur_p1440": 3870,
+  "hauteur_m390": 3038,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "scene-epinglee",
+  "webgl"
+ ],
+ "impact": "spectaculaire"
+}
