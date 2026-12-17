@@ -1,0 +1,59 @@
+{
+ "id": "lesmaisonsdesophy-maquette/derriere",
+ "maquette": "lesmaisonsdesophy-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "Derrière l’annonce",
+ "role": "méthode",
+ "description": "Le moment : l’annonce de la Villa U Dolce se soulève puis six feuillets empilés partent un à un au défilement (plan SVG de la maison, photos et inventaire, procédure d’accueil en icônes, mini-navigateur de mise en ligne, contrats, planning du samedi au samedi), avec l’étape courante.",
+ "animations": [
+  "section-fixée",
+  "empilement-de-fiches",
+  "trace-svg"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:178-256",
+  "css": "assets/css/site.css:117-205,209-255,435-436,440-441,558-564",
+  "js": "assets/js/site.js:11-53,225,275 ; assets/js/socle/effets.js:17,151-158,185,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/lesmaisonsdesophy-maquette/derriere-p1440.jpg",
+  "capture_m390": "medias/lesmaisonsdesophy-maquette/derriere-m390.jpg",
+  "video": "medias/lesmaisonsdesophy-maquette/derriere-p720.mp4"
+ },
+ "pieges": [
+  "L’étape affichée retardait sur l’image : synchroniser sur la timeline (eventCallback onUpdate), pas sur ScrollTrigger",
+  "Images des feuillets cachés en lazy : jamais chargées à temps, les passer en eager en JS",
+  "Le mini-navigateur (flex) s’écrasait : display block ; la bande du planning devenait minuscule : grid minmax(0,1fr)",
+  "À 320×568 les feuillets 3 et 4 étaient coupés : règles max-height 760, 700 et 620"
+ ],
+ "particularites": [
+  "Feuillets d’un dossier empilés qui se décollent un à un au défilement, chacun montrant une tâche réelle du métier"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4230,
+  "hauteur_m390": 3714,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "trait-qui-se-dessine",
+  "empilement"
+ ],
+ "impact": "vivant"
+}

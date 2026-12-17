@@ -1,0 +1,647 @@
+{
+  "maquette": {
+    "metier": "location saisonnière et conciergerie",
+    "client": "location saisonnière de 17 maisons (mer, Val d’Isère, ailleurs) et conciergerie pour propriétaires de résidences secondaires, depuis Genève",
+    "activite": [
+      "hébergement",
+      "immobilier",
+      "tourisme"
+    ],
+    "concept": [
+      "dossier",
+      "catalogue"
+    ],
+    "ambiance": [
+      "sombre",
+      "chaleureux",
+      "luxueux"
+    ],
+    "palette": {
+      "fond": "#4A0F1A",
+      "texte": "#F3ECE2",
+      "accent": "#CFA968",
+      "secondaire": "#F3ECE2"
+    },
+    "polices": {
+      "titres": "Marcellus",
+      "texte": "Mulish",
+      "mono": ""
+    },
+    "points_forts": [
+      "Moment propre au métier de conciergerie : l’annonce de la Villa U Dolce se décolle en six feuillets (plan, inventaire photo, procédure, mise en ligne, contrats, planning), c’est le travail invisible de Sophy montré en vrai",
+      "Les 17 maisons en vrai, avec leurs données réelles : filtres gardés dans l’adresse (destination, personnes, piscine, cheminée), compteur, fiche complète en volet avec son lien (#villa-u-dolce) et demande de dates qui préremplit le contact",
+      "Direction bordeaux, ivoire et laiton tenue partout, Marcellus en capitales ; vraies photos du client, quatre objets Grok (clés, carnet, linge, clé seule) marqués « Illustration générée »",
+      "Fil de la porte et de la clé sur toutes les pages : porte entrouverte de l’appel, trousseau qui se balance, clé du 404, cachet Genève du contact",
+      "Bilingue français et anglais complet ; formulaire à deux voies (je cherche une maison, je confie la mienne)"
+    ],
+    "reserves": [
+      "Mentions légales et politique de confidentialité à compléter par le client (dit à l’écran)",
+      "Témoignages résumés sans guillemets : les textes exacts n’ont pas pu être relevés, à fournir par le client",
+      "Capacité de trois maisons non publiée sur le site actuel : « précisée sur demande »",
+      "Safari non vérifié ici"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "révélation-texte",
+      "révélation-image",
+      "apparition-au-défilement",
+      "section-fixée",
+      "empilement-de-fiches",
+      "trace-svg",
+      "masque",
+      "parallaxe",
+      "compteur",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "filtres"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "recit-lineaire",
+    "besoins": [
+      "réserver",
+      "catalogue",
+      "devis"
+    ],
+    "grille": {
+      "objet": "l’annonce de la Villa U Dolce qui s’effeuille en six feuillets",
+      "fil": "la porte et la clé : ce qu’il y a derrière chaque maison"
+    },
+    "moment": {
+      "nom": "Derrière l’annonce",
+      "section": "derriere",
+      "famille": "derriere-dessous",
+      "forme": "defilement",
+      "voit": "Le visiteur fait défiler, et l’annonce de la Villa U Dolce (200 m², 8 personnes, dès 3 300 € la semaine) se décolle feuillet par feuillet.",
+      "comprend": "Il comprend les six choses que Sophy fait avant la première location : visite et plan, descriptif et photos, inventaire et procédure d’accueil, mise en ligne, contrats, planning du samedi au samedi.",
+      "ensuite": "Il peut ensuite lui confier sa maison.",
+      "mecanique": "Section épinglée (470 svh, 440 sur téléphone) : timeline GSAP en scrub, l’annonce se soulève puis six feuillets empilés partent un à un ; l’étape affichée suit la timeline (onUpdate), sans JS une grille des six feuillets",
+      "pour": [
+        "hébergement",
+        "immobilier",
+        "services-b2b",
+        "artisanat",
+        "bâtiment",
+        "restauration"
+      ]
+    },
+    "wouhaou": null,
+    "wouhaou_claude": 2
+  },
+  "sections": {
+    "div": {
+      "titre": "Voile de transition",
+      "role": "transition-de-page",
+      "description": "Voile bordeaux en rideau qui descend, silhouette du logo et nom de la page suivante.",
+      "animations": [
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "ouverture-panneau": {
+      "titre": "Intro",
+      "role": "ouverture",
+      "description": "Panneau bordeaux : la silhouette du logo apparaît, le nom s’écrit mot à mot, un trait laiton se tire, puis le logo rejoint l’en-tête et la photo s’ouvre en bande.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Le nom se coupait au milieu d’un mot (« SOP HY ») : lettres groupées par mot dans des spans nowrap"
+      ]
+    },
+    "header": {
+      "titre": "En-tête",
+      "role": "menu",
+      "description": "Transparent sur la photo, puis bordeaux ; silhouette du logo et nom, quatre liens, langue, bouton laiton « Trouver ma maison » ; se cache pendant le moment.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran bordeaux, liens en Marcellus, e-mail de Sophy en bas.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "debut": {
+      "titre": "Belles, rares, exclusives",
+      "role": "ouverture",
+      "description": "Vraie photo du Mazet (piscine, Six-Fours) plein cadre, titre en capitales Marcellus, deux boutons (louer, confier), info clé « 17 maisons, à la mer, à la montagne, ailleurs », photo qui respire lentement.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "La photo seule ne bougeait que 5 % du premier écran : respiration ample (1,08 ± 0,05) jusqu’à 34 %",
+        "Sur petit téléphone le surtitre se perdait sur la photo : dégradé du bas plus fort et surtitre ivoire"
+      ]
+    },
+    "maisons": {
+      "titre": "Mer, montagne, ailleurs",
+      "role": "offre",
+      "description": "Fond ivoire, un horizon SVG passe d’une vague à une crête, trois photos-cartes en cascade (6 à la mer, 9 à Val d’Isère, 2 ailleurs).",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "derriere": {
+      "titre": "Derrière l’annonce",
+      "role": "méthode",
+      "description": "Le moment : l’annonce de la Villa U Dolce se soulève puis six feuillets empilés partent un à un au défilement (plan SVG de la maison, photos et inventaire, procédure d’accueil en icônes, mini-navigateur de mise en ligne, contrats, planning du samedi au samedi), avec l’étape courante.",
+      "animations": [
+        "section-fixée",
+        "empilement-de-fiches",
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "L’étape affichée retardait sur l’image : synchroniser sur la timeline (eventCallback onUpdate), pas sur ScrollTrigger",
+        "Images des feuillets cachés en lazy : jamais chargées à temps, les passer en eager en JS",
+        "Le mini-navigateur (flex) s’écrasait : display block ; la bande du planning devenait minuscule : grid minmax(0,1fr)",
+        "À 320×568 les feuillets 3 et 4 étaient coupés : règles max-height 760, 700 et 620"
+      ],
+      "particularites": [
+        "Feuillets d’un dossier empilés qui se décollent un à un au défilement, chacun montrant une tâche réelle du métier"
+      ]
+    },
+    "sophy": {
+      "titre": "Les maisons de sa famille, puis celles des autres",
+      "role": "équipe",
+      "description": "Portrait dévoilé en rideau, citation mot à mot, carte où des fils laiton partent de Genève vers les lieux des maisons.",
+      "animations": [
+        "révélation-image",
+        "révélation-texte",
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Étiquettes de la carte qui se chevauchaient : Provence passée dessous (classe dessous)",
+        "Portrait jugé faible au-delà d’un tiers de l’écran : tailles contraintes (sizes)"
+      ]
+    },
+    "arrivee": {
+      "titre": "Ce qui vous attend en arrivant",
+      "role": "services",
+      "description": "Horloge SVG dont l’arc de 16 h à 20 h se trace, liste des conditions réelles (lits faits, draps et linge, forfait de départ), linge plié en illustration Grok.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "temoignages": {
+      "titre": "Ils font confiance aux Maisons de Sophy",
+      "role": "témoignages",
+      "description": "Six témoignages du site résumés en cartes bordeaux, traits laiton qui se tracent au-dessus.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "appel": {
+      "titre": "Une maison à louer, ou la vôtre à confier ?",
+      "role": "appel",
+      "description": "Photo d’un salon au feu de cheminée qui s’ouvre comme une porte entrouverte au défilement (clip-path), deux boutons.",
+      "animations": [
+        "masque",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "pied": {
+      "titre": "Pied de page",
+      "role": "pied-de-page",
+      "description": "Logo laiton, accroche, e-mail, Genève, Instagram et Facebook, sommaire, mentions à compléter.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Cette porte ne mène nulle part",
+      "role": "page-404",
+      "description": "Une clé seule (Grok) qui tourne lentement sur un velours bordeaux, deux liens.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Sur petit téléphone le bouton sortait de l’écran : image placée après le texte"
+      ]
+    },
+    "conciergerie-debut": {
+      "titre": "Confiez-moi vos clés",
+      "role": "ouverture",
+      "description": "Titre à gauche, trousseau de clés (Grok) accroché à un crochet qui se balance en boucle.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Le balancement fait différer l’écran après rechargement : accepté, c’est une boucle"
+      ]
+    },
+    "conciergerie-etapes": {
+      "titre": "Six étapes, avant la première location",
+      "role": "étapes",
+      "description": "Fil vertical qui se trace au défilement d’une étape à l’autre, chaque étape avec sa photo ou son objet ; le planning du samedi au samedi se remplit.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "conciergerie-europe": {
+      "titre": "Dans toute l’Europe, et parfois au-delà",
+      "role": "preuves",
+      "description": "Les lieux réels où Sophy gère des maisons, en étiquettes qui apparaissent en cascade, la dernière « et votre maison ? ».",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "conciergerie-temoignages": {
+      "titre": "Ce qu’en disent les propriétaires",
+      "role": "témoignages",
+      "description": "Témoignages des propriétaires résumés en cartes.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "conciergerie-contact": {
+      "titre": "Parlez-moi de votre maison",
+      "role": "appel",
+      "description": "Carte ivoire, bouton vers le formulaire propriétaire et e-mail.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "contact-debut": {
+      "titre": "Écrivez à Sophy",
+      "role": "contact",
+      "description": "Ouverture typographique : l’e-mail en grand, sélectionnable, et un cachet « Les Maisons, Genève, de Sophy » qui se pose ; bande photo en parallaxe dessous.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Sur téléphone le cachet chevauchait l’e-mail : position absolue à droite, caché en paysage"
+      ]
+    },
+    "contact-formulaire": {
+      "titre": "Votre message",
+      "role": "contact",
+      "description": "Formulaire à deux voies (je cherche une maison, je confie la mienne) dont les champs changent ; prérempli par l’adresse depuis une fiche (?sujet=location&maison=…).",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "Formulaire à deux voies dont les champs changent selon la demande, prérempli par l’adresse depuis une fiche"
+      ]
+    },
+    "contact-reseaux": {
+      "titre": "Aussi sur Instagram et Facebook",
+      "role": "appel",
+      "description": "Bande courte avec les deux réseaux.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 2,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-maisons-debut": {
+      "titre": "17 houses",
+      "role": "ouverture",
+      "description": "Ouverture scindée : « 17 » en très grand, trois photos distribuées en éventail comme des cartes (mer, montagne, ailleurs).",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte",
+        "révélation-image"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Les libellés de l’éventail se chevauchaient : libellés courts, cachés sous 1100 px"
+      ]
+    },
+    "en-maisons-liste": {
+      "titre": "La liste des maisons",
+      "role": "produits",
+      "description": "Filtres collants (destination, personnes, piscine, cheminée) gardés dans l’adresse, compteur qui suit, grille des 17 maisons avec lieu, capacité et prix.",
+      "animations": [
+        "compteur",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "filtres"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-maisons-fiches": {
+      "titre": "Les fiches des maisons",
+      "role": "produits",
+      "description": "Les 17 fiches complètes en volet latéral (galerie de quatre photos, chiffres, prix, points, conditions, « Demander mes dates »), ouvertes par leur ancre, Échap, focus gardé, précédente et suivante.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "Volet latéral des fiches ouvert par l’ancre de l’adresse (#villa-u-dolce), lien partageable, piège du focus"
+      ]
+    },
+    "en-maisons-question": {
+      "titre": "Une question sur une maison ?",
+      "role": "appel",
+      "description": "Bande courte : disponibilités, séjour plus court, groupe : écrire à Sophy.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-sophy-debut": {
+      "titre": "Sophy Pomeranc",
+      "role": "ouverture",
+      "description": "Écran partagé en deux tons : portrait noir et blanc sur bordeaux à gauche, nom en grand sur ivoire à droite, portrait dévoilé en rideau.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-image",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Les ouvertures de la conciergerie, de Sophy et du contact se ressemblaient (titre à gauche, image à droite) : écran partagé ici, typographie au contact"
+      ]
+    },
+    "en-sophy-parcours": {
+      "titre": "Trois temps",
+      "role": "étapes",
+      "description": "Frise qui se trace en trois temps : les maisons de sa famille, celles des amis, l’Europe.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-sophy-val-d-isere": {
+      "titre": "D’abord Val d’Isère",
+      "role": "chiffres",
+      "description": "« 30 » qui se compte, plus de 30 ans à Val d’Isère, photo du village en parallaxe.",
+      "animations": [
+        "compteur",
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-sophy-phrase": {
+      "titre": "Sa phrase",
+      "role": "manifeste",
+      "description": "Sa phrase du site en grand sur ivoire, signée.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-sophy-ce-qu-elle-cherche": {
+      "titre": "Ce qu’elle cherche dans une maison",
+      "role": "galerie",
+      "description": "Trois photos : le caractère, le confort, l’emplacement.",
+      "animations": [
+        "révélation-image",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-sophy-ecrire": {
+      "titre": "Une maison à louer, ou la vôtre à confier ?",
+      "role": "appel",
+      "description": "Titre révélé mot à mot, e-mail et bouton.",
+      "animations": [
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}

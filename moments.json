@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "lesmaisonsdesophy-maquette",
+   "section": "lesmaisonsdesophy-maquette/derriere",
+   "nom": "Derrière l’annonce",
+   "principal": true,
+   "famille": "derriere-dessous",
+   "voit": "Le visiteur fait défiler, et l’annonce de la Villa U Dolce (200 m², 8 personnes, dès 3 300 € la semaine) se décolle feuillet par feuillet.",
+   "comprend": "Il comprend les six choses que Sophy fait avant la première location : visite et plan, descriptif et photos, inventaire et procédure d’accueil, mise en ligne, contrats, planning du samedi au samedi.",
+   "ensuite": "Il peut ensuite lui confier sa maison.",
+   "forme": "defilement",
+   "mecanique": "Section épinglée (470 svh, 440 sur téléphone) : timeline GSAP en scrub, l’annonce se soulève puis six feuillets empilés partent un à un ; l’étape affichée suit la timeline (onUpdate), sans JS une grille des six feuillets",
+   "pour": [
+    "hébergement",
+    "immobilier",
+    "services-b2b",
+    "artisanat",
+    "bâtiment",
+    "restauration"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "cm2s-maquette",
    "section": "cm2s-maquette/skid",
    "nom": "Un skid, cinq métiers",
