@@ -2,6 +2,36 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "petite-nature-maquette",
+   "section": "petite-nature-maquette/en-immersion",
+   "nom": "Le bleu qui pousse",
+   "principal": true,
+   "famille": "matiere-vivante",
+   "famille_2": "geste",
+   "voit": "Le visiteur pose une fleur, une plume, des feuillages ou un roseau sur un papier sensibilisé, l'expose au soleil en gardant le doigt appuyé (ou en touchant trois fois), puis le rince : le papier vire au bleu de Prusse et garde la silhouette blanche, plus pâle s'il a eu moins de soleil.",
+   "comprend": "Il comprend ce qu'est une lecture en immersion : une expérience avant d'écouter (Observer le vivant, les cyanotypes de La légende d'Alizoa avec la plasticienne Delphine Vaute).",
+   "ensuite": "Il peut ensuite ouvrir la lecture liée à son tirage, faire les quatre tirages qui sèchent sur un fil, et programmer une lecture en immersion.",
+   "forme": "main",
+   "mecanique": "canvas 2D : silhouettes procédurales, masque, enduit au pinceau, exposition au temps d'appui, vague de rinçage avec gouttes, miniatures sur un fil à linge ; tirage figé en image sans JavaScript",
+   "pour": [
+    "culture",
+    "artisanat",
+    "commerce",
+    "formation",
+    "tourisme"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/petite-nature-maquette/en-immersion-1.jpg",
+    "moments/petite-nature-maquette/en-immersion-2.jpg"
+   ]
+  },
+  {
    "depot": "lesmaisonsdesophy-maquette",
    "section": "lesmaisonsdesophy-maquette/derriere",
    "nom": "Derrière l’annonce",
