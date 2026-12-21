@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "julie-fau-maquette",
+   "section": "julie-fau-maquette/debut",
+   "nom": "Le chemin jusqu'à la porte",
+   "principal": true,
+   "famille": "trajet",
+   "voit": "Le visiteur avance en défilant sur le chemin de l'illustration de marque de Julie Fau jusqu'à la porte entrouverte : les bornes du chemin sont ce qui amène à consulter (un malaise, du stress, une fatigue qui dure, des relations difficiles, le besoin de se comprendre), puis sa devise, Prévenir, Comprendre, Agir ; la porte s'ouvre et la caméra entre dans la lumière.",
+   "comprend": "Il comprend qu'on peut venir sans motif précis et que le premier rendez-vous sert à faire connaissance, et à voir ensemble si, et comment, travailler.",
+   "ensuite": "Il peut ensuite franchir le seuil : « Pour vous » (la psychanalyse en cabinet) ou « Pour votre organisation », ou appeler.",
+   "forme": "defilement",
+   "mecanique": "un seul SVG de paysage en perspective (chemin en ruban calculé au moment de générer, collines, arbres, nuages, bornes) dans un cadre collant de 820svh ; la caméra est le viewBox, interpolée par paliers (45 % d'arrêt sur chaque borne), porte qui s'ouvre par morphing de ses points, plongée exponentielle dans l'embrasure ; fiches empilées dans une cellule de grille, rail de stations, profondeur à la souris ; en flux sans JavaScript",
+   "pour": [
+    "santé",
+    "bien-être",
+    "conseil",
+    "formation",
+    "association",
+    "tourisme"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "jazz-in-mornac-maquette",
    "section": "jazz-in-mornac-maquette/saison",
    "nom": "Face A, face B",

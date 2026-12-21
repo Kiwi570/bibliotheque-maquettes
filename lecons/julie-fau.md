@@ -1,0 +1,3 @@
+# Leçons · julie-fau-maquette
+
+- 2026-12-18 · julie-fau · problème : page large de 1 428 px pour un écran de 1 366 px à l’audit sans JavaScript, et deux fiches qui se chevauchent · cause : les fiches d’une scène collante, empilées dans une seule cellule avec JavaScript, repassent en grille sans JavaScript, et un grand mot de fiche (3,6 rem, « comprendre. ») déborde de sa colonne de 240 px · règle : en mode sans JavaScript et en secours, la grille des fiches d’une scène prend des colonnes d’au moins 300 px et leur grand mot une taille bornée (clamp, overflow-wrap: anywhere), vérifié à 1366×768 sans JavaScript dès l’audit rapide.
