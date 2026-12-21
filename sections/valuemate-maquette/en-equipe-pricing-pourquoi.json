@@ -8,7 +8,7 @@
  ],
  "titre": "Vous demandez pourquoi. ValueMate creuse.",
  "role": "outil-interactif",
- "description": "Un graphique s’ouvre niveau par niveau : le profit, puis les régions, puis l’effet prix, à chaque question posée.",
+ "description": "Un graphique s’ouvre niveau par niveau à chaque question : le profit, puis les régions, puis l’effet prix ; lignes de repère, chemin de l’analyse en pastilles (Le profit › Par région › Asie-Pacifique), étiquette sur la barre en cause. Sur téléphone, le graphique passe avant la question.",
  "animations": [
   "morphing",
   "trace-svg"
@@ -25,23 +25,25 @@
  "module": null,
  "modules": [],
  "code": {
-  "html": "en/equipe-pricing.html:155-164",
-  "css": "assets/css/site.css:625-633,724",
-  "js": "assets/js/pages.js:59-74 ; assets/js/socle/voile.js:97-130 ; assets/js/moment.js:234-235"
+  "html": "en/equipe-pricing.html:155-168",
+  "css": "assets/css/site.css:626-641,753,820",
+  "js": "assets/js/pages.js:61-80 ; assets/js/socle/index.js:5 ; assets/js/socle/voile.js:11,97-130 ; assets/js/socle/mesures.js:3 ; assets/js/moment.js:234-235"
  },
  "medias": {
   "capture": "medias/valuemate-maquette/en-equipe-pricing-pourquoi-p1440.jpg",
   "capture_m390": "medias/valuemate-maquette/en-equipe-pricing-pourquoi-m390.jpg"
  },
  "pieges": [
-  "Graphiques d’exemple, mention « Exemple illustratif » à l’écran"
+  "Graphiques d’exemple, mention « Exemple illustratif » à l’écran",
+  "v1 : deux gros blocs sans repère ; un graphique a besoin de lignes de repère, d’une ligne de base et d’une étiquette sur ce qu’il montre",
+  "Sur téléphone, mettre le graphique avant le bouton, sinon le changement se fait hors de l’écran"
  ],
  "particularites": [
   "Forage dans un graphique, une question par niveau"
  ],
  "mesures": {
-  "hauteur_p1440": 789,
-  "hauteur_m390": 809,
+  "hauteur_p1440": 761,
+  "hauteur_m390": 886,
   "epinglee": false,
   "scrolltriggers": 0
  },

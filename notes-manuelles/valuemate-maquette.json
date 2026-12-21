@@ -28,10 +28,11 @@
     },
     "points_forts": [
       "Moment « Tenez le micro » : on règle une remise, on garde le doigt sur le micro, l’avatar du client répond et le devis se corrige en vrai ; trois questions tirées de sa démo",
-      "Le logo du client (deux bulles entrelacées) sert partout : intro, fenêtre de l’ouverture, 7 000 points, câbles, deux métiers qui se croisent",
+      "Le logo du client (deux bulles entrelacées) sert partout : intro, fenêtre de l’ouverture, 7 000 points, câbles, deux métiers qui se croisent, table du Club",
       "Une ouverture de forme différente par page : logo en fenêtre, photo plein cadre, écran partagé, points, cadran de trente minutes",
       "Chiffres du client dessinés à l’unité : cent devis dont 83 perdent une pièce, une règle graduée en points de base, 7 000 points pour 7 000 membres",
-      "Bilingue complet, vraie vidéo de démonstration allégée à 2,3 Mo avec chapitres, vrai agenda Calendly"
+      "Bilingue complet, vraie vidéo de démonstration allégée à 2,3 Mo avec chapitres, vrai agenda Calendly",
+      "v2 : rythme resserré, graphique d’analyse redessiné, table du Club dessinée à la place d’une photo reprise, intro sans clignotement"
     ],
     "reserves": [
       "Exemples à faire valider par le client : limite de remise de 6 %, lignes montées de 20 %, frais annexes de 2 400, graphiques d’Équipe pricing",
@@ -41,16 +42,16 @@
       "Safari non vérifié ici"
     ],
     "animations": [
-      "ouverture-orchestrée",
-      "révélation-texte",
       "apparition-au-défilement",
       "canvas-2d",
-      "trace-svg",
-      "morphing",
-      "masque",
-      "parallaxe",
       "compteur",
       "empilement-de-fiches",
+      "masque",
+      "morphing",
+      "ouverture-orchestrée",
+      "parallaxe",
+      "révélation-texte",
+      "trace-svg",
       "transition-de-page"
     ],
     "interactions": [
@@ -236,7 +237,9 @@
       "note_qualite": 4,
       "reutilisable": true,
       "module": null,
-      "pieges": [],
+      "pieges": [
+        "La grille de cent devis dépassait l’écran : largeur de la scène bornée par la hauteur de l’écran sur ordinateur"
+      ],
       "particularites": [
         "Un pourcentage montré en vrai : cent objets, et ceux qui sont concernés perdent quelque chose"
       ]
@@ -430,7 +433,8 @@
       "module": null,
       "pieges": [
         "Transform posé à la fois en CSS et par GSAP : l’éventail montait sur le titre ; partir de x 0, y 0",
-        "Déclencher assez tard (haut de la section à 62 % de l’écran) pour que l’éventail soit vu ouvert"
+        "Déclencher assez tard (haut de la section à 62 % de l’écran) pour que l’éventail soit vu ouvert",
+        "Pile refermée : effacer les titres des rapports du dessous, sinon des bouts d’étiquettes dépassent"
       ],
       "particularites": [
         "Un éventail de documents qui se referme en une phrase"
@@ -607,7 +611,7 @@
     "en-equipe-pricing-pourquoi": {
       "titre": "Vous demandez pourquoi. ValueMate creuse.",
       "role": "outil-interactif",
-      "description": "Un graphique s’ouvre niveau par niveau : le profit, puis les régions, puis l’effet prix, à chaque question posée.",
+      "description": "Un graphique s’ouvre niveau par niveau à chaque question : le profit, puis les régions, puis l’effet prix ; lignes de repère, chemin de l’analyse en pastilles (Le profit › Par région › Asie-Pacifique), étiquette sur la barre en cause. Sur téléphone, le graphique passe avant la question.",
       "animations": [
         "morphing",
         "trace-svg"
@@ -620,7 +624,9 @@
       "reutilisable": true,
       "module": null,
       "pieges": [
-        "Graphiques d’exemple, mention « Exemple illustratif » à l’écran"
+        "Graphiques d’exemple, mention « Exemple illustratif » à l’écran",
+        "v1 : deux gros blocs sans repère ; un graphique a besoin de lignes de repère, d’une ligne de base et d’une étiquette sur ce qu’il montre",
+        "Sur téléphone, mettre le graphique avant le bouton, sinon le changement se fait hors de l’écran"
       ],
       "particularites": [
         "Forage dans un graphique, une question par niveau"
@@ -629,7 +635,7 @@
     "en-equipe-pricing-gains": {
       "titre": "Moins d’analyse, plus d’action",
       "role": "chiffres",
-      "description": "Trois gains chiffrés avec un petit dessin chacun, puis le rendez-vous.",
+      "description": "Fond ciel : trois gains chiffrés avec un petit dessin chacun (une journée qui se détache, des barres qui montent, une horloge), puis une bande bleu nuit vers le rendez-vous.",
       "animations": [
         "trace-svg",
         "apparition-au-défilement"
@@ -642,7 +648,8 @@
       "reutilisable": false,
       "module": null,
       "pieges": [
-        "Trois colonnes de texte seules faisaient vide : un dessin par gain, ajouté à la revue de l’expérience"
+        "Trois colonnes de texte seules faisaient vide : un dessin par gain, ajouté à la revue de l’expérience",
+        "v1 : sur fond bleu nuit, la section se fondait dans le pied de page bleu nuit"
       ]
     },
     "en-qui-nous-sommes-debut": {
@@ -710,20 +717,26 @@
       ]
     },
     "en-qui-nous-sommes-club": {
-      "titre": "Né au Club du Pricing",
+      "titre": "Le Club du Pricing",
       "role": "preuves",
-      "description": "Photo des deux fauteuils en parallaxe et lien vers le Club.",
+      "description": "Une table de travail dessinée, vue de dessus : votre équipe (bleu nuit) à gauche, les experts du Club (orange) à droite prennent place un à un autour du logo ValueMate posé parmi les devis ; deux étiquettes nomment les groupes ; lien vers le site du Club.",
       "animations": [
-        "parallaxe"
+        "apparition-au-défilement"
       ],
       "interactions": [
         "aucune"
       ],
       "telephone": "adapté",
-      "note_qualite": 3,
-      "reutilisable": false,
+      "note_qualite": 4,
+      "reutilisable": true,
       "module": null,
-      "pieges": []
+      "pieges": [
+        "v1 : la photo des fauteuils de l’accueil était reprise ici ; remplacée en v2 par un dessin propre à la page",
+        "Personnes vues de dessus en SVG : scale et opacity sur un g intérieur avec transform-box fill-box, la rotation reste sur le g extérieur"
+      ],
+      "particularites": [
+        "Une table vue de dessus où des groupes de personnes prennent place, pour dire « des experts rejoignent votre projet »"
+      ]
     }
   }
 }

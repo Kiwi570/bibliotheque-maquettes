@@ -6,38 +6,45 @@
   "en/qui-nous-sommes",
   "qui-nous-sommes"
  ],
- "titre": "Né au Club du Pricing",
+ "titre": "Le Club du Pricing",
  "role": "preuves",
- "description": "Photo des deux fauteuils en parallaxe et lien vers le Club.",
+ "description": "Une table de travail dessinée, vue de dessus : votre équipe (bleu nuit) à gauche, les experts du Club (orange) à droite prennent place un à un autour du logo ValueMate posé parmi les devis ; deux étiquettes nomment les groupes ; lien vers le site du Club.",
  "animations": [
-  "parallaxe"
+  "apparition-au-défilement"
  ],
  "interactions": [
   "aucune"
  ],
  "dependances": [
-  "gsap",
-  "scrolltrigger"
+  "aucune"
  ],
  "telephone": "adapté",
- "note_qualite": 3,
- "reutilisable": false,
+ "note_qualite": 4,
+ "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "en/qui-nous-sommes.html:145-156",
-  "css": "assets/css/socle.css:126,293-301 ; assets/css/site.css:33,112,419,670-671,679,724,757,769",
-  "js": "assets/js/socle/effets.js:9,271-283 ; assets/js/socle/onde.js:1"
+  "html": "en/qui-nous-sommes.html:146-157",
+  "css": "assets/css/site.css:33,678-700,753",
+  "js": "assets/js/pages.js:188-194"
  },
  "medias": {
-  "capture": "medias/valuemate-maquette/en-qui-nous-sommes-club-p1440.jpg"
+  "capture": "medias/valuemate-maquette/en-qui-nous-sommes-club-p1440.jpg",
+  "capture_m390": "medias/valuemate-maquette/en-qui-nous-sommes-club-m390.jpg",
+  "video": "medias/valuemate-maquette/en-qui-nous-sommes-club-p720.mp4"
  },
- "pieges": [],
+ "pieges": [
+  "v1 : la photo des fauteuils de l’accueil était reprise ici ; remplacée en v2 par un dessin propre à la page",
+  "Personnes vues de dessus en SVG : scale et opacity sur un g intérieur avec transform-box fill-box, la rotation reste sur le g extérieur"
+ ],
+ "particularites": [
+  "Une table vue de dessus où des groupes de personnes prennent place, pour dire « des experts rejoignent votre projet »"
+ ],
  "mesures": {
-  "hauteur_p1440": 714,
-  "hauteur_m390": 639,
+  "hauteur_p1440": 721,
+  "hauteur_m390": 674,
   "epinglee": false,
-  "scrolltriggers": 1
+  "scrolltriggers": 0
  },
  "familles": [],
  "impact": "calme"
