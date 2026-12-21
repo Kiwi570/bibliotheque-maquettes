@@ -1,0 +1,53 @@
+{
+ "id": "unusual-ride-maquette/debut",
+ "maquette": "unusual-ride-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "Ouverture",
+ "role": "ouverture",
+ "description": "Titre géant « Votre échappée exclusive », texte et bouton à droite, vidéo de drone en boucle découpée par la crête des Alpilles, bouton pause.",
+ "animations": [
+  "révélation-texte",
+  "masque",
+  "bouton-magnétique"
+ ],
+ "interactions": [
+  "lecteur-vidéo"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:114-130",
+  "css": "assets/css/site.css:54-79,314,384-385,391-395",
+  "js": "assets/js/site.js:151-160,165-179,197,201-203 ; assets/js/socle/ouverture.js:32 ; assets/js/socle/voile.js:5,43-51,54-74,138-168 ; assets/js/socle/transitions.js:25-46"
+ },
+ "medias": {
+  "capture": "medias/unusual-ride-maquette/debut-p1440.jpg",
+  "capture_m390": "medias/unusual-ride-maquette/debut-m390.jpg",
+  "video": "medias/unusual-ride-maquette/debut-p720.mp4"
+ },
+ "pieges": [
+  "Le texte d'ouverture touchait le titre entre 1024 et 1440 px sans que l'audit le voie : data-superpose était posé sur le bloc de texte",
+  "Vidéo ajoutée en JS après l'ouverture, jamais sur téléphone en portrait ni en économie de données"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 844,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "typo-geante",
+  "masque"
+ ],
+ "impact": "vivant"
+}

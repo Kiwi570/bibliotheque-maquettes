@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "unusual-ride-maquette",
+   "section": "unusual-ride-maquette/sortie",
+   "nom": "Du café à la bière fraîche",
+   "principal": true,
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "voit": "Le visiteur fait avancer en défilant une sortie entière, dessinée plein écran : le café au van, la tenue et les vélos, la route en deux rangs de deux, la pause au village, la bière du soir sous la guirlande ; la lumière passe de l'aube à la nuit.",
+   "comprend": "Il comprend ce que contient une demi-journée : trois cyclistes au plus et leur guide, le café offert avant le départ, casque, tenue et chaussures fournis, barres et boissons, la bière locale sortie du frigo du van.",
+   "ensuite": "Il peut ensuite choisir son créneau (le matin, l'après-midi ou la journée) au bout de la scène.",
+   "forme": "defilement-et-main",
+   "mecanique": "Canvas 2D dans une scène collante : avancée liée au défilement et lissée, cinq étapes par paliers, six états de lumière interpolés, cyclistes en cinématique inverse, plans en parallaxe qui suivent un peu la souris, clic qui fait sauter le groupe et partir un vol d'oiseaux, fil des étapes cliquable.",
+   "pour": [
+    "tourisme",
+    "sport",
+    "restauration",
+    "hébergement",
+    "culture"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "valuemate-maquette",
    "section": "valuemate-maquette/tenez-le-micro",
    "nom": "Tenez le micro",

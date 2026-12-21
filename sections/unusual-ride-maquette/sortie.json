@@ -1,0 +1,57 @@
+{
+ "id": "unusual-ride-maquette/sortie",
+ "maquette": "unusual-ride-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "en/index"
+ ],
+ "titre": "Le moment : une sortie, du café à la bière",
+ "role": "outil-interactif",
+ "description": "Scène collante plein écran dessinée en canvas : la sortie entière avance au défilement, la lumière tourne, le fil des cinq étapes en bas est cliquable, le groupe saute quand on clique.",
+ "animations": [
+  "section-fixée",
+  "canvas-2d",
+  "fil-conducteur",
+  "parallaxe"
+ ],
+ "interactions": [
+  "schema-interactif"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger",
+  "canvas"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:131-160",
+  "css": "assets/css/socle.css:45-48 ; assets/css/site.css:84-104,108-128,462",
+  "js": "assets/js/site.js:9-61,97,117-125 ; assets/js/sortie.js:1,326-411 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/onde.js:67-190 ; assets/js/socle/mesures.js:42-78 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/unusual-ride-maquette/sortie-p1440.jpg",
+  "capture_m390": "medias/unusual-ride-maquette/sortie-m390.jpg",
+  "video": "medias/unusual-ride-maquette/sortie-p720.mp4"
+ },
+ "pieges": [
+  "axe ne voit pas le fond d'un cadre en position sticky : le texte du soir porte lui-même un fond nuit, de la couleur du ciel",
+  "Hors de la scène, l'état final se pose d'un coup, sinon le contraste se mesure en pleine transition",
+  "Vérifiée à 320×568 : 96 % de l'écran"
+ ],
+ "mesures": {
+  "hauteur_p1440": 4365,
+  "hauteur_m390": 4726,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "fil-conducteur",
+  "ambiance-qui-change"
+ ],
+ "impact": "spectaculaire"
+}

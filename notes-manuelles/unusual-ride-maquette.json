@@ -1,0 +1,610 @@
+{
+ "maquette": {
+  "client": "moniteur cycliste qui guide des sorties à vélo de route haut de gamme en Provence, depuis Aureille, trois cyclistes au plus, site bilingue",
+  "activite": [
+   "tourisme",
+   "sport"
+  ],
+  "concept": [
+   "voyage",
+   "scène"
+  ],
+  "ambiance": [
+   "clair",
+   "minéral",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#dce9eb",
+   "texte": "#10262d",
+   "accent": "#d8da48",
+   "secondaire": "#f4f1e6"
+  },
+  "polices": {
+   "titres": "Mona Sans",
+   "texte": "Hanken Grotesk",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment « Du café à la bière fraîche » : une sortie entière dessinée en canvas, plein écran, cinq étapes et six lumières, de l'aube à la nuit",
+   "La ligne de crête des Alpilles sert partout : intro, bord de la vidéo de drone, voile de transition, menu",
+   "Les vélos : la distance parcourue en un tour de pédale, calculée sur les vraies transmissions des quatre vélos",
+   "Réserver : créneaux à soleil, briefing qui redessine le profil de la route en direct, billet récapitulatif poinçonné",
+   "Petits dessins du métier sur chaque page : poteau indicateur, gorges du Verdon, cintre et sa sonnette, vélos au trait, cyclistes vus du ciel"
+  ],
+  "reserves": [
+   "Tarifs repris de l'office de tourisme, marqués indicatifs ; prix du vélo de route inconnu",
+   "Site actuel incohérent (groupe de 3 ou 12, demi-journée de 3 ou 4 heures, avis différents en français et en anglais) : non repris, listé au client",
+   "Photos du Luberon et du Verdon venues d'Unsplash, gardées en vignettes",
+   "Mentions légales et politique de confidentialité à compléter (dit à l'écran)",
+   "Safari non vérifié ici"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "section-fixée",
+   "canvas-2d",
+   "trace-svg",
+   "masque",
+   "parallaxe",
+   "fil-conducteur",
+   "survol-image",
+   "bouton-magnétique",
+   "compteur",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "réservation-simulee",
+   "simulateur",
+   "configurateur",
+   "schema-interactif",
+   "lecteur-vidéo"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "journee",
+  "grille": {
+   "objet": "la ligne de crête des Alpilles, qui découpe la vidéo de drone",
+   "fil": "la route en pointillés et la crête"
+  },
+  "moment": {
+   "nom": "Du café à la bière fraîche",
+   "section": "sortie",
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "forme": "defilement-et-main",
+   "voit": "Le visiteur fait avancer en défilant une sortie entière, dessinée plein écran : le café au van, la tenue et les vélos, la route en deux rangs de deux, la pause au village, la bière du soir sous la guirlande ; la lumière passe de l'aube à la nuit.",
+   "comprend": "Il comprend ce que contient une demi-journée : trois cyclistes au plus et leur guide, le café offert avant le départ, casque, tenue et chaussures fournis, barres et boissons, la bière locale sortie du frigo du van.",
+   "ensuite": "Il peut ensuite choisir son créneau (le matin, l'après-midi ou la journée) au bout de la scène.",
+   "mecanique": "Canvas 2D dans une scène collante : avancée liée au défilement et lissée, cinq étapes par paliers, six états de lumière interpolés, cyclistes en cinématique inverse, plans en parallaxe qui suivent un peu la souris, clic qui fait sauter le groupe et partir un vol d'oiseaux, fil des étapes cliquable.",
+   "pour": [
+    "tourisme",
+    "sport",
+    "restauration",
+    "hébergement",
+    "culture"
+   ]
+  },
+  "wouhaou": null,
+  "wouhaou_claude": 2
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile ciel qui monte en vague le long de la ligne de crête, logo au centre.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "ouverture",
+   "description": "La ligne de crête se trace, le ciel passe du clair au soir puis au clair, et la crête devient le bord de la fenêtre de l'ouverture.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le SVG de l'intro redimensionné en JS faisait un CLS de 0,29 : il est posé en inset 0 dès le CSS, son tracé caché jusqu'à l'animation",
+    "Une bande de la barre de défilement restait d'une autre couleur pendant l'intro : la gouttière prend la couleur du ciel"
+   ]
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Logo vélo vertical, trois liens, langue, bouton jaune Réserver ; caché pendant la scène du moment.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Plein écran nuit, liens géants, ligne de crête jaune en bas.",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Ouverture",
+   "role": "ouverture",
+   "description": "Titre géant « Votre échappée exclusive », texte et bouton à droite, vidéo de drone en boucle découpée par la crête des Alpilles, bouton pause.",
+   "animations": [
+    "révélation-texte",
+    "masque",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "lecteur-vidéo"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le texte d'ouverture touchait le titre entre 1024 et 1440 px sans que l'audit le voie : data-superpose était posé sur le bloc de texte",
+    "Vidéo ajoutée en JS après l'ouverture, jamais sur téléphone en portrait ni en économie de données"
+   ]
+  },
+  "sortie": {
+   "titre": "Le moment : une sortie, du café à la bière",
+   "role": "outil-interactif",
+   "description": "Scène collante plein écran dessinée en canvas : la sortie entière avance au défilement, la lumière tourne, le fil des cinq étapes en bas est cliquable, le groupe saute quand on clique.",
+   "animations": [
+    "section-fixée",
+    "canvas-2d",
+    "fil-conducteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "axe ne voit pas le fond d'un cadre en position sticky : le texte du soir porte lui-même un fond nuit, de la couleur du ciel",
+    "Hors de la scène, l'état final se pose d'un coup, sinon le contraste se mesure en pleine transition",
+    "Vérifiée à 320×568 : 96 % de l'écran"
+   ]
+  },
+  "velos": {
+   "titre": "Les quatre vélos",
+   "role": "produits",
+   "description": "Fond nuit, chaîne qui défile et plateau qui tourne au défilement, quatre cartes photo qui s'agrandissent au survol.",
+   "animations": [
+    "apparition-au-défilement",
+    "survol-image",
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "routes": {
+   "titre": "Trois terrains de jeu",
+   "role": "carte",
+   "description": "Poteau indicateur à trois panneaux qui pivotent jusqu'à leur place, deux photos en parallaxe, puis les Alpilles, le Luberon et le Verdon en titres géants avec leur relief tracé ; les gorges du Verdon ont leur eau turquoise.",
+   "animations": [
+    "trace-svg",
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les gorges en créneaux réguliers se lisaient comme des remparts : gorges larges à parois en gradins"
+   ]
+  },
+  "van": {
+   "titre": "Le van",
+   "role": "services",
+   "description": "Trois photos du van, quatre équipements dont les pictogrammes se tracent.",
+   "animations": [
+    "trace-svg",
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "guide": {
+   "titre": "Le guide",
+   "role": "équipe",
+   "description": "Fond jaune, portrait de Nicolas, puis une bande où quatre cyclistes vus du ciel se rangent deux par deux.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "formules": {
+   "titre": "Les formules",
+   "role": "tarifs",
+   "description": "Trois billets (matin, après-midi, journée) sous l'arc du soleil, qui suit le survol ; tableau des autres vélos.",
+   "animations": [
+    "apparition-au-défilement",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Appel final",
+   "role": "appel",
+   "description": "Grande photo d'un cycliste sur la route, encart nuit et bouton vers la réservation.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Route jaune en pointillés qui défile, logo, « Pas de course, pas de foule. », liens et contact.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Page 404",
+   "role": "page-404",
+   "description": "« La chaîne a sauté » : illustration d'une chaîne déraillée qui bouge doucement, retour à l'accueil.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Contact : le numéro",
+   "role": "contact",
+   "description": "Portrait de Nicolas, numéro en géant dont les chiffres sonnent au survol, courriel.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-carte": {
+   "titre": "La carte de la Provence",
+   "role": "carte",
+   "description": "Carte dessinée sur fond nuit : Aureille, les trois massifs et les routes qui se tracent au défilement.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Formulaire",
+   "role": "contact",
+   "description": "Formulaire simulé avec sujet préchoisi, photo des Alpilles.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-404-debut": {
+   "ignorer": "doublon d'une autre langue ou de la même page, déjà décrit"
+  },
+  "en-la-sortie-debut": {
+   "titre": "La sortie : quatre bonnes heures",
+   "role": "ouverture",
+   "description": "Roue-horloge dont l'arc jaune couvre quatre heures sur douze autour d'une photo ronde.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-la-sortie-deroule": {
+   "titre": "Ce qui vous attend",
+   "role": "étapes",
+   "description": "Le déroulé le long d'une route en pointillés qui se dessine : café, tenue (dessin au trait), route, ravitaillement, retour au van.",
+   "animations": [
+    "fil-conducteur",
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-la-sortie-options": {
+   "titre": "Les options",
+   "role": "offre",
+   "description": "Trois cartes en éventail sur fond nuit (pique-nique, domaine, photos de la sortie), qui s'élargissent au survol.",
+   "animations": [
+    "parallaxe",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-la-sortie-questions": {
+   "titre": "Questions fréquentes",
+   "role": "faq",
+   "description": "Six questions dépliables ; à gauche un cintre de vélo de route dont la sonnette sonne à chaque question ouverte.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-la-sortie-suite": {
+   "titre": "Bande de fin",
+   "role": "appel",
+   "description": "Bande jaune courte « Réservez au moins 48 heures à l'avance ».",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-les-velos-debut": {
+   "titre": "Les vélos : quatre noms",
+   "role": "ouverture",
+   "description": "Écran partagé de nuit : quatre noms géants, la photo suit le nom survolé et change seule toutes les trois secondes.",
+   "animations": [
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "galerie-cliquable"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-les-velos-fiches": {
+   "titre": "Fiches des vélos",
+   "role": "produits",
+   "description": "Quatre fiches alternées : photo, histoire, taille, cadre, transmission, roues, particularité, bouton qui préremplit la réservation.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-les-velos-tour": {
+   "titre": "Un tour de pédale",
+   "role": "calculateur",
+   "description": "Fond jaune : deux vitesses au choix, chaque vélo avance d'un seul tour de pédale, distance calculée sur ses vrais plateaux et pignons.",
+   "animations": [
+    "canvas-2d",
+    "compteur"
+   ],
+   "interactions": [
+    "simulateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-les-velos-autres": {
+   "titre": "Gravel et électrique",
+   "role": "tarifs",
+   "description": "Trois lignes de prix, chacune avec son vélo dessiné au trait qui arrive en roulant.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-les-velos-taille": {
+   "titre": "Bande de fin",
+   "role": "appel",
+   "description": "Bande nuit « Votre taille n'est pas dans la liste ? » et bouton Réserver.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "en-reserver-debut": {
+   "ignorer": "version anglaise de la même section, décrite en français"
+  },
+  "en-reserver-ensuite": {
+   "ignorer": "version anglaise de la même section, décrite en français"
+  },
+  "reserver-debut": {
+   "titre": "Réservation",
+   "role": "outil-interactif",
+   "description": "Trois créneaux à soleil, briefing (massif, kilomètres, allure, nombre) qui redessine le profil de la route, choix du vélo en photos, coordonnées, billet récapitulatif collant ; envoi simulé.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee",
+    "configurateur",
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les prix des créneaux étaient recouverts par les boutons radio : z-index -1 sur les input"
+   ]
+  },
+  "reserver-ensuite": {
+   "titre": "Ce qui se passe ensuite",
+   "role": "étapes",
+   "description": "Photo pleine hauteur et trois étapes, chacune avec son pictogramme au trait (rappel, acompte, départ).",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

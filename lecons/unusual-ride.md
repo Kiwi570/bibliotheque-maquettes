@@ -1,0 +1,1 @@
+- 2026-12-21 · unusual-ride · problème : revue de l'expérience bâclée en v1 (3 min sur 15), l'utilisateur a dû demander une revue complète après la validation · cause : revue faite de mémoire, sans regarder chaque page · règle : la revue de l'expérience se fait sur une planche par page, ordinateur et téléphone, composée à partir des captures de l'audit, avant l'audit standard

@@ -1,0 +1,59 @@
+{
+ "id": "unusual-ride-maquette/ouverture-panneau",
+ "maquette": "unusual-ride-maquette",
+ "page": "index",
+ "pages": [
+  "index",
+  "404",
+  "contact",
+  "en/404",
+  "en/contact",
+  "en/index",
+  "en/la-sortie",
+  "en/les-velos",
+  "en/reserver",
+  "la-sortie",
+  "les-velos",
+  "reserver"
+ ],
+ "titre": "Intro",
+ "role": "ouverture",
+ "description": "La ligne de crête se trace, le ciel passe du clair au soir puis au clair, et la crête devient le bord de la fenêtre de l'ouverture.",
+ "animations": [
+  "ouverture-orchestrée",
+  "trace-svg",
+  "masque"
+ ],
+ "interactions": [
+  "aucune"
+ ],
+ "dependances": [
+  "aucune"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:68-72",
+  "css": "assets/css/socle.css:230-233 ; assets/css/site.css:43-47",
+  "js": "assets/js/site.js:165-175,189,193-198 ; assets/js/socle/ouverture.js:22-30,160-237"
+ },
+ "medias": {},
+ "pieges": [
+  "Le SVG de l'intro redimensionné en JS faisait un CLS de 0,29 : il est posé en inset 0 dès le CSS, son tracé caché jusqu'à l'animation",
+  "Une bande de la barre de défilement restait d'une autre couleur pendant l'intro : la gouttière prend la couleur du ciel"
+ ],
+ "mesures": {
+  "hauteur_p1440": 0,
+  "hauteur_m390": null,
+  "epinglee": false,
+  "scrolltriggers": 0
+ },
+ "familles": [
+  "masque",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "vivant"
+}
