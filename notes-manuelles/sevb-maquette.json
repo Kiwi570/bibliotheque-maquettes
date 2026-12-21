@@ -1,0 +1,642 @@
+{
+ "maquette": {
+  "client": "artiste peintre (Sevb, Romorantin-Lanthenay) : toiles originales, toiles sur mesure au prénom de l'enfant (Pack Web 185 €), affiches A4 et séries limitées ; seconde maquette du client",
+  "activite": [
+   "artisanat",
+   "commerce",
+   "culture"
+  ],
+  "concept": [
+   "jeu",
+   "atelier"
+  ],
+  "ambiance": [
+   "clair",
+   "ludique",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#EAF2F8",
+   "texte": "#1C2A4A",
+   "accent": "#C93A26",
+   "secondaire": "#F2B632"
+  },
+  "polices": {
+   "titres": "Bricolage Grotesque",
+   "texte": "Nunito",
+   "mono": null
+  },
+  "points_forts": [
+   "le jeu de l'oie de la toile sur mesure : dix cases, pion-toile qui se peint en chemin, dé, compteur des semaines, pluie de pois à l'arrivée",
+   "ouverture : un paquet de vraies toiles qui se bat tout seul, étiquette nom et prix",
+   "vingt toiles sur mesure à prénom tirées de la galerie de la cliente (« Ils se sont reconnus »)",
+   "six ouvertures différentes, une petite animation propre par section"
+  ],
+  "reserves": [
+   "frais de port à trancher avec la cliente (trois versions sur son site)",
+   "étiquettes des cases à 12 px sur ordinateur"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "progression-fixée",
+   "trace-svg",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "parallaxe",
+   "flip",
+   "transition-de-page",
+   "reactif-vitesse"
+  ],
+  "interactions": [
+   "jeu",
+   "filtres",
+   "recherche",
+   "panier-simule",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "le pion-toile qui avance sur le plateau du jeu de l'oie",
+   "fil": "les cases colorées du plateau (jaune, turquoise, tomate, marine)"
+  },
+  "moment": {
+   "nom": "Le jeu de l'oie de sa toile",
+   "section": "jeu",
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "forme": "defilement",
+   "voit": "Le visiteur fait avancer, en défilant, le pion d'une toile vierge de 50 × 50 cm sur un jeu de l'oie de dix cases : son idée (photo, doudou, vêtement), le contact, le rendez-vous, le fond choisi ensemble, la peinture, la photo pour valider, le vernis, le papier cadeau, Colissimo, sa chambre ; le pion se peint en chemin.",
+   "comprend": "Il comprend comment naît une toile sur mesure : 3 à 4 semaines selon le carnet de commandes, rien n'est verni avant son accord, envoi Colissimo suivi.",
+   "ensuite": "Il peut ensuite la commander (185 €, livraison en sus) depuis la dernière case.",
+   "mecanique": "cadre collant de 7 écrans, timeline GSAP liée au défilement (30 % de marche, 70 % d'arrêt par case) qui anime des variables CSS du pion (position, fond, masque de peinture en taches, flash, reflet, papier kraft, ruban) ; chemin SVG mesuré en pixels au rafraîchissement ; deux plateaux (large en serpentin de trois rangées, étroit en zigzag de deux colonnes)",
+   "pour": [
+    "artisanat",
+    "commerce",
+    "services-b2b",
+    "bâtiment",
+    "formation"
+   ]
+  },
+  "wouhaou": null,
+  "wouhaou_claude": 2,
+  "metier": "artiste peintre de tableaux pour enfants",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "",
+   "description": "",
+   "animations": [],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "ignorer": "conteneur de l'intro sans rendu propre"
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Intro de 2,6 s sur fond marine : l'enseigne du logo tombe et se balance, glisse jusqu'au paquet de toiles et l'écran s'ouvre en cercle ; voile en vague marine entre les pages",
+   "animations": [
+    "ouverture-orchestrée",
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true,
+   "dependances": [
+    "gsap",
+    "scrolltrigger"
+   ]
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête bleu ciel : logo Tableaux Enfant, boutique, sur mesure, l'artiste, contact, panier à pastille, bouton tomate « Sa toile sur mesure »",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran du téléphone, liens en Bricolage Grotesque précédés d'une case de couleur du plateau",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "debut": {
+   "titre": "Des tableaux qui racontent leur histoire",
+   "role": "ouverture",
+   "description": "Grand titre Bricolage Grotesque, « leur histoire » en tomate souligné de jaune ; à droite un paquet de six vraies toiles qui se bat tout seul toutes les trois secondes, étiquette marine avec le nom et le prix de la toile du dessus",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "étiquette au texte variable : deux lignes possibles, jamais d'ellipse (texte coupé à l'audit)",
+    "cartes empilées : data-superpose, sinon « élément recouvert »"
+   ]
+  },
+  "toiles": {
+   "titre": "Vingt petits héros, une seule fois chacun",
+   "role": "produits",
+   "description": "Rangée des vingt toiles originales qui tombent en place une à une (rebond), prix ou « Déjà adoptée », lien vers la boutique filtrée",
+   "animations": [
+    "apparition-au-défilement",
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "jeu": {
+   "titre": "Le jeu de l'oie de sa toile",
+   "role": "étapes",
+   "description": "LE MOMENT : plateau blanc à pois de dix cases colorées en serpentin, pion-toile qui avance au défilement et se peint (fond rayé puis à pois puis quadrillé, vraie toile révélée par taches, flash, vernis, papier kraft et ruban, étiquette Colissimo), dé qui roule, fiche de la case et compteur des semaines à gauche, pluie de pois et bouton à l'arrivée",
+   "animations": [
+    "progression-fixée",
+    "section-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "mise à jour des fiches dans le onUpdate de la timeline, pas celui du ScrollTrigger (en retard avec scrub)",
+    "aucune lecture de mise en page pendant le défilement : le dé roule par deux classes alternées",
+    "DÉPART masqué sur téléphone (coupé par le plateau)",
+    "pas de line-clamp sur le texte des fiches (texte coupé à l'audit)"
+   ]
+  },
+  "affiches": {
+   "titre": "Des affiches à 20 €, un prénom en plus",
+   "role": "produits",
+   "description": "Mur de huit affiches qui arrivent de travers puis reçoivent leur ruban adhésif de couleur ; rangée des séries limitées (coussins 49 €, cadres 29 €, échelles 39 €, cartes 2 €, cadre 25 €)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sevb": {
+   "titre": "Sevb, à l'atelier",
+   "role": "équipe",
+   "description": "Portrait de Sevb à sa table, ombre jaune décalée et parallaxe ; citation « Depuis plus de 20 ans… », son nom qui s'écrit au trait puis se remplit",
+   "animations": [
+    "parallaxe",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "Ils se sont reconnus",
+   "role": "témoignages",
+   "description": "Trois vrais avis en bulles de couleur qui gonflent puis flottent ; bon à savoir en quatre icônes (Colissimo, cadeau, prénom, 14 jours)",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "fin": {
+   "titre": "Sa toile, son prénom, sa passion",
+   "role": "appel",
+   "description": "Appel final marine, pois de peinture qui éclatent et dérivent, toile sur mesure « Mattéo » qui s'incline selon la vitesse",
+   "animations": [
+    "apparition-au-défilement",
+    "reactif-vitesse",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Sommaire",
+   "role": "pied-de-page",
+   "description": "Pied de page marine : logo complet, sommaire, atelier et horaires, mentions « à compléter » non cliquables",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Cette toile n'est pas encore peinte",
+   "role": "page-404",
+   "description": "404 : titre, retour à l'accueil et boutique, chevalet vide en image générée qui se resserre",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-debut": {
+   "titre": "Sevb, peintre des petits héros",
+   "role": "ouverture",
+   "description": "Grand titre puis bandeau de dix toiles qui tombent en place et glissent au défilement ; tubes de peinture dans un médaillon rond cerclé de jaune",
+   "animations": [
+    "ouverture-orchestrée",
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-histoire": {
+   "titre": "Une histoire de chambres d'enfants",
+   "role": "manifeste",
+   "description": "Portrait révélé par un rideau, chapô en grand, encadré jaune pâle",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-facon": {
+   "titre": "Sa façon de peindre",
+   "role": "méthode",
+   "description": "Photo des pinceaux en parallaxe et trois étapes numérotées dans des cases de couleur",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-atelier": {
+   "titre": "L'atelier, côté pratique",
+   "role": "contact",
+   "description": "Pancarte rouge « L'atelier » qui se balance seule et plus fort quand on défile vite ; horaires en pointillés",
+   "animations": [
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "artiste-parole": {
+   "titre": "",
+   "role": "témoignages",
+   "description": "Un avis de parent en très grand sur fond marine, deux boutons",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-debut": {
+   "titre": "La boutique des petits héros",
+   "role": "ouverture",
+   "description": "Titre et quatre tuiles bordées des couleurs du plateau (toiles 145 €, affiches 20 €, coussins 49 €, cadeaux dès 2 €) qui sautent en place et filtrent le catalogue",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-catalogue": {
+   "titre": "Toutes les créations",
+   "role": "produits",
+   "description": "Catalogue de 59 créations : filtres catégorie et fille ou garçon, budget, tri, recherche, Flip ; ajout rapide avec envol vers le panier",
+   "animations": [
+    "flip",
+    "filtre-anime"
+   ],
+   "interactions": [
+    "filtres",
+    "recherche",
+    "panier-simule"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": "catalogue-filtres-flip",
+   "pieges": [
+    "un data-prix sur l'article (filtre du module) ne doit pas hériter du nowrap des prix : débordement de 532 px sur téléphone"
+   ],
+   "modules": [
+    "panier-en-tiroir",
+    "envol-vers-le-panier"
+   ]
+  },
+  "boutique-fiche": {
+   "titre": "",
+   "role": "produits",
+   "description": "Fiche en tiroir ouverte par ?produit=, options (dos de coussin, modèle, prénom), ajout au panier",
+   "animations": [
+    "masque"
+   ],
+   "interactions": [
+    "panier-simule",
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [],
+   "sans_capture": true
+  },
+  "boutique-bon-a-savoir": {
+   "titre": "Bon à savoir",
+   "role": "faq",
+   "description": "Bon à savoir : emballage, frais de port, 14 jours, prénom",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "boutique-fin": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande marine courte vers le sur mesure",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Écrire à Sevb",
+   "role": "ouverture",
+   "description": "L'e-mail en grand ; enveloppe dessinée en CSS dont le rabat s'ouvre et la lettre « Bonjour Sevb » sort, puis rentre au défilement ; timbre turquoise",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "contact-message": {
+   "titre": "Votre message",
+   "role": "contact",
+   "description": "Formulaire simulé (sujet prérempli par ?sujet=), horaires, carte du Loir-et-Cher dessinée avec une onde qui part de l'atelier, livraison en bref",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "carte-interactive"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-debut": {
+   "titre": "Sa toile, à son prénom",
+   "role": "tarifs",
+   "description": "185 € en très grand ; toile sur mesure « Léonie » dessinée à l'échelle avec tranche de 3 cm et cotes de 50 cm qui se tracent",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "reactif-vitesse"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-compris": {
+   "titre": "Ce qui est compris dans les 185 €",
+   "role": "offre",
+   "description": "Ce qui est compris dans les 185 € : six cartes blanches à icônes au trait (toile 50 × 50, fond choisi ensemble, photo avant le vernis, papier cadeau, Colissimo suivi, 3 à 4 semaines) qui arrivent en cascade",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-fonds": {
+   "titre": "Le fond, choisi ensemble",
+   "role": "galerie",
+   "description": "Quatre fonds (uni, rayures, pois, quadrillage) qui se peignent de gauche à droite au défilement, chacun avec une vraie toile sur mesure peinte sur ce fond",
+   "animations": [
+    "masque",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-reconnus": {
+   "titre": "Ils se sont reconnus",
+   "role": "portfolio",
+   "description": "Douze vraies toiles sur mesure avec le prénom de l'enfant, légèrement inclinées",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-demande": {
+   "titre": "Racontez-lui l'enfant",
+   "role": "contact",
+   "description": "Demande en trois étapes (l'enfant, son univers, vos coordonnées) avec récapitulatif marine en direct : toile au fond choisi et prénom",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "formulaire-par-étapes",
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-questions": {
+   "titre": "Vos questions",
+   "role": "faq",
+   "description": "Six questions dépliables sur le délai, le format, ce qu'on peut mettre sur la toile, le fond, la livraison et le droit de changer d'avis, avec une pastille jaune qui tourne",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "sur-mesure-fin": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande marine courte avec l'e-mail",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

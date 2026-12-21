@@ -1,0 +1,52 @@
+{
+ "id": "sevb-maquette/jeu",
+ "maquette": "sevb-maquette",
+ "page": "index",
+ "titre": "Le jeu de l'oie de sa toile",
+ "role": "étapes",
+ "description": "LE MOMENT : plateau blanc à pois de dix cases colorées en serpentin, pion-toile qui avance au défilement et se peint (fond rayé puis à pois puis quadrillé, vraie toile révélée par taches, flash, vernis, papier kraft et ruban, étiquette Colissimo), dé qui roule, fiche de la case et compteur des semaines à gauche, pluie de pois et bouton à l'arrivée",
+ "animations": [
+  "progression-fixée",
+  "section-fixée",
+  "trace-svg"
+ ],
+ "interactions": [
+  "jeu"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 5,
+ "reutilisable": true,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:368-472",
+  "css": "assets/css/site.css:138-281",
+  "js": "assets/js/site.js:3,15-97,386 ; assets/js/socle/boucles.js:5,57-80 ; assets/js/socle/effets.js:17,151-158,269-283 ; assets/js/socle/defilement.js:100-108 ; assets/js/socle/entete.js:84-165"
+ },
+ "medias": {
+  "capture": "medias/sevb-maquette/jeu-p1440.jpg",
+  "capture_m390": "medias/sevb-maquette/jeu-m390.jpg",
+  "video": "medias/sevb-maquette/jeu-p720.mp4"
+ },
+ "pieges": [
+  "mise à jour des fiches dans le onUpdate de la timeline, pas celui du ScrollTrigger (en retard avec scrub)",
+  "aucune lecture de mise en page pendant le défilement : le dé roule par deux classes alternées",
+  "DÉPART masqué sur téléphone (coupé par le plateau)",
+  "pas de line-clamp sur le texte des fiches (texte coupé à l'audit)"
+ ],
+ "mesures": {
+  "hauteur_p1440": 6300,
+  "hauteur_m390": 5233,
+  "epinglee": false,
+  "scrolltriggers": 2
+ },
+ "familles": [
+  "scene-epinglee",
+  "trait-qui-se-dessine"
+ ],
+ "impact": "spectaculaire"
+}

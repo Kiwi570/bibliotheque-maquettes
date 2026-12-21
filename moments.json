@@ -2,6 +2,32 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "sevb-maquette",
+   "section": "sevb-maquette/jeu",
+   "nom": "Le jeu de l'oie de sa toile",
+   "principal": true,
+   "famille": "trajet",
+   "famille_2": "temps-qui-passe",
+   "voit": "Le visiteur fait avancer, en défilant, le pion d'une toile vierge de 50 × 50 cm sur un jeu de l'oie de dix cases : son idée (photo, doudou, vêtement), le contact, le rendez-vous, le fond choisi ensemble, la peinture, la photo pour valider, le vernis, le papier cadeau, Colissimo, sa chambre ; le pion se peint en chemin.",
+   "comprend": "Il comprend comment naît une toile sur mesure : 3 à 4 semaines selon le carnet de commandes, rien n'est verni avant son accord, envoi Colissimo suivi.",
+   "ensuite": "Il peut ensuite la commander (185 €, livraison en sus) depuis la dernière case.",
+   "forme": "defilement",
+   "mecanique": "cadre collant de 7 écrans, timeline GSAP liée au défilement (30 % de marche, 70 % d'arrêt par case) qui anime des variables CSS du pion (position, fond, masque de peinture en taches, flash, reflet, papier kraft, ruban) ; chemin SVG mesuré en pixels au rafraîchissement ; deux plateaux (large en serpentin de trois rangées, étroit en zigzag de deux colonnes)",
+   "pour": [
+    "artisanat",
+    "commerce",
+    "services-b2b",
+    "bâtiment",
+    "formation"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)"
+  },
+  {
    "depot": "carole-pluche-maquette",
    "section": "carole-pluche-maquette/corps",
    "nom": "Des pieds à la tête",
