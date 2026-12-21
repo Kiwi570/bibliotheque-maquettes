@@ -1,0 +1,737 @@
+{
+ "maquette": {
+  "client": "Cap ZENergie : Carole Pluche, réflexologue corporelle et énergéticienne à Vélizy-Villacoublay ; stress, douleurs, sportifs, enfants, entreprises (QVT, TMS), atelier collectif, cartes cadeaux. Seconde maquette du même client (direction « Des pieds à la tête »)",
+  "activite": [
+   "bien-être",
+   "santé",
+   "services-b2b"
+  ],
+  "concept": [
+   "voyage",
+   "carte"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "végétal"
+  ],
+  "palette": {
+   "fond": "#E6ECE2",
+   "texte": "#1B2A25",
+   "accent": "#B4532A",
+   "secondaire": "#1E3A32"
+  },
+  "polices": {
+   "titres": "Ysabeau Office",
+   "texte": "Karla",
+   "mono": null
+  },
+  "points_forts": [
+   "direction « Des pieds à la tête » : sauge pâle, vert sapin et abricot, Ysabeau Office et Karla ; ouverture en arche sur une vraie photo de Carole au soin, lumière chaude qui passe et suit la souris",
+   "moment : une lumière remonte une silhouette de profil dessinée en SVG, de la plante du pied à l'oreille ; cinq réflexologies s'allument avec leurs gestes, étiquette qui suit la zone, anneau 1 h 15, fin sur la première séance à 90 €",
+   "réservation simulée sur les vrais horaires du cabinet (fériés fermés), carte cadeau à composer avec aperçu, devis entreprise en trois étapes, statut « ouvert maintenant » à l'heure de Paris",
+   "petites animations du métier sur chaque page : roue de l'année, trait d'avion devenu courbe (20 ans d'aéronautique), tension qui se dénoue, points de douleur sur la silhouette, frise de l'effort, chaise ergonomique tracée, ondes du bol"
+  ],
+  "reserves": [
+   "image générée d'Entreprises : fauteuil de massage générique, à remplacer par une photo de la vraie chaise ; tarifs des soins énergétiques et sportifs absents du site actuel ; Safari non testé"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "section-fixée",
+   "progression-fixée",
+   "trace-svg",
+   "parallaxe",
+   "compteur",
+   "révélation-texte",
+   "révélation-image",
+   "apparition-au-défilement",
+   "canvas-2d",
+   "bouton-magnétique",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "réservation-simulee",
+   "formulaire-par-étapes",
+   "saisie-personnalisee"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "la lumière qui remonte le corps",
+   "fil": "la lueur abricot, des pieds à la tête"
+  },
+  "moment": {
+   "nom": "Des pieds à la tête",
+   "section": "corps",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur fait monter une lumière le long d'un corps dessiné de profil en défilant : à chaque arrêt, une réflexologie de Carole s'allume (plantaire, abdominale, dorsale, crânienne et faciale, auriculaire) avec ses gestes et ses outils.",
+   "comprend": "Il comprend qu'une séance combine plusieurs zones, sans manipulation ni craquement, en 1 h 15.",
+   "ensuite": "Il peut ensuite réserver sa première séance : 1 h 30, 90 €.",
+   "mecanique": "scène collante de 5,2 écrans ; tracé SVG du talon à l'oreille mesuré une fois (480 points), lumière et dégradé de chaleur pilotés par une tween GSAP en scrub ; paliers de 55 % sur chaque zone ; étiquette HTML calée par getScreenCTM ; fiches empilées dans une cellule ; anneau de durée ; jauge de cinq boutons qui mènent à chaque zone",
+   "pour": [
+    "bien-être",
+    "santé",
+    "sport"
+   ]
+  },
+  "wouhaou": null,
+  "wouhaou_claude": 2,
+  "metier": "réflexologue et énergéticienne",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile en iris vert sapin, logo clair et nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "decor",
+   "description": "Panneau sapin : un point abricot monte en traçant un fil, devient l'arbre du logo, qui glisse sur la photo de Carole.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "Logo arbre aux mains, nom en Ysabeau, liens, bouton Réserver.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran sapin, liens en Ysabeau, logo clair en filigrane.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Retrouver sérénité, équilibre et énergie",
+   "role": "ouverture",
+   "description": "Titre en trois lignes avec « énergie » en abricot, photo de Carole au soin dans une arche, lumière chaude qui passe et suit la souris, statut ouvert maintenant.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "masques des lignes du titre à n'appliquer que pendant l'arrivée : ensuite ils rognent les accents (texte coupé à l'audit)"
+   ]
+  },
+  "besoins": {
+   "titre": "Ce qui vous amène",
+   "role": "services",
+   "description": "Cinq cartes (stress, douleurs, sportifs, enfants, entreprises) dont les pictos se tracent ; rangée à faire glisser sur téléphone.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "corps": {
+   "titre": "Des pieds à la tête",
+   "role": "méthode",
+   "description": "Le moment : lumière qui remonte une silhouette de profil, cinq réflexologies, jauge, anneau 1 h 15, fin sur la réservation.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "schema-interactif"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "sur téléphone, le dessin SVG en hauteur 100 % d'une cellule de grille débordait sur les fiches : le poser en absolu dans sa cellule",
+    "la jauge en colonne de grille rapetissait le corps à 320 px : la poser en absolu sur la scène"
+   ]
+  },
+  "seance": {
+   "titre": "La première séance, pas à pas",
+   "role": "étapes",
+   "description": "Trois temps reliés par un fil qui se trace, photo du cabinet, roue de l'année (soutien, prévention).",
+   "animations": [
+    "trace-svg",
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tarifs": {
+   "titre": "Des séances claires",
+   "role": "tarifs",
+   "description": "Quatre cartes de prix sur sapin dont la première en abricot, compteurs, tarifs enfants.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cadeau": {
+   "titre": "Offrir un moment pour soi",
+   "role": "offre",
+   "description": "Image d'enveloppe kraft d'où sort une carte cadeau, trois formules.",
+   "animations": [
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "carole": {
+   "titre": "Carole Pluche",
+   "role": "équipe",
+   "description": "Portrait à la plage, avis de Stéphane, trait d'avion qui devient courbe, chiffres, formations, adhésions.",
+   "animations": [
+    "trace-svg",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "atelier": {
+   "titre": "Voyage au cœur de Soi",
+   "role": "agenda",
+   "description": "Atelier collectif avec pastille compte à rebours.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "venir": {
+   "titre": "Venir au cabinet",
+   "role": "contact",
+   "description": "Horaires avec le jour en cours, plan schématique dont le point émet des ondes, citation de Lao Tseu et appel final.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Sapin, adresse, horaires, sommaire, réseaux, mentions à compléter.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce point n'est pas sur la carte",
+   "role": "page-404",
+   "description": "Galets en équilibre dont le dernier a glissé, carte de texte.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-debut": {
+   "titre": "Ce qui vous amène",
+   "role": "ouverture",
+   "description": "Ouverture en sommaire géant numéroté.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-stress": {
+   "titre": "Relâcher ce qui serre",
+   "role": "services",
+   "description": "Ligne en zigzag qui se dénoue en vague au défilement.",
+   "animations": [
+    "morphing",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-douleurs": {
+   "titre": "Nuque, dos, épaules, genoux",
+   "role": "services",
+   "description": "Silhouette dont les zones de douleur s'allument une à une.",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-sportifs": {
+   "titre": "Avant, pendant la saison, après",
+   "role": "services",
+   "description": "Frise avant, effort, après où avance un coureur.",
+   "animations": [
+    "progression-fixée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-enfants": {
+   "titre": "Dès la naissance",
+   "role": "services",
+   "description": "Barres de durée par âge avec prix.",
+   "animations": [
+    "apparition-au-défilement",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-energie": {
+   "titre": "Un temps pour se rééquilibrer",
+   "role": "étapes",
+   "description": "Bol chantant et ondes qui s'élargissent, trois temps du soin.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-limites": {
+   "titre": "Ce que la séance n'est pas",
+   "role": "texte-legal",
+   "description": "Contre-indications et précautions.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "accompagnements-fin": {
+   "titre": "On commence par une première séance",
+   "role": "appel",
+   "description": "Bande courte sur fond sapin : titre, rappel de la première séance d'1 h 30 à 90 € et numéro de téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Écrire, appeler, venir",
+   "role": "ouverture",
+   "description": "Numéro en très grand, portrait rond avec ondes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-formulaire": {
+   "titre": "Écrire à Carole",
+   "role": "contact",
+   "description": "Formulaire simulé sur sapin, salle d'attente.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Venir au cabinet",
+   "role": "carte",
+   "description": "Plan schématique, horaires, itinéraire.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-debut": {
+   "titre": "Le bien-être s'installe au bureau",
+   "role": "ouverture",
+   "description": "Ouverture scindée, image à bord perdu à droite.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-enjeux": {
+   "titre": "Pourquoi le faire au travail",
+   "role": "chiffres",
+   "description": "Quatre niveaux de stress en barres qui montent.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-formats": {
+   "titre": "Deux formats, à combiner",
+   "role": "offre",
+   "description": "Deux cartes et une frise de la journée dont la plage s'élargit.",
+   "animations": [
+    "progression-fixée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-organisation": {
+   "titre": "Tout est apporté",
+   "role": "méthode",
+   "description": "Chaise ergonomique tracée au trait.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-terrain": {
+   "titre": "Sur le terrain",
+   "role": "galerie",
+   "description": "Trois photos d'événements décalées.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "entreprises-devis": {
+   "titre": "Demander un devis",
+   "role": "outil-interactif",
+   "description": "Devis en trois étapes avec récapitulatif.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-debut": {
+   "titre": "Réserver, offrir, venir",
+   "role": "ouverture",
+   "description": "Prix de la première séance en très grand, photo du cabinet.",
+   "animations": [
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-toutes": {
+   "titre": "Toutes les séances",
+   "role": "tarifs",
+   "description": "Lignes de prix adultes, enfants, autres.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-reserver": {
+   "titre": "Réserver une séance",
+   "role": "outil-interactif",
+   "description": "Réservation simulée : séance, calendrier sur les vrais horaires, créneaux, récapitulatif.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-carte-cadeau": {
+   "titre": "Composer une carte cadeau",
+   "role": "outil-interactif",
+   "description": "Formulaire et aperçu de la carte en direct, total avec envoi postal.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "saisie-personnalisee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-atelier": {
+   "titre": "Atelier",
+   "role": "agenda",
+   "description": "Atelier « Voyage au cœur de Soi » : date, prix, ce qu'il faut apporter, photo d'objets et inscription simulée.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-questions": {
+   "titre": "Questions pratiques",
+   "role": "faq",
+   "description": "Cinq questions pratiques dépliables : nombre de séances, âge, distance, contre-indications, stationnement.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "seances-et-tarifs-fin": {
+   "titre": "Une question avant de réserver ?",
+   "role": "appel",
+   "description": "Bande courte sur fond sapin qui renvoie vers le formulaire de contact, avec le numéro de téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
