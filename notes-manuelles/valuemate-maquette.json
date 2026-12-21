@@ -1,0 +1,729 @@
+{
+  "maquette": {
+    "client": "éditeur d’un agent IA de pricing pour équipes de vente et équipes pricing, né au Club du Pricing, site bilingue",
+    "activite": [
+      "numérique",
+      "services-b2b",
+      "conseil"
+    ],
+    "concept": [
+      "cockpit",
+      "laboratoire"
+    ],
+    "ambiance": [
+      "clair",
+      "énergique",
+      "ludique"
+    ],
+    "palette": {
+      "fond": "#e6f2f9",
+      "texte": "#023047",
+      "accent": "#fb8500",
+      "secondaire": "#8ecae6"
+    },
+    "polices": {
+      "titres": "Gabarito",
+      "texte": "Instrument Sans",
+      "mono": ""
+    },
+    "points_forts": [
+      "Moment « Tenez le micro » : on règle une remise, on garde le doigt sur le micro, l’avatar du client répond et le devis se corrige en vrai ; trois questions tirées de sa démo",
+      "Le logo du client (deux bulles entrelacées) sert partout : intro, fenêtre de l’ouverture, 7 000 points, câbles, deux métiers qui se croisent",
+      "Une ouverture de forme différente par page : logo en fenêtre, photo plein cadre, écran partagé, points, cadran de trente minutes",
+      "Chiffres du client dessinés à l’unité : cent devis dont 83 perdent une pièce, une règle graduée en points de base, 7 000 points pour 7 000 membres",
+      "Bilingue complet, vraie vidéo de démonstration allégée à 2,3 Mo avec chapitres, vrai agenda Calendly"
+    ],
+    "reserves": [
+      "Exemples à faire valider par le client : limite de remise de 6 %, lignes montées de 20 %, frais annexes de 2 400, graphiques d’Équipe pricing",
+      "Mentions légales et politique de confidentialité à compléter (dit à l’écran)",
+      "Portraits de l’équipe en 85 px sur le site actuel : montrés en petit",
+      "La vidéo de l’avatar n’existe qu’en anglais ; la voix du moment est celle du navigateur",
+      "Safari non vérifié ici"
+    ],
+    "animations": [
+      "ouverture-orchestrée",
+      "révélation-texte",
+      "apparition-au-défilement",
+      "canvas-2d",
+      "trace-svg",
+      "morphing",
+      "masque",
+      "parallaxe",
+      "compteur",
+      "empilement-de-fiches",
+      "transition-de-page"
+    ],
+    "interactions": [
+      "simulateur",
+      "configurateur",
+      "schema-interactif",
+      "saisie-personnalisee",
+      "lecteur-vidéo"
+    ],
+    "change_depuis_audit": null,
+    "accueil": "debut",
+    "plan": "outil-d-abord",
+    "grille": {
+      "objet": "le micro que l’on tient pour poser sa question au devis",
+      "fil": "les deux bulles du logo et l’onde de la voix"
+    },
+    "moment": {
+      "nom": "Tenez le micro",
+      "section": "tenez-le-micro",
+      "famille": "outil-utile",
+      "famille_2": "geste",
+      "forme": "main",
+      "voit": "Le visiteur règle la remise d’un vrai devis, choisit une question et garde le doigt sur le micro : la question s’écrit, il lâche, Pricie répond et le devis se corrige.",
+      "comprend": "Il comprend que le bon prix se demande à voix haute, sans ouvrir un tableau de bord : 10 563 € de mieux en trois questions.",
+      "ensuite": "Il peut ensuite réserver une démo de trente minutes.",
+      "mecanique": "Appui long au doigt, à la souris ou au clavier sur un micro simulé (jamais de vrai micro) : le texte s’écrit tant qu’on tient, la réponse part au relâcher ; totaux recalculés depuis un fichier de données ; avatar en deux courtes vidéos (écoute, parle) ; voix du navigateur sur demande",
+      "pour": [
+        "numérique",
+        "services-b2b",
+        "conseil",
+        "finance",
+        "formation",
+        "santé"
+      ]
+    },
+    "wouhaou": null,
+    "wouhaou_claude": 2,
+    "metier": "agent IA d’aide au prix pour équipes commerciales",
+    "besoins": [
+      "rendez-vous",
+      "écouter-regarder"
+    ]
+  },
+  "sections": {
+    "decoupes": {
+      "ignorer": "découpes SVG du logo, bloc technique invisible"
+    },
+    "div": {
+      "titre": "Voile de transition",
+      "role": "transition-de-page",
+      "description": "Iris bleu nuit qui s’ouvre depuis l’endroit du clic, logo au centre.",
+      "animations": [
+        "transition-de-page"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "ouverture-panneau": {
+      "titre": "Intro",
+      "role": "ouverture",
+      "description": "2,7 secondes sur fond nuit : les deux bulles du logo arrivent de part et d’autre, s’entrelacent, une onde de voix passe entre elles, puis elles rejoignent la grande bulle de la page, qui s’ouvre.",
+      "animations": [
+        "ouverture-orchestrée",
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Le nom du client se coupait pendant la pose : marge intérieure sur le masque"
+      ],
+      "particularites": [
+        "L’intro finit dans l’objet d’ouverture : le logo devient la fenêtre de la page"
+      ]
+    },
+    "header": {
+      "titre": "En-tête",
+      "role": "menu",
+      "description": "Bandeau ciel clair opaque, logo redessiné en vectoriel, trois liens, langue, bouton orange « Planifier une démo » ; se cache en descendant.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "menu": {
+      "titre": "Menu",
+      "role": "menu",
+      "description": "Menu plein écran pour téléphone et tablette, liens en grand, langue et rendez-vous en bas.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "debut": {
+      "titre": "Le bon prix, au moment du devis",
+      "role": "ouverture",
+      "description": "Fond ciel clair : titre et boutons à gauche, à droite les deux bulles du logo en grand. Une bulle porte la question (« Il me demande 12 %… »), l’autre la photo d’un commercial de dos, et leur croisement (bleu nuit) alterne « Pricie écoute » et « Restez à 6 % » ; des cercles de voix s’élargissent derrière.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte",
+        "masque",
+        "morphing"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Deux phrases en fondu croisé se chevauchaient une fraction de seconde : la sortante finit (0,2 s) avant que l’entrante commence (délai 0,24 s)",
+        "À 320 px la case centrale ne fait que 74 px de haut : tailles et interlignes propres, sinon l’anglais déborde",
+        "Image générée avec une silhouette floue au fond : effacée et recadrée avant l’accentuation"
+      ],
+      "particularites": [
+        "Le logo du client agrandi en fenêtre : chaque forme porte un rôle (question, photo, réponse)"
+      ]
+    },
+    "tenez-le-micro": {
+      "titre": "Tenez le micro",
+      "role": "outil-interactif",
+      "description": "Le moment, plein écran bleu nuit : le devis de la vraie démo (109 000, marge 54,86 %), une remise à régler, trois vraies questions. On garde le doigt sur le micro, la question s’écrit avec l’onde, on lâche, Pricie (vidéo réelle) répond et le devis se corrige ligne par ligne ; à la fin, le gain en euros et le rendez-vous.",
+      "animations": [
+        "compteur",
+        "morphing",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "simulateur",
+        "saisie-personnalisee"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 5,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Le micro sortait de l’écran : titre court, composition resserrée, règles propres sous 760 et 640 px de haut",
+        "Micro simulé et dit à l’écran : jamais de demande d’autorisation, rien n’est enregistré",
+        "Voix du navigateur seulement sur demande (bouton Écouter), jamais toute seule",
+        "Extraits vidéo de l’avatar à choisir sans texte incrusté"
+      ],
+      "particularites": [
+        "Appui long sur un micro simulé : la question s’écrit tant qu’on tient, la réponse part quand on lâche, et les chiffres du document changent sous les yeux"
+      ]
+    },
+    "constat": {
+      "titre": "83 % de vos devis laissent de l’argent sur la table",
+      "role": "chiffres",
+      "description": "Cent petits devis dessinés en grille ; quand la section arrive, 83 laissent tomber leur pièce, qui s’empile sur la table ; sous la souris, la pièce d’un devis remonte.",
+      "animations": [
+        "apparition-au-défilement",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "Un pourcentage montré en vrai : cent objets, et ceux qui sont concernés perdent quelque chose"
+      ]
+    },
+    "gains": {
+      "titre": "Ce que vos équipes y gagnent",
+      "role": "chiffres",
+      "description": "Trois lignes : des devis qui rentrent dans la règle (+20 à 30 %), une règle graduée en points de base (+20 à 30 bps), deux jours qui quittent le mois.",
+      "animations": [
+        "trace-svg",
+        "compteur",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Chaque gain a son propre dessin, pas trois cartes identiques"
+      ]
+    },
+    "equipes": {
+      "titre": "Deux équipes, le même agent",
+      "role": "services",
+      "description": "Deux grands panneaux côte à côte, commerciaux et pricing, chacun avec sa petite scène : une question et sa réponse en bulles, des graphiques qui se replient en trois phrases.",
+      "animations": [
+        "apparition-au-défilement",
+        "morphing"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Panneaux en flex écrasés sur téléphone : flex none"
+      ]
+    },
+    "outils": {
+      "titre": "ValueMate se branche sur ce que vous avez",
+      "role": "offre",
+      "description": "Les outils du client rangés par famille (CRM, décisionnel, prix, Excel, rien du tout) ; un câble part de chaque prise et vient se brancher sur la bulle ValueMate, puis des points d’information circulent.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Noms des outils en texte, jamais de logos de marques tierces redessinés"
+      ],
+      "particularites": [
+        "Des câbles SVG qui se branchent un à un pour montrer des intégrations"
+      ]
+    },
+    "demarche": {
+      "titre": "Avant de commencer, elle a sa fiche de poste",
+      "role": "méthode",
+      "description": "Photo d’atelier en parallaxe et, dessus, une fiche de poste de l’agent qui se remplit étape par étape (mission, règles, période d’essai, équipe).",
+      "animations": [
+        "parallaxe",
+        "apparition-au-défilement",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "La démarche racontée comme l’embauche d’un collègue : une fiche de poste se remplit à chaque étape"
+      ]
+    },
+    "questions": {
+      "titre": "Vos questions, crêpes comprises",
+      "role": "faq",
+      "description": "Les cinq questions du client en accordéon ; la dernière (« peut-il nous faire des crêpes ? ») fait sauter une crêpe dans sa poêle (en anglais, un gâteau et sa bougie, comme sur le site d’origine).",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "La crêpe ne bouge qu’à l’ouverture de la question : c’est voulu, l’audit le signale",
+        "transform-box sur un SVG animé par GSAP faisait tourner la crêpe de travers : rotation autour d’un point du dessin"
+      ]
+    },
+    "rendez-vous-accueil": {
+      "titre": "Le plus simple, c’est de vous le montrer",
+      "role": "appel",
+      "description": "Grande photo générée de deux fauteuils face à face, texte et rendez-vous Calendly posés dans le haut calme de l’image.",
+      "animations": [
+        "révélation-image",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Le texte tombait sur le fauteuil bleu : placé en haut, dans la zone calme"
+      ]
+    },
+    "pied": {
+      "titre": "Pied de page",
+      "role": "pied-de-page",
+      "description": "Bleu nuit : « Le bon prix se demande à voix haute », petite onde, plan du site, Club du Pricing, mentions à compléter.",
+      "animations": [
+        "aucune"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "404-debut": {
+      "titre": "Cette page est partie faire des crêpes",
+      "role": "page-404",
+      "description": "Une poêle et une crêpe que l’on fait sauter, clin d’œil à la question du client (un gâteau dans la version anglaise du site).",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "jeu"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "commerciaux-debut": {
+      "titre": "Votre client attend un prix. Vos commerciaux l’ont.",
+      "role": "ouverture",
+      "description": "Photo plein cadre d’une commerciale de dos dans un hall vitré ; question et réponse en bulles qui flottent à côté d’elle.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-image",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Cadrage téléphone à part, sinon la silhouette passe sous le titre"
+      ]
+    },
+    "commerciaux-une-phrase": {
+      "titre": "Vous leur donnez des analyses. Ils ont besoin d’une phrase.",
+      "role": "manifeste",
+      "description": "Une pile de rapports en éventail se referme au défilement et se résume en une seule phrase.",
+      "animations": [
+        "empilement-de-fiches",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Transform posé à la fois en CSS et par GSAP : l’éventail montait sur le titre ; partir de x 0, y 0",
+        "Déclencher assez tard (haut de la section à 62 % de l’écran) pour que l’éventail soit vu ouvert"
+      ],
+      "particularites": [
+        "Un éventail de documents qui se referme en une phrase"
+      ]
+    },
+    "commerciaux-conversation": {
+      "titre": "Une vraie conversation, presque mot pour mot",
+      "role": "preuves",
+      "description": "Les échanges de la vidéo de démonstration en fil de messages, avec la place du devis parmi les devis gagnés dessinée dans la dernière réponse.",
+      "animations": [
+        "apparition-au-défilement",
+        "parallaxe",
+        "trace-svg"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Chiffres et phrases relevés dans la vraie vidéo, lien vers la vidéo complète"
+      ]
+    },
+    "commerciaux-dans-le-temps": {
+      "titre": "Trois mois pour le voir, douze pour le compter",
+      "role": "chiffres",
+      "description": "Un axe de douze mois se trace ; trois repères s’y posent (tout de suite, 3 mois, 12 mois) avec leur résultat.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "commerciaux-suite": {
+      "titre": "Et votre équipe pricing ?",
+      "role": "appel",
+      "description": "Bande courte vers la page suivante, barres qui montent.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "demo-debut": {
+      "titre": "Trente minutes, et vous savez",
+      "role": "ouverture",
+      "description": "Un cadran de trente minutes se remplit autour de la photo d’un bureau, puis son aiguille suit la souris ; bouton vers l’agenda Calendly.",
+      "animations": [
+        "trace-svg",
+        "ouverture-orchestrée",
+        "compteur"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [],
+      "particularites": [
+        "La durée du rendez-vous dessinée : un cadran qui se remplit de trente minutes"
+      ]
+    },
+    "demo-video": {
+      "titre": "Pas maintenant ? Écoutez Pricie.",
+      "role": "preuves",
+      "description": "La vraie vidéo de démonstration (2 min 16, 2,3 Mo), l’écran s’ouvre au défilement, quatre chapitres cliquables.",
+      "animations": [
+        "masque",
+        "révélation-image"
+      ],
+      "interactions": [
+        "lecteur-vidéo"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Vidéo recompressée, affiche WebP, chargée seulement à la demande"
+      ]
+    },
+    "demo-ecrire": {
+      "titre": "Écrire à ValueMate",
+      "role": "contact",
+      "description": "Formulaire simulé et, à côté, la lettre qui s’écrit toute seule pendant la saisie ; sujet prérempli selon la page d’origine.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "saisie-personnalisee"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Formulaire simulé, dit à l’écran : rien n’est envoyé"
+      ]
+    },
+    "en-equipe-pricing-debut": {
+      "titre": "Vos tableaux de bord, en trois phrases",
+      "role": "ouverture",
+      "description": "Écran partagé : à gauche un mur de tableaux de bord dessinés, à droite trois phrases qui s’allument tour à tour avec la tuile dont elles viennent.",
+      "animations": [
+        "ouverture-orchestrée",
+        "révélation-texte",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Case vide dans le mur à certaines tailles : compter les tuiles par format"
+      ],
+      "particularites": [
+        "Chaque phrase de synthèse allume le graphique dont elle est tirée"
+      ]
+    },
+    "en-equipe-pricing-chaque-mois": {
+      "titre": "Et le mois prochain, on recommence",
+      "role": "manifeste",
+      "description": "Douze barres, une par mois ; au passage, le haut de chacune (une journée) se détache en orange.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    },
+    "en-equipe-pricing-votre-modele": {
+      "titre": "La synthèse, sur votre modèle",
+      "role": "outil-interactif",
+      "description": "Le visiteur choisit la couleur de son entreprise et la diapositive de synthèse se met à ses couleurs.",
+      "animations": [
+        "morphing"
+      ],
+      "interactions": [
+        "configurateur"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Contraste recalculé pour chaque teinte (texte clair ou foncé)"
+      ]
+    },
+    "en-equipe-pricing-pourquoi": {
+      "titre": "Vous demandez pourquoi. ValueMate creuse.",
+      "role": "outil-interactif",
+      "description": "Un graphique s’ouvre niveau par niveau : le profit, puis les régions, puis l’effet prix, à chaque question posée.",
+      "animations": [
+        "morphing",
+        "trace-svg"
+      ],
+      "interactions": [
+        "schema-interactif"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Graphiques d’exemple, mention « Exemple illustratif » à l’écran"
+      ],
+      "particularites": [
+        "Forage dans un graphique, une question par niveau"
+      ]
+    },
+    "en-equipe-pricing-gains": {
+      "titre": "Moins d’analyse, plus d’action",
+      "role": "chiffres",
+      "description": "Trois gains chiffrés avec un petit dessin chacun, puis le rendez-vous.",
+      "animations": [
+        "trace-svg",
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Trois colonnes de texte seules faisaient vide : un dessin par gain, ajouté à la revue de l’expérience"
+      ]
+    },
+    "en-qui-nous-sommes-debut": {
+      "titre": "Le pricing échoue rarement sur le papier",
+      "role": "ouverture",
+      "description": "Fond bleu nuit : 7 000 points dispersés se réunissent et dessinent les deux bulles du logo, l’intersection en jaune ; ils s’écartent sous le pointeur.",
+      "animations": [
+        "canvas-2d",
+        "ouverture-orchestrée",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Sur tablette en hauteur, dessin au-dessus et texte juste dessous : calé en bas, le bouton arrivait trop tard",
+        "Vérifier les deux langues : le titre anglais a une ligne de moins"
+      ],
+      "particularites": [
+        "Un chiffre du client (7 000 membres) rendu à l’unité : un point par personne, réunis en logo"
+      ]
+    },
+    "en-qui-nous-sommes-alliance": {
+      "titre": "Deux métiers se parlent",
+      "role": "manifeste",
+      "description": "Deux bulles, pricing et intelligence artificielle, se rapprochent et se croisent au défilement ; ValueMate apparaît à leur intersection.",
+      "animations": [
+        "apparition-au-défilement"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 4,
+      "reutilisable": true,
+      "module": null,
+      "pieges": [
+        "Course réduite sur téléphone et 768 px, sinon les bulles sortent de l’écran ou touchent le titre suivant"
+      ]
+    },
+    "en-qui-nous-sommes-equipe": {
+      "titre": "Ceux qui vous répondent",
+      "role": "équipe",
+      "description": "Trois lignes en grand sur fond ciel : Malik Rajan, Didier Vrignaud et Pricie, petit portrait, rôle et un lien chacun (rendez-vous, écrire, essayer le micro).",
+      "animations": [
+        "apparition-au-défilement",
+        "révélation-texte"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": [
+        "Portraits du site en 85 px : montrés en petit, originaux à demander"
+      ],
+      "particularites": [
+        "L’agent IA présenté dans la liste de l’équipe, au même rang que les humains"
+      ]
+    },
+    "en-qui-nous-sommes-club": {
+      "titre": "Né au Club du Pricing",
+      "role": "preuves",
+      "description": "Photo des deux fauteuils en parallaxe et lien vers le Club.",
+      "animations": [
+        "parallaxe"
+      ],
+      "interactions": [
+        "aucune"
+      ],
+      "telephone": "adapté",
+      "note_qualite": 3,
+      "reutilisable": false,
+      "module": null,
+      "pieges": []
+    }
+  }
+}

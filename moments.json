@@ -2,6 +2,37 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "valuemate-maquette",
+   "section": "valuemate-maquette/tenez-le-micro",
+   "nom": "Tenez le micro",
+   "principal": true,
+   "famille": "outil-utile",
+   "famille_2": "geste",
+   "voit": "Le visiteur règle la remise d’un vrai devis, choisit une question et garde le doigt sur le micro : la question s’écrit, il lâche, Pricie répond et le devis se corrige.",
+   "comprend": "Il comprend que le bon prix se demande à voix haute, sans ouvrir un tableau de bord : 10 563 € de mieux en trois questions.",
+   "ensuite": "Il peut ensuite réserver une démo de trente minutes.",
+   "forme": "main",
+   "mecanique": "Appui long au doigt, à la souris ou au clavier sur un micro simulé (jamais de vrai micro) : le texte s’écrit tant qu’on tient, la réponse part au relâcher ; totaux recalculés depuis un fichier de données ; avatar en deux courtes vidéos (écoute, parle) ; voix du navigateur sur demande",
+   "pour": [
+    "numérique",
+    "services-b2b",
+    "conseil",
+    "finance",
+    "formation",
+    "santé"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/valuemate-maquette/tenez-le-micro-1.jpg",
+    "moments/valuemate-maquette/tenez-le-micro-2.jpg"
+   ]
+  },
+  {
    "depot": "julie-fau-maquette",
    "section": "julie-fau-maquette/debut",
    "nom": "Le chemin jusqu'à la porte",
