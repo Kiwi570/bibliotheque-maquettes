@@ -1,0 +1,52 @@
+{
+ "id": "douceur-de-vivre-maquette/soins",
+ "maquette": "douceur-de-vivre-maquette",
+ "page": "index",
+ "titre": "Six soins, à la lueur de la toile",
+ "role": "outil-interactif",
+ "description": "La yourte-lanterne : la nuit, la toile éclairée de l'intérieur ; la lumière suit la souris ou le doigt et six ombres d'objets glissent sur la toile ; liste des six soins (durée, prix), fiche, étiquette qui suit l'ombre choisie, jeu « 2 ombres découvertes sur 6 » et porte qui s'ouvre à la sixième",
+ "animations": [
+  "apparition-au-défilement"
+ ],
+ "interactions": [
+  "schema-interactif",
+  "jeu"
+ ],
+ "dependances": [
+  "gsap",
+  "scrolltrigger"
+ ],
+ "telephone": "adapté",
+ "note_qualite": 4,
+ "reutilisable": false,
+ "module": null,
+ "modules": [],
+ "code": {
+  "html": "index.html:163-273",
+  "css": "assets/css/site.css:34,117-180,281-299,528-532",
+  "js": "assets/js/site.js:93-204,293"
+ },
+ "medias": {
+  "capture": "medias/douceur-de-vivre-maquette/soins-p1440.jpg",
+  "capture_m390": "medias/douceur-de-vivre-maquette/soins-m390.jpg",
+  "video": "medias/douceur-de-vivre-maquette/soins-p720.mp4"
+ },
+ "pieges": [
+  "un attribut data-prix sur les groupes d'ombres les fait prendre pour des prix recouverts par la zone tactile : nommer l'attribut autrement (data-tarif)",
+  "Chrome envoie des pointermove sans déplacement pendant la molette : les ignorer (movementX et movementY nuls), sinon la démonstration s'arrête dès qu'on défile souris au-dessus"
+ ],
+ "particularites": [
+  "ombres-chinoises-svg",
+  "lumiere-qui-suit-le-pointeur"
+ ],
+ "mesures": {
+  "hauteur_p1440": 900,
+  "hauteur_m390": 1320,
+  "epinglee": false,
+  "scrolltriggers": 1
+ },
+ "familles": [
+  "lumiere-pointeur"
+ ],
+ "impact": "vivant"
+}

@@ -1,0 +1,656 @@
+{
+ "maquette": {
+  "client": "massages bien-être et soins énergétiques dans une yourte de 17 m²",
+  "activite": [
+   "bien-être"
+  ],
+  "concept": [
+   "scène"
+  ],
+  "ambiance": [
+   "clair",
+   "doux",
+   "nocturne"
+  ],
+  "palette": {
+   "fond": "--toile",
+   "texte": "--ardoise",
+   "accent": "--accent",
+   "secondaire": "--nuit"
+  },
+  "polices": {
+   "titres": "Gilda Display",
+   "texte": "Mulish",
+   "mono": ""
+  },
+  "points_forts": [
+   "la vraie yourte à l'aube d'hiver en ouverture, l'aube qui respire et le givre qui scintille",
+   "la yourte-lanterne : ombres chinoises des six soins sur la toile, lumière qui suit la main, étiquette du soin, jeu des six ombres et porte qui s'ouvre",
+   "la semaine en couronne : un rayon par jour, sa longueur suit les heures d'ouverture",
+   "carte-cadeau qui s'écrit, composeur relié à chaque soin (« Offrir ce soin »)",
+   "ouvertures intérieures toutes différentes : goutte d'huile centrée, carte seule, trait de la yourte, écran partagé"
+  ],
+  "reserves": [
+   "une seule vraie photo du lieu : l'intérieur de la yourte est dessiné",
+   "pas de portrait de la praticienne"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "canvas-2d",
+   "trace-svg",
+   "compteur",
+   "parallaxe",
+   "révélation-image",
+   "révélation-texte",
+   "apparition-au-défilement",
+   "transition-de-page",
+   "bouton-magnétique"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "jeu",
+   "saisie-personnalisee",
+   "configurateur"
+  ],
+  "change_depuis_audit": "v2 : étiquette qui suit l'ombre choisie, survol qui guide la lumière, couronne de la semaine, liens « Offrir ce soin »",
+  "accueil": "debut",
+  "plan": "journee",
+  "grille": {
+   "objet": "la yourte éclairée de l'intérieur, comme une lanterne",
+   "fil": "de l'aube au soir : la photo à l'aube, la lanterne la nuit"
+  },
+  "moment": {
+   "nom": "La yourte-lanterne",
+   "section": "soins",
+   "famille": "matiere-vivante",
+   "forme": "main",
+   "voit": "Le visiteur promène, du doigt ou de la souris, une lumière dans la yourte, le soir : la toile s'éclaire comme une lanterne et les ombres des objets de chaque soin glissent sur elle.",
+   "comprend": "Il comprend les six soins, avec leur durée et leur prix réels (californien et Abhyanga 1 h, 70 € ; trapèze-nuque-visage 45 min, 55 € ; bougies Hopi et visage 45 min, 45 € ; guidance 1 h 30, 70 € ; nettoyage des mémoires à distance 1 h, 70 €).",
+   "ensuite": "Il peut ensuite réserver le soin touché sur Calendly.",
+   "mecanique": "SVG : dégradé radial dont le centre suit le pointeur (lissé dans une boucle), six silhouettes projetées sur la toile (position = lumière + (objet − lumière) × grandissement), clip sur le mur, étiquette HTML calée sur l'ombre choisie ; allumage lié au défilement ; démonstration qui s'arrête au premier vrai geste",
+   "pour": [
+    "bien-être",
+    "hébergement",
+    "restauration",
+    "culture",
+    "spectacle"
+   ]
+  },
+  "wouhaou": null,
+  "wouhaou_claude": 2,
+  "metier": "praticienne en massages bien-être dans une yourte",
+  "titres": "unis"
+ },
+ "sections": {
+  "div": {
+   "titre": "",
+   "role": "transition-de-page",
+   "description": "Voile nuit qui glisse du bas, logo et nom de la page, liseré d'aube sous le nom",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un liseré coloré posé sur le bord du voile (::before en haut) est vu par l'audit comme une bande d'une autre couleur le long du bord : le décor du voile va dans son contenu"
+   ]
+  },
+  "ouverture-panneau": {
+   "titre": "",
+   "role": "ouverture",
+   "description": "Intro : panneau nuit, signe de la yourte, trait d'horizon rose qui s'allonge, puis le logo glisse jusqu'au titre et le panneau s'ouvre en cercle ; la photo se resserre",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "header": {
+   "titre": "",
+   "role": "menu",
+   "description": "En-tête toile : signe de la yourte, quatre liens, bouton Réserver vers le vrai Calendly",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran nuit, signe de la yourte en tête, liens en Gilda Display, bouton Appeler",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Un havre de tranquillité, dans une yourte de 17 m²",
+   "role": "ouverture",
+   "description": "La vraie yourte à l'aube d'hiver en plein cadre, panneau toile avec le titre, Réserver et le statut d'ouverture calculé à l'heure de Paris ; la photo respire, une lueur d'aube monte et suit la souris, le givre scintille (canvas)",
+   "animations": [
+    "ouverture-orchestrée",
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "le-lieu": {
+   "titre": "Une yourte rien que pour vous",
+   "role": "manifeste",
+   "description": "17 m² en très grand qui compte, texte du site, plan de la yourte vue d'en haut qui se trace, rayon d'aube qui entre par la porte, cote de 4,65 m",
+   "animations": [
+    "trace-svg",
+    "compteur",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins": {
+   "titre": "Six soins, à la lueur de la toile",
+   "role": "outil-interactif",
+   "description": "La yourte-lanterne : la nuit, la toile éclairée de l'intérieur ; la lumière suit la souris ou le doigt et six ombres d'objets glissent sur la toile ; liste des six soins (durée, prix), fiche, étiquette qui suit l'ombre choisie, jeu « 2 ombres découvertes sur 6 » et porte qui s'ouvre à la sixième",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "schema-interactif",
+    "jeu"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "un attribut data-prix sur les groupes d'ombres les fait prendre pour des prix recouverts par la zone tactile : nommer l'attribut autrement (data-tarif)",
+    "Chrome envoie des pointermove sans déplacement pendant la molette : les ignorer (movementX et movementY nuls), sinon la démonstration s'arrête dès qu'on défile souris au-dessus"
+   ],
+   "particularites": [
+    "ombres-chinoises-svg",
+    "lumiere-qui-suit-le-pointeur"
+   ]
+  },
+  "nouveaute": {
+   "titre": "Le soin aux bougies Hopi",
+   "role": "offre",
+   "description": "La nouveauté : bougies (Grok) en rideau, texte du site, 45 € en très grand à côté d'une flamme dessinée qui vacille",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "offrir": {
+   "titre": "Offrir une heure dans la yourte",
+   "role": "étapes",
+   "description": "Carte-cadeau dessinée dont le prénom et la signature s'écrivent en Allura, trois étapes réelles (e-mail, paiement, envoi), prix de 45 à 70 €",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "horaires": {
+   "titre": "Ouvert tous les jours, dès 9 h 30",
+   "role": "contact",
+   "description": "La semaine en couronne (un rayon par jour, longueur = heures d'ouverture, aujourd'hui en couleur) qui se trace, statut d'ouverture, liste des jours, coordonnées",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "reserver": {
+   "titre": "Prenez une heure pour vous",
+   "role": "appel",
+   "description": "Grand appel final sur la nuit, image Grok d'herbe givrée à l'aube en parallaxe, Réserver et Appeler",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "La yourte",
+   "role": "pied-de-page",
+   "description": "Pied de page nuit : signe, coordonnées, sommaire, réseaux, mention bien-être non médicale, mentions légales à compléter",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce chemin ne mène pas à la yourte",
+   "role": "page-404",
+   "description": "Barrière ouverte sur un pré givré (Grok), titre lettre à lettre, retour à l'accueil",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cartes-cadeaux-debut": {
+   "titre": "Offrir une heure dans la yourte",
+   "role": "ouverture",
+   "description": "Objet seul : la carte-cadeau inclinée et son ruban qui se noue, titre centré, prix de 45 à 70 €",
+   "animations": [
+    "ouverture-orchestrée",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cartes-cadeaux-composer": {
+   "titre": "Composez votre carte",
+   "role": "outil-interactif",
+   "description": "Composeur : prénom, soin, de la part de, envoi ; l'aperçu de la carte s'écrit pendant la saisie, montant, envoi simulé puis enveloppe qui se ferme ; soin choisi par l'adresse (?soin=)",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "saisie-personnalisee",
+    "configurateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "container-type: inline-size sur une carte dont le parent est centré dans une grille la fait tomber à quelques pixels de large : donner une largeur au parent"
+   ]
+  },
+  "cartes-cadeaux-comment": {
+   "titre": "Comment ça se passe",
+   "role": "étapes",
+   "description": "Trois étapes réelles à côté de l'enveloppe nouée (Grok) en parallaxe",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cartes-cadeaux-prix": {
+   "titre": "Les soins à offrir",
+   "role": "tarifs",
+   "description": "Les six soins avec durée, prix et bouton Offrir qui choisit le soin dans le composeur",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "cartes-cadeaux-question": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande nuit : une question avant d'offrir ? Appeler, Écrire (formulaire prérempli)",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Horaires et contact",
+   "role": "ouverture",
+   "description": "Écran partagé : titre, statut, la journée d'aujourd'hui en barre avec un curseur sur l'heure, photo Grok d'infusion à fond perdu",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-coordonnees": {
+   "titre": "Nous joindre",
+   "role": "contact",
+   "description": "Coordonnées et horaires de la semaine, aujourd'hui repéré",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Écrire à Christelle",
+   "role": "contact",
+   "description": "Formulaire simulé, sujet prérempli par l'adresse",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Venir à la yourte",
+   "role": "carte",
+   "description": "Repère de la yourte en anneaux de givre avec ondes, accès, réseaux",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-yourte-debut": {
+   "titre": "17 m² de calme, posés dans l’herbe",
+   "role": "ouverture",
+   "description": "Écran scindé : le trait de la yourte qui se dessine, sa porte qui luit, 17 m²",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-yourte-le-lieu": {
+   "titre": "Un havre de tranquillité et de détente",
+   "role": "manifeste",
+   "description": "La vraie photo recadrée sur la porte en parallaxe, texte, trois chiffres réels (17 m², 4,65 m, 7 j / 7)",
+   "animations": [
+    "parallaxe",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-yourte-christelle": {
+   "titre": "La force de la douceur",
+   "role": "équipe",
+   "description": "Nuit étoilée, « La force de la douceur », signature Allura qui s'écrit",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-yourte-esprit": {
+   "titre": "Ce que vous y trouverez",
+   "role": "services",
+   "description": "Ce que l'on trouve dans la yourte : quatre liens vers les soins, linge et lavande (Grok) en zoom",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-yourte-venir": {
+   "titre": "Venir à la yourte",
+   "role": "contact",
+   "description": "Carte toile : horaires du jour, statut, liens",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-debut": {
+   "titre": "Les soins",
+   "role": "ouverture",
+   "description": "Titre centré sous une goutte d'huile qui tombe et s'étale en ondes",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-index": {
+   "titre": "Les six soins en un coup d’œil",
+   "role": "tarifs",
+   "description": "Les six soins en un coup d'œil : barres de durée qui se remplissent, durée, prix, ancres",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-massages": {
+   "titre": "Aux huiles, du corps complet à la nuque",
+   "role": "services",
+   "description": "Image des huiles (Grok) collante, trois cartes de massages avec prix, Réserver et Offrir ce soin",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-hopi-soin": {
+   "titre": "La nouveauté de la yourte",
+   "role": "offre",
+   "description": "Le soin aux bougies Hopi, carte et image (Grok) en parallaxe",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-energie": {
+   "titre": "Guidance et nettoyage des mémoires",
+   "role": "services",
+   "description": "Guidance et nettoyage des mémoires sur la nuit, pendule (Grok) en rideau",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-bon-a-savoir": {
+   "titre": "Bon à savoir",
+   "role": "faq",
+   "description": "Trois repères dessinés (réservation, carte-cadeau, question) et mention bien-être non médicale",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soins-reserver": {
+   "titre": "",
+   "role": "appel",
+   "description": "Bande nuit : choisissez votre soin, puis votre créneau",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
