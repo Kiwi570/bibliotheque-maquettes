@@ -4,7 +4,7 @@
  "page": "contact",
  "titre": "Le brief",
  "role": "contact",
- "description": "Brief en trois étapes (type, échéance, coordonnées) ; l’ardoise du récapitulatif s’écrit à chaque choix et claque à l’envoi simulé.",
+ "description": "Brief en trois étapes (type, échéance, coordonnées) ; l’ardoise du récapitulatif s’écrit à chaque choix et claque à l’envoi simulé. Sur téléphone, l’ardoise passe au-dessus des questions, compacte, et reste collée en haut pendant qu’on répond.",
  "animations": [
   "apparition-au-défilement"
  ],
@@ -21,8 +21,8 @@
  "modules": [],
  "code": {
   "html": "contact.html:128-175",
-  "css": "assets/css/socle.css:304-311 ; assets/css/site.css:15,101-109,114,122,207-214,233,241-242,253-254,438-465,491-494,512-517,659-661",
-  "js": "assets/js/site.js:30-108,310-351,405 ; assets/js/socle/curseur.js:2,5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
+  "css": "assets/css/socle.css:304-311 ; assets/css/site.css:15,101-109,114,122,207-214,233,241-242,253-254,438-465,491-494,512-517,659-661,753-769",
+  "js": "assets/js/site.js:30-108,353-394,448 ; assets/js/socle/curseur.js:2,5-34 ; assets/js/socle/formulaires.js:1-3,8,12-58"
  },
  "medias": {
   "capture": "medias/311films-maquette/contact-brief-p1440.jpg",
@@ -30,11 +30,12 @@
   "video": "medias/311films-maquette/contact-brief-p720.mp4"
  },
  "pieges": [
-  "Cases à cocher masquées : l’audit voit le focus sur un élément caché ; garder la case visible dans la puce (:has(input:checked))."
+  "Cases à cocher masquées : l’audit voit le focus sur un élément caché ; garder la case visible dans la puce (:has(input:checked)).",
+  "Sur téléphone, un récapitulatif placé après le formulaire ne se voit jamais s’écrire : le remonter au-dessus des questions."
  ],
  "mesures": {
   "hauteur_p1440": 779,
-  "hauteur_m390": 967,
+  "hauteur_m390": 924,
   "epinglee": false,
   "scrolltriggers": 0
  },

@@ -2,28 +2,28 @@
  "id": "311films-maquette/metiers",
  "maquette": "311films-maquette",
  "page": "index",
- "titre": "Trois métiers en pistes",
+ "titre": "La table de montage et son moniteur",
  "role": "services",
- "description": "Les trois métiers sur une table de montage : pistes V2, V1, A1, plans qui glissent dans leur piste, tête de lecture en boucle.",
+ "description": "Les trois métiers sur une table de montage (pistes V2, V1, A1) avec un moniteur « Programme » : il montre le plan du client qui passe sous la tête de lecture, avec sa marque, son titre et un timecode. Les plans touchés par la tête s’éclairent ; on fait glisser la tête à la souris ou au doigt, elle repart seule ensuite.",
  "animations": [
   "apparition-au-défilement"
  ],
  "interactions": [
-  "aucune"
+  "schema-interactif"
  ],
  "dependances": [
   "gsap",
   "scrolltrigger"
  ],
  "telephone": "adapté",
- "note_qualite": 4,
+ "note_qualite": 5,
  "reutilisable": true,
  "module": null,
  "modules": [],
  "code": {
-  "html": "index.html:252-276",
-  "css": "assets/css/site.css:15,25,138-154,220-223,227,686",
-  "js": "assets/js/site.js:127-137,396 ; assets/js/socle/gouttiere.js:29-57"
+  "html": "index.html:252-318",
+  "css": "assets/css/site.css:15,25,138-154,220-223,227,686,692-717",
+  "js": "assets/js/site.js:129-169,439 ; assets/js/socle/gouttiere.js:29-57"
  },
  "medias": {
   "capture": "medias/311films-maquette/metiers-p1440.jpg",
@@ -31,14 +31,16 @@
   "video": "medias/311films-maquette/metiers-p720.mp4"
  },
  "pieges": [
-  "Jouer l’entrée une fois (pas de scrub) : sinon textes à mi-course à la mesure."
+  "Jouer l’entrée une fois (pas de scrub) : sinon textes à mi-course à la mesure.",
+  "La tête ne doit parcourir que la zone des plans, pas la colonne des noms de pistes.",
+  "touch-action: pan-y sur la table : on glisse la tête à l’horizontale sans bloquer le défilement de la page."
  ],
  "mesures": {
-  "hauteur_p1440": 836,
-  "hauteur_m390": 1021,
+  "hauteur_p1440": 965,
+  "hauteur_m390": 1327,
   "epinglee": false,
   "scrolltriggers": 1
  },
  "familles": [],
- "impact": "calme"
+ "impact": "vivant"
 }

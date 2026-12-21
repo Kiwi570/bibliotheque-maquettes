@@ -1,5 +1,6 @@
 {
- "maquette": { "wouhaou_claude": 2,
+ "maquette": {
+  "wouhaou_claude": 2,
   "client": "société de production audiovisuelle (pubs TV, films digitaux, formats verticaux, photo et print)",
   "activite": [
    "média",
@@ -27,14 +28,14 @@
   },
   "points_forts": [
    "La claquette : un clap qui coupe d'un film à l'autre dans un moniteur de tournage (REC, timecode, format du film)",
+   "La table de montage et son moniteur « Programme » : on fait glisser la tête de lecture, le moniteur montre le plan qui passe dessous",
    "Intro amorce 3·1·1 qui devient le logo puis s'ouvre à l'iris",
    "Vraies vidéos du client récupérées sur Wix",
-   "Couloir d'affiches de métro qui défile au défilement",
-   "Une ouverture par page, un carton « Fin » commun"
+   "Couloir d'affiches de métro qui défile au défilement"
   ],
   "reserves": [
    "Marques des films déduites des images",
-   "Deux sections typographiques sur l'accueil (marques, métiers)"
+   "Deux sections typographiques (marques de l'accueil, contact)"
   ],
   "animations": [
    "ouverture-orchestrée",
@@ -54,9 +55,10 @@
    "lecteur-vidéo",
    "galerie-cliquable",
    "filtres",
-   "formulaire-par-étapes"
+   "formulaire-par-étapes",
+   "schema-interactif"
   ],
-  "change_depuis_audit": "v2 après une revue complète de l'expérience : claquette dans un moniteur de tournage (coins, REC, timecode, format), film en pleine largeur sur téléphone ; régie où toutes les marques restent allumées et une seule passe « À l'antenne » ; affiches agrandies en couloir de métro qui défile au défilement ; réalisations rangées en trois chapitres, compteur dans la visionneuse ; section « Marques d'avant 311 » retirée de la page Jean Klotz ; légende de l'ardoise sous le clap au contact ; curseur viseur, menu téléphone avec appel et coordonnées, carton « Fin · Une production 311 Films » ; ondulation WebGL de « Moteur ? » remplacée par une parallaxe (13 % puis 3 % d'images lentes).",
+  "change_depuis_audit": "v3 après une deuxième revue complète : la table de montage a un moniteur « Programme » qui montre le plan sous la tête de lecture (huit plans du client avec leur marque, timecode), les plans touchés s'éclairent et la tête se fait glisser à la main ; la marque survolée passe « À l'antenne » ; le texte de Jean reste à l'écran pendant le générique ; un film à la une en cinémascope ouvre les réalisations, les films télé passent à trois par rangée ; sur téléphone, filtres sur une ligne, ardoise du brief au-dessus des questions, pied de page court, filmographie compacte, pellicule qui glisse une fois toute seule. (v2 : moniteur de tournage dans la claquette, régie « À l'antenne », couloir d'affiches, chapitres des réalisations, curseur viseur, parallaxe à la place du WebGL.)",
   "accueil": "debut",
   "plan": "galerie",
   "grille": {
@@ -196,7 +198,7 @@
   "marques": {
    "titre": "Les marques en régie",
    "role": "preuves",
-   "description": "Les 19 marques du client en voyants de régie qui s’allument un à un ; toutes restent allumées et une seule passe « À l’antenne » en rouge, à tour de rôle.",
+   "description": "Les 19 marques du client en voyants de régie qui s’allument un à un ; toutes restent allumées et une seule passe « À l’antenne » en rouge, à tour de rôle. À la souris, la marque survolée passe à l’antenne.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -212,21 +214,23 @@
    ]
   },
   "metiers": {
-   "titre": "Trois métiers en pistes",
+   "titre": "La table de montage et son moniteur",
    "role": "services",
-   "description": "Les trois métiers sur une table de montage : pistes V2, V1, A1, plans qui glissent dans leur piste, tête de lecture en boucle.",
+   "description": "Les trois métiers sur une table de montage (pistes V2, V1, A1) avec un moniteur « Programme » : il montre le plan du client qui passe sous la tête de lecture, avec sa marque, son titre et un timecode. Les plans touchés par la tête s’éclairent ; on fait glisser la tête à la souris ou au doigt, elle repart seule ensuite.",
    "animations": [
     "apparition-au-défilement"
    ],
    "interactions": [
-    "aucune"
+    "schema-interactif"
    ],
    "telephone": "adapté",
-   "note_qualite": 4,
+   "note_qualite": 5,
    "reutilisable": true,
    "module": null,
    "pieges": [
-    "Jouer l’entrée une fois (pas de scrub) : sinon textes à mi-course à la mesure."
+    "Jouer l’entrée une fois (pas de scrub) : sinon textes à mi-course à la mesure.",
+    "La tête ne doit parcourir que la zone des plans, pas la colonne des noms de pistes.",
+    "touch-action: pan-y sur la table : on glisse la tête à l’horizontale sans bloquer le défilement de la page."
    ]
   },
   "affiches": {
@@ -253,7 +257,7 @@
   "jean": {
    "titre": "Jean Klotz en générique",
    "role": "équipe",
-   "description": "Le parcours du producteur en générique qui monte au défilement, lauriers de Clermont-Ferrand qui se dessinent.",
+   "description": "Le parcours du producteur en générique qui monte au défilement ; sur ordinateur, le texte et les lauriers de Clermont-Ferrand restent à l’écran pendant que le générique défile.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement",
@@ -266,7 +270,9 @@
    "note_qualite": 4,
    "reutilisable": false,
    "module": null,
-   "pieges": []
+   "pieges": [
+    "Un générique plus long que son texte laisse un écran à moitié vide : colonne de texte collante (sticky)."
+   ]
   },
   "moteur": {
    "titre": "Moteur ?",
@@ -291,7 +297,7 @@
   "pied": {
    "titre": "Pied de page",
    "role": "pied-de-page",
-   "description": "Logo, coordonnées, sommaire, Instagram, mentions à compléter, carton « Fin · Une production 311 Films ».",
+   "description": "Logo, coordonnées, sommaire, Instagram, mentions à compléter, carton « Fin · Une production 311 Films » ; sur téléphone, sommaire et liens côte à côte.",
    "animations": [
     "aucune"
    ],
@@ -341,7 +347,7 @@
   "contact-brief": {
    "titre": "Le brief",
    "role": "contact",
-   "description": "Brief en trois étapes (type, échéance, coordonnées) ; l’ardoise du récapitulatif s’écrit à chaque choix et claque à l’envoi simulé.",
+   "description": "Brief en trois étapes (type, échéance, coordonnées) ; l’ardoise du récapitulatif s’écrit à chaque choix et claque à l’envoi simulé. Sur téléphone, l’ardoise passe au-dessus des questions, compacte, et reste collée en haut pendant qu’on répond.",
    "animations": [
     "apparition-au-défilement"
    ],
@@ -353,7 +359,8 @@
    "reutilisable": true,
    "module": null,
    "pieges": [
-    "Cases à cocher masquées : l’audit voit le focus sur un élément caché ; garder la case visible dans la puce (:has(input:checked))."
+    "Cases à cocher masquées : l’audit voit le focus sur un élément caché ; garder la case visible dans la puce (:has(input:checked)).",
+    "Sur téléphone, un récapitulatif placé après le formulaire ne se voit jamais s’écrire : le remonter au-dessus des questions."
    ]
   },
   "contact-coordonnees": {
@@ -391,7 +398,7 @@
   "jean-klotz-parcours": {
    "titre": "Le parcours",
    "role": "étapes",
-   "description": "Sept étapes en images de pellicule qui glissent au défilement.",
+   "description": "Sept étapes en images de pellicule qui glissent au défilement ; sur téléphone, la pellicule se défile au doigt et glisse une fois toute seule pour le montrer.",
    "animations": [
     "galerie-horizontale"
    ],
@@ -409,7 +416,7 @@
   "jean-klotz-filmographie": {
    "titre": "Filmographie",
    "role": "portfolio",
-   "description": "Cinq œuvres en cartes, la première primée avec ses lauriers.",
+   "description": "Cinq œuvres en cartes, la première primée avec ses lauriers ; sur téléphone, cartes à la hauteur de leur texte.",
    "animations": [
     "trace-svg",
     "apparition-au-défilement"
@@ -460,7 +467,7 @@
   "realisations-liste": {
    "titre": "Les 49 réalisations",
    "role": "portfolio",
-   "description": "Trois chapitres (Télé & digital, Formats verticaux, Photo & print), filtres gardés dans l’adresse, cartes au format de chaque film, aperçu vidéo au survol.",
+   "description": "Un film « À la une » en cinémascope sur toute la largeur, puis trois chapitres (Télé & digital à trois par rangée, Formats verticaux, Photo & print), filtres gardés dans l’adresse (une ligne qui se fait glisser sur téléphone), cartes au format de chaque film, aperçu vidéo au survol.",
    "animations": [
     "filtre-anime",
     "survol-image"
