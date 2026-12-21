@@ -2,6 +2,34 @@
  "explication": "Catalogue des moments : pour chaque maquette qui en a un, l'endroit de l'accueil où le visiteur voit ou essaie quelque chose qui n'existe que dans ce métier. Une entrée par moment ; « principal » désigne celui de la maquette quand elle en a plusieurs (favorites d'avant la v11.2). La phrase a trois temps : voit (ou essaie), comprend, ensuite. Familles : taxonomie.json, famille_moment. « pour » : activités où l'idée peut se transposer (sert à la recherche : node outils/chercher.mjs --moments --activite <activité>). « forme » : qui fait avancer le moment (taxonomie.json, forme_moment : au défilement, à la main, les deux, ou tout seul) ; la recherche et outils/diversite.mjs s'en servent pour ne pas refaire la même forme d'une maquette à l'autre. « wouhaou » : la note de l'utilisateur, de 1 à 3, jamais donnée par Claude ; « wouhaou_provisoire » ({note, par}) : une note d'attente donnée par Claude à la demande de l'utilisateur, qui ne compte pas pour la règle des deux usages réussis. « reference » : maquette que l'utilisateur cite comme référence sans l'avoir mise en favorite. La section (fiche sections/<id>.json) donne les captures, la vidéo, le code et le module.",
  "moments": [
   {
+   "depot": "jazz-in-mornac-maquette",
+   "section": "jazz-in-mornac-maquette/saison",
+   "nom": "Face A, face B",
+   "principal": true,
+   "famille": "geste",
+   "voit": "Le visiteur pose le bras de la platine sur l'un des huit sillons du disque de la saison, ou fait tourner le disque : l'étiquette du concert s'affiche, une note s'échappe de l'aiguille.",
+   "comprend": "Il comprend la saison d'un geste : face A, quatre soirs joués (300 spectateurs pour March Mallow, complet le 5 décembre) ; face B, quatre soirs à venir, de février à mai 2027.",
+   "ensuite": "Il peut ensuite retourner le disque et réserver Ella & Louis, le 6 février.",
+   "forme": "main",
+   "mecanique": "platine dessinée en un SVG (disque qui tourne par rotate d'un groupe, bras piloté par une variable CSS calculée par géométrie), fiches HTML empilées dans une cellule, sillon touché par la distance au centre, démonstration seule jusqu'au prochain concert, accords WebAudio",
+   "pour": [
+    "spectacle",
+    "culture",
+    "association",
+    "restauration",
+    "commerce"
+   ],
+   "wouhaou": null,
+   "wouhaou_provisoire": {
+    "note": 2,
+    "par": "Claude"
+   },
+   "phrase_de": "projet (notes de la bibliothèque)",
+   "images": [
+    "moments/jazz-in-mornac-maquette/saison-1.jpg"
+   ]
+  },
+  {
    "depot": "sevb-maquette",
    "section": "sevb-maquette/jeu",
    "nom": "Le jeu de l'oie de sa toile",

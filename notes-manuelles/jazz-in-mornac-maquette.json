@@ -1,0 +1,649 @@
+{
+ "maquette": {
+  "client": "association de concerts de jazz au village",
+  "activite": [
+   "spectacle",
+   "association",
+   "culture"
+  ],
+  "concept": [
+   "scène",
+   "affiche"
+  ],
+  "ambiance": [
+   "chaleureux",
+   "nocturne",
+   "énergique"
+  ],
+  "palette": {
+   "fond": "#2457A6",
+   "texte": "#FFFFFF",
+   "accent": "#FF7A59",
+   "secondaire": "#12233F"
+  },
+  "polices": {
+   "titres": "Syne",
+   "texte": "Work Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "La platine de la saison : huit sillons à toucher, face A jouée, face B à venir, avec son créé dans la page",
+   "Vraies photos de concerts du client, traitées en pochettes de disques",
+   "Un objet du métier par page : vignettes en disques, frise, croquis du bassin, enveloppe, aiguille de la 404",
+   "Billetterie simulée avec les vrais tarifs et le total frais compris"
+  ],
+  "reserves": [
+   "Le logo officiel n'a pas été récupéré : la marque (chapeau et lunettes) est redessinée en étiquette de disque",
+   "Deux logos de partenaires manquent : leurs noms sont écrits",
+   "Syne très large : titres à surveiller sur petit téléphone (césure à 320 px)"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "transition-de-page",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "parallaxe",
+   "compteur",
+   "trace-svg",
+   "canvas-2d",
+   "bouton-magnétique",
+   "survol-image"
+  ],
+  "interactions": [
+   "schema-interactif",
+   "ambiance-sonore",
+   "filtres",
+   "réservation-simulee",
+   "formulaire-par-étapes"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "magazine",
+  "grille": {
+   "objet": "le disque de la saison sur sa platine",
+   "fil": "le vinyle : pochettes, étiquettes, sillons, aiguille"
+  },
+  "moment": {
+   "nom": "Face A, face B",
+   "section": "saison",
+   "famille": "geste",
+   "forme": "main",
+   "voit": "Le visiteur pose le bras de la platine sur l'un des huit sillons du disque de la saison, ou fait tourner le disque : l'étiquette du concert s'affiche, une note s'échappe de l'aiguille.",
+   "comprend": "Il comprend la saison d'un geste : face A, quatre soirs joués (300 spectateurs pour March Mallow, complet le 5 décembre) ; face B, quatre soirs à venir, de février à mai 2027.",
+   "ensuite": "Il peut ensuite retourner le disque et réserver Ella & Louis, le 6 février.",
+   "mecanique": "platine dessinée en un SVG (disque qui tourne par rotate d'un groupe, bras piloté par une variable CSS calculée par géométrie), fiches HTML empilées dans une cellule, sillon touché par la distance au centre, démonstration seule jusqu'au prochain concert, accords WebAudio",
+   "pour": [
+    "spectacle",
+    "culture",
+    "association",
+    "restauration",
+    "commerce"
+   ]
+  },
+  "wouhaou": null,
+  "wouhaou_claude": 2,
+  "metier": "association de concerts de jazz",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "ignorer": "voile de transition du socle"
+  },
+  "ouverture-panneau": {
+   "ignorer": "panneau d'intro du socle"
+  },
+  "header": {
+   "ignorer": "en-tête du socle"
+  },
+  "menu": {
+   "ignorer": "menu du socle"
+  },
+  "debut": {
+   "titre": "Du jazz au village",
+   "role": "ouverture",
+   "description": "Titre géant en Syne, prochain soir bordé de corail, pochette carrée (vraie photo de concert) d'où sort un disque qui tourne ; l'étiquette du disque est l'objet d'ouverture de l'intro.",
+   "animations": [
+    "ouverture-orchestrée",
+    "révélation-texte",
+    "bouton-magnétique"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le disque qui tourne est invisible si ses sillons sont concentriques : ajouter des reflets dans le groupe qui tourne",
+    "La photo respire et le disque sort de sa pochette pour que le premier écran bouge seul"
+   ]
+  },
+  "saison": {
+   "titre": "Huit soirs, un disque",
+   "role": "outil-interactif",
+   "description": "Le moment : platine dessinée, huit sillons à toucher, bras qui se pose, fiche du concert, face A jouée et face B à venir, son au premier geste, démonstration qui finit sur le prochain concert.",
+   "animations": [
+    "canvas-2d",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "schema-interactif",
+    "ambiance-sonore"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Fiches empilées dans une seule cellule (visibility) pour ne pas faire sauter la page pendant la démonstration",
+    "Masquer la barre fixe du bas sur la scène (data-masque-barre) sinon les gestes du film touchent Réserver",
+    "touch-action: pan-y sur le disque : on fait défiler la page au doigt, on fait tourner le disque en glissant de côté"
+   ]
+  },
+  "joues": {
+   "titre": "Quatre soirs déjà joués",
+   "role": "preuves",
+   "description": "Jauge des 300 spectateurs qui se remplit, quatre vraies photos qui sortent de leur pochette de couleur au défilement.",
+   "animations": [
+    "compteur",
+    "révélation-image",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Les pochettes doivent être dans le cadre de la photo (overflow) sinon elles recouvrent les légendes"
+   ]
+  },
+  "club": {
+   "titre": "Une association de voisins",
+   "role": "offre",
+   "description": "L'association en deux paragraphes et la carte d'adhérent à 10 €, qui reçoit son tampon au défilement.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Le tampon déborde de la carte : overflow-x: clip sur la section, jamais overflow: clip (il couperait le tampon)"
+   ]
+  },
+  "mornac": {
+   "titre": "Un village de pierres et d'eau",
+   "role": "manifeste",
+   "description": "Vraie photo aérienne des claires en parallaxe, texte du village et tracé du chenal qui se dessine.",
+   "animations": [
+    "parallaxe",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "amis": {
+   "titre": "Le jazz continue tout près",
+   "role": "agenda",
+   "description": "Trois billets des clubs voisins en éventail, statuts à venir ou passé calculés à l'heure de Paris.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Billets en grille à trois colonnes : une seule colonne sous 1100 px, sinon le statut chevauche le lieu"
+   ]
+  },
+  "partenaires": {
+   "titre": "Ils nous accompagnent",
+   "role": "preuves",
+   "description": "Quatre partenaires réels (commune, fleuriste, agenda et journal du jazz) en cartes blanches, liens dans un nouvel onglet.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Syne 800 très large : « accompagnent » déborde à 320 px, titre réduit et césure"
+   ]
+  },
+  "fin": {
+   "titre": "Le 6 février, on vous garde une place.",
+   "role": "appel",
+   "description": "Grand appel corail, tarifs réels, note qui court sur une portée au défilement.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "",
+   "role": "pied-de-page",
+   "description": "Pied de page encre : marque en étiquette de disque, prochain soir avec lien de réservation, sommaire, réseaux et téléphone, mentions légales à compléter.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "Ce sillon est rayé.",
+   "role": "page-404",
+   "description": "Disque rayé qui accroche toutes les 2,4 s, aiguille qui saute.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-debut": {
+   "titre": "Née le 21 mai 2025",
+   "role": "ouverture",
+   "description": "Date de naissance en très grand, image générée de la table d'accueil dans une arche.",
+   "animations": [
+    "ouverture-orchestrée",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-histoire": {
+   "titre": "Une jeune association qui a de l'appétit",
+   "role": "étapes",
+   "description": "Frise qui se trace au défilement, chaque étape s'allume, la dernière en pointillé (ce qui viendra si le public suit).",
+   "animations": [
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-pourquoi": {
+   "titre": "Le jazz, de près",
+   "role": "manifeste",
+   "description": "Trois raisons d'être et une vraie photo de concert révélée par rideau.",
+   "animations": [
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-bureau": {
+   "titre": "Deux voix au bout du fil",
+   "role": "équipe",
+   "description": "Deux cartes avec des étiquettes de disque à initiales et le téléphone de chacun.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-adhesion": {
+   "titre": "Rejoindre le club",
+   "role": "calculateur",
+   "description": "Carte d'adhérent tamponnée et adhésion simulée.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Case à cocher : input transparent de 44 px sur une case dessinée"
+   ]
+  },
+  "association-benevoles": {
+   "titre": "Un coup de main, un soir",
+   "role": "offre",
+   "description": "Image générée d'instruments au repos, appel aux bénévoles.",
+   "animations": [
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-newsletter": {
+   "titre": "Les nouvelles du club",
+   "role": "contact",
+   "description": "Inscription simulée, trois lettres qui s'envolent.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "association-partenaires": {
+   "titre": "Ils nous accompagnent",
+   "role": "preuves",
+   "description": "Les mêmes partenaires que l'accueil, en cartes blanches qui arrivent en cascade, liens vers leurs sites.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Nous écrire, nous appeler",
+   "role": "ouverture",
+   "description": "Deux cartes de visite qui s'inclinent, téléphone à cadran généré.",
+   "animations": [
+    "ouverture-orchestrée",
+    "survol-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Écrire à l'association",
+   "role": "contact",
+   "description": "Formulaire par sujet prérempli par l'adresse, enveloppe qui flotte puis s'envole à l'envoi simulé.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "formulaire-par-étapes"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-coordonnees": {
+   "titre": "",
+   "role": "contact",
+   "description": "Bande encre en trois colonnes : adresse de l'association, e-mail sélectionnable et liens vers Facebook et Instagram, en cascade.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mornac-sur-seudre-debut": {
+   "titre": "Village de pierres et d'eau",
+   "role": "ouverture",
+   "description": "Vraie photo aérienne plein cadre qui respire, bloc encre opaque pour le titre.",
+   "animations": [
+    "ouverture-orchestrée"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mornac-sur-seudre-village": {
+   "titre": "Un port, des ruelles, des cabanes",
+   "role": "manifeste",
+   "description": "Deux vraies photos du village en décalé, trois repères.",
+   "animations": [
+    "parallaxe",
+    "révélation-image"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mornac-sur-seudre-salles": {
+   "titre": "Où se jouent les concerts",
+   "role": "carte",
+   "description": "Croquis SVG du bassin : la Seudre se trace, les salles apparaissent en ondes, cabanes colorées sur la rive.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Un fragment SVG construit par map().join dans un gabarit html doit passer par brut(), sinon il est échappé et ne s'affiche pas"
+   ]
+  },
+  "mornac-sur-seudre-soiree": {
+   "titre": "Comment ça se passe",
+   "role": "étapes",
+   "description": "Trois étapes en cartes, numéros en étiquettes de disque.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "mornac-sur-seudre-rappel": {
+   "titre": "",
+   "role": "appel",
+   "description": "Carte courte du prochain soir avec un petit disque qui tourne.",
+   "animations": [
+    "canvas-2d"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-debut": {
+   "titre": "La saison 2026-2027",
+   "role": "ouverture",
+   "description": "Compte à rebours en très grand (J-50), calculé à l'heure de Mornac, photo des saluts.",
+   "animations": [
+    "ouverture-orchestrée",
+    "compteur"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-saison-liste": {
+   "titre": "Toute la saison",
+   "role": "agenda",
+   "description": "Huit concerts filtrables (gardés dans l'adresse), vignettes en disques qui tournent au défilement, statuts automatiques.",
+   "animations": [
+    "reactif-vitesse",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "filtres"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-billetterie": {
+   "titre": "Votre place pour le 6 février",
+   "role": "calculateur",
+   "description": "Billetterie simulée : trois tarifs réels, quantités, total frais compris, billet d'aperçu qui se remplit.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "réservation-simulee",
+    "calculateur"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-archives": {
+   "titre": "La première saison",
+   "role": "galerie",
+   "description": "Cinq soirs de 2025-2026 en vignettes.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-amis": {
+   "titre": "L'agenda des clubs voisins",
+   "role": "agenda",
+   "description": "Treize dates des clubs voisins, statut à venir ou passé.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "programmation-adherer": {
+   "titre": "Adhérer, c'est 3 € de moins à chaque soir.",
+   "role": "appel",
+   "description": "Bande corail courte vers l'adhésion : « Adhérer, c'est 3 € de moins à chaque soir », bouton encre.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}
